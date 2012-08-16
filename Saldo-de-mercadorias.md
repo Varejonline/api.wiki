@@ -7,7 +7,7 @@ https://www.vpsa.com.br/apps/api/saldos-mercadorias
 * produtos: lista de ids dos produtos cujos saldos se deseja obter, separados por vírgula
 
 ### Retorno
-`
+<pre>`
 [
    {
       "idEntidade":1,
@@ -20,7 +20,7 @@ https://www.vpsa.com.br/apps/api/saldos-mercadorias
                "quantidade":0
    }
 ]
-`
+`</pre>
 
 
 *idEntidade: id da entidade à qual o saldo se refere (long)
