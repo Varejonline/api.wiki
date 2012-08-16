@@ -2,7 +2,7 @@
 
 ### Iniciando uma integração
 [Fluxo de autenticação via OAuth](https://github.com/VPSA/api/wiki/Fluxo-de-autentica%C3%A7%C3%A3o-via-OAuth)
-[Integrando uma aplicação web](Integrando uma aplicação web)
-[Integrando uma aplicação mobile](Integrando uma aplicação mobile)
+[Integrando uma aplicação web](wiki/Integrando uma aplicação web)
+[Integrando uma aplicação mobile](wiki/Integrando uma aplicação mobile)
 ### API´s
 [Operacionais](wiki/Operacionais)
