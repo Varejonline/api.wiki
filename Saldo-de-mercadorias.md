@@ -4,7 +4,10 @@ https://www.vpsa.com.br/apps/api/saldos-mercadorias
 
 ## Parâmetros
 * entidades: lista de ids das entidades cujos saldos se deseja obter, separados por vírgula
+
 * produtos: lista de ids dos produtos cujos saldos se deseja obter, separados por vírgula
+
+
 ## Retorno
 `
 [
@@ -20,9 +23,12 @@ https://www.vpsa.com.br/apps/api/saldos-mercadorias
    }
 ]
 `
+
+
 *idEntidade: id da entidade à qual o saldo se refere (long)
 *idProduto: id do produto ao qual o saldo se refere (long)
 *quantidade: quantidade em estoque do produto (decimal)
+
 ## Exemplo de uso 
 https://www.vpsa.com.br/apps/api/saldos-mercadorias?produtos=1
 https://www.vpsa.com.br/apps/api/saldos-mercadorias?entidades=2,3
