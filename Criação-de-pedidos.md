@@ -32,6 +32,7 @@ A lista de itens de um pedido deve ser informada com índices, exemplo:
 
 ##Retorno
 >Sucesso: HTTP STATUS 201 – CREATED
+
 >Requisição inválida: HTTP STATUS 400 – BAD REQUEST
 
 ### Exemplo de uso 
