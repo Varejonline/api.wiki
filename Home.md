@@ -5,4 +5,4 @@
 [Integrando uma aplicação web](Integrando uma aplicação web)
 [Integrando uma aplicação mobile](Integrando uma aplicação mobile)
 ### API´s
-[Operacionais](Operacionais)
+[Operacionais](wiki/Operacionais)
