@@ -22,6 +22,5 @@ idRepresentante: id do representante
 * nome: nome do representante (string)
 
 ### Exemplo de uso
-https://www.vpsa.com.br/api/representantes
-
-https://www.vpsa.com.br/api/representantes/1
+* https://www.vpsa.com.br/api/representantes
+* https://www.vpsa.com.br/api/representantes/1
