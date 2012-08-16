@@ -1,5 +1,8 @@
+###Diversas
 * [Saldo de Mercadorias](Saldo de Mercadorias)
 * [Classificação de Clientes](Classificação de Clientes)
+
+###Produtos e Serviços
 * [Listagem de Serviços](Listagem de Serviços)
 * [Produtos](Produtos)
 
