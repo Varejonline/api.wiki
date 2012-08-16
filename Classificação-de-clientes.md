@@ -9,13 +9,13 @@ idClassificacao: id da classificação de cliente
 
 ### Retorno 
 
-[
+´[
   {
           "id":1,
           "nome":"PADRÃO",
           "idsTerceiros":[1,12,11,5,10,15,9]
   }
-]
+]´
 
 * id: id da classificação (long)
 * nome: nome da classificação (String)
