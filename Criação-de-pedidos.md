@@ -19,8 +19,10 @@ Para a criação de um pedido, deve-se realizar uma requisição POST contendo i
 
 A lista de itens de um pedido deve ser informada com índices, exemplo:
 * Lista de itens
-*  Primeiro item
-*   itens[0].idItem: 1
+*    Primeiro item
+*        itens[0].idItem: 1
+
+
 *** itens[0].qte: 100
 *** itens[0].valorDesconto: 0
 *** itens[0].valorUnitario: 10
