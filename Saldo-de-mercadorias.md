@@ -4,9 +4,7 @@ https://www.vpsa.com.br/apps/api/saldos-mercadorias
 
 ## Parâmetros
 * entidades: lista de ids das entidades cujos saldos se deseja obter, separados por vírgula
-
 * produtos: lista de ids dos produtos cujos saldos se deseja obter, separados por vírgula
-
 
 ## Retorno
 `
