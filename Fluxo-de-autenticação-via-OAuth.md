@@ -60,14 +60,16 @@ A resposta desta requisição trará um JSON, contendo os seguintes parâmetros:
 
 Exemplo:
 
-`{<br>
-    "access_token":"4285007069f6e024ff10bece2c772acd4733bc4f363e316517147f751fd351e9",<br>
-    "expires_in":1800,<br>
-    "refresh_token":"e4e8ae71ddf715db5b75f32349719e05acd64c80b5ac633861ed0e4af4dddaf0",<br>
-    "cnpj_empresa":"99999999000199",<br>
+`
+{
+    "access_token":"4285007069f6e024ff10bece2c772acd4733bc4f363e316517147f751fd351e9",
+    "expires_in":1800,
+    "refresh_token":"e4e8ae71ddf715db5b75f32349719e05acd64c80b5ac633861ed0e4af4dddaf0",
+    "cnpj_empresa":"99999999000199",
     "id_terceiro":"123",
     "nome_terceiro":"Nome do Usuário"
-}`
+}
+`
 
 ### 3) Usando o token
 
@@ -75,8 +77,10 @@ Com o token, o aplicativo pode realizar as chamadas à API do VPSA.
 
 O token pode ser enviado no body da requisição, em um JSON. Exemplo:
 
-`GET: https://www.vpsa.com.br/apps/api/terceiros
-{"token":"4285007069f6e024ff10bece2c772acd4733bc4f363e316517147f751fd351e9"}`
+`
+GET: https://www.vpsa.com.br/apps/api/terceiros
+{"token":"4285007069f6e024ff10bece2c772acd4733bc4f363e316517147f751fd351e9"}
+`
 
 Ou pode ser enviado como parâmetro da requisição. Exemplo:
 
