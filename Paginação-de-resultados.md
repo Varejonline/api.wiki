@@ -9,10 +9,10 @@ Por padrão, se não forem informados os parâmetros de paginação, o VPSA assu
 
 ### Exemplos de uso
 _Busca da primeira página_
+>https://www.vpsa.com.br/api/produtos/?inicio=0&quantidade=10
+>Essa busca trará os 10 primeiros produtos.
 
-https://www.vpsa.com.br/api/produtos/?inicio=0&quantidade=10
 
-Essa busca trará os 10 primeiros produtos.
 
 _Busca da segunda página_
 
