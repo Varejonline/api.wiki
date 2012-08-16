@@ -56,15 +56,15 @@ A resposta desta requisição trará um JSON, contendo os seguintes parâmetros:
 * **refresh_token:** token utilizado para gerar um novo token com nova data de expiração.
 * **cnpj_empresa:** o CNPJ da empresa, cliente da VPSA, na qual o usuário logou.
 * **id_terceiro:** o id do usuário logado. Para obter mais dados do usuário é possível consultar a API de terceiros com este ID.
-* nome_terceiro: o nome do usuário logado.
+* **nome_terceiro:** o nome do usuário logado.
 
 Exemplo:
 
-`{`
-    `"access_token":"4285007069f6e024ff10bece2c772acd4733bc4f363e316517147f751fd351e9",`
-    `"expires_in":1800,
-    "refresh_token":"e4e8ae71ddf715db5b75f32349719e05acd64c80b5ac633861ed0e4af4dddaf0",
-    "cnpj_empresa":"99999999000199",
+`{<br>
+    "access_token":"4285007069f6e024ff10bece2c772acd4733bc4f363e316517147f751fd351e9",<br>
+    "expires_in":1800,<br>
+    "refresh_token":"e4e8ae71ddf715db5b75f32349719e05acd64c80b5ac633861ed0e4af4dddaf0",<br>
+    "cnpj_empresa":"99999999000199",<br>
     "id_terceiro":"123",
     "nome_terceiro":"Nome do Usuário"
 }`
