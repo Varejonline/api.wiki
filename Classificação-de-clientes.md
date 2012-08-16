@@ -1,5 +1,3 @@
-## API de Classificação de Cliente
-
 ### Endereços 
 * https://www.vpsa.com.br/api/classificacao-clientes
 * https://www.vpsa.com.br/api/classificacao-clientes/{idClassificacao}
