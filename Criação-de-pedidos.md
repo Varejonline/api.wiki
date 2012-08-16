@@ -1,7 +1,7 @@
-##Endereços 
+###Endereços 
 POST https://www.vpsa.com.br/api/pedidos/
 
-##Parâmetros
+###Parâmetros
 Para a criação de um pedido, deve-se realizar uma requisição POST contendo informações do pedido e de seu(s) item(ns):
 * data: data de criação do pedido (string)
 * idEntidade: id da entidade utlizada (long)
@@ -30,7 +30,7 @@ A lista de itens de um pedido deve ser informada com índices, exemplo:
 		* itens[1].valorDesconto: 5
 		* itens[1].valorUnitario: 10
 
-##Retorno
+###Retorno
 >Sucesso: HTTP STATUS 201 – CREATED
 
 >Requisição inválida: HTTP STATUS 400 – BAD REQUEST
