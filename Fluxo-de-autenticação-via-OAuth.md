@@ -60,16 +60,14 @@ A resposta desta requisição trará um JSON, contendo os seguintes parâmetros:
 
 Exemplo:
 
-`
-{
+`{
     "access_token":"4285007069f6e024ff10bece2c772acd4733bc4f363e316517147f751fd351e9",
     "expires_in":1800,
     "refresh_token":"e4e8ae71ddf715db5b75f32349719e05acd64c80b5ac633861ed0e4af4dddaf0",
     "cnpj_empresa":"99999999000199",
     "id_terceiro":"123",
     "nome_terceiro":"Nome do Usuário"
-}
-`
+}`
 
 ### 3) Usando o token
 
