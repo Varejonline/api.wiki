@@ -17,7 +17,7 @@ https://www.vpsa.com.br/apps/api/saldos-mercadorias
    {
       "idEntidade":1,
       "idProduto":4,
-               "quantidade":0
+      "quantidade":0
    }
 ]
 </pre>
