@@ -31,7 +31,8 @@ A lista de itens de um pedido deve ser informada com índices, exemplo:
 		* itens[1].valorUnitario: 10
 
 ##Retorno
-Sucesso: HTTP STATUS 201 – CREATED
-Requisição inválida: HTTP STATUS 400 – BAD REQUEST
-Exemplo de uso 
+>Sucesso: HTTP STATUS 201 – CREATED
+>Requisição inválida: HTTP STATUS 400 – BAD REQUEST
+
+### Exemplo de uso 
 POST https://www.vpsa.com.br/api/pedidos
