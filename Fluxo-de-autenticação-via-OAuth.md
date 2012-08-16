@@ -4,8 +4,8 @@ Para acessar as APIs do VPSA, o aplicativo deve solicitar a permissão do seu us
 
 Para conseguir acessar os dados no VPSA, o desenvolvedor deve solicitar à VPSA o cadastro do seu aplicativo. Este cadastro gerará duas informações:
 
-* client_id: O ID do aplicativo no VPSA
-* client_secret: A chave do aplicativo para acesso à API. Esta chave deve ser mantida em segredo.
+* **client_id:** O ID do aplicativo no VPSA
+* **client_secret:** A chave do aplicativo para acesso à API. Esta chave deve ser mantida em segredo.
 
 Ambas as informações serão necessárias para realizar o fluxo de autenticação.
 
@@ -21,15 +21,15 @@ Para iniciar o fluxo de autenticação via OAuth, o aplicativo deve redirecionar
 
 Onde:
 
-* client_id: id gerado no cadastro do aplicativo
-* redirect_uri: URL do aplicativo para onde o usuário deve ser redirecionado após a obtenção do authorization code. Exemplo: http://www.meuapp.com.br/oauth/callback
-* scope: escopo de permissões que o aplicativo dejesa obter. Na versão atual, existe apenas o escopo all, que fornece ao aplicativo acesso a todos os serviços da API.
+* **client_id:** id gerado no cadastro do aplicativo
+* **redirect_uri:** URL do aplicativo para onde o usuário deve ser redirecionado após a obtenção do authorization code. Exemplo: http://www.meuapp.com.br/oauth/callback
+* **scope:** escopo de permissões que o aplicativo dejesa obter. Na versão atual, existe apenas o escopo all, que fornece ao aplicativo acesso a todos os serviços da API.
 
 Quando o usuário é redirecionado, o VPSA solicita o seu login e pergunta se ele permite que o aplicativo acesse seus dados. Se o usuário aceitar, o VPSA o redireciona para a redirect_uri informada.
 
 Ao redirecionar, o VPSA envia na requisição o seguinte parâmetro:
 
-* code: authorization code gerado.
+* **code:** authorization code gerado.
 
 Exemplo: http://www.meuapp.com.br/oauth/callback?code=authorization_code
 
@@ -41,28 +41,28 @@ Ao receber a requisição na redirect_uri o aplicativo deve guardar o authorizat
 
 Passando no body da requisição um JSON com os seguintes parâmetros:
 
-* grant_type: usar o texto "authorization_code".
-* client_id: O ID do aplicativo no VPSA, obtido no cadastro.
-* client_secret: A chave do aplicativo para acesso à API, obtida no cadastro.
-* redirect_uri: a mesma redirect_uri utilizada na obtenção do authorization code.
-* code: o authorization_code obtido no passo anterior.
+* **grant_type:** usar o texto "authorization_code".
+* **client_id:** O ID do aplicativo no VPSA, obtido no cadastro.
+* **client_secret:** A chave do aplicativo para acesso à API, obtida no cadastro.
+* **redirect_uri:** a mesma redirect_uri utilizada na obtenção do authorization code.
+* **code**: o authorization_code obtido no passo anterior.
 
 > Lembre-se de incluir um header para informar que o Content-Type da requisição é "application/json".
 
 A resposta desta requisição trará um JSON, contendo os seguintes parâmetros:
 
-* access_token: o token gerado.
-* expires_in: segundos de duração do token.
-* refresh_token: token utilizado para gerar um novo token com nova data de expiração.
-* cnpj_empresa: o CNPJ da empresa, cliente da VPSA, na qual o usuário logou.
-* id_terceiro: o id do usuário logado. Para obter mais dados do usuário é possível consultar a API de terceiros com este ID.
+* **access_token:** o token gerado.
+* **expires_in:** segundos de duração do token.
+* **refresh_token:** token utilizado para gerar um novo token com nova data de expiração.
+* **cnpj_empresa:** o CNPJ da empresa, cliente da VPSA, na qual o usuário logou.
+* **id_terceiro:** o id do usuário logado. Para obter mais dados do usuário é possível consultar a API de terceiros com este ID.
 * nome_terceiro: o nome do usuário logado.
 
 Exemplo:
 
-`{  
-    "access_token":"4285007069f6e024ff10bece2c772acd4733bc4f363e316517147f751fd351e9",
-    "expires_in":1800,
+`{`
+    `"access_token":"4285007069f6e024ff10bece2c772acd4733bc4f363e316517147f751fd351e9",`
+    `"expires_in":1800,
     "refresh_token":"e4e8ae71ddf715db5b75f32349719e05acd64c80b5ac633861ed0e4af4dddaf0",
     "cnpj_empresa":"99999999000199",
     "id_terceiro":"123",
