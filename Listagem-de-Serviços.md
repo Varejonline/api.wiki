@@ -1,11 +1,11 @@
-## Endereços 
+### Endereços 
 * https://www.vpsa.com.br/api/servicos
 * https://www.vpsa.com.br/api/servicos/{idServico}
 
-## Parâmetros
+### Parâmetros
 * idServico: id do serviço
 
-## Retorno 
+### Retorno 
 <pre>[
 {
    "id":1,
@@ -29,6 +29,6 @@
 * precoVenda: valor de venda (decimal) (não obrigatório)
 * categoria: categoria do serviço (string)
 
-## Exemplo de uso
+### Exemplo de uso
 * https://www.vpsa.com.br/api/servicos
 * https://www.vpsa.com.br/api/servicos/1
