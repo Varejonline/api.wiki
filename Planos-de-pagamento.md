@@ -1,7 +1,7 @@
 ### Endereços
 
-* https://www.vpsa.com.br/api/planos-pagamento
-* https://www.vpsa.com.br/api/planos-pagamento/{idPlanoPagamento}
+* https://www.vpsa.com.br/apps/api/planos-pagamento
+* https://www.vpsa.com.br/apps/api/planos-pagamento/{idPlanoPagamento}
 
 ### Parâmetros
 idPlanoPagamento: id do plano de pagamento.
@@ -21,5 +21,5 @@ idPlanoPagamento: id do plano de pagamento.
 * descricao: descrição do plano de pagamento (string)
 
 ### Exemplo de uso 
-* https://www.vpsa.com.br/api/planos-pagamento
-* https://www.vpsa.com.br/api/planos-pagamento/1
+* https://www.vpsa.com.br/apps/api/planos-pagamento
+* https://www.vpsa.com.br/apps/api/planos-pagamento/1
