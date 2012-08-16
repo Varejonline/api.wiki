@@ -7,5 +7,5 @@
 * [Integrando uma aplicação mobile](wiki/Integrando uma aplicação mobile)
 
 ### API´s
-[Operacionais](wiki/Operacionais)
-[Financeiras](wiki/Financeiras)
+* [Operacionais](wiki/Operacionais)
+* [Financeiras](wiki/Financeiras)
