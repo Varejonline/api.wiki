@@ -4,7 +4,7 @@ Para acessar as APIs do VPSA, o aplicativo deve solicitar a permissão do seu us
 
 Para conseguir acessar os dados no VPSA, o desenvolvedor deve solicitar à VPSA o cadastro do seu aplicativo. Este cadastro gerará duas informações:
 
-* **client_id:** O ID do aplicativo no VPSA
+* **client_uri:** O ID do aplicativo no VPSA
 * **client_secret:** A chave do aplicativo para acesso à API. Esta chave deve ser mantida em segredo.
 
 Ambas as informações serão necessárias para realizar o fluxo de autenticação.
@@ -23,7 +23,7 @@ https://www.vpsa.com.br/apps/oauth/authorization?response_type=code&scope=all&cl
 
 Onde:
 
-* **client_id:** id gerado no cadastro do aplicativo
+* **client_id:** informar o client_uri gerado no cadastro do aplicativo
 * **redirect_uri:** URL do aplicativo para onde o usuário deve ser redirecionado após a obtenção do authorization code. Exemplo: http://www.meuapp.com.br/oauth/callback
 
 Quando o usuário é redirecionado, o VPSA solicita o seu login e pergunta se ele permite que o aplicativo acesse seus dados. Se o usuário aceitar, o VPSA o redireciona para a redirect_uri informada.
