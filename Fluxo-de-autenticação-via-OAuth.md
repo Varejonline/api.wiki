@@ -17,7 +17,9 @@ A obtenção do token se dá em duas etapas. Na primeira, o aplicativo obtem um 
 
 Para iniciar o fluxo de autenticação via OAuth, o aplicativo deve redirecionar o usuário para o seguinte endereço:
 
-`https://www.vpsa.com.br/apps/oauth/authorization?response_type=code&scope=all&client_id=client_id&redirect_uri=redirect_uri`
+```
+https://www.vpsa.com.br/apps/oauth/authorization?response_type=code&scope=all&client_id=client_id&redirect_uri=redirect_uri
+```
 
 Onde:
 
@@ -31,13 +33,18 @@ Ao redirecionar, o VPSA envia na requisição o seguinte parâmetro:
 
 * **code:** authorization code gerado.
 
-Exemplo: http://www.meuapp.com.br/oauth/callback?code=authorization_code
+Exemplo: 
+```
+http://www.meuapp.com.br/oauth/callback?code=authorization_code
+```
 
 ### 2) Obtendo o token
 
 Ao receber a requisição na redirect_uri o aplicativo deve guardar o authorization_code recebido e realizar a seguinte chamada para obter o token:
 
-`POST: https://www.vpsa.com.br/apps/oauth/token`
+```
+POST: https://www.vpsa.com.br/apps/oauth/token
+```
 
 Passando no body da requisição um JSON com os seguintes parâmetros:
 
@@ -60,14 +67,16 @@ A resposta desta requisição trará um JSON, contendo os seguintes parâmetros:
 
 Exemplo:
 
-`{
+```
+{
     "access_token":"4285007069f6e024ff10bece2c772acd4733bc4f363e316517147f751fd351e9",
     "expires_in":1800,
     "refresh_token":"e4e8ae71ddf715db5b75f32349719e05acd64c80b5ac633861ed0e4af4dddaf0",
     "cnpj_empresa":"99999999000199",
     "id_terceiro":"123",
     "nome_terceiro":"Nome do Usuário"
-}`
+}
+```
 
 ### 3) Usando o token
 
@@ -75,11 +84,13 @@ Com o token, o aplicativo pode realizar as chamadas à API do VPSA.
 
 O token pode ser enviado no body da requisição, em um JSON. Exemplo:
 
-`
+```
 GET: https://www.vpsa.com.br/apps/api/terceiros
 {"token":"4285007069f6e024ff10bece2c772acd4733bc4f363e316517147f751fd351e9"}
-`
+```
 
 Ou pode ser enviado como parâmetro da requisição. Exemplo:
 
-`GET: https://www.vpsa.com.br/apps/api/terceiros?token=4285007069f6e024ff10bece2c772acd4733bc4f363e316517147f751fd351e9`
+```
+GET: https://www.vpsa.com.br/apps/api/terceiros?token=4285007069f6e024ff10bece2c772acd4733bc4f363e316517147f751fd351e9
+```
