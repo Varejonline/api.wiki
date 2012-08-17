@@ -13,7 +13,7 @@ Ambas as informações serão necessárias para realizar o fluxo de autenticaç�
 
 A obtenção do token se dá em duas etapas. Na primeira, o aplicativo obtem um authorization code. Na segunda, o aplicativo usa o authorization code para obter o token.
 
-### 1) Obtendo o authorization code
+### Obtendo o authorization code
 
 Para iniciar o fluxo de autenticação via OAuth, o aplicativo deve redirecionar o usuário para o seguinte endereço:
 
@@ -38,7 +38,7 @@ Exemplo:
 http://www.meuapp.com.br/oauth/callback?code=authorization_code
 ```
 
-### 2) Obtendo o token
+### Obtendo o token
 
 Ao receber a requisição na redirect_uri o aplicativo deve guardar o authorization_code recebido e realizar a seguinte chamada para obter o token:
 
@@ -78,7 +78,7 @@ Exemplo:
 }
 ```
 
-### 3) Usando o token
+### Usando o token
 
 Com o token, o aplicativo pode realizar as chamadas à API do VPSA.
 
