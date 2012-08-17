@@ -18,7 +18,7 @@ A obtenção do token se dá em duas etapas. Na primeira, o aplicativo obtem um 
 Para iniciar o fluxo de autenticação via OAuth, o aplicativo deve redirecionar o usuário para o seguinte endereço:
 
 <pre>
-https://www.vpsa.com.br/apps/oauth/authorization?response_type=code&scope=all&client_id=**client_id**&redirect_uri=**redirect_uri**
+https://www.vpsa.com.br/apps/oauth/authorization?response_type=code&scope=all&client_id=<b>client_id</b>&redirect_uri=<b>redirect_uri</b>
 </pre>
 
 Onde:
@@ -34,7 +34,7 @@ Ao redirecionar, o VPSA envia na requisição o seguinte parâmetro:
 
 Exemplo: 
 <pre>
-http://www.meuapp.com.br/oauth/callback?code=**authorization_code**
+http://www.meuapp.com.br/oauth/callback?code=<b>authorization_code</b>
 </pre>
 
 ### Obtendo o token
