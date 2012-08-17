@@ -6,7 +6,7 @@
 
 * **idClassificacao:** id da classificação de cliente
 
-### Retorno 
+### Retorno
 
 <pre>
 [
