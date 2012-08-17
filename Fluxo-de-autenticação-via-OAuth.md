@@ -84,13 +84,12 @@ Com o token, o aplicativo pode realizar as chamadas à API do VPSA.
 
 O token pode ser enviado no body da requisição, em um JSON. Exemplo:
 
-```
+<pre>
 GET: https://www.vpsa.com.br/apps/api/terceiros
 {"token":"4285007069f6e024ff10bece2c772acd4733bc4f363e316517147f751fd351e9"}
-```
-
+</pre>
 Ou pode ser enviado como parâmetro da requisição. Exemplo:
 
-```
+<pre>
 GET: https://www.vpsa.com.br/apps/api/terceiros?token=4285007069f6e024ff10bece2c772acd4733bc4f363e316517147f751fd351e9
-```
+</pre>
