@@ -18,14 +18,13 @@ A obtenção do token se dá em duas etapas. Na primeira, o aplicativo obtem um 
 Para iniciar o fluxo de autenticação via OAuth, o aplicativo deve redirecionar o usuário para o seguinte endereço:
 
 <pre>
-https://www.vpsa.com.br/apps/oauth/authorization?response_type=code&scope=all&client_id=client_id&redirect_uri=redirect_uri
+https://www.vpsa.com.br/apps/oauth/authorization?response_type=code&scope=all&client_id=**client_id**&redirect_uri=**redirect_uri**
 </pre>
 
 Onde:
 
 * **client_id:** id gerado no cadastro do aplicativo
 * **redirect_uri:** URL do aplicativo para onde o usuário deve ser redirecionado após a obtenção do authorization code. Exemplo: http://www.meuapp.com.br/oauth/callback
-* **scope:** escopo de permissões que o aplicativo dejesa obter. Na versão atual, existe apenas o escopo all, que fornece ao aplicativo acesso a todos os serviços da API.
 
 Quando o usuário é redirecionado, o VPSA solicita o seu login e pergunta se ele permite que o aplicativo acesse seus dados. Se o usuário aceitar, o VPSA o redireciona para a redirect_uri informada.
 
@@ -35,7 +34,7 @@ Ao redirecionar, o VPSA envia na requisição o seguinte parâmetro:
 
 Exemplo: 
 <pre>
-http://www.meuapp.com.br/oauth/callback?code=authorization_code
+http://www.meuapp.com.br/oauth/callback?code=**authorization_code**
 </pre>
 
 ### Obtendo o token
@@ -54,6 +53,17 @@ Passando no body da requisição um JSON com os seguintes parâmetros:
 * **redirect_uri:** a mesma redirect_uri utilizada na obtenção do authorization code.
 * **code**: o authorization_code obtido no passo anterior.
 
+Exemplo:
+
+<pre>
+{
+  "grant_type":"authorization_code",
+  "code":"5d27be8e3bc6fac6ecfcd30c46188da0223b1b7df2e451a7f8aa643058c362cf",
+  "client_id":"https://www.vpsa.com.br/clients/502e7de8d93a4b4aad000010",
+  "client_secret":"2f630161f708371433e0ff24e6a5b3705b566bbda8c85205b3d6deb6b1b744c9",
+  "redirect_uri":"http://www.meuapp.com.br/oauth/calback"
+}
+</pre>
 > Lembre-se de incluir um header para informar que o Content-Type da requisição é "application/json".
 
 A resposta desta requisição trará um JSON, contendo os seguintes parâmetros:
