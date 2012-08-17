@@ -58,10 +58,10 @@ Exemplo:
 <pre>
 {
   "grant_type":"authorization_code",
-  "code":"5d27be8e3bc6fac6ecfcd30c46188da0223b1b7df2e451a7f8aa643058c362cf",
   "client_id":"https://www.vpsa.com.br/clients/502e7de8d93a4b4aad000010",
   "client_secret":"2f630161f708371433e0ff24e6a5b3705b566bbda8c85205b3d6deb6b1b744c9",
-  "redirect_uri":"http://www.meuapp.com.br/oauth/calback"
+  "redirect_uri":"http://www.meuapp.com.br/oauth/calback",
+  "code":"5d27be8e3bc6fac6ecfcd30c46188da0223b1b7df2e451a7f8aa643058c362cf"
 }
 </pre>
 > Lembre-se de incluir um header para informar que o Content-Type da requisição é "application/json".
