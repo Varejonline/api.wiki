@@ -1,7 +1,7 @@
 ### Paginação
 Todos os serviços que retornam listas são paginados. Esta função é controlada por meio de dois parâmetros:
-*inicio: posição do primeiro registro desejado. A posição 0 representa o primeiro registro existente.
-*quantidade: número máximo de registros que se deseja receber. O valor máximo deste parâmetro é 100.
+* **inicio:** posição do primeiro registro desejado. A posição 0 representa o primeiro registro existente.
+* **quantidade:** número máximo de registros que se deseja receber. O valor máximo deste parâmetro é 100.
 
 Por padrão, se não forem informados os parâmetros de paginação, o VPSA assumirá os seguintes valores:
 *inicio: 0 (primeiro registro da lista)
