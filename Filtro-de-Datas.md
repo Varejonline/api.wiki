@@ -1,4 +1,3 @@
-### Filtro de Data
 Alguns dos recursos disponíveis para consulta têm uma relação forte com a data em que eles foram gerados. Para recursos desta natureza, é possível filtrar o resultado de uma consulta por uma margem de datas.
 
 
