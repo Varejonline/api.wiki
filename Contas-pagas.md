@@ -69,8 +69,6 @@
 ###Exemplo de uso
 
 
-<https://www.vpsa.com.br/vpsa/rest/externo/>
-/contas-pagas
+><https://www.vpsa.com.br/apps/api/contas-pagas
 
-><https://www.vpsa.com.br/vpsa/rest/externo/>
-/contas-pagas/1
+><https://www.vpsa.com.br/apps/api/contas-pagas/1
