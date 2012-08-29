@@ -66,10 +66,11 @@
 * valorBaixado: valor pago ao terceiro (decimal)
 * dataBaixa: data em que foi dada a baixa da conta (string)
 
-$$$Exemplo de uso
+###Exemplo de uso
 
->https://www.vpsa.com.br/api <https://www.vpsa.com.br/vpsa/rest/externo/>
+
+<https://www.vpsa.com.br/vpsa/rest/externo/>
 /contas-pagas
 
->https://www.vpsa.com.br/api <https://www.vpsa.com.br/vpsa/rest/externo/>
+><https://www.vpsa.com.br/vpsa/rest/externo/>
 /contas-pagas/1
