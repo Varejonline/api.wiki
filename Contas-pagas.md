@@ -72,3 +72,6 @@
 >https://www.vpsa.com.br/apps/api/contas-pagas
 
 >https://www.vpsa.com.br/apps/api/contas-pagas/1
+
+###Veja Também
+[Filtro de Datas](Filtro de Datas)
