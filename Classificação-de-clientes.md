@@ -1,6 +1,6 @@
 ### Endereços 
-* https://www.vpsa.com.br/api/classificacao-clientes
-* https://www.vpsa.com.br/api/classificacao-clientes/{idClassificacao}
+* https://www.vpsa.com.br/apps/api/classificacoes-clientes
+* https://www.vpsa.com.br/apps/api/classificacoes-clientes/{idClassificacao}
 
 ### Parâmetros
 
