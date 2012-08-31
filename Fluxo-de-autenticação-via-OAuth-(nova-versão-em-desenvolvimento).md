@@ -1,6 +1,6 @@
-### O que mudou?
+### O que vai mudar?
 
-Mudamos o processo de criação do app e o nome de alguns atributos:
+Mudamos o processo de criação dos apps e o nome de alguns atributos:
 * **client_id** e **client_uri** são agora o **app_id**
 * **client_secret** mudou para **app_secret**
 
