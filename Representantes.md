@@ -1,6 +1,6 @@
 ### Endereços 
-* https://www.vpsa.com.br/api/representantes
-* https://www.vpsa.com.br/api/representantes/{idRepresentante}
+* https://www.vpsa.com.br/apps/api/representantes
+* https://www.vpsa.com.br/apps/api/representantes/{idRepresentante}
 
 ### Parâmetros
 idRepresentante: id do representante
