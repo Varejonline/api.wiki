@@ -1,6 +1,6 @@
 ### Endereços 
-* https://www.vpsa.com.br/api/produtos
-* https://www.vpsa.com.br/api/produtos/{idProduto}
+* https://www.vpsa.com.br/apps/api/produtos
+* https://www.vpsa.com.br/apps/api/produtos/{idProduto}
 
 ### Parametros
 * idProduto: id do produto.
