@@ -1,8 +1,8 @@
 ###Endereços
 
->https://www.vpsa.com.br/api/contas-pagar
+>https://www.vpsa.com.br/apps/api/contas-pagar
 
->https://www.vpsa.com.br/api/contas-pagar/{idConta}
+>https://www.vpsa.com.br/apps/api/contas-pagar/{idConta}
 
 ###Parametros
 
