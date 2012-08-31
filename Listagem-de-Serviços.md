@@ -1,6 +1,6 @@
 ### Endereços 
-* https://www.vpsa.com.br/api/servicos
-* https://www.vpsa.com.br/api/servicos/{idServico}
+* https://www.vpsa.com.br/apps/api/servicos
+* https://www.vpsa.com.br/apps/api/servicos/{idServico}
 
 ### Parâmetros
 * idServico: id do serviço
