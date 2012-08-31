@@ -1,5 +1,5 @@
 ###Endereços 
-POST https://www.vpsa.com.br/api/pedidos/
+POST https://www.vpsa.com.br/apps/api/pedidos/
 
 ###Parâmetros
 Para a criação de um pedido, deve-se realizar uma requisição POST contendo informações do pedido e de seu(s) item(ns):
