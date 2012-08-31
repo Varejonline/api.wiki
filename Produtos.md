@@ -1,5 +1,6 @@
 ###Endereços 
 >https://www.vpsa.com.br/api/produtos
+
 >https://www.vpsa.com.br/api/produtos/{idProduto}
 
 ###Parametros
@@ -54,4 +55,5 @@
 
 ###Exemplo de uso 
 >https://www.vpsa.com.br/api/produtos
+
 >https://www.vpsa.com.br/api/produtos/1
