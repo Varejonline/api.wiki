@@ -1,3 +1,10 @@
+<br>
+***
+
+Esta versão será depreciada. [Veja a nova versão.](https://github.com/VPSA/api/wiki/Fluxo-de-autentica%C3%A7%C3%A3o-via-OAuth-%28nova-vers%C3%A3o-em-desenvolvimento%29)
+
+***
+
 Para acessar as APIs do VPSA, o aplicativo deve solicitar a permissão do seu usuário. Este processo é feito através do protoloco OAuth. Quando o aplicativo desejar acessar os serviços da API do VPSA, ele deve iniciar o fluxo abaixo para obter um token de acesso. Este token fornecerá ao aplicativo permissões para acessar os dados da empresa do seu usuário.
 
 ## Cadastro do aplicativo
