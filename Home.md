@@ -8,5 +8,5 @@
 * [Integrando uma aplicação mobile](wiki/Integrando uma aplicação mobile)
 
 ### API´s
-* [Operacionais](Operacionais)
+* [Operacionais](https://github.com/VPSA/api/wiki/Operacionais)
 * [Financeiras](Financeiras)
