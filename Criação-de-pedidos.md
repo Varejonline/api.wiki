@@ -11,7 +11,7 @@ Para a criação de um pedido, deve-se realizar uma requisição POST contendo i
 * valorFrete: valor de frete do pedido (decimal)
 * valorOutros: valor de outros do pedido (decimal)
 * valorSeguro: valor de seguro do pedido (decimal)
-* itens[0].idItem: id do item (long)
+* itens[0].idItem: id do produto (long)
 * itens[0].qte: quantidade do item (long)
 * itens[0].valorDesconto: valor de desconto do item (decimal)
 * itens[0].valorUnitario: valor unitário do item (decimal)
