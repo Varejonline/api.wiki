@@ -117,3 +117,7 @@ Ou pode ser enviado como parâmetro da requisição. Exemplo:
 <pre>
 GET: https://www.vpsa.com.br/apps/api/terceiros?token=4285007069f6e024ff10bece2c772acd4733bc4f363e316517147f751fd351e9
 </pre>
+
+## Exemplos de implementação
+
+* Rails: [rails-oauth-client](https://github.com/VPSA/rails-oauth-client)
