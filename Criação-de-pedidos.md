@@ -39,4 +39,4 @@ Requisição inválida:
 * HTTP STATUS 400 – BAD REQUEST
 
 ### Exemplo de uso 
-POST https://www.vpsa.com.br/api/pedidos
+POST https://www.vpsa.com.br/apps/api/pedidos
