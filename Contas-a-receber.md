@@ -3,11 +3,11 @@
 GET https://www.vpsa.com.br/api/contas-receber
 ```
 ```
-GET https://www.vpsa.com.br/api/contas-receber/{idConta}
+GET https://www.vpsa.com.br/api/contas-receber/{id}
 ```
 ### Parametros
 
-* **idConta:** id da conta.
+* **id:** id da conta.
 
 ###Retorno
 <pre>
@@ -45,3 +45,7 @@ https://www.vpsa.com.br/apps/api/contas-receber
 ```
 https://www.vpsa.com.br/apps/api/contas-receber/1
 ```
+
+
+###Veja Também
+[Filtro de Datas](Filtro-de-Datas)
