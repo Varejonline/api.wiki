@@ -49,7 +49,7 @@ http://www.meuapp.com.br/oauth/callback?code=<b>AUTHORIZATION_CODE</b>
 
 ### Obtendo o token
 
-Ao receber a requisição na redirect_uri o aplicativo deve guardar o authorization_code recebido e realizar a seguinte chamada para obter o token:
+Ao receber a requisição na redirect_uri o aplicativo deve guardar o authorization_code recebido e realizar a seguinte chamada para obter o token, direto do seu servidor para o servidor da VPSA:
 
 <pre>
 POST: https://www.vpsa.com.br/apps/oauth/token
