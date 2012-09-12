@@ -3,8 +3,8 @@ Alguns dos recursos disponíveis para consulta têm uma relação forte com a da
 
 Para informar o período desejado, basta incluir na requisição os seguintes parâmetros:
 
-* desde: data inicial do perído, no formato dd-mm-aaaa
-* ate: data final do período, no formato dd-mm-aaaa
+* **desde:** data inicial do perído, no formato dd-mm-aaaa
+* **ate:** data final do período, no formato dd-mm-aaaa
 
 <discutimos sobre a possibilidade de usar apenas o "desde" ou o "até" e, para conseguir isso, precisaremos mudar o serviço de contas que está trazendo a data atual como padrão. Colocamos esta atividade no backlog>
 
