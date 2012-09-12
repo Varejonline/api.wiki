@@ -39,17 +39,17 @@ GET https://www.vpsa.com.br/apps/api/produtos/{id}
 ]
 </pre>
 
-* id: id do produto (long)
-* descricao: descrição do produto, contendo nome e sigla da unidade (string)
-* unidade: sigla da unidade de venda do produto (string)
-* categoria: descrição da categoria à qual o produto pertence, contendo id e nome da categoria (string)
-* classificacao: classificacao do produto, podendo assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
-* permiteVenda: indica se o produto pode ser vendido através da API de pedidos. Esta regra está relacionada à classificação do produto (boolean)
-* preco: preço padrão do produto (decimal)
-* estoqueMaximo: quantidade máxima de estoque produto (decimal)
-* estoqueMinimo: quantidade mínima de estoque do produto (decimal)
-* quantidadeEmEstoque: soma da quantidade atual em estoque do produto para as entidades informadas (decimal)*
-* valorTotalEmEstoque: soma do valor total dos produtos em estoque para as entidades informadas (decimal) *
+* **id:** id do produto (long)
+* **descricao:** descrição do produto, contendo nome e sigla da unidade (string)
+* **unidade:** sigla da unidade de venda do produto (string)
+* **categoria:** descrição da categoria à qual o produto pertence, contendo id e nome da categoria (string)
+* **classificacao:** classificacao do produto, podendo assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
+* **permiteVenda:** indica se o produto pode ser vendido através da API de pedidos. Esta regra está relacionada à classificação do produto (boolean)
+* **preco:** preço padrão do produto (decimal)
+* **estoqueMaximo:** quantidade máxima de estoque produto (decimal)
+* **estoqueMinimo:** quantidade mínima de estoque do produto (decimal)
+* **quantidadeEmEstoque:** soma da quantidade atual em estoque do produto para as entidades informadas (decimal)*
+* **valorTotalEmEstoque:** soma do valor total dos produtos em estoque para as entidades informadas (decimal) *
 
 
 > *Estes valores variam de acordo com as entidades informadas no filtro da busca. Veja o tópico "Filtro de Entidades" para maiores informações.
