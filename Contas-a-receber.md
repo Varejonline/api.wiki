@@ -1,10 +1,9 @@
 ### Endereços
-```
-GET https://www.vpsa.com.br/api/contas-receber
-```
-```
-GET https://www.vpsa.com.br/api/contas-receber/{id}
-```
+
+GET https://www.vpsa.com.br/apps/api/contas-receber
+
+GET https://www.vpsa.com.br/apps/api/contas-receber/{id}
+
 ### Parametros
 
 * **id:** id da conta.
@@ -31,21 +30,18 @@ GET https://www.vpsa.com.br/api/contas-receber/{id}
 ]
 </pre>
 
-* id: id da conta (long)
-* idTerceiro: id do terceiro de quem a conta será recebida (long)
-* valor: valor da conta (decimal)
-* dataVencimento: data de vencimento da conta (string)
-* numeroParcela: número desta parcela (long)
-* totalParcelas: número total de parcelas (long)
+* **id:** id da conta (long)
+* **idTerceiro:** id do terceiro de quem a conta será recebida (long)
+* **valor:** valor da conta (decimal)
+* **dataVencimento:** data de vencimento da conta (string)
+* **numeroParcela:** número desta parcela (long)
+* **totalParcelas:** número total de parcelas (long)
 
 ### Exemplo de uso
-```
-GET https://www.vpsa.com.br/apps/api/contas-receber
-```
-```
-GET https://www.vpsa.com.br/apps/api/contas-receber/1
-```
 
+GET https://www.vpsa.com.br/apps/api/contas-receber
+
+GET https://www.vpsa.com.br/apps/api/contas-receber/1
 
 ###Veja Também
 [Filtro de Datas](Filtro-de-Datas)
