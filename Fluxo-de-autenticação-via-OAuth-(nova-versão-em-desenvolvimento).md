@@ -1,12 +1,10 @@
 <br>
 ***
-### O que vai mudar?
+### O que mudou nesta versão?
 
 Mudamos o processo de criação dos apps e o nome de alguns atributos:
 * **client_id** e **client_uri** são agora o **app_id**
 * **client_secret** mudou para **app_secret**
-
-Esta versão ainda não está disponível. [Veja a versão atual.](https://github.com/VPSA/api/wiki/Fluxo-de-autentica%C3%A7%C3%A3o-via-OAuth)
 
 ***
 
