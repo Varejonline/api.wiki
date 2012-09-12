@@ -7,6 +7,7 @@
 * [Produtos](Produtos)
 
 ###Pedidos
+* [Listagem de Pedidos](Listagem de Pedidos)
 * [Criação de Pedidos](Criação de Pedidos)
 * [Representantes](Representantes)
 * [Planos de Pagamento](Planos de Pagamento)
