@@ -6,7 +6,7 @@
 
 ### API´s
 * [Operacionais](wiki/Operacionais)
-* [Financeiras](Financeiras)
+* [Financeiras](wiki/Financeiras)
 
 ### Regras gerais
 * [Paginação de resultados] (wiki/Paginação de resultados)
