@@ -14,15 +14,9 @@ Por padrão, se não for informado o parâmetro, o VPSA assumirá que se deseja 
 
 ### Exemplos de uso
 
-Busca de produtos
-```
-https://www.vpsa.com.br/api/produtos/?entidades=1,3,6
-```
+GET https://www.vpsa.com.br/api/produtos/?entidades=1,3,6
 >Essa busca retornará os produtos com "quantidadeEmEstoque" e "valorTotalEmEstoque" relativos às entidades com ids 1, 3 e 6.
 
-Busca de pedidos
-```
-https://www.vpsa.com.br/api/pedidos/?entidades=3,4,5
-```
+GET https://www.vpsa.com.br/api/pedidos/?entidades=3,4,5
 >Essa busca trará os pedidos das entidades 3, 4 e 5 apenas.
 
