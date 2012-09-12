@@ -1,9 +1,10 @@
 ### Endereços 
-* https://www.vpsa.com.br/apps/api/representantes
-* https://www.vpsa.com.br/apps/api/representantes/{idRepresentante}
+GET https://www.vpsa.com.br/apps/api/representantes
+
+GET https://www.vpsa.com.br/apps/api/representantes/{id}
 
 ### Parâmetros
-idRepresentante: id do representante
+* **id:** id do representante
 
 ### Retorno
 <pre>
@@ -18,9 +19,10 @@ idRepresentante: id do representante
    }
 ]</pre>
 
-* id: id do representante (long)
-* nome: nome do representante (string)
+* **id:** id do representante (long)
+* **nome:** nome do representante (string)
 
 ### Exemplo de uso
-* https://www.vpsa.com.br/api/representantes
-* https://www.vpsa.com.br/api/representantes/1
+GET https://www.vpsa.com.br/api/representantes
+
+GET https://www.vpsa.com.br/api/representantes/1
