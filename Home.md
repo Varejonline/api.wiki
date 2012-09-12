@@ -5,6 +5,7 @@
 * [Exemplo em Rails](https://github.com/VPSA/rails-oauth-client)
 
 ### API´s
+* [Administrativas](wiki/Administrativas)
 * [Operacionais](wiki/Operacionais)
 * [Financeiras](wiki/Financeiras)
 
