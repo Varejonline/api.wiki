@@ -28,6 +28,6 @@ GET https://www.vpsa.com.br/apps/api/saldos-mercadorias
 * **quantidade:** quantidade em estoque do produto (decimal)
 
 ### Exemplo de uso 
-* GET https://www.vpsa.com.br/apps/api/saldos-mercadorias?produtos=1
-* GET https://www.vpsa.com.br/apps/api/saldos-mercadorias?entidades=2,3
-* GET https://www.vpsa.com.br/apps/api/saldos-mercadorias?produtos=1,2,5&entidades=2,3
+GET https://www.vpsa.com.br/apps/api/saldos-mercadorias?produtos=1
+GET https://www.vpsa.com.br/apps/api/saldos-mercadorias?entidades=2,3
+GET https://www.vpsa.com.br/apps/api/saldos-mercadorias?produtos=1,2,5&entidades=2,3
