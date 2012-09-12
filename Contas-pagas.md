@@ -48,10 +48,10 @@ GET https://www.vpsa.com.br/apps/api/contas-pagas/{id}
 
 ###Exemplo de uso
 ```
-https://www.vpsa.com.br/apps/api/contas-pagas
+GET https://www.vpsa.com.br/apps/api/contas-pagas
 ```
 ```
-https://www.vpsa.com.br/apps/api/contas-pagas/1
+GET https://www.vpsa.com.br/apps/api/contas-pagas/1
 ```
 
 ###Veja Também
