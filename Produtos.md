@@ -52,7 +52,7 @@ GET https://www.vpsa.com.br/apps/api/produtos/{id}
 * valorTotalEmEstoque: soma do valor total dos produtos em estoque para as entidades informadas (decimal) *
 
 
-*Estes valores variam de acordo com as entidades informadas no filtro da busca. Veja o tópico "Filtro de Entidades" para maiores informações.
+> * Estes valores variam de acordo com as entidades informadas no filtro da busca. Veja o tópico "Filtro de Entidades" para maiores informações.
 
 ###Exemplo de uso 
 
