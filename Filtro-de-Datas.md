@@ -11,7 +11,6 @@ Para informar o período desejado, basta incluir na requisição os seguintes pa
 <relacionar os serviços que usam o filtro de datas. Hoje são: contas pagas, contas a pagar, contas recebidas, contas a receber>
 
 ###Exemplos de uso
-Busca de contas pagas
 
 GET https://www.vpsa.com.br/api/contas-pagas/?desde=20-05-2012&ate=15-07-2012
 
