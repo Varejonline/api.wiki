@@ -23,6 +23,6 @@ GET https://www.vpsa.com.br/apps/api/representantes/{id}
 * **nome:** nome do representante (string)
 
 ### Exemplo de uso
-GET https://www.vpsa.com.br/api/representantes
+GET https://www.vpsa.com.br/apps/api/representantes
 
-GET https://www.vpsa.com.br/api/representantes/1
+GET https://www.vpsa.com.br/apps/api/representantes/1
