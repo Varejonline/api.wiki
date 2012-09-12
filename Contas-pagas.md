@@ -1,15 +1,12 @@
 ###Endereços
-```
+
 GET https://www.vpsa.com.br/apps/api/contas-pagas
-```
-```
+
 GET https://www.vpsa.com.br/apps/api/contas-pagas/{id}
-```
 
 ###Parametros
 
 * **id**: id da conta.
-
 
 ###Retorno
 <pre>
@@ -37,22 +34,20 @@ GET https://www.vpsa.com.br/apps/api/contas-pagas/{id}
 ]
 </pre>
 
-* id: id da conta (long)
-* idTerceiro: id do terceiro a quem a conta foi paga (long)
-* valor: valor da conta (decimal)
-* dataVencimento: data de vencimento da conta (string)
-* numeroParcela: número desta parcela (long)
-* totalParcelas: número total de parcelas (long)
-* valorBaixado: valor pago ao terceiro (decimal)
-* dataBaixa: data em que foi dada a baixa da conta (string)
+* **id:** id da conta (long)
+* **idTerceiro:** id do terceiro a quem a conta foi paga (long)
+* **valor:** valor da conta (decimal)
+* **dataVencimento:** data de vencimento da conta (string)
+* **numeroParcela:** número desta parcela (long)
+* **totalParcelas:** número total de parcelas (long)
+* **valorBaixado:** valor pago ao terceiro (decimal)
+* **dataBaixa:** data em que foi dada a baixa da conta (string)
 
 ###Exemplo de uso
-```
+
 GET https://www.vpsa.com.br/apps/api/contas-pagas
-```
-```
+
 GET https://www.vpsa.com.br/apps/api/contas-pagas/1
-```
 
 ###Veja Também
 [Filtro de Datas](Filtro-de-Datas)
