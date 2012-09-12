@@ -12,7 +12,7 @@ Para informar o período desejado, basta incluir na requisição os seguintes pa
 
 ###Exemplos de uso
 Busca de contas pagas
-```
+
 GET https://www.vpsa.com.br/api/contas-pagas/?desde=20-05-2012&ate=15-07-2012
-```
+
 >Essa busca retornará as contas pagas entre 20/05/2012 e 15/07/2012.
