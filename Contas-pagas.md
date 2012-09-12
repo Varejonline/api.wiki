@@ -2,58 +2,37 @@
 
 >https://www.vpsa.com.br/apps/api/contas-pagas
 
->https://www.vpsa.com.br/apps/api/contas-pagas/{idConta}
+>https://www.vpsa.com.br/apps/api/contas-pagas/{id}
 
 
 ###Parametros
 
-* **idConta**: id da conta.
+* **id**: id da conta.
 
 
 ###Retorno
 <pre>
 [
-
    {
-
       "id":331,
-
       "idTerceiro":12,
-
       "valor":5834.72,
-
       "dataVencimento":"06-07-2012",
-
       "numeroParcela":1,
-
       "totalParcelas":2,
-
       "valorBaixado":5834.72,
-
       "dataBaixa":"05-07-2012"
-
    },
-
    {
-
       "id":332,
-
       "idTerceiro":12,
-
       "valor":850.0,
-
       "dataVencimento":"06-08-2012",
-
       "numeroParcela":2,
-
       "totalParcelas":2,
-
       "valorBaixado":850.0,
-
       "dataBaixa":"03-08-2012"
-
     }
-
 ]
 </pre>
 
@@ -68,10 +47,9 @@
 
 ###Exemplo de uso
 
-
 >https://www.vpsa.com.br/apps/api/contas-pagas
 
 >https://www.vpsa.com.br/apps/api/contas-pagas/1
 
 ###Veja Também
-[Filtro de Datas](Filtro de Datas)
+[Filtro de Datas](Filtro-de-Datas)
