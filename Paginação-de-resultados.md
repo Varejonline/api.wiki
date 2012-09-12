@@ -8,33 +8,25 @@ Por padrão, se não forem informados os parâmetros de paginação, o VPSA assu
 
 ## Exemplos de uso
 Busca da primeira página
-```
+
 GET https://www.vpsa.com.br/apps/api/produtos/?inicio=0&quantidade=10
-```
 
 >Essa busca trará os 10 primeiros produtos.
 
 Busca da segunda página
 
-```
 GET https://www.vpsa.com.br/apps/api/produtos/?inicio=10&quantidade=10
-```
 
 >Essa busca trará 10 produtos, pulando os 10 primeiros.
 
-
 Busca da última página
 
-```
 GET https://www.vpsa.com.br/apps/api/produtos/?inicio=20&quantidade=10
-```
 
 >Supondo que existam apenas 28 produtos, essa busca trará 8 produtos, pulando os 20 primeiros.
 
 Busca sem informar parâmetros
 
-```
 GET https://www.vpsa.com.br/apps/api/produtos
-```
 
 >Como não foram informados os parâmetros de paginação, o VPSA assumirá os valores padrão: inicio = 0 e quantidade = 100.
