@@ -40,10 +40,10 @@ GET https://www.vpsa.com.br/api/contas-receber/{id}
 
 ### Exemplo de uso
 ```
-https://www.vpsa.com.br/apps/api/contas-receber
+GET https://www.vpsa.com.br/apps/api/contas-receber
 ```
 ```
-https://www.vpsa.com.br/apps/api/contas-receber/1
+GET https://www.vpsa.com.br/apps/api/contas-receber/1
 ```
 
 
