@@ -1,9 +1,10 @@
 ###Endereços
-
->https://www.vpsa.com.br/apps/api/contas-pagas
-
->https://www.vpsa.com.br/apps/api/contas-pagas/{id}
-
+```
+GET https://www.vpsa.com.br/apps/api/contas-pagas
+```
+```
+GET https://www.vpsa.com.br/apps/api/contas-pagas/{id}
+```
 
 ###Parametros
 
@@ -46,10 +47,12 @@
 * dataBaixa: data em que foi dada a baixa da conta (string)
 
 ###Exemplo de uso
-
->https://www.vpsa.com.br/apps/api/contas-pagas
-
->https://www.vpsa.com.br/apps/api/contas-pagas/1
+```
+https://www.vpsa.com.br/apps/api/contas-pagas
+```
+```
+https://www.vpsa.com.br/apps/api/contas-pagas/1
+```
 
 ###Veja Também
 [Filtro de Datas](Filtro-de-Datas)
