@@ -24,6 +24,6 @@ GET https://www.vpsa.com.br/apps/api/classificacoes-clientes/{id}
 * **idsTerceiros:** ids dos terceiros inclusos na classificação (array) [Vide API de Terceiros]
 
 ### Exemplo de uso 
-GET https://www.vpsa.com.br/api/classificacao-clientes
+GET https://www.vpsa.com.br/apps/api/classificacao-clientes
 
-GET https://www.vpsa.com.br/api/classificacao-clientes/1
+GET https://www.vpsa.com.br/apps/api/classificacao-clientes/1
