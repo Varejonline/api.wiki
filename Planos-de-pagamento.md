@@ -1,10 +1,11 @@
 ### Endereços
 
-* https://www.vpsa.com.br/apps/api/planos-pagamento
-* https://www.vpsa.com.br/apps/api/planos-pagamento/{idPlanoPagamento}
+GET https://www.vpsa.com.br/apps/api/planos-pagamento
+
+GET https://www.vpsa.com.br/apps/api/planos-pagamento/{id}
 
 ### Parâmetros
-idPlanoPagamento: id do plano de pagamento.
+* **id:** id do plano de pagamento.
 
 ### Retorno 
 <pre>[
@@ -17,9 +18,10 @@ idPlanoPagamento: id do plano de pagamento.
       "descricao":"3x SEM JUROS"
    }
 ]</pre>
-* id: id do plano de pagamento (long)
-* descricao: descrição do plano de pagamento (string)
+* **id:** id do plano de pagamento (long)
+* **descricao:** descrição do plano de pagamento (string)
 
 ### Exemplo de uso 
-* https://www.vpsa.com.br/apps/api/planos-pagamento
-* https://www.vpsa.com.br/apps/api/planos-pagamento/1
+GET https://www.vpsa.com.br/apps/api/planos-pagamento
+
+GET https://www.vpsa.com.br/apps/api/planos-pagamento/1
