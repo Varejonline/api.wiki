@@ -1,8 +1,8 @@
 ###Contas a Pagar
-* [Contas a Pagar](Contas a Pagar)
-* [Contas Pagas](Contas Pagas)
+* [Contas a Pagar](Contas-a-pagar)
+* [Contas Pagas](Contas-pagas)
 
 ###Contas a Receber
-* [Contas a Receber](Contas a Receber)
-* [Contas Recebidas](Contas Recebidas)
+* [Contas a Receber](Contas-a-receber)
+* [Contas Recebidas](Contas-recebidas)
 
