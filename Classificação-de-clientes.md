@@ -1,10 +1,11 @@
 ### Endereços 
-* https://www.vpsa.com.br/apps/api/classificacoes-clientes
-* https://www.vpsa.com.br/apps/api/classificacoes-clientes/{idClassificacao}
+GET https://www.vpsa.com.br/apps/api/classificacoes-clientes
+
+GET https://www.vpsa.com.br/apps/api/classificacoes-clientes/{id}
 
 ### Parâmetros
 
-* **idClassificacao:** id da classificação de cliente
+* **id:** id da classificação de cliente
 
 ### Retorno
 
@@ -23,5 +24,6 @@
 * **idsTerceiros:** ids dos terceiros inclusos na classificação (array) [Vide API de Terceiros]
 
 ### Exemplo de uso 
-* https://www.vpsa.com.br/api/classificacao-clientes
-* https://www.vpsa.com.br/api/classificacao-clientes/1
+GET https://www.vpsa.com.br/api/classificacao-clientes
+
+GET https://www.vpsa.com.br/api/classificacao-clientes/1
