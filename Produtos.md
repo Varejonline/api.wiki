@@ -1,10 +1,11 @@
 ###Endereços 
->https://www.vpsa.com.br/apps/api/produtos
 
->https://www.vpsa.com.br/apps/api/produtos/{idProduto}
+GET https://www.vpsa.com.br/apps/api/produtos
+
+GET https://www.vpsa.com.br/apps/api/produtos/{id}
 
 ###Parametros
-* idProduto: id do produto.
+* **id:** id do produto.
 
 ###Retorno 
 <pre>
@@ -54,6 +55,7 @@
 *Estes valores variam de acordo com as entidades informadas no filtro da busca. Veja o tópico "Filtro de Entidades" para maiores informações.
 
 ###Exemplo de uso 
->https://www.vpsa.com.br/api/produtos
 
->https://www.vpsa.com.br/api/produtos/1
+GET https://www.vpsa.com.br/api/produtos
+
+GET https://www.vpsa.com.br/api/produtos/1
