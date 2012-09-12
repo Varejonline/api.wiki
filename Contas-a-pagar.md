@@ -1,11 +1,11 @@
 ###Endereços
 
 ```
-https://www.vpsa.com.br/apps/api/contas-pagar
+GET https://www.vpsa.com.br/apps/api/contas-pagar
 ```
 
 ```
-https://www.vpsa.com.br/apps/api/contas-pagar/{id}
+GET https://www.vpsa.com.br/apps/api/contas-pagar/{id}
 ```
 
 ###Parametros
@@ -44,10 +44,10 @@ https://www.vpsa.com.br/apps/api/contas-pagar/{id}
 
 ###Exemplo de uso
 ```
-https://www.vpsa.com.br/apps/api/contas-pagar
+GET https://www.vpsa.com.br/apps/api/contas-pagar
 ```
 ```
-https://www.vpsa.com.br/apps/api/contas-pagar/1
+GET https://www.vpsa.com.br/apps/api/contas-pagar/1
 ```
 
 ###Veja Também
