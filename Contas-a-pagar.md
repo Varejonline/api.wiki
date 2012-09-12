@@ -30,12 +30,12 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar/{id}
 ]
 </pre>
 
-* id: id da conta (long)
-* idTerceiro: id do terceiro a quem a conta será paga (long)
-* valor: valor da conta (decimal)
-* dataVencimento: data de vencimento da conta (string)
-* numeroParcela: número desta parcela (long)
-* totalParcelas: número total de parcelas (long)
+* **id:** id da conta (long)
+* **idTerceiro:** id do terceiro a quem a conta será paga (long)
+* **valor:** valor da conta (decimal)
+* **dataVencimento:** data de vencimento da conta (string)
+* **numeroParcela:** número desta parcela (long)
+* **totalParcelas:** número total de parcelas (long)
 
 
 ###Exemplo de uso
