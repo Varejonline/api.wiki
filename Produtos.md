@@ -56,6 +56,6 @@ GET https://www.vpsa.com.br/apps/api/produtos/{id}
 
 ###Exemplo de uso 
 
-GET https://www.vpsa.com.br/api/produtos
+GET https://www.vpsa.com.br/apps/api/produtos
 
-GET https://www.vpsa.com.br/api/produtos/1
+GET https://www.vpsa.com.br/apps/api/produtos/1
