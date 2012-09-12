@@ -30,4 +30,5 @@ GET https://www.vpsa.com.br/apps/api/entidades/{id}
 ### Exemplo de uso
 
 GET https://www.vpsa.com.br/apps/api/entidades
+
 GET https://www.vpsa.com.br/apps/api/entidades/1
