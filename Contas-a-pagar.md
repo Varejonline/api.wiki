@@ -1,12 +1,8 @@
 ###Endereços
 
-```
 GET https://www.vpsa.com.br/apps/api/contas-pagar
-```
 
-```
 GET https://www.vpsa.com.br/apps/api/contas-pagar/{id}
-```
 
 ###Parametros
 
@@ -43,12 +39,10 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar/{id}
 
 
 ###Exemplo de uso
-```
+
 GET https://www.vpsa.com.br/apps/api/contas-pagar
-```
-```
+
 GET https://www.vpsa.com.br/apps/api/contas-pagar/1
-```
 
 ###Veja Também
 [Filtro de Datas](Filtro-de-Datas)
