@@ -75,6 +75,7 @@ GET https://www.vpsa.com.br/api/terceiros/{id}
   * **siglaEstado:** UF do endereco (string)
   * **pais:** país do endereco (string)
 
+
 * **telefones:** lista de telefones do terceiro, contendo:
   * **ddd:** Código do DDD (integer)
   * **ddi:** Código do DDI (integer)
