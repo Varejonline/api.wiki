@@ -51,4 +51,4 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar/1
 ```
 
 ###Veja Também
-[Filtro de Datas](wiki/Filtro de Datas)
+[Filtro de Datas](wiki/Filtro-de-Datas)
