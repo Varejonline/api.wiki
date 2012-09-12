@@ -11,3 +11,4 @@
 ### Regras gerais
 * [Paginação de resultados] (wiki/Paginação de resultados)
 * [Filtro de datas] (wiki/Filtro-de-Datas)
+* [Filtro de entidades] (wiki/Filtro-de-Entidades)
