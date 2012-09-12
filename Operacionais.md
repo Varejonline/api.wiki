@@ -3,7 +3,7 @@
 * [Classificação de Clientes](Classificação de Clientes)
 
 ###Produtos e Serviços
-* [Listagem de Serviços](Listagem de Serviços)
+* [Serviços](Serviços)
 * [Produtos](Produtos)
 
 ###Pedidos
