@@ -3,12 +3,12 @@
 GET https://www.vpsa.com.br/apps/api/contas-recebidas
 ```
 ```
-GET https://www.vpsa.com.br/apps/api/contas-recebidas/{idConta}
+GET https://www.vpsa.com.br/apps/api/contas-recebidas/{id}
 ```
 
 ### Parametros
 
-* **idConta:** id da conta.
+* **id:** id da conta.
 
 ### Retorno
 <pre>
