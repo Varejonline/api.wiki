@@ -1,7 +1,7 @@
 <br>
 ***
 
-Esta versão será depreciada em breve. [Veja a nova versão.](https://github.com/VPSA/api/wiki/Fluxo-de-autentica%C3%A7%C3%A3o-via-OAuth-%28nova-vers%C3%A3o-em-desenvolvimento%29)
+Versão depreciada. [Veja a versão atual.](https://github.com/VPSA/api/wiki/Fluxo-de-autentica%C3%A7%C3%A3o-via-OAuth-%28nova-vers%C3%A3o-em-desenvolvimento%29)
 
 ***
 
