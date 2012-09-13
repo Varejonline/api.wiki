@@ -1,12 +1,12 @@
 # Documentação das API´s de Integração VPSA
 
-Para integrar seu aplicativo com o VPSA, basta:
+Para integrar seu aplicativo com o VPSA:
 
-1. Criar sua conta no [DevCenter da VPSA](https://www.vpsa.com.br/store/devcenter/aplicativos) e cadastrar seu aplicativo.
+1. Crie sua conta no [DevCenter da VPSA](https://www.vpsa.com.br/store/devcenter/aplicativos) e cadastre seu aplicativo.
 
-2. Preparar seu aplicativo para [pedir acesso](wiki/Fluxo-de-autentica%C3%A7%C3%A3o-via-OAuth) aos dados do usuário.
+2. Prepare seu aplicativo para [pedir acesso](wiki/Fluxo-de-autentica%C3%A7%C3%A3o-via-OAuth) aos dados do usuário.
 
-3. Integrar seu aplicativo usando as APIs listadas abaixo.
+3. Integre seu aplicativo usando as APIs listadas abaixo.
 
 ### Iniciando uma integração
 * [Autenticação via OAuth](wiki/Fluxo-de-autentica%C3%A7%C3%A3o-via-OAuth)
