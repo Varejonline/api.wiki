@@ -1,8 +1,8 @@
 ### Endereços
 
-GET https://www.vpsa.com.br/api/terceiros
+GET https://www.vpsa.com.br/apps/api/terceiros
 
-GET https://www.vpsa.com.br/api/terceiros/{id}
+GET https://www.vpsa.com.br/apps/api/terceiros/{id}
 
 ### Parametros
 
