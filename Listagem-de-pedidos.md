@@ -1,8 +1,8 @@
 ### Endereços
 
-GET https://www.vpsa.com.br/api/pedidos
+GET https://www.vpsa.com.br/apps/api/pedidos
 
-GET https://www.vpsa.com.br/api/pedidos/{id}
+GET https://www.vpsa.com.br/apps/api/pedidos/{id}
 
 ### Parametros
 
@@ -111,6 +111,6 @@ GET https://www.vpsa.com.br/api/pedidos/{id}
 
 ### Exemplo de uso
 
-GET https://www.vpsa.com.br/api/pedidos
+GET https://www.vpsa.com.br/apps/api/pedidos
 
-GET https://www.vpsa.com.br/api/pedidos/1
+GET https://www.vpsa.com.br/apps/api/pedidos/1
