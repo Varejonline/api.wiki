@@ -25,7 +25,7 @@ GET https://www.vpsa.com.br/apps/api/terceiros/{id}
             "bairro":"Chácara Condomínio Eucaliptos",
             "cidade":"São José dos Campos",
             "siglaEstado":"SP",
-	    "pais":"Brasil"
+            "pais":"Brasil"
          }
       ],
       "telefones":[
@@ -47,10 +47,10 @@ GET https://www.vpsa.com.br/apps/api/terceiros/{id}
       "enderecos":[
          {
             "logradouro":"Av. São João",
-	    "bairro":"Jardim Colinas",
+            "bairro":"Jardim Colinas",
             "cidade":"São José dos Campos",
             "siglaEstado":"SP",
-	    "pais":"Brasil"
+            "pais":"Brasil"
          }
       ],
       "telefones":[
