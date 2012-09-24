@@ -1,8 +1,14 @@
+#### O quê mudou?
+
+* Os dados do pedido agora são enviados em um JSON.
+* idItem mudou para idProduto
+* qte mudou para quantidade
+
 ###Endereços 
 POST https://www.vpsa.com.br/apps/api/pedidos/
 
 ###Parâmetros
-Para a criação de um pedido, deve-se realizar uma requisição POST contendo informações do pedido e de seu(s) item(ns):
+Para a criação de um pedido, as informações do pedido e de seu(s) item(ns) devem ser enviadas em um JSON:
 * **data:** data de criação do pedido (string)
 * **idEntidade:** id da entidade utlizada (long)
 * **idPlanoPagamento:** id do plano de pagamento utilizado (long)
@@ -11,24 +17,10 @@ Para a criação de um pedido, deve-se realizar uma requisição POST contendo i
 * **valorFrete:** valor de frete do pedido (decimal)
 * **valorOutros:** valor de outros do pedido (decimal)
 * **valorSeguro:** valor de seguro do pedido (decimal)
-* **itens[0].idItem:** id do produto (long)
-* **itens[0].qte:** quantidade do item (long)
-* **itens[0].valorDesconto:** valor de desconto do item (decimal)
-* **itens[0].valorUnitario:** valor unitário do item (decimal)
-
-
-A lista de itens de um pedido deve ser informada com índices, exemplo:
-* Lista de itens
-	* Primeiro item
-		* itens[0].idItem: 1
-		* itens[0].qte: 100
-		* itens[0].valorDesconto: 0
-		* itens[0].valorUnitario: 10
-	* Segundo item
-		* itens[1].idItem: 2
-		* itens[1].qte: 5
-		* itens[1].valorDesconto: 5
-		* itens[1].valorUnitario: 10
+* **item.idProduto:** id do produto (long)
+* **item.quantidade:** quantidade do item (long)
+* **item.valorDesconto:** valor de desconto do item (decimal)
+* **item.valorUnitario:** valor unitário do item (decimal)
 
 ###Retorno
 Sucesso:
@@ -40,3 +32,31 @@ Requisição inválida:
 
 ### Exemplo de uso 
 POST https://www.vpsa.com.br/apps/api/pedidos
+
+'Content-Type'='application/json'
+<pre>
+{
+  "data":"04-09-2012",
+  "idEntidade":"2",
+  "idTerceiro":"475",
+  "idRepresentante":"32",
+  "idPlanoPagamento":"1",
+  "valorFrete":"23.80",
+  "valorOutros":"10",
+  "valorSeguro":"1.50",
+  "itens":[
+    {
+      "idProduto":"264",
+      "quantidade":"1",
+      "valorUnitario":"10.90",
+      "valorDesconto":"0.90"
+    },
+    {
+      "idProduto":"435",
+      "quantidade":"3",
+      "valorUnitario":"34.05",
+      "valorDesconto":"0"
+    }
+  ]
+}
+</pre>
