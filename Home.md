@@ -10,7 +10,7 @@
 
 ### Iniciando uma integração
 * [Autorização via OAuth 2.0](wiki/Fluxo-de-autoriza%C3%A7%C3%A3o-via-OAuth-2.0)
-* [Integrando um aplicativo Ruby on Rails](wiki/Integrando-um-aplicativo-Ruby-on-Rails)
+* [Integrando um aplicativo Ruby on Rails](https://github.com/jpjcjbr/omniauth-vpsa)
 
 ### API's
 * [Administrativas](wiki/Administrativas)
