@@ -34,6 +34,9 @@ GET https://www.vpsa.com.br/apps/api/terceiros/{id}
             "ddi":55,
             "numero":"99999999"
          }
+      ],
+      "classes":[
+         "PRESTADOR_SERVICO"
       ]
    },
    {
@@ -59,6 +62,10 @@ GET https://www.vpsa.com.br/apps/api/terceiros/{id}
             "ddi":55,
             "numero":"88888888"
          }
+      ],
+      "classes":[
+         "CLIENTE",
+         "OUTROS"
       ]
    }
 ]
@@ -81,6 +88,8 @@ GET https://www.vpsa.com.br/apps/api/terceiros/{id}
  * **ddd:** Código do DDD (integer)
  * **ddi:** Código do DDI (integer)
  * **numero:** Número do telefone (string)
+
+* **classes:** lista de classes às quais o terceiro pertence. As classes existentes são: CLIENTE, COOPERADO, ACIONISTA, FORNECEDOR, FUNCIONARIO, OUTROS, PRESTADOR_SERVICO, SOCIO_PROPRIETARIO e TECNICO.
 
 ### Exemplo de uso
 
