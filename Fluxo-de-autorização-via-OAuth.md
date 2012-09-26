@@ -17,15 +17,15 @@ Para conseguir acessar os dados no VPSA, o desenvolvedor deve criar uma conta no
 * **app_id:** O ID do aplicativo no VPSA
 * **app_secret:** A chave do aplicativo para acesso à API. Esta chave deve ser mantida em segredo.
 
-Ambas as informações serão necessárias para realizar o fluxo de autenticação.
+Ambas as informações serão necessárias para realizar o fluxo de autorização.
 
-## Fluxo de autenticação
+## Fluxo de autorização
 
 A obtenção do token se dá em duas etapas. Na primeira, o aplicativo obtem um authorization code. Na segunda, o aplicativo usa o authorization code para obter o token.
 
 ### Obtendo o authorization code
 
-Para iniciar o fluxo de autenticação via OAuth, o aplicativo deve redirecionar o usuário para o seguinte endereço:
+Para iniciar o fluxo de autorização via OAuth, o aplicativo deve redirecionar o usuário para o seguinte endereço:
 
 <pre>
 https://www.vpsa.com.br/apps/oauth/authorization?response_type=code&app_id=<b>APP_ID</b>&redirect_uri=<b>REDIRECT_URI</b>
