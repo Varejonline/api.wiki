@@ -15,9 +15,9 @@ GET https://www.vpsa.com.br/apps/api/pedidos/{id}
 
 ### Filtros
 
-* [Paginação de resultados] (wiki/Paginação de resultados)
-* [Filtro de datas] (wiki/Filtro-de-Datas)
-* [Filtro de entidades] (wiki/Filtro-de-Entidades)
+* [Paginação de resultados] (Paginação de resultados)
+* [Filtro de datas] (Filtro-de-Datas)
+* [Filtro de entidades] (Filtro-de-Entidades)
 
 ### Retorno
 <pre>
