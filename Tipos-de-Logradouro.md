@@ -1,4 +1,5 @@
 Lista dos tipos de logradouro aceitos e retornados pelo VPSA:
+
 OUTROS,
 
 AEROPORTO,
