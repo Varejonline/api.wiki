@@ -1,5 +1,6 @@
 #### O quê mudou?
 17/10/2012:
+* Agora é possível buscar pedidos por data. Veja os filtros abaixo.
 * Pedidos cancelados também são retornados na consulta.
 * Agora o pedido tem o campo "cancelado" para diferenciar pedidos cancelados de pedidos efetivados.
 
