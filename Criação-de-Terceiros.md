@@ -13,7 +13,7 @@ Para a criação de um terceiro, as seguintes informações devem ser enviadas e
  * **numero:** número do endereco (string)
  * **bairro:** bairro do endereco (string)
  * **cep:** CEP do endereco (string)
- * **codigoIBGECidade:** código do IBGE da cidade do endereco (string). Colocar Link para tabela do IBGE.
+ * **codigoIBGECidade:** código do IBGE da cidade do endereco (string)
 
 * **telefones:** lista de telefones do terceiro, contendo:
 
@@ -33,16 +33,22 @@ Requisição inválida:
 * HTTP STATUS 400 – BAD REQUEST
 * Body: mensagem de erro
 
-### Exemplo de uso 
+### Exemplo de uso
+
 POST https://www.vpsa.com.br/apps/api/terceiros
 
 'Content-Type'='application/json'
+
+Informando apenas os dados obrigatórios:
+
 <pre>
 {
    "nome":"Nome do terceiro",
    "documento":"023.168.132-00"
 }
 </pre>
+
+Informando todos os dados do terceiro:
 
 <pre>
 {
