@@ -68,8 +68,6 @@ GET https://www.vpsa.com.br/apps/api/pedidos/{id}
                 }
             ]
          }
-
-
       ],
       "parcelas":[
          {
