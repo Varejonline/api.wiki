@@ -13,7 +13,7 @@ Para a criação de um terceiro, as seguintes informações devem ser enviadas e
  * **numero:** número do endereco (string)
  * **bairro:** bairro do endereco (string)
  * **cep:** CEP do endereco (string)
- * **codigoIBGECidade:** código do IBGE da cidade do endereco (string)
+ * **codigoIBGECidade:** código do IBGE da cidade (string)
 
 * **telefones:** lista de telefones do terceiro, contendo:
 
