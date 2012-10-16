@@ -1,3 +1,8 @@
+#### O quê mudou?
+17/10/2012:
+* Pedidos cancelados também são retornados na consulta.
+* agora o pedido tem o campo "cancelado" para diferenciar pedidos cancelados de pedidos efetivados.
+
 ### Endereços
 
 GET https://www.vpsa.com.br/apps/api/pedidos
@@ -15,6 +20,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos/{id}
       "id":4,
       "numero":"0001-0000005",
       "data":"19-06-2012",
+      "cancelado":"false",
       "idEntidade":3,
       "idTerceiroRepresentante":144,
       "idTerceiroCliente":137,
@@ -79,6 +85,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos/{id}
 * **id:** id do pedido (long)
 * **numero:** número do pedido (string)
 * **data:** data de emissão do pedido (string)
+* **cancelado:** informa se o pedido está cancelado (boolean)
 * **idEntidade:** id da entidade à qual o pedido pertence (long)
 * **idTerceiroRepresentante:** id do terceiro representante da empresa na venda (long)
 * **idTerceiroCliente:** id do terceiro que foi o cliente na venda (long)
