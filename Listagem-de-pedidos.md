@@ -47,10 +47,10 @@ GET https://www.vpsa.com.br/apps/api/pedidos/{id}
             "valorTotal":12.50,
             "valorDesconto":0.08,
             "lote": {
-		"id":1430,
-		"codigo":"1234567890",
-		"dataFabricacao":"25-03-2012",
-		"dataVencimento":"25-06-2012"
+                "id":1430,
+                "codigo":"1234567890",
+                "dataFabricacao":"25-03-2012",
+                "dataVencimento":"25-06-2012"
             }
          },
          {
@@ -61,11 +61,11 @@ GET https://www.vpsa.com.br/apps/api/pedidos/{id}
             "valorTotal":10,
             "valorDesconto":0,
             "series":[
-		{
-		   "id":1430,
-		   "numero":"1234567890",
-		   "dataFabricacao":"25-03-2012"
-		}
+                {
+                   "id":1430,
+                   "numero":"1234567890",
+                   "dataFabricacao":"25-03-2012"
+                }
             ]
          }
 
