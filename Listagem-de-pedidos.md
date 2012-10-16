@@ -1,4 +1,4 @@
-#### O quê mudou?
+#### Changelog
 17/10/2012:
 * Agora é possível buscar pedidos por data. Veja os filtros abaixo.
 * Pedidos cancelados também são retornados na consulta.
