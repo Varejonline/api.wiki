@@ -1,7 +1,7 @@
 #### O quê mudou?
 17/10/2012:
 * Pedidos cancelados também são retornados na consulta.
-* agora o pedido tem o campo "cancelado" para diferenciar pedidos cancelados de pedidos efetivados.
+* Agora o pedido tem o campo "cancelado" para diferenciar pedidos cancelados de pedidos efetivados.
 
 ### Endereços
 
