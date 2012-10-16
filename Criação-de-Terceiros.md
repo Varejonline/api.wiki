@@ -8,7 +8,7 @@ Para a criação de um terceiro, as seguintes informações devem ser enviadas e
 * **emails:** lista de emails do terceiro (string)
 * **enderecos:** lista de endereços do terceiro, contendo:
 
- * **tipo:** tipo do logradouro (string). Valores possíveis: PENDENTE
+ * **tipo:** tipo do logradouro (string). Valores possíveis: OUTROS, AEROPORTO, ALAMEDA, AREA, AVENIDA, CAMPO, CHACARA, COLONIA, CONDOMINIO, CONJUNTO, DISTRITO, ESPLANADA, ESTACAO, ESTRADA, FAVELA, FAZENDA, FEIRA, JARDIM, LADEIRA, LAGO, LAGOA, LARGO, LOTEAMENTO, MORRO, NUCLEO, PARQUE, PASSARELA, PATIO, PRACA, QUADRA, RECANTO, RESIDENCIAL, RODOVIA, RUA, SETOR, SITIO, TRAVESSA, TRECHO, TREVO, VALE, VEREDA, VIA, VIADUTO, VIELA e VILA.
  * **logradouro:** nome do logradouro (string)
  * **numero:** número do endereco (string)
  * **bairro:** bairro do endereco (string)
@@ -22,7 +22,7 @@ Para a criação de um terceiro, as seguintes informações devem ser enviadas e
  * **numero:** Número do telefone (string)
  * **ramal:** Número do ramal (string)
 
-* **classes:** lista de classes às quais o terceiro pertence. As classes existentes são: CLIENTE, COOPERADO, ACIONISTA, FORNECEDOR, FUNCIONARIO, OUTROS, PRESTADOR_SERVICO, SOCIO_PROPRIETARIO e TECNICO.
+* **classes:** lista de classes às quais o terceiro pertence (string). As classes existentes são: CLIENTE, COOPERADO, ACIONISTA, FORNECEDOR, FUNCIONARIO, OUTROS, PRESTADOR_SERVICO, SOCIO_PROPRIETARIO e TECNICO.
 
 ###Retorno
 Sucesso:
