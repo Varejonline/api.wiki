@@ -29,6 +29,7 @@ Sucesso:
 
 Requisição inválida: 
 * HTTP STATUS 400 – BAD REQUEST
+* Body: mensagem de erro
 
 ### Exemplo de uso 
 POST https://www.vpsa.com.br/apps/api/pedidos
