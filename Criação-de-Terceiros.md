@@ -3,8 +3,14 @@ POST https://www.vpsa.com.br/apps/api/terceiros/
 
 ###Parâmetros
 Para a criação de um terceiro, as seguintes informações devem ser enviadas em um JSON:
+
+Dados obrigatórios:
+
 * **nome:** nome do terceiro (string)
 * **documento:** cpf ou cnpj do terceiro formatado (string)
+
+Outras informações:
+
 * **emails:** lista de emails do terceiro (string)
 * **enderecos:** lista de endereços do terceiro, contendo:
 
