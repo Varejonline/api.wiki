@@ -39,7 +39,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos/{id}
             "valorTotal":28,
             "valorDesconto":0
          },
-	 {
+         {
             "idProduto":245,
             "descricao":"AVEIA 180G",
             "unidade":"pote",
@@ -53,7 +53,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos/{id}
 		"dataVencimento":"25-06-2012"
 	    }
          },
-	 {
+         {
             "idProduto":246,
             "descricao":"BARRA DE CEREAIS",
             "unidade":"barra",
