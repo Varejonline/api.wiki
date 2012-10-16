@@ -13,6 +13,12 @@ GET https://www.vpsa.com.br/apps/api/pedidos/{id}
 
 * **id:** id do pedido.
 
+### Filtros
+
+* [Paginação de resultados] (wiki/Paginação de resultados)
+* [Filtro de datas] (wiki/Filtro-de-Datas)
+* [Filtro de entidades] (wiki/Filtro-de-Entidades)
+
 ### Retorno
 <pre>
 [
