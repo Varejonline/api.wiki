@@ -17,10 +17,13 @@ Para a criação de um pedido, as informações do pedido e de seu(s) item(ns) d
 * **valorFrete:** valor de frete do pedido (decimal)
 * **valorOutros:** valor de outros do pedido (decimal)
 * **valorSeguro:** valor de seguro do pedido (decimal)
-* **item.idProduto:** id do produto (long)
-* **item.quantidade:** quantidade do item (long)
-* **item.valorDesconto:** valor de desconto do item (decimal)
-* **item.valorUnitario:** valor unitário do item (decimal)
+
+* **itens:** lista de itens do pedido, contendo:
+
+ * **idProduto:** id do produto (long)
+ * **quantidade:** quantidade do item (long)
+ * **valorDesconto:** valor de desconto do item (decimal)
+ * **valorUnitario:** valor unitário do item (decimal)
 
 ###Retorno
 Sucesso:
