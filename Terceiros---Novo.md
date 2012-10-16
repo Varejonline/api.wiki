@@ -42,7 +42,8 @@ GET https://www.vpsa.com.br/apps/api/terceiros/{id}
          {
             "ddd":12,
             "ddi":55,
-            "numero":"99999999"
+            "numero":"99998888",
+            "ramal":"1002"
          }
       ],
       "classes":[
@@ -52,7 +53,7 @@ GET https://www.vpsa.com.br/apps/api/terceiros/{id}
    {
       "id":2,
       "nome":"Cliente Exemplo",
-      "identificacao":"123.123.123-12",
+      "documento":"123.123.123-12",
       "emails":[
          "cliente@exemplo.com.br",
          "clienteexemplo@teste.com.br"
@@ -73,7 +74,8 @@ GET https://www.vpsa.com.br/apps/api/terceiros/{id}
          {
             "ddd":12,
             "ddi":55,
-            "numero":"88888888"
+            "numero":"88888888",
+            "ramal":"1002"
          }
       ],
       "classes":[
