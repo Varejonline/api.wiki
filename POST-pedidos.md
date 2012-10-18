@@ -11,7 +11,6 @@ POST https://www.vpsa.com.br/apps/api/pedidos
 ### Parâmetros
 
 Envie um JSON no corpo da requisição, contendo:
-
 * **data:** data de criação do pedido (string)
 * **idEntidade:** id da entidade utlizada (long)
 * **idPlanoPagamento:** id do plano de pagamento utilizado (long)
@@ -20,9 +19,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **valorFrete:** valor de frete do pedido (decimal)
 * **valorOutros:** valor de outros do pedido (decimal)
 * **valorSeguro:** valor de seguro do pedido (decimal)
-
 * **itens:** lista de itens do pedido, contendo:
-
  * **idProduto:** id do produto (long)
  * **quantidade:** quantidade do item (long)
  * **valorDesconto:** valor de desconto do item (decimal)
