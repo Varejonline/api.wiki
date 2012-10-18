@@ -1,14 +1,44 @@
-### Endereços
+Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. Estão neste grupo os clientes, funcionários, fornecedores e todas pessoas com as quais a empresa tem relação.
+
+<div style="float: rigth">testestes tes tse tse t</div>
+
+### URLs
 
 GET https://www.vpsa.com.br/apps/api/terceiros
 
 GET https://www.vpsa.com.br/apps/api/terceiros/{id}
 
-### Parametros
+### Parâmetros
 
 * **id:** id do terceiro.
 
 ### Retorno
+
+* **id**: id do terceiro (long)
+* **nome:** nome do terceiro (string)
+* **identificacao:** cpf ou cnpj do terceiro formatado (string)
+* **emails:** lista de emails do terceiro (string)
+* **enderecos:** lista de endereços do terceiro, contendo:
+
+ * **logradouro:** logradouro do endereco (string)
+ * **bairro:** bairro do endereco (string)
+ * **cidade:** cidade do endereco (string)
+ * **siglaEstado:** UF do endereco (string)
+ * **pais:** país do endereco (string)
+
+* **telefones:** lista de telefones do terceiro, contendo:
+
+ * **ddd:** Código do DDD (integer)
+ * **ddi:** Código do DDI (integer)
+ * **numero:** Número do telefone (string)
+
+* **classes:** lista de classes às quais o terceiro pertence. As classes existentes são: CLIENTE, COOPERADO, ACIONISTA, FORNECEDOR, FUNCIONARIO, OUTROS, PRESTADOR_SERVICO, SOCIO_PROPRIETARIO e TECNICO.
+
+### Exemplo
+
+GET https://www.vpsa.com.br/apps/api/terceiros
+
+Resposta:
 <pre>
 [
    {
@@ -70,29 +100,3 @@ GET https://www.vpsa.com.br/apps/api/terceiros/{id}
    }
 ]
 </pre>
-
-* **id**: id do terceiro (long)
-* **nome:** nome do terceiro (string)
-* **identificacao:** cpf ou cnpj do terceiro formatado (string)
-* **emails:** lista de emails do terceiro (string)
-* **enderecos:** lista de endereços do terceiro, contendo:
-
- * **logradouro:** logradouro do endereco (string)
- * **bairro:** bairro do endereco (string)
- * **cidade:** cidade do endereco (string)
- * **siglaEstado:** UF do endereco (string)
- * **pais:** país do endereco (string)
-
-* **telefones:** lista de telefones do terceiro, contendo:
-
- * **ddd:** Código do DDD (integer)
- * **ddi:** Código do DDI (integer)
- * **numero:** Número do telefone (string)
-
-* **classes:** lista de classes às quais o terceiro pertence. As classes existentes são: CLIENTE, COOPERADO, ACIONISTA, FORNECEDOR, FUNCIONARIO, OUTROS, PRESTADOR_SERVICO, SOCIO_PROPRIETARIO e TECNICO.
-
-### Exemplo de uso
-
-GET https://www.vpsa.com.br/apps/api/terceiros
-
-GET https://www.vpsa.com.br/apps/api/terceiros/1
