@@ -1,10 +1,11 @@
 * Administrativas
- * [GET entidades](GET entidades)
- * [GET terceiros](GET terceiros)
+ * [GET  entidades](GET entidades)
+ * [GET  terceiros](GET terceiros)
  * [POST terceiros](POST terceiros)
 * Operacionais
- * [GET saldos-mercadorias](GET saldos-mercadorias)
- * [GET classificacoes-clientes](GET classificacoes-clientes)
- * [GET servicos](GET servicos)
- * [GET produtos](GET produtos)
- * [GET pedidos](GET pedidos)
+ * [GET  saldos-mercadorias](GET saldos-mercadorias)
+ * [GET  classificacoes-clientes](GET classificacoes-clientes)
+ * [GET  servicos](GET servicos)
+ * [GET  produtos](GET produtos)
+ * [GET  pedidos](GET pedidos)
+ * [POST pedidos](POST pedidos)
