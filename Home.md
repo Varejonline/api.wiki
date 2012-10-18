@@ -1,10 +1,9 @@
 # Documentação das API´s de Integração VPSA
+### Integrando com o VPSA
 
-### Iniciando uma integração
-
-* Crie sua conta no [DevCenter da VPSA](https://www.vpsa.com.br/store/devcenter/aplicativos) e cadastre seu aplicativo.
-* [Autorização via OAuth 2.0](wiki/Fluxo-de-autoriza%C3%A7%C3%A3o-via-OAuth-2.0)
-* [Integrando um aplicativo Ruby on Rails](https://github.com/jpjcjbr/omniauth-vpsa)
+* Crie sua conta no [DevCenter](https://www.vpsa.com.br/store/devcenter/aplicativos) e cadastre seu aplicativo.
+* Integre seu aplicativo [via OAuth 2.0](wiki/Fluxo-de-autoriza%C3%A7%C3%A3o-via-OAuth-2.0)
+* Acesse os dados do usuário através das APIs abaixo.
 
 ### API's
 * Administrativas
@@ -29,3 +28,7 @@
  * [Paginação] (wiki/Paginação de resultados)
  * [Datas] (wiki/Filtro-de-Datas)
  * [Entidades] (wiki/Filtro-de-Entidades)
+
+### Ferramentas da comunidade
+
+* [Gem para integração Ruby on Rails](https://github.com/jpjcjbr/omniauth-vpsa)
