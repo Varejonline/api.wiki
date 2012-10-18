@@ -36,7 +36,6 @@ GET https://www.vpsa.com.br/apps/api/terceiros/{id}
 
 GET https://www.vpsa.com.br/apps/api/terceiros
 
-Resposta:
 <pre>
 [
    {
