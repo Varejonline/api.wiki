@@ -1,3 +1,5 @@
+Estas são as contas que a empresa ainda não pagou. Quando uma conta é paga, ela sai desta listagem e passa a ser exibida na API de contas pagas.
+
 ### URLs
 
 GET https://www.vpsa.com.br/apps/api/contas-pagar
