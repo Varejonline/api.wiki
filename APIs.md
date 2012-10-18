@@ -4,3 +4,4 @@
  * [POST terceiros](POST terceiros)
 * Operacionais
  * [GET saldos-mercadorias](GET saldos-mercadorias)
+ * [GET classificacoes-clientes](GET classificacoes-clientes)
