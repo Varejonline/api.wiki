@@ -5,3 +5,4 @@
 * Operacionais
  * [GET saldos-mercadorias](GET saldos-mercadorias)
  * [GET classificacoes-clientes](GET classificacoes-clientes)
+ * [GET servicos](GET servicos)
