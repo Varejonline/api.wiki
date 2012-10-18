@@ -5,7 +5,7 @@ GET https://www.vpsa.com.br/apps/api/saldos-mercadorias
 ### Parâmetros
 
 * **produtos:** lista de ids dos produtos cujos saldos se deseja obter, separados por vírgula
-* [Filtro de entidades] (Filtro-de-Entidades)
+* **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
 
 ### Retorno
 
