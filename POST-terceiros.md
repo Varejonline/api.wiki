@@ -7,26 +7,21 @@ POST https://www.vpsa.com.br/apps/api/terceiros
 ### Parâmetros
 
 Envie um JSON no corpo da requisição, contendo:
-
 * **nome:** nome do terceiro (string) _(obrigatório)_
 * **documento:** cpf ou cnpj do terceiro formatado (string) _(obrigatório)_
 * **emails:** lista de emails do terceiro (string)
 * **enderecos:** lista de endereços do terceiro, contendo:
-
  * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro)
  * **logradouro:** nome do logradouro (string)
  * **numero:** número do endereco (string)
  * **bairro:** bairro do endereco (string)
  * **cep:** CEP do endereco (string)
  * **codigoIBGECidade:** código do IBGE da cidade (string)
-
 * **telefones:** lista de telefones do terceiro, contendo:
-
  * **ddd:** Código do DDD (string)
  * **ddi:** Código do DDI (string)
  * **numero:** Número do telefone (string)
  * **ramal:** Número do ramal (string)
-
 * **classes:** lista de classes às quais o terceiro pertence (string). As classes existentes são: CLIENTE, COOPERADO, ACIONISTA, FORNECEDOR, FUNCIONARIO, OUTROS, PRESTADOR_SERVICO, SOCIO_PROPRIETARIO e TECNICO.
 
 ###Retorno
