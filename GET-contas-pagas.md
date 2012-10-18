@@ -10,8 +10,8 @@ GET https://www.vpsa.com.br/apps/api/contas-pagas/:id
 
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
-* **desde:** [veja o filtro de datas] (Filtro-de-Datas)
-* **ate:** [veja o filtro de datas] (Filtro-de-Datas)
+* **desde:** dataVencimento inicial, [veja o filtro de datas] (Filtro-de-Datas)
+* **ate:** dataVencimento final, [veja o filtro de datas] (Filtro-de-Datas)
 
 ### Retorno
 
