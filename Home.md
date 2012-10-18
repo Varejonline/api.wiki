@@ -33,8 +33,9 @@
  * [GET saldos-mercadorias](wiki/GET saldos-mercadorias)
  * [GET servicos](wiki/GET servicos)
 
-### Filtros
 
-* [Paginação] (wiki/Paginação de resultados)
-* [Datas] (wiki/Filtro-de-Datas)
-* [Entidades] (wiki/Filtro-de-Entidades)
+
+* Filtros
+ * [Paginação] (wiki/Paginação de resultados)
+ * [Datas] (wiki/Filtro-de-Datas)
+ * [Entidades] (wiki/Filtro-de-Entidades)
