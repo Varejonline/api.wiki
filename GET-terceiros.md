@@ -8,7 +8,8 @@ GET https://www.vpsa.com.br/apps/api/terceiros/:id
 
 ### Parâmetros
 
-* [Filtro de paginação] (Paginação de resultados)
+* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
+* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
 
 ### Retorno
 
