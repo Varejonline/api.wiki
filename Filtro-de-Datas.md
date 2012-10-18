@@ -14,4 +14,4 @@ Para informar o período desejado, basta incluir na requisição os seguintes pa
 
 GET https://www.vpsa.com.br/apps/api/contas-pagas/?desde=20-05-2012&ate=15-07-2012
 
->Essa busca retornará as contas pagas entre 20/05/2012 e 15/07/2012.
+>Essa busca retornará as contas pagas com vencimento entre 20/05/2012 e 15/07/2012.
