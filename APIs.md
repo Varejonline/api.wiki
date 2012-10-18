@@ -11,3 +11,8 @@
  * [POST pedidos](POST pedidos)
  * [GET representantes](GET representantes)
  * [GET planos-pagamento](GET planos-pagamento)
+* Financeiras
+ * [GET contas-pagar](GET contas-pagar)
+ * [GET contas-pagas](GET contas-pagas)
+ * [GET contas-receber](GET contas-receber)
+ * [GET contas-recebidas](GET contas-recebidas)
