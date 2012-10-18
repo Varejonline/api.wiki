@@ -1,7 +1,5 @@
 Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. Estão neste grupo os clientes, funcionários, fornecedores e todas pessoas com as quais a empresa tem relação.
 
-<div style="float: rigth">testestes tes tse tse t</div>
-
 ### URLs
 
 GET https://www.vpsa.com.br/apps/api/terceiros
