@@ -32,3 +32,5 @@
 ### Ferramentas da comunidade
 
 * [Gem para integração Ruby on Rails](https://github.com/jpjcjbr/omniauth-vpsa)
+
+
