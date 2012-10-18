@@ -1,0 +1,33 @@
+### URLs
+
+GET https://www.vpsa.com.br/apps/api/saldos-mercadorias
+
+### Parâmetros
+
+* **produtos:** lista de ids dos produtos cujos saldos se deseja obter, separados por vírgula
+* [Filtro de entidades] (Filtro-de-Entidades)
+
+### Retorno
+
+* **idEntidade:** id da entidade à qual o saldo se refere (long)
+* **idProduto:** id do produto ao qual o saldo se refere (long)
+* **quantidade:** quantidade em estoque do produto (decimal)
+
+### Exemplo
+
+GET https://www.vpsa.com.br/apps/api/saldos-mercadorias?produtos=11,4,5&entidades=1,2,3
+
+<pre>
+[
+   {
+      "idEntidade":1,
+      "idProduto":11,
+      "quantidade":500
+   },
+   {
+      "idEntidade":2,
+      "idProduto":4,
+      "quantidade":0
+   }
+]
+</pre>
