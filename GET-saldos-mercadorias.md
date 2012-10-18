@@ -1,3 +1,5 @@
+O saldo de uma mercadoria representa a quantidade disponível em estoque de um produto para uma certa entidade. 
+
 ### URLs
 
 GET https://www.vpsa.com.br/apps/api/saldos-mercadorias
