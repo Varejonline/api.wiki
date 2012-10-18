@@ -2,7 +2,7 @@ Para acessar as APIs do VPSA, o aplicativo deve solicitar a permissão do seu us
 
 ## Cadastro do aplicativo
 
-Para conseguir acessar os dados no VPSA, o desenvolvedor deve criar uma conta no DevCenter e cadastrar seu aplicativo. Este cadastro gerará duas informações:
+Para conseguir acessar os dados no VPSA, o desenvolvedor deve criar uma conta no [DevCenter da VPSA](https://www.vpsa.com.br/store/devcenter/aplicativos) e cadastrar seu aplicativo. Este cadastro gerará duas informações:
 
 * **app_id:** O ID do aplicativo no VPSA
 * **app_secret:** A chave do aplicativo para acesso à API. Esta chave deve ser mantida em segredo.
