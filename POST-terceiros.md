@@ -6,6 +6,8 @@ POST https://www.vpsa.com.br/apps/api/terceiros
 
 ### Parâmetros
 
+Envie um JSON no corpo da requisição, contendo:
+
 * **nome:** nome do terceiro (string) _(obrigatório)_
 * **documento:** cpf ou cnpj do terceiro formatado (string) _(obrigatório)_
 * **emails:** lista de emails do terceiro (string)
