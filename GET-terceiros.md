@@ -2,8 +2,9 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 
 ### URLs
 
-* listagem: GET https://www.vpsa.com.br/apps/api/terceiros
-* busca por ID: GET https://www.vpsa.com.br/apps/api/terceiros/ID
+GET https://www.vpsa.com.br/apps/api/terceiros
+
+GET https://www.vpsa.com.br/apps/api/terceiros/ID
 
 ### Parâmetros
 
