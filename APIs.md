@@ -10,3 +10,4 @@
  * [GET pedidos](GET pedidos)
  * [POST pedidos](POST pedidos)
  * [GET representantes](GET representantes)
+ * [GET planos-pagamento](GET planos-pagamento)
