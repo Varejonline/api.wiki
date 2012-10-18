@@ -12,9 +12,11 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
 
 ### Parâmetros
 
-* [Paginação de resultados] (Paginação de resultados)
-* [Filtro de datas] (Filtro-de-Datas)
-* [Filtro de entidades] (Filtro-de-Entidades)
+* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
+* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
+* **desde:** [veja o filtro de datas] (Filtro-de-Datas)
+* **ate:** [veja o filtro de datas] (Filtro-de-Datas)
+* **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
 
 ### Retorno
     
