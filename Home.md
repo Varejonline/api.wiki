@@ -15,23 +15,23 @@
 
 ### API's
 * Administrativas
- * [GET entidades](GET entidades)
- * [GET terceiros](GET terceiros)
- * [POST terceiros](POST terceiros)
+ * [GET entidades](wiki/GET entidades)
+ * [GET terceiros](wiki/GET terceiros)
+ * [POST terceiros](wiki/POST terceiros)
 * Financeiras
- * [GET contas-pagar](GET contas-pagar)
- * [GET contas-pagas](GET contas-pagas)
- * [GET contas-receber](GET contas-receber)
- * [GET contas-recebidas](GET contas-recebidas)
+ * [GET contas-pagar](wiki/GET contas-pagar)
+ * [GET contas-pagas](wiki/GET contas-pagas)
+ * [GET contas-receber](wiki/GET contas-receber)
+ * [GET contas-recebidas](wiki/GET contas-recebidas)
 * Operacionais
- * [GET classificacoes-clientes](GET classificacoes-clientes)
- * [GET pedidos](GET pedidos)
- * [POST pedidos](POST pedidos)
- * [GET planos-pagamento](GET planos-pagamento)
- * [GET produtos](GET produtos)
- * [GET representantes](GET representantes)
- * [GET saldos-mercadorias](GET saldos-mercadorias)
- * [GET servicos](GET servicos)
+ * [GET classificacoes-clientes](wiki/GET classificacoes-clientes)
+ * [GET pedidos](wiki/GET pedidos)
+ * [POST pedidos](wiki/POST pedidos)
+ * [GET planos-pagamento](wiki/GET planos-pagamento)
+ * [GET produtos](wiki/GET produtos)
+ * [GET representantes](wiki/GET representantes)
+ * [GET saldos-mercadorias](wiki/GET saldos-mercadorias)
+ * [GET servicos](wiki/GET servicos)
 
 ### Regras gerais
 
