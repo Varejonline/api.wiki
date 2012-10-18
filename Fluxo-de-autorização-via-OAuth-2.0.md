@@ -1,13 +1,3 @@
-<br>
-***
-### O que mudou nesta versão?
-
-Mudamos o processo de criação dos apps e o nome de alguns atributos:
-* **client_id** e **client_uri** são agora o **app_id**
-* **client_secret** mudou para **app_secret**
-
-***
-
 Para acessar as APIs do VPSA, o aplicativo deve solicitar a permissão do seu usuário. Este processo é feito através do protoloco OAuth. Quando o aplicativo desejar acessar os serviços da API do VPSA, ele deve iniciar o fluxo abaixo para obter um token de acesso. Este token fornecerá ao aplicativo permissões para acessar os dados da empresa do seu usuário.
 
 ## Cadastro do aplicativo
