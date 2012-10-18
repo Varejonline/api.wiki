@@ -4,7 +4,7 @@
 * idItem mudou para idProduto
 * qte mudou para quantidade
 
-### URLs
+### URL
 
 POST https://www.vpsa.com.br/apps/api/pedidos
 
