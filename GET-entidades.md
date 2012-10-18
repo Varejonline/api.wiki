@@ -16,7 +16,7 @@ GET https://www.vpsa.com.br/apps/api/entidades/:id
 
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/entidades
+GET https://www.vpsa.com.br/apps/api/entidades?inicio=0&quantidade=3
 
 <pre>
 [
