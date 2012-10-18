@@ -7,3 +7,4 @@
  * [GET classificacoes-clientes](GET classificacoes-clientes)
  * [GET servicos](GET servicos)
  * [GET produtos](GET produtos)
+ * [GET pedidos](GET pedidos)
