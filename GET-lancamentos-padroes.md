@@ -18,7 +18,7 @@ GET https://www.vpsa.com.br/apps/api/lancamentos-padroes/:id
 * **numeroParcelas:** número de parcelas das provisões (integer)
 * **diaVencimento:** dia do mês em que cada parcela irá vencer (integer)
 * **contasDebito:** lista de contas de debitadas pelas provisões (string)
-* **contasCredito:** lista de contas de creditadas pelas provisões (integer)
+* **contasCredito:** lista de contas de creditadas pelas provisões (string)
 * **idsEntidades:** lista de ids das entidades às quais o lançamento padrão pertence (long)
 * **idTerceiro:** id do terceiro a quem se destina a provisão (long)
 
