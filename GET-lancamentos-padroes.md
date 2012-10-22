@@ -6,6 +6,7 @@ GET https://www.vpsa.com.br/apps/api/lancamentos-padroes/:id
 
 ### Parâmetros
 
+* **tipo:** tipo de provisão desejada (string). Veja os tipos possíveis na descrição do retorno abaixo.
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
 * **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
