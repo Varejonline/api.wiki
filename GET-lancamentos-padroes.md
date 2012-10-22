@@ -26,7 +26,7 @@ GET https://www.vpsa.com.br/apps/api/lancamentos-padroes/:id
 
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/lancamentos-padroes
+GET https://www.vpsa.com.br/apps/api/lancamentos-padroes?tipo=PROVISAO_PAGAMENTO
 
 <pre>
 [
