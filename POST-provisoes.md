@@ -7,9 +7,9 @@ POST https://www.vpsa.com.br/apps/api/provisoes
 Envie um JSON no corpo da requisição, contendo:
 * **idLancamentoPadrao:** id do lançamento padrão em que esta provisão será baseada (long) _(obrigatório)_
 * **idEntidade:** id da entidade para a qual esta provisão será feita (long) _(obrigatório)_
+* **data:**  data da provisão (string) _(obrigatório)_
+* **valor:**  valor da provisão (decimal) _(obrigatório)_
 * **historico:**  (string)
-* **data:**  data da provisão (string)
-* **valor:**  valor da provisão (decimal)
 
 ### Retorno
 
@@ -31,8 +31,8 @@ POST https://www.vpsa.com.br/apps/api/provisoes
 {
    "idLancamentoPadrao":3,
    "idEntidade":1,
-   "historico":"histórico da provisão",
    "data":"21-10-2012",
-   "valor":123.40
+   "valor":123.40,
+   "historico":"histórico da provisão"
 }
 </pre>
