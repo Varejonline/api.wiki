@@ -12,10 +12,8 @@ GET https://www.vpsa.com.br/apps/api/contas-disponibilidade
 
 * **id:** id da conta (long)
 * **nome:** nome da conta (string)
-* **valor:** soma do valor disponível na conta para as entidades informadas. Se não for informada a lista de entidades, serão somados os valores de todas as entidades às quais o usuário tem acesso (decimal) *
+* **valor:** soma do valor disponível na conta para as entidades informadas. Se não for informada a lista de entidades, serão somados os valores de todas as entidades às quais o usuário tem acesso (decimal)
 * **tipo:** tipo da conta (string). Os valores possíveis são CAIXA e BANCO.
-
-> *Estes valores variam de acordo com as entidades informadas como parâmetro.
 
 ### Exemplo
 
