@@ -1,0 +1,62 @@
+### URLs
+
+GET https://www.vpsa.com.br/apps/api/produtos
+
+GET https://www.vpsa.com.br/apps/api/produtos/:id
+
+### Parâmetros
+
+* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
+* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
+
+###Retorno 
+
+* **id:** id do produto (long)
+* **descricao:** descrição do produto, contendo nome e sigla da unidade (string)
+* **unidade:** sigla da unidade de venda do produto (string)
+* **categoria:** descrição da categoria à qual o produto pertence, contendo id e nome da categoria (string)
+* **classificacao:** classificacao do produto, podendo assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
+* **permiteVenda:** indica se o produto pode ser vendido através da API de pedidos. Esta regra está relacionada à classificação do produto (boolean)
+* **preco:** preço padrão do produto (decimal)
+* **estoqueMaximo:** quantidade máxima de estoque produto (decimal)
+* **estoqueMinimo:** quantidade mínima de estoque do produto (decimal)
+* **quantidadeEmEstoque:** soma da quantidade atual em estoque do produto para as entidades informadas (decimal)*
+* **valorTotalEmEstoque:** soma do valor total dos produtos em estoque para as entidades informadas (decimal) *
+
+
+> *Estes valores variam de acordo com as entidades informadas no filtro da busca. Veja o tópico "Filtro de Entidades" para maiores informações.
+
+### Exemplo
+
+GET https://www.vpsa.com.br/apps/api/produtos
+
+<pre>
+[
+   {
+      "id":241,
+      "descricao":"GRANOLA 20G SACHE",
+      "unidade":"UN",
+      "categoria":"273 - ALIMENTOS",
+      "classificacao":"CONSUMO",
+      "permiteVenda":true,
+      "preco":65,
+      "estoqueMaximo":700,
+      "estoqueMinimo":100,
+      "quantidadeEmEstoque":27,
+      "valorTotalEmEstoque":33168
+   },
+   {
+      "id":242,
+      "descricao":"XAROPE GUARANA 5L",
+      "unidade":"GL",
+      "categoria":"273 - ALIMENTOS",
+      "classificacao":"CONSUMO",
+      "permiteVenda":false,
+      "preco":40.50,
+      "estoqueMaximo":100,
+      "estoqueMinimo":10,
+      "quantidadeEmEstoque":125,
+      "valorTotalEmEstoque":3125
+   }
+]
+</pre>
