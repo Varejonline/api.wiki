@@ -17,7 +17,7 @@ GET https://www.vpsa.com.br/apps/api/contas-disponibilidade
 
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/contas-disponibilidade
+GET https://www.vpsa.com.br/apps/api/contas-disponibilidade?entidades=1,3,4
 
 <pre>
 [
