@@ -11,7 +11,7 @@ GET https://www.vpsa.com.br/apps/api/categorias-produto/:id
 
 ### Retorno
 
-* **id:** id da categoria de produto(long)
+* **id:** id da categoria de produto (long)
 * **nome:** nome da categoria de produto (string)
 
 ### Exemplo
