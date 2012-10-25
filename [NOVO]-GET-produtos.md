@@ -8,6 +8,7 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
+* **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
 * **categoria:** id da categoria de produto [veja a API de categorias de produto] ([NOVO] GET categorias produto)
 
 ###Retorno 
