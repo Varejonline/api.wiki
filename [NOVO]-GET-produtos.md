@@ -8,6 +8,7 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
+* **categoria:** [veja o filtro de paginação] ([NOVO] GET categorias produto)
 
 ###Retorno 
 
