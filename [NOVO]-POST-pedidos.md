@@ -17,7 +17,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **idPlanoPagamento:** id do plano de pagamento utilizado (long)
 * **idRepresentante:** id to representante utilizado (long)
 * **idTerceiro:** id to terceiro utilizado (long)
-* **observacao: observações do pedido (string)
+* **observacao:** observações do pedido (string)
 * **valorFrete:** valor de frete do pedido (decimal)
 * **valorOutros:** valor de outros do pedido (decimal)
 * **valorSeguro:** valor de seguro do pedido (decimal)
