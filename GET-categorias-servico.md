@@ -11,7 +11,7 @@ GET https://www.vpsa.com.br/apps/api/categorias-servico/:id
 
 ### Retorno
 
-* **id:** id da categoria de serviço(long)
+* **id:** id da categoria de serviço (long)
 * **nome:** nome da categoria de serviço (string)
 
 ### Exemplo
