@@ -10,25 +10,35 @@ GET https://www.vpsa.com.br/apps/api/contas-disponibilidade
 
 ### Retorno
 
-* **id:** id da conta (long)
+* **codigo:** código identificador da conta (string)
+* **idEntidade:** id da entidade à qual a conta pertence (Long)
 * **nome:** nome da conta (string)
-* **valor:** soma do valor disponível na conta para as entidades informadas. Se não for informada a lista de entidades, serão somados os valores de todas as entidades às quais o usuário tem acesso (decimal)
+* **valor:** valor disponível na conta (decimal)
 * **tipo:** tipo da conta (string). Os tipos existentes são CAIXA e BANCO.
 
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/contas-disponibilidade?entidades=1,3,4
+GET https://www.vpsa.com.br/apps/api/contas-disponibilidade?entidades=1,2
 
 <pre>
 [
    {
-      "id":6,
-      "nome":"CAIXA",
+      "codigo":"6-1",
+      "idEntidade":1,
+      "nome":"CAIXA PRINCIPAL",
       "valor":30306.29,
       "tipo":"CAIXA"
    },
    {
-      "id":913,
+      "codigo":"6-2",
+      "idEntidade":2,
+      "nome":"CAIXA",
+      "valor":2987.34,
+      "tipo":"CAIXA"
+   },
+   {
+      "codigo":"198-2",
+      "idEntidade":2,
       "nome":"C/C - BANCO SANTANDER BANESPA - 2181 - 130170",
       "valor":17231.08,
       "tipo":"BANCO"
