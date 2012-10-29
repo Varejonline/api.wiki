@@ -1,3 +1,7 @@
+#### Changelog
+[PENDENTE]:
+* Adição do parâmetro categoria (id da categoria), possibilitando filtrar produtos por categoria
+
 ### URLs
 
 GET https://www.vpsa.com.br/apps/api/produtos
