@@ -3,7 +3,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 #### Changelog
 26/10/2012:
 * Campo "identificacao" mudou para "documento".
-* Inclusão dos campos: "tipo", "numero" e "cep" no endereço.
+* Inclusão dos campos: "tipo", "numero", "complemento" e "cep" no endereço.
 * Inclusão do campo "ramal" no telefone.
 
 ### URLs
