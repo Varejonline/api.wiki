@@ -1,9 +1,10 @@
 #### Changelog
-
+[PENDENTE]
+* Inclusão do atributo observacao
+18/10/2012
 * Os dados do pedido agora são enviados em um JSON.
 * idItem mudou para idProduto
 * qte mudou para quantidade
-* Inclusão do atributo observacao
 
 ### URL
 
