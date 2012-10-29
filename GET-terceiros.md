@@ -26,13 +26,14 @@ GET https://www.vpsa.com.br/apps/api/terceiros/:id
 * **enderecos:** lista de endereços do terceiro, contendo:
 
  * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro)
- * **logradouro:** logradouro do endereco (string)
- * **numero:** número do endereco (string)
- * **bairro:** bairro do endereco (string)
- * **cep:** CEP do endereco (string)
- * **cidade:** cidade do endereco (string)
- * **siglaEstado:** UF do endereco (string)
- * **pais:** país do endereco (string)
+ * **logradouro:** logradouro do endereço (string)
+ * **numero:** número do endereço (string)
+ * **complemento:** complemento do endereço (string)
+ * **bairro:** bairro do endereço (string)
+ * **cep:** CEP do endereço (string)
+ * **cidade:** cidade do endereço (string)
+ * **siglaEstado:** UF do endereço (string)
+ * **pais:** país do endereço (string)
 
 * **telefones:** lista de telefones do terceiro, contendo:
 
@@ -62,6 +63,7 @@ GET https://www.vpsa.com.br/apps/api/terceiros
             "tipo":"AVENIDA",
             "logradouro":"Lineu de Moura",
             "numero":"900",
+            "complemento":"Sala 45",
             "bairro":"Chácara Condomínio Eucaliptos",
             "cep":"32600134",
             "cidade":"São José dos Campos",
@@ -94,6 +96,7 @@ GET https://www.vpsa.com.br/apps/api/terceiros
             "tipo":"AVENIDA",
             "logradouro":"São João",
             "numero":"2045",
+            "complemento":"Apto 203",
             "bairro":"Jardim Colinas",
             "cep":"32600134",
             "cidade":"São José dos Campos",
