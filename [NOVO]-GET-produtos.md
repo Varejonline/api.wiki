@@ -1,6 +1,7 @@
 #### Changelog
 [PENDENTE]:
 * Adição do parâmetro categoria (id da categoria), possibilitando filtrar produtos por categoria
+* Inclusão dos campos "especificacao", "descontoMaximo", "comissao" e "margemLucro".
 
 ### URLs
 
@@ -19,11 +20,15 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 
 * **id:** id do produto (long)
 * **descricao:** descrição do produto, contendo nome e sigla da unidade (string)
+* **especificacao:** especificação do produto (string)
 * **unidade:** sigla da unidade de venda do produto (string)
 * **categoria:** descrição da categoria à qual o produto pertence, contendo id e nome da categoria (string)
 * **classificacao:** classificacao do produto, podendo assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
 * **permiteVenda:** indica se o produto pode ser vendido através da API de pedidos. Esta regra está relacionada à classificação do produto (boolean)
 * **preco:** preço padrão do produto (decimal)
+* **descontoMaximo:** porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal)
+* **comissao:** comissão percentual recebida pelo representante na venda do produto (decimal)
+* **margemLucro:** margem percentual de lucro obtida na venda do produto (decimal)
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal)
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal)
 * **quantidadeEmEstoque:** soma da quantidade atual em estoque do produto para as entidades informadas (decimal)*
@@ -40,12 +45,16 @@ GET https://www.vpsa.com.br/apps/api/produtos
 [
    {
       "id":241,
-      "descricao":"GRANOLA 20G SACHE",
+      "descricao":"GRANOLA 20G",
+      "especificacao":"GRANOLA 20G SACHE",
       "unidade":"UN",
       "categoria":"273 - ALIMENTOS",
       "classificacao":"CONSUMO",
       "permiteVenda":true,
       "preco":65,
+      "descontoMaximo":10.0,
+      "comissao":0,
+      "margemLucro":30.0,
       "estoqueMaximo":700,
       "estoqueMinimo":100,
       "quantidadeEmEstoque":27,
@@ -53,12 +62,16 @@ GET https://www.vpsa.com.br/apps/api/produtos
    },
    {
       "id":242,
-      "descricao":"XAROPE GUARANA 5L",
+      "descricao":"XAROPE GUARANA",
+      "especificacao":"XAROPE GUARANA 5L",
       "unidade":"GL",
       "categoria":"273 - ALIMENTOS",
       "classificacao":"CONSUMO",
       "permiteVenda":false,
       "preco":40.50,
+      "descontoMaximo":0,
+      "comissao":5.0,
+      "margemLucro":60.0,
       "estoqueMaximo":100,
       "estoqueMinimo":10,
       "quantidadeEmEstoque":125,
