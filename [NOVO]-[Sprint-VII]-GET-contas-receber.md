@@ -4,6 +4,7 @@ Estas são as contas a receber da empresa. Estão aqui tanto as contas que a emp
 [PENDENTE]
 * Unificação de contas a receber e contas recebidas.
 * Inclusão do campo "baixada".
+
 [PENDENTE]
 * Inclusão dos campos "numeroDocumento" e "tipoDocumento".
 
