@@ -1,0 +1,33 @@
+### URLs
+
+GET https://www.vpsa.com.br/apps/api/planos-gerenciais/:id/demonstrativo-contabil
+
+### Parâmetros
+
+* **desde:** data inicial para cálculo do saldo contábil, [veja o filtro de datas] (Filtro-de-Datas)
+* **ate:** data final para cálculo do saldo contábil, [veja o filtro de datas] (Filtro-de-Datas)
+
+### Retorno
+
+* **nivel:** nível da conta do plano gerencial (string)
+* **nome:** nome da conta do plano gerencial (string)
+* **saldo:** movimentação contábil da conta no período solicitado (string)
+
+### Exemplo
+
+GET https://www.vpsa.com.br/apps/api/planos-gerenciais/1/demonstrativo-contabil
+
+<pre>
+[
+   {
+      "nivel":"100",
+      "nome":"ENTRADAS",
+      "saldo":43446.68
+   },
+   {
+      "nivel":"100.119",
+      "nome":"ADIANTAMENTOS",
+      "saldo":-704.5
+   }
+]
+</pre>
