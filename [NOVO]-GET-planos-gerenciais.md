@@ -26,7 +26,7 @@ GET https://www.vpsa.com.br/apps/api/planos-gerenciais
    },
    {
       "id":2,
-      "nome":"RELAT\u00d3RIO DE DESPESAS"
+      "nome":"RELATÓRIO DE DESPESAS"
    }
 ]
 </pre>
