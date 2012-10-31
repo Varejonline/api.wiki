@@ -31,7 +31,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar/:id
 * **totalParcelas:** número total de parcelas (long)
 * **numeroDocumento:** número de documento da conta (string)
 * **tipoDocumento:** tipo de documento da conta (string)
-* **baixada:** indica se já foi dada a baixa desta conta (boolean)
+* **baixada:** indica se já foi dada a baixa da conta (boolean)
 * **valorBaixado:** valor pago ao terceiro, caso a conta esteja baixada (decimal)
 * **dataBaixa:** data em que foi dada a baixa da conta (string)
 
