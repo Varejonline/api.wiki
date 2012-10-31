@@ -1,5 +1,9 @@
 Estas são as contas que a empresa ainda não pagou. Quando uma conta é paga, ela sai desta listagem e passa a ser exibida na API de contas pagas.
 
+### Changelog
+[PENDENTE]
+* Inclusão dos campos "numeroDocumento" e "tipoDocumento".
+
 ### URLs
 
 GET https://www.vpsa.com.br/apps/api/contas-pagar
