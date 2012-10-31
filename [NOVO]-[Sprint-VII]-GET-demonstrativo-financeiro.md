@@ -4,6 +4,7 @@ GET https://www.vpsa.com.br/apps/api/planos-gerenciais/:id/demonstrativo-finance
 
 ### Parâmetros
 
+* **id:** id do plano gerencial do qual se deseja obter o demonstrativo (long)
 * **desde:** data inicial para cálculo do saldo financeiro, [veja o filtro de datas] (Filtro-de-Datas)
 * **ate:** data final para cálculo do saldo financeiro, [veja o filtro de datas] (Filtro-de-Datas)
 
