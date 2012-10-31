@@ -4,8 +4,6 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
 [PENDENTE]
 * Unificação de contas a pagar e contas pagas.
 * Inclusão do campo "baixada".
-
-[PENDENTE]
 * Inclusão dos campos "numeroDocumento" e "tipoDocumento".
 
 ### URLs
