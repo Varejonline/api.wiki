@@ -22,7 +22,7 @@ GET https://www.vpsa.com.br/apps/api/planos-gerenciais
 [
    {
       "id":1,
-      "nome":"FLUXO DE CAIXA HORIZ"
+      "nome":"FLUXO DE CAIXA HORIZONTAL"
    },
    {
       "id":2,
