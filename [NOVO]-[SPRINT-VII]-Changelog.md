@@ -1,2 +1,2 @@
 ### [PENDENTE]
-* **item:** descricao
+* Novos serviços de listagem de adiantamentos pagos/recebidos
