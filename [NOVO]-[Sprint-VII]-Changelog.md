@@ -1,2 +1,7 @@
 ### [PENDENTE]
-* Novos serviços de listagem de adiantamentos pagos/recebidos
+* Novos serviços:
+  * Plano Gerencial
+  * Demonstrativo Contábil
+  * Demonstrativo Financeiro
+  * Adiantamentos pagos
+  * Adiantamentos recebidos
