@@ -9,6 +9,7 @@ GET https://www.vpsa.com.br/apps/api/adiantamentos-pagos/:id
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
 * **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
+* **terceiro:** parâmetro de filtragem de adiantamentos por terceiro (long)
 
 ### Retorno
 
