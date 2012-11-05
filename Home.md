@@ -31,7 +31,7 @@
 
 ### Changelog
 
-[Veja as novidades da API e o histórico de atualizações.] (wiki/Changelog)
+* [Veja as novidades da API e o histórico de atualizações.] (wiki/Changelog)
 
 ### Ferramentas da comunidade
 
