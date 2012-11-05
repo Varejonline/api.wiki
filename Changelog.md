@@ -4,5 +4,5 @@
   * Plano Gerencial
   * Demonstrativo Contábil
   * Demonstrativo Financeiro
-  * Adiantamentos pagos
-  * Adiantamentos recebidos
+  * Adiantamentos pagos (Listagem e criação)
+  * Adiantamentos recebidos (Listagem e criação)
