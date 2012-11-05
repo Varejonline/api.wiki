@@ -29,6 +29,10 @@
  * [Datas] (wiki/Filtro-de-Datas)
  * [Entidades] (wiki/Filtro-de-Entidades)
 
+### Changelog
+
+[Veja as novidades da API e o histórico de atualizações.] (wiki/Changelog)
+
 ### Ferramentas da comunidade
 
 * [Gem para integração Ruby on Rails](https://github.com/jpjcjbr/omniauth-vpsa)
