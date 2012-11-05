@@ -8,11 +8,16 @@ GET https://www.vpsa.com.br/apps/api/adiantamentos-pagos/:id
 
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
+* **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
 
 ### Retorno
 
-* **id:** id da categoria de produto (long)
-* **nome:** nome da categoria de produto (string)
+* **id:** id do adiantamento (long)
+* **idEntidade:** id da entidade do adiantamento (long)
+* **idTerceiro:** id do terceiro do adiantamento (long)
+* **disponivel:** chave para verificar se o adiantamento pode ser usado (boolean)
+* **valorTotal:** valor total (original) do adiantamento (decimal)
+* **valorDisponivel:** valor disponível (diferença entre o valor total e o já utilizado) do adiantamento (decimal)
 
 ### Exemplo
 
