@@ -7,15 +7,15 @@
  * GET categorias-produtos
  * GET categorias-servicos
 * Alterações em APIs:
- * GET produtos
+ * GET produtos:
   * Adição do parâmetro categoria (id da categoria), possibilitando filtrar produtos por categoria
   * Inclusão dos campos "especificacao", "descontoMaximo", "comissao" e "margemLucro".
- * POST pedidos
+ * POST pedidos:
   * Inclusão do atributo "observacao".
- * GET contas-pagar
+ * GET contas-pagar:
   * Unificação de contas a pagar e contas pagas.
   * Inclusão dos campos "baixada", "numeroDocumento" e "tipoDocumento".
- * GET contas-receber
+ * GET contas-receber:
   * Unificação de contas a receber e contas recebidas.
   * Inclusão do campo "baixada", "numeroDocumento" e "tipoDocumento".
 * APIs removidas:
