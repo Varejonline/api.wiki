@@ -1,11 +1,5 @@
 Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empresa já pagou quanto as que ela ainda não pagou.
 
-### Changelog
-[PENDENTE]
-* Unificação de contas a pagar e contas pagas.
-* Inclusão do campo "baixada".
-* Inclusão dos campos "numeroDocumento" e "tipoDocumento".
-
 ### URLs
 
 GET https://www.vpsa.com.br/apps/api/contas-pagar
