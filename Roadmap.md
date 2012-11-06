@@ -27,6 +27,10 @@ APIs removidas:
  * GET contas-pagas ("contas pagas" estão dentro da API de "contas a pagar", com atributo baixada = true)
  * GET contas-recebidas ("contas recebidas" estão dentro da API de "contas a receber", com atributo baixada = true)
 
+Atualizações:
+
+* Permitir troca de usuário na tela de permissão.
+
 ### Sem previsão
 
 * Adequação à especificação do OAuth 2.0: aceitar client_id e client_secret.
