@@ -35,6 +35,8 @@ Atualizações:
 
 ### Sem previsão
 
+Atualizações:
+
 * Adequação à especificação do OAuth 2.0: aceitar client_id e client_secret.
 
 Novas APIs:
