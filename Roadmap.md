@@ -3,12 +3,12 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 ### 08/11/2012
 
 Novas APIs:
- * GET contas-disponibilidade
- * POST baixas
- * GET lancamentos-padroes
- * POST provisoes
  * GET categorias-produtos
  * GET categorias-servicos
+ * GET contas-disponibilidade
+ * GET lancamentos-padroes
+ * POST baixas
+ * POST provisoes
 
 Alterações em APIs:
  * GET produtos:
