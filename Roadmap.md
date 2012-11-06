@@ -33,7 +33,7 @@ Atualizações:
 
 * Permitir troca de usuário na tela de permissão.
 
-### Sem previsão
+### 15/11/2012
 
 Novas APIs:
   * GET plano-gerencial
