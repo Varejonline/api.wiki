@@ -4,7 +4,7 @@ Novas APIs:
  * GET contas-disponibilidade
  * POST baixas
  * GET lancamentos-padroes
- * POST provisoes (provisão de contas a pagar e a receber)
+ * POST provisoes
  * GET categorias-produtos
  * GET categorias-servicos
 
