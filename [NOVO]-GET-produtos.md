@@ -1,8 +1,3 @@
-#### Changelog
-[PENDENTE]:
-* Adição do parâmetro categoria (id da categoria), possibilitando filtrar produtos por categoria
-* Inclusão dos campos "especificacao", "descontoMaximo", "comissao" e "margemLucro".
-
 ### URLs
 
 GET https://www.vpsa.com.br/apps/api/produtos
