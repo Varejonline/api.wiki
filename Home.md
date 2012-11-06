@@ -19,6 +19,7 @@
  * [GET classificacoes-clientes](wiki/GET classificacoes-clientes)
  * [GET pedidos](wiki/GET pedidos)
  * [POST pedidos](wiki/POST pedidos)
+ * [POST pedidos/:id/cancelar](wiki/POST-pedidos-cancelar)
  * [GET planos-pagamento](wiki/GET planos-pagamento)
  * [GET produtos](wiki/GET produtos)
  * [GET representantes](wiki/GET representantes)
