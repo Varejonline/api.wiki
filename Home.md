@@ -30,9 +30,10 @@
  * [Datas] (wiki/Filtro-de-Datas)
  * [Entidades] (wiki/Filtro-de-Entidades)
 
-### Changelog
+### Atualizações
 
-* [Veja as novidades da API e o histórico de atualizações.] (wiki/Changelog)
+* [Change Log] (wiki/Changelog)
+* [Roadmap] (wiki/Roadmap)
 
 ### Ferramentas da comunidade
 
