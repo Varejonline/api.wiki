@@ -1,30 +1,35 @@
 ### 08/11/2012
-* Novas APIs:
+
+Novas APIs:
  * GET contas-disponibilidade
  * POST baixas
  * GET lancamentos-padroes
  * POST provisoes (provisão de contas a pagar e a receber)
  * GET categorias-produtos
  * GET categorias-servicos
-* Alterações em APIs:
+
+Alterações em APIs:
  * GET produtos:
-  * Adição do parâmetro categoria (id da categoria), possibilitando filtrar produtos por categoria
-  * Inclusão dos campos "especificacao", "descontoMaximo", "comissao" e "margemLucro".
+   * Adição do parâmetro categoria (id da categoria), possibilitando filtrar produtos por categoria
+   * Inclusão dos campos "especificacao", "descontoMaximo", "comissao" e "margemLucro".
  * POST pedidos:
-  * Inclusão do atributo "observacao".
+   * Inclusão do atributo "observacao".
  * GET contas-pagar:
-  * Unificação de contas a pagar e contas pagas.
-  * Inclusão dos campos "baixada", "numeroDocumento" e "tipoDocumento".
+   * Unificação de contas a pagar e contas pagas.
+   * Inclusão dos campos "baixada", "numeroDocumento" e "tipoDocumento".
  * GET contas-receber:
-  * Unificação de contas a receber e contas recebidas.
-  * Inclusão do campo "baixada", "numeroDocumento" e "tipoDocumento".
-* APIs removidas:
+   * Unificação de contas a receber e contas recebidas.
+   * Inclusão do campo "baixada", "numeroDocumento" e "tipoDocumento".
+
+APIs removidas:
  * GET contas-pagas ("contas pagas" estão dentro da API de "contas a pagar", com atributo baixada = true)
  * GET contas-recebidas ("contas recebidas" estão dentro da API de "contas a receber", com atributo baixada = true)
 
 ### Sem previsão
+
 * Adequação à especificação do OAuth 2.0: aceitar client_id e client_secret.
-* Novas APIs:
+
+Novas APIs:
   * Plano Gerencial
   * Demonstrativo Contábil
   * Demonstrativo Financeiro
