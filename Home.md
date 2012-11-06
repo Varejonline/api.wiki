@@ -32,7 +32,7 @@
 
 ### Atualizações
 
-* [Change Log] (wiki/Changelog)
+* [Change Log] (wiki/Change Log)
 * [Roadmap] (wiki/Roadmap)
 
 ### Ferramentas da comunidade
