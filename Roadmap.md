@@ -10,16 +10,18 @@ Novas APIs:
 
 Alterações em APIs:
  * GET produtos:
-   * Adição do parâmetro categoria (id da categoria), possibilitando filtrar produtos por categoria
-   * Inclusão dos campos "especificacao", "descontoMaximo", "comissao" e "margemLucro".
+  * Adição do parâmetro categoria (id da categoria), possibilitando filtrar produtos por categoria.
+  * Inclusão dos campos "especificacao", "descontoMaximo", "comissao" e "margemLucro".
+ * GET servicos:
+  * Adição do parâmetro categoria (id da categoria), possibilitando filtrar serviços por categoria.
  * POST pedidos:
-   * Inclusão do atributo "observacao".
+  * Inclusão do atributo "observacao".
  * GET contas-pagar:
-   * Unificação de contas a pagar e contas pagas.
-   * Inclusão dos campos "baixada", "numeroDocumento" e "tipoDocumento".
+  * Unificação de contas a pagar e contas pagas.
+  * Inclusão dos campos "baixada", "numeroDocumento" e "tipoDocumento".
  * GET contas-receber:
-   * Unificação de contas a receber e contas recebidas.
-   * Inclusão do campo "baixada", "numeroDocumento" e "tipoDocumento".
+  * Unificação de contas a receber e contas recebidas.
+  * Inclusão do campo "baixada", "numeroDocumento" e "tipoDocumento".
 
 APIs removidas:
  * GET contas-pagas ("contas pagas" estão dentro da API de "contas a pagar", com atributo baixada = true)
