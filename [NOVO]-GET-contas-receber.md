@@ -1,11 +1,5 @@
 Estas são as contas a receber da empresa. Estão aqui tanto as contas que a empresa já recebeu quanto as que ela ainda não recebeu.
 
-### Changelog
-[PENDENTE]
-* Unificação de contas a receber e contas recebidas.
-* Inclusão do campo "baixada".
-* Inclusão dos campos "numeroDocumento" e "tipoDocumento".
-
 ### URLs
 
 GET https://www.vpsa.com.br/apps/api/contas-receber
