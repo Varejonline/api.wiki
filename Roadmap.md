@@ -35,13 +35,15 @@ Atualizações:
 
 ### Sem previsão
 
+Novas APIs:
+  * GET plano-gerencial
+  * GET demonstrativo-financeiro
+  * GET demonstrativo-contabil
+  * GET adiantamentos-pagos
+  * GET adiantamentos-recebidos
+  * POST adiantamentos-pagos
+  * POST adiantamentos-recebidos
+
 Atualizações:
 
 * Adequação à especificação do OAuth 2.0: aceitar client_id e client_secret.
-
-Novas APIs:
-  * Plano Gerencial
-  * Demonstrativo Contábil
-  * Demonstrativo Financeiro
-  * Adiantamentos pagos (Listagem e criação)
-  * Adiantamentos recebidos (Listagem e criação)
