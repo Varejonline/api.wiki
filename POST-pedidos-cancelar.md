@@ -6,7 +6,7 @@ POST https://www.vpsa.com.br/apps/api/pedidos/:id/cancelar
 
 Sucesso:
 * HTTP STATUS 200 – OK
-* Body: id do pedido gerado
+* Body: vazio
 
 Requisição inválida: 
 * HTTP STATUS 400 – BAD REQUEST
