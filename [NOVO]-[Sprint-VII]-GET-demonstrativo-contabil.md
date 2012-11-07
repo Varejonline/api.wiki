@@ -7,13 +7,13 @@ GET https://www.vpsa.com.br/apps/api/planos-gerenciais/:id/demonstrativo-contabi
 * **id:** id do plano gerencial do qual se deseja obter o demonstrativo (long)
 * **desde:** data inicial para cálculo do saldo contábil, [veja o filtro de datas] (Filtro-de-Datas)
 * **ate:** data final para cálculo do saldo contábil, [veja o filtro de datas] (Filtro-de-Datas)
-* **terceiro:** terceiro a ser considerado no cálculo do saldo contábil (long)
+* **terceiro:** terceiro a ser considerado no cálculo do valor contábil (long)
 
 ### Retorno
 
 * **nivel:** nível da conta do plano gerencial (string)
 * **nome:** nome da conta do plano gerencial (string)
-* **saldo:** movimentação contábil da conta no período solicitado (string)
+* **valor:** valor contábil movimentado na conta no período solicitado (string)
 
 ### Exemplo
 
