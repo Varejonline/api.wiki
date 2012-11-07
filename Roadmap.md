@@ -28,6 +28,8 @@ Alterações em APIs:
   * Alteração do nome do atributo "saldo" para "valor".
  * GET demonstrativo financeiro:
   * Alteração do nome do atributo "saldo" para "valor".
+ * GET pedidos:
+  * Alteração do atributo "idTerceiroRepresentante" para "idRepresentante".
 
 APIs removidas:
  * GET contas-pagas ("contas pagas" estão dentro da API de "contas a pagar", com atributo baixada = true)
