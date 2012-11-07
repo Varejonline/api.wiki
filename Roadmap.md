@@ -9,6 +9,13 @@ Novas APIs:
  * GET lancamentos-padroes
  * POST baixas
  * POST provisoes
+ * GET plano-gerencial
+ * GET demonstrativo-financeiro
+ * GET demonstrativo-contabil
+ * GET adiantamentos-pagos
+ * GET adiantamentos-recebidos
+ * POST adiantamentos-pagos
+ * POST adiantamentos-recebidos
 
 Alterações em APIs:
  * GET produtos:
@@ -16,6 +23,8 @@ Alterações em APIs:
   * Inclusão dos campos "especificacao", "descontoMaximo", "comissao" e "margemLucro".
  * GET servicos:
   * Adição do parâmetro categoria (id da categoria), possibilitando filtrar serviços por categoria.
+ * GET pedidos:
+  * Alteração do atributo "idTerceiroRepresentante" para "idRepresentante".
  * POST pedidos:
   * Inclusão do atributo "observacao".
  * GET contas-pagar:
@@ -32,22 +41,4 @@ APIs removidas:
 Atualizações:
 
 * Permitir troca de usuário na tela de permissão.
-
-### 15/11/2012
-
-Novas APIs:
-  * GET plano-gerencial
-  * GET demonstrativo-financeiro
-  * GET demonstrativo-contabil
-  * GET adiantamentos-pagos
-  * GET adiantamentos-recebidos
-  * POST adiantamentos-pagos
-  * POST adiantamentos-recebidos
-
-Alterações em APIs:
- * GET pedidos:
-  * Alteração do atributo "idTerceiroRepresentante" para "idRepresentante".
-
-Atualizações:
-
 * Adequação à especificação do OAuth 2.0: aceitar client_id e client_secret.
