@@ -24,12 +24,12 @@ GET https://www.vpsa.com.br/apps/api/planos-gerenciais/1/demonstrativo-contabil
    {
       "nivel":"100",
       "nome":"ENTRADAS",
-      "saldo":43446.68
+      "valor":43446.68
    },
    {
       "nivel":"100.119",
       "nome":"ADIANTAMENTOS",
-      "saldo":-704.5
+      "valor":-704.5
    }
 ]
 </pre>
