@@ -24,12 +24,6 @@ Alterações em APIs:
  * GET contas-receber:
   * Unificação de contas a receber e contas recebidas.
   * Inclusão do campo "baixada", "numeroDocumento" e "tipoDocumento".
- * GET demonstrativo contabil:
-  * Alteração do nome do atributo "saldo" para "valor".
- * GET demonstrativo financeiro:
-  * Alteração do nome do atributo "saldo" para "valor".
- * GET pedidos:
-  * Alteração do atributo "idTerceiroRepresentante" para "idRepresentante".
 
 APIs removidas:
  * GET contas-pagas ("contas pagas" estão dentro da API de "contas a pagar", com atributo baixada = true)
@@ -49,6 +43,10 @@ Novas APIs:
   * GET adiantamentos-recebidos
   * POST adiantamentos-pagos
   * POST adiantamentos-recebidos
+
+Alterações em APIs:
+ * GET pedidos:
+  * Alteração do atributo "idTerceiroRepresentante" para "idRepresentante".
 
 Atualizações:
 
