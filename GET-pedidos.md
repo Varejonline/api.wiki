@@ -1,9 +1,3 @@
-#### Changelog
-17/10/2012:
-* Agora é possível buscar pedidos por data. Veja os filtros abaixo.
-* Pedidos cancelados também são retornados na consulta.
-* Agora o pedido tem o campo "cancelado" para diferenciar pedidos cancelados de pedidos efetivados.
-
 ### URLs
 
 GET https://www.vpsa.com.br/apps/api/pedidos
@@ -25,7 +19,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
 * **data:** data de emissão do pedido (string)
 * **cancelado:** informa se o pedido está cancelado (boolean)
 * **idEntidade:** id da entidade à qual o pedido pertence (long)
-* **idTerceiroRepresentante:** id do terceiro representante da empresa na venda (long)
+* **idRepresentante:** id do representante da empresa na venda (long)
 * **idTerceiroCliente:** id do terceiro que foi o cliente na venda (long)
 * **planoPagamento:** plano de pagamento utilizado na venda (string)
 * **valorTotal:** valor total do pedido (decimal)
@@ -66,7 +60,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos
       "data":"19-06-2012",
       "cancelado":"false",
       "idEntidade":3,
-      "idTerceiroRepresentante":144,
+      "idRepresentante":144,
       "idTerceiroCliente":137,
       "planoPagamento":"A VISTA",
       "valorTotal":28,
