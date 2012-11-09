@@ -11,6 +11,8 @@
  * [GET terceiros](wiki/GET terceiros)
  * [POST terceiros](wiki/POST terceiros)
 * Financeiras
+ * [GET adiantamentos-pagos](wiki/GET-adiantamentos-pagos)
+ * [GET adiantamentos-recebidos](wiki/GET-adiantamentos-recebidos)
  * [GET contas-pagar](wiki/GET contas-pagar)
  * [GET contas-pagas](wiki/GET contas-pagas)
  * [GET contas-receber](wiki/GET contas-receber)
