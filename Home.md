@@ -26,8 +26,8 @@
  * [POST provisoes](wiki/POST-provisoes)
 * Operacionais
  * [GET classificacoes-clientes](wiki/GET classificacoes-clientes)
- * [GET categorias-produto](wiki/GET  categorias-produto)
- * [GET categorias-servico](wiki/GET  categorias-servico)
+ * [GET categorias-produto](wiki/GET categorias-produto)
+ * [GET categorias-servico](wiki/GET categorias-servico)
  * [GET pedidos](wiki/GET pedidos)
  * [POST pedidos](wiki/POST pedidos)
  * [POST pedidos/:id/cancelar](wiki/POST-pedidos-cancelar)
