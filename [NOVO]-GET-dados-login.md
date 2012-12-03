@@ -1,0 +1,39 @@
+Esta API traz informações sobre o usuário logado e sobre a empresa, cliente da VPSA, na qual ele logou.
+
+### URL
+
+GET https://www.vpsa.com.br/apps/api/dados-login
+
+### Retorno
+
+* **usuario:** 
+ * **id:** id do usuário (long)
+ * **login:** login do usuário (string)
+ * **nome:** nome do usuário (string)
+ * **admin:** indica se o usuário é o adminstrador da empresa (boolean)
+ * **idTerceiro:** id do terceiro relacionado ao usuário (long)
+ * **idRepresentante:** id do representante, informado apenas se o usuário logado for um representante (long)
+* **empresa:** 
+ * **cnpj:** CNPJ da empresa em que o usuário logou (string)
+ * **nomeFantasia:** nome fantasia da empresa em que o usuário logou (string)
+
+### Exemplo
+
+GET https://www.vpsa.com.br/apps/api/dados-login
+
+<pre>
+{
+   "usuario":{
+      "id":1,
+      "login":"admin",
+      "nome":"Administrador dos Santos",
+      "admin":true,
+      "idTerceiro":25,
+      "idRepresentante":38
+   },
+   "empresa":{
+      "cnpj":"69000888000144",
+      "nomeFantasia":"Lojas XYZ"
+   }
+}
+</pre>
