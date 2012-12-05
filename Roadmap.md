@@ -4,3 +4,6 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
 Novas APIs:
  * [GET dados-login](%5BNOVO%5D-GET-dados-login) (informações sobre o usuário logado)
+
+Alterações em APIs:
+ * [GET produtos](%5BNOVO%5D-GET-produtos) (inclusão de dados da grade de produtos)
