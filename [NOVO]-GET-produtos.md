@@ -75,6 +75,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "estoqueMinimo":10,
       "quantidadeEmEstoque":125,
       "valorTotalEmEstoque":3125,
+      "idGrade":289,
       "idProdutoBaseGrade":26085,
       "atributosGrade":[
          {
