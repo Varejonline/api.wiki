@@ -29,10 +29,10 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **quantidadeEmEstoque:** soma da quantidade atual em estoque do produto para as entidades informadas (decimal)
 * **valorTotalEmEstoque:** soma do valor total dos produtos em estoque para as entidades informadas (decimal)
 * **idGrade:** id da grade a partir da qual este produto foi criado (long)
-* **idProdutoBaseGrade:** id do produto que foi usado como base para criação deste produto através da grade.
+* **idProdutoBaseGrade:** id do produto que foi usado como base para criação deste produto através da grade (long)
 * **atributosGrade:** combinação de atributos da grade que geraram este produto.
- * **nome:** nome do atributo da grade.
- * **valor:** valor do atributo para este produto.
+ * **nome:** nome do atributo da grade (string)
+ * **valor:** valor do atributo para este produto (string)
 
 > *A quantidadeEmEstoque e o valorTotalEmEstoque variam de acordo com as entidades informadas como parâmetro.
 
