@@ -29,18 +29,11 @@ GET https://www.vpsa.com.br/apps/api/grades
       "atributos":[
          {
             "nome":"CORTE",
-            "valores":[
-               "GOLA V",
-               "GOLA U"
-            ]
+            "valores":["GOLA V", "GOLA U"]
          },
          {
             "nome":"TAMANHO",
-            "valores":[
-               "P",
-               "M",
-               "G"
-            ]
+            "valores":["P", "M", "G"]
          }
       ]
    }
