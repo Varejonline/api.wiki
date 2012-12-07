@@ -5,6 +5,7 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 Novas APIs:
  * [GET dados-login](%5BNOVO%5D-GET-dados-login) (informações sobre o usuário logado)
  * [GET grades](%5BNOVO%5D-GET-grades) (lista as grades de produtos existentes)
+ * [GET tabelas-preco](%5BNOVO%5D-GET-tabelas-preco) (lista as tabelas de preço cadastradas)
 
 Alterações em APIs:
  * [GET produtos](%5BNOVO%5D-GET-produtos) (inclusão de dados da grade de produtos)
