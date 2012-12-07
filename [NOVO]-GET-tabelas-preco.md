@@ -27,15 +27,15 @@ GET https://www.vpsa.com.br/apps/api/tabelas-preco
       "id":36,
       "nome":"PLANO FINAL DE ANO",
       "idsEntidades":[120],
-      "disponivel":false,
-      "idsClassificacoesClientes":[21, 32]
+      "idsClassificacoesClientes":[21, 32],
+      "disponivel":false
    },
    {
       "id":26,
       "nome":"PLANO VERAO",
       "idsEntidades":[83],
-      "disponivel":true,
-      "idsClassificacoesClientes":[21, 11, 19]
+      "idsClassificacoesClientes":[21, 11, 19],
+      "disponivel":true
    }
 ]
 </pre>
