@@ -11,7 +11,7 @@ GET https://www.vpsa.com.br/apps/api/tabelas-preco/:id_tabela_preco/servicos/:id
 
 ### Retorno
 
-* **idProduto:** id do serviço (long)
+* **idServico:** id do serviço (long)
 * **preco:** preço do serviço na tabela de preços (decimal)
 
 ### Exemplo
