@@ -16,7 +16,7 @@ GET https://www.vpsa.com.br/apps/api/tabelas-preco/:id_tabela_preco/servicos/:id
 
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/tabelas-preco/425/produtos
+GET https://www.vpsa.com.br/apps/api/tabelas-preco/425/servicos
 
 <pre>
 [
