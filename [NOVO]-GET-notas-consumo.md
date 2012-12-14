@@ -11,18 +11,77 @@ GET https://www.vpsa.com.br/apps/api/notas-consumo/:id
 
 ### Retorno
 
-* **id:** id da nota fiscal (long)
+* **id:** id da nota (long)
 * **tipo:** tipo da nota (string). Os valores possíveis são: ENTRADA e SAIDA
 * **modelo:** modelo da nota (string). Os modelos existentes são: AGUA, ENERGIA_ELETRICA, GAS, COMUNICACAO e TELECOMUNICACAO.
 * **idTerceiroRemetente:** id do terceiro remetente da nota (long)
 * **idTerceiroDestinatario:** id do terceiro destinatário da nota (long)
 * **cfop:** código CFOP da operação (integer)
-* **valorTotal:** 
+* **valorTotal:** valor total da nota (decimal)
+* **icms:** dados do ICMS aplicado à nota
+ * **base:** valor da base de cálculo do ICMS (decimal)
+ * **aliquota:** valor da alíquota aplicada (decimal)
+ * **aliquota:** valor da alíquota aplicada (decimal)
 
 ### Exemplo
 
 GET https://www.vpsa.com.br/apps/api/notas-consumo
 
 <pre>
-
+[
+   {
+      "id":757,
+      "tipo":"ENTRADA",
+      "modelo":"ENERGIA_ELETRICA",
+      "idTerceiroRemetente":17,
+      "idTerceiroDestinatario":151,
+      "cfop":2503,
+      "valorTotal":1000,
+      "icms":{
+         "base":990,
+         "aliquota":18,
+         "valor":178.2,
+         "cst":"20"
+      },
+      "cofins":{
+         "base":1000,
+         "aliquota":0,
+         "valor":0,
+         "cst":"06"
+      },
+      "pis":{
+         "base":1000,
+         "aliquota":0,
+         "valor":0,
+         "cst":"06"
+      }
+   },
+   {
+      "id":424,
+      "tipo":"ENTRADA",
+      "modelo":"COMUNICACAO",
+      "idTerceiroRemetente":54,
+      "idTerceiroDestinatario":46,
+      "cfop":2303,
+      "valorTotal":5000,
+      "icms":{
+         "base":0,
+         "aliquota":0,
+         "valor":0,
+         "cst":null
+      },
+      "cofins":{
+         "base":1600,
+         "aliquota":7.6,
+         "valor":121.6,
+         "cst":"02"
+      },
+      "pis":{
+         "base":1600,
+         "aliquota":1.56,
+         "valor":24.96,
+         "cst":"01"
+      }
+   }
+]
 </pre>
