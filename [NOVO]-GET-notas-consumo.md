@@ -1,3 +1,5 @@
+Estas são as notas fiscais de consumo, como, por exemplo, contas de água, energia elétrica e gás. 
+
 ### URLs
 
 GET https://www.vpsa.com.br/apps/api/notas-consumo
