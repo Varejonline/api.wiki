@@ -1,4 +1,4 @@
-Estas são as notas fiscais de consumo, como, por exemplo, contas de água, energia elétrica e gás. 
+Estas são as contas de consumo, como, por exemplo, contas de água, energia elétrica e gás. 
 
 ### URLs
 
@@ -18,6 +18,7 @@ GET https://www.vpsa.com.br/apps/api/notas-consumo/:id
 * **modelo:** modelo da nota (string). Os modelos existentes são: AGUA, ENERGIA_ELETRICA, GAS, COMUNICACAO e TELECOMUNICACAO.
 * **idTerceiroRemetente:** id do terceiro remetente da nota (long)
 * **idTerceiroDestinatario:** id do terceiro destinatário da nota (long)
+* **status:** status da nota (string). Os valores possíveis são EMITIDO e CANCELADO.
 * **cfop:** código CFOP da operação (integer)
 * **valorTotal:** valor total da nota (decimal)
 * **icms:** dados do ICMS aplicado à nota
