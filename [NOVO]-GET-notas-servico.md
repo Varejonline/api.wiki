@@ -27,6 +27,9 @@ GET https://www.vpsa.com.br/apps/api/notas-servico/:id
  * **cofins:** dados do COFINS aplicado ao item (segue a estrutura comum abaixo)
  * **pis:** dados do PIS aplicado ao item (segue a estrutura comum abaixo)
  * **iss:** dados do ISS aplicado ao item (segue a estrutura comum abaixo)
+* **retencoes:** lista de retenções de tributos da nota
+ * **nome:** nome do tributo (string)
+ * **valor:** valor retido (decimal)
 
 Estrutura comum para tributos:
    * **base:** valor da base de cálculo do tributo (decimal)
@@ -73,6 +76,16 @@ GET https://www.vpsa.com.br/apps/api/notas-servico
                "aliquota":0,
                "cst":"N"
             }
+         }
+      ],
+      "retencoes":[
+         {
+            "valor":20,
+            "nome":"PIS RETIDO S/ SERVIÇO PRESTADO"
+         },
+         {
+            "valor":34.8,
+            "nome":"COFINS RETIDA S/ SERVIÇO PRESTADO"
          }
       ]
    }
