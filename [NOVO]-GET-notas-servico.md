@@ -85,7 +85,7 @@ GET https://www.vpsa.com.br/apps/api/notas-servico
          },
          {
             "valor":34.8,
-            "nome":"COFINS RETIDA S/ SERVIÇO PRESTADO"
+            "nome":"COFINS RETIDO S/ SERVIÇO PRESTADO"
          }
       ]
    }
