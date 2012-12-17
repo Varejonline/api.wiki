@@ -9,6 +9,7 @@ Novas APIs:
  * [GET tabelas-preco/:id/produtos](%5BNOVO%5D-GET-tabelas-preco-produtos) : lista os preços dos produtos em uma certa tabela
  * [GET tabelas-preco/:id/servicos](%5BNOVO%5D-GET-tabelas-preco-servicos) : lista os preços dos serviços em uma certa tabela
  * [GET notas-consumo](%5BNOVO%5D-GET-notas-consumo) : lista as notas fiscais de consumo, como: contas de água, energia elétrica e gás
+ * [GET notas-mercadoria](%5BNOVO%5D-GET-notas-mercadoria) : lista as notas fiscais de mercadoria.
 
 Alterações em APIs:
  * [GET produtos](%5BNOVO%5D-GET-produtos) : inclusão de dados da grade de produtos
