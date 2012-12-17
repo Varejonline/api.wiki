@@ -1,0 +1,80 @@
+### URLs
+
+GET https://www.vpsa.com.br/apps/api/notas-servico
+
+GET https://www.vpsa.com.br/apps/api/notas-servico/:id
+
+### Parâmetros
+
+* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
+* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
+
+### Retorno
+
+* **id:** id da nota (long)
+* **tipo:** tipo da nota (string). Os valores possíveis são: ENTRADA e SAIDA
+* **modelo:** modelo da nota (string). Até o momento, existe apenas o modelo: SERVICO.
+* **idTerceiroRemetente:** id do terceiro remetente da nota (long)
+* **idTerceiroDestinatario:** id do terceiro destinatário da nota (long)
+* **status:** status da nota (string). Os valores possíveis são EMITIDO e CANCELADO.
+* **valorTotal:** valor total da nota (decimal)
+* **itens:** lista de itens da nota
+ * **idServico:** id do servico prestado (long)
+ * **cfop:** código CFOP da operação (integer)
+ * **quantidade:** quantidade do serviço prestado (decimal)
+ * **valorUnitario:** valor unitário do serviço na nota (decimal)
+ * **valorTotal:** valor total do item (decimal)
+ * **cofins:** dados do COFINS aplicado ao item (segue a estrutura comum abaixo)
+ * **pis:** dados do PIS aplicado ao item (segue a estrutura comum abaixo)
+ * **iss:** dados do ISS aplicado ao item (segue a estrutura comum abaixo)
+
+Estrutura comum para tributos:
+   * **base:** valor da base de cálculo do tributo (decimal)
+   * **aliquota:** valor da alíquota aplicada (decimal)
+   * **valor:** valor do tributo (decimal)
+   * **cst:** código de situação tributária (string)
+
+### Exemplo
+
+GET https://www.vpsa.com.br/apps/api/notas-servico
+
+<pre>
+[
+   {
+      "id":321,
+      "tipo":"SAIDA",
+      "modelo":"SERVICO",
+      "idTerceiroRemetente":4,
+      "idTerceiroDestinatario":48,
+      "status":"EMITIDO",
+      "valorTotal":3000,
+      "itens":[
+         {
+            "idServico":9,
+            "cfop":5101,
+            "quantidade":10,
+            "valorUnitario":300.0000,
+            "valorTotal":3000,
+            "cofins":{
+               "base":0,
+               "valor":0,
+               "aliquota":0,
+               "cst":"99"
+            },
+            "pis":{
+               "base":0,
+               "valor":0,
+               "aliquota":0,
+               "cst":"99"
+            },
+            "iss":{
+               "base":0,
+               "valor":0,
+               "aliquota":0,
+               "cst":"N"
+            }
+         }
+      ]
+   }
+]
+</pre>
