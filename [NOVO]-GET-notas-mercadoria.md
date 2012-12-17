@@ -27,36 +27,18 @@ GET https://www.vpsa.com.br/apps/api/notas-mercadoria/:id
  * **valorOutros:** outros valores do item (decimal)
  * **valorSeguro:** valor de seguro do item (decimal)
  * **valorTotal:** valor total do item (decimal)
- * **icms:** dados do ICMS aplicado ao item
-  * **base:** valor da base de cálculo do tributo (decimal)
-  * **aliquota:** valor da alíquota aplicada (decimal)
-  * **valor:** valor do tributo (decimal)
-  * **cst:** código de situação tributária (string)
- * **cofins:** dados do COFINS aplicado ao item
-  * **base:** valor da base de cálculo do tributo (decimal)
-  * **aliquota:** valor da alíquota aplicada (decimal)
-  * **valor:** valor do tributo (decimal)
-  * **cst:** código de situação tributária (string)
- * **pis:** dados do PIS aplicado ao item
-  * **base:** valor da base de cálculo do tributo (decimal)
-  * **aliquota:** valor da alíquota aplicada (decimal)
-  * **valor:** valor do tributo (decimal)
-  * **cst:** código de situação tributária (string)
- * **ipi:** dados do IPI aplicado ao item
-  * **base:** valor da base de cálculo do tributo (decimal)
-  * **aliquota:** valor da alíquota aplicada (decimal)
-  * **valor:** valor do tributo (decimal)
-  * **cst:** código de situação tributária (string)
- * **icmssn:** dados do ICMSSN aplicado ao item
-  * **base:** valor da base de cálculo do tributo (decimal)
-  * **aliquota:** valor da alíquota aplicada (decimal)
-  * **valor:** valor do tributo (decimal)
-  * **cst:** código de situação tributária (string)
- * **icmsst:** dados do ICMSST aplicado ao item
-  * **base:** valor da base de cálculo do tributo (decimal)
-  * **aliquota:** valor da alíquota aplicada (decimal)
-  * **valor:** valor do tributo (decimal)
-  * **cst:** código de situação tributária (string)
+ * **icms:** dados do ICMS aplicado ao item (segue a estrutura comum abaixo)
+ * **cofins:** dados do COFINS aplicado ao item (segue a estrutura comum abaixo)
+ * **pis:** dados do PIS aplicado ao item (segue a estrutura comum abaixo)
+ * **ipi:** dados do IPI aplicado ao item (segue a estrutura comum abaixo)
+ * **icmssn:** dados do ICMSSN aplicado ao item (segue a estrutura comum abaixo)
+ * **icmsst:** dados do ICMSST aplicado ao item (segue a estrutura comum abaixo)
+
+Estrutura comum para tributos:
+   * **base:** valor da base de cálculo do tributo (decimal)
+   * **aliquota:** valor da alíquota aplicada (decimal)
+   * **valor:** valor do tributo (decimal)
+   * **cst:** código de situação tributária (string)
 
 ### Exemplo
 
