@@ -22,21 +22,15 @@ GET https://www.vpsa.com.br/apps/api/notas-consumo/:id
 * **status:** status da nota (string). Os valores possíveis são EMITIDO e CANCELADO.
 * **cfop:** código CFOP da operação (integer)
 * **valorTotal:** valor total da nota (decimal)
-* **icms:** dados do ICMS aplicado à nota
- * **base:** valor da base de cálculo do tributo (decimal)
- * **aliquota:** valor da alíquota aplicada (decimal)
- * **valor:** valor do tributo (decimal)
- * **cst:** código de situação tributária (string)
-* **cofins:** dados do COFINS aplicado à nota
- * **base:** valor da base de cálculo do tributo (decimal)
- * **aliquota:** valor da alíquota aplicada (decimal)
- * **valor:** valor do tributo (decimal)
- * **cst:** código de situação tributária (string)
-* **pis:** dados do PIS aplicado à nota
- * **base:** valor da base de cálculo do tributo (decimal)
- * **aliquota:** valor da alíquota aplicada (decimal)
- * **valor:** valor do tributo (decimal)
- * **cst:** código de situação tributária (string)
+* **icms:** dados do ICMS aplicado à nota (segue a estrutura comum abaixo)
+* **cofins:** dados do COFINS aplicado à nota (segue a estrutura comum abaixo)
+* **pis:** dados do PIS aplicado à nota (segue a estrutura comum abaixo)
+
+Estrutura comum para tributos:
+   * **base:** valor da base de cálculo do tributo (decimal)
+   * **aliquota:** valor da alíquota aplicada (decimal)
+   * **valor:** valor do tributo (decimal)
+   * **cst:** código de situação tributária (string)
 
 ### Exemplo
 
