@@ -14,6 +14,7 @@ GET https://www.vpsa.com.br/apps/api/notas-servico/:id
 * **id:** id da nota (long)
 * **tipo:** tipo da nota (string). Os valores possíveis são: ENTRADA e SAIDA
 * **modelo:** modelo da nota (string). Até o momento, existe apenas o modelo: SERVICO.
+* **data:** data de emissão da nota (string)
 * **idTerceiroRemetente:** id do terceiro remetente da nota (long)
 * **idTerceiroDestinatario:** id do terceiro destinatário da nota (long)
 * **status:** status da nota (string). Os valores possíveis são EMITIDO e CANCELADO.
@@ -47,6 +48,7 @@ GET https://www.vpsa.com.br/apps/api/notas-servico
       "id":321,
       "tipo":"SAIDA",
       "modelo":"SERVICO",
+      "data":"19-06-2012",
       "idTerceiroRemetente":4,
       "idTerceiroDestinatario":48,
       "status":"EMITIDO",
