@@ -11,6 +11,7 @@ Novas APIs:
  * [GET notas-consumo](%5BNOVO%5D-GET-notas-consumo) : lista as notas fiscais de consumo, como: contas de água, energia elétrica e gás
  * [GET notas-mercadoria](%5BNOVO%5D-GET-notas-mercadoria) : lista as notas fiscais de mercadoria
  * [GET notas-servico](%5BNOVO%5D-GET-notas-servico) : lista as notas fiscais de serviço
+ * [GET cupons-fiscais-emitidos](%5BNOVO%5D-GET-cupons-fiscais-emitidos) : lista os cupons fiscais emitidos pela empresa
 
 Alterações em APIs:
  * [GET produtos](%5BNOVO%5D-GET-produtos) : inclusão de dados da grade de produtos
