@@ -38,6 +38,12 @@ GET https://www.vpsa.com.br/apps/api/cupons-fiscais-emitidos/:id
  * **icmssn:** dados do ICMSSN aplicado ao item (segue a estrutura comum abaixo)
  * **icmsst:** dados do ICMSST aplicado ao item (segue a estrutura comum abaixo)
 
+Estrutura comum para tributos:
+   * **base:** valor da base de cálculo do tributo (decimal)
+   * **aliquota:** valor da alíquota aplicada (decimal)
+   * **valor:** valor do tributo (decimal)
+   * **cst:** código de situação tributária (string)
+
 ### Exemplo
 
 GET https://www.vpsa.com.br/apps/api/cupons-fiscais-emitidos
