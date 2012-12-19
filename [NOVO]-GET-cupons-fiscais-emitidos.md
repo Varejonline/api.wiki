@@ -1,0 +1,102 @@
+Lista todos os cupons fiscais emitidos pela empresa. 
+
+### URLs
+
+GET https://www.vpsa.com.br/apps/api/cupons-fiscais-emitidos
+
+GET https://www.vpsa.com.br/apps/api/cupons-fiscais-emitidos/:id
+
+### Parâmetros
+
+* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
+* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
+
+### Retorno
+
+* **id:** id do cupom fiscal (long)
+* **modelo:** modelo do cupom fiscal (string). Os modelos existentes são: 2B, 2C e 2D.
+* **data:** data de emissão do cupom (string)
+* **idEntidade:** id da entidade à qual o cupom pertence (long)
+* **idRepresentante:** id do representante da empresa na venda (long)
+* **idTerceiroCliente:** id do terceiro que foi o cliente na venda (long)
+* **planoPagamento:** plano de pagamento utilizado na venda (string)
+* **coo:** número COO do cupom fiscal (long)
+* **valorTotal:** valor total do cupom fiscal (decimal)
+* **cancelado:** indica se o cupom foi cancelado (boolean)
+* **itens:** lista de itens do cupom fiscal
+ * **idProduto:** id do produto (long)
+ * **cfop:** código CFOP da operação (integer)
+ * **quantidade:** quantidade do produto (decimal)
+ * **valorUnitario:** valor unitário do produto na venda (decimal)
+ * **valorFrete:** valor de frete do item (decimal)
+ * **valorOutros:** outros valores do item (decimal)
+ * **valorSeguro:** valor de seguro do item (decimal)
+ * **valorTotal:** valor total do item (decimal)
+ * **icms:** dados do ICMS aplicado ao item (segue a estrutura comum abaixo)
+ * **cofins:** dados do COFINS aplicado ao item (segue a estrutura comum abaixo)
+ * **pis:** dados do PIS aplicado ao item (segue a estrutura comum abaixo)
+ * **icmssn:** dados do ICMSSN aplicado ao item (segue a estrutura comum abaixo)
+ * **icmsst:** dados do ICMSST aplicado ao item (segue a estrutura comum abaixo)
+
+### Exemplo
+
+GET https://www.vpsa.com.br/apps/api/cupons-fiscais-emitidos
+
+<pre>
+[
+   {
+      "id":3500,
+      "modelo":"2D",
+      "data":"04-12-2012",
+      "idEntidade":90,
+      "idRepresentante":1,
+      "idTerceiroCliente":1,
+      "planoPagamento":"A VISTA",
+      "coo":4794,
+      "valorTotal":1120,
+      "cancelado":true,
+      "itens":[
+         {
+            "idProduto":69,
+            "cfop":5102,
+            "quantidade":1,
+            "valorUnitario":1000.0000,
+            "valorFrete":0,
+            "valorOutros":0,
+            "valorSeguro":0,
+            "valorTotal":1000,
+            "icms":{
+               "base":1120,
+               "valor":134.4,
+               "aliquota":12,
+               "cst":"00"
+            },
+            "cofins":{
+               "base":1000,
+               "valor":30,
+               "aliquota":3,
+               "cst":"01"
+            },
+            "pis":{
+               "base":1000,
+               "valor":6.5,
+               "aliquota":0.65,
+               "cst":"01"
+            },
+            "icmssn":{
+               "base":0,
+               "valor":0,
+               "aliquota":0,
+               "cst":"00"
+            },
+            "icmsst":{
+               "base":0,
+               "valor":0,
+               "aliquota":0,
+               "cst":"00"
+            }
+         }
+      ]
+   }
+]
+</pre>
