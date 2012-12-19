@@ -14,6 +14,7 @@ GET https://www.vpsa.com.br/apps/api/notas-mercadoria/:id
 * **id:** id da nota (long)
 * **tipo:** tipo da nota (string). Os valores possíveis são: ENTRADA e SAIDA
 * **modelo:** modelo da nota (string). Até o momento, existe apenas o modelo: MERCADORIA.
+* **data:** data de emissão da nota (string)
 * **idTerceiroRemetente:** id do terceiro remetente da nota (long)
 * **idTerceiroDestinatario:** id do terceiro destinatário da nota (long)
 * **status:** status da nota (string). Os valores possíveis são EMITIDO e CANCELADO.
@@ -50,6 +51,7 @@ GET https://www.vpsa.com.br/apps/api/notas-mercadoria
       "id":281,
       "tipo":"SAIDA",
       "modelo":"MERCADORIA",
+      "data":"26-08-2012",
       "idTerceiroRemetente":46,
       "idTerceiroDestinatario":46,
       "status":"EMITIDO",
