@@ -12,6 +12,7 @@ Novas APIs:
  * [GET notas-mercadoria](%5BNOVO%5D-GET-notas-mercadoria) : lista as notas fiscais de mercadoria
  * [GET notas-servico](%5BNOVO%5D-GET-notas-servico) : lista as notas fiscais de serviço
  * [GET cupons-fiscais-emitidos](%5BNOVO%5D-GET-cupons-fiscais-emitidos) : lista os cupons fiscais emitidos pela empresa
+ * [GET conhecimentos-transporte](%5BNOVO%5D-GET-conhecimentos-transporte) : lista os conhecimentos de transporte
 
 Alterações em APIs:
  * [GET produtos](%5BNOVO%5D-GET-produtos) : inclusão de dados da grade de produtos
