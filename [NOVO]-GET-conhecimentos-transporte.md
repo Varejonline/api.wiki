@@ -37,5 +37,35 @@ Estrutura comum para tributos:
 GET https://www.vpsa.com.br/apps/api/conhecimentos-transporte
 
 <pre>
-
+[
+   {
+      "id":1,
+      "tipo":"ENTRADA",
+      "modelo":"IMPRESSO",
+      "data":"20-12-2012",
+      "idTerceiroRemetente":383,
+      "idTerceiroDestinatario":479,
+      "status":"EMITIDO",
+      "cfop":2116,
+      "valorTotal":10,
+      "icms":{
+         "base":1120,
+         "valor":134.4,
+         "aliquota":12,
+         "cst":"00"
+      },
+      "cofins":{
+         "base":1000,
+         "valor":30,
+         "aliquota":3,
+         "cst":"01"
+      },
+      "pis":{
+         "base":1000,
+         "valor":6.5,
+         "aliquota":0.65,
+         "cst":"01"
+      }
+   }
+]
 </pre>
