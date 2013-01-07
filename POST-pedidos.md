@@ -38,26 +38,26 @@ POST https://www.vpsa.com.br/apps/api/pedidos
 <pre>
 {
   "data":"04-09-2012",
-  "idEntidade":"2",
-  "idTerceiro":"475",
-  "idRepresentante":"32",
-  "idPlanoPagamento":"1",
+  "idEntidade":2,
+  "idTerceiro":475,
+  "idRepresentante":32,
+  "idPlanoPagamento":1,
   "observacao":"Novo pedido",
-  "valorFrete":"23.80",
-  "valorOutros":"10",
-  "valorSeguro":"1.50",
+  "valorFrete":23.80,
+  "valorOutros":10,
+  "valorSeguro":1.50,
   "itens":[
     {
-      "idProduto":"264",
-      "quantidade":"1",
-      "valorUnitario":"10.90",
-      "valorDesconto":"0.90"
+      "idProduto":264,
+      "quantidade":1,
+      "valorUnitario":10.90,
+      "valorDesconto":0.90
     },
     {
-      "idProduto":"435",
-      "quantidade":"3",
-      "valorUnitario":"34.05",
-      "valorDesconto":"0"
+      "idProduto":435,
+      "quantidade":3,
+      "valorUnitario":34.05,
+      "valorDesconto":0
     }
   ]
 }
