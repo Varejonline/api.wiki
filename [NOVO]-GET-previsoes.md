@@ -14,7 +14,7 @@ GET https://www.vpsa.com.br/apps/api/previsoes
 * **idEntidade:** id da entidade à qual a previsão pertence (long)
 * **valor:** valor da previsão (decimal)
 * **data:** data da previsão (string)
-* **tipoDocumento:** tipo de documento da conta (string)
+* **tipoDocumento:** tipo de documento da previsão (string)
 * **realizada:** indica se esta previsão foi realizada (boolean)
 
 ### Exemplo
