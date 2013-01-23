@@ -9,4 +9,4 @@ Novas APIs:
 
 Alteração de APIs:
  * [GET categorias-produto](%5BNOVO%5D-GET categorias-produto) : trazer id da categoria de produto pai
- * [GET categorias-servico](%5BNOVO%5D-GET categorias-servico) : trazer id da categoria de servico pai
+ * [GET categorias-servico](%5BNOVO%5D-GET categorias-servico) : trazer id da categoria de serviço pai
