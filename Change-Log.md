@@ -1,4 +1,20 @@
 Veja abaixo as últimas alterações da API.
+### 22/01/2013
+
+Novas APIs:
+ * [GET dados-login](GET-dados-login) : informações sobre o usuário logado
+ * [GET grades](GET-grades) : lista as grades de produtos existentes
+ * [GET tabelas-preco](GET-tabelas-preco) : lista as tabelas de preço cadastradas
+ * [GET tabelas-preco/:id/produtos](GET-tabelas-preco-produtos) : lista os preços dos produtos em uma certa tabela
+ * [GET tabelas-preco/:id/servicos](GET-tabelas-preco-servicos) : lista os preços dos serviços em uma certa tabela
+ * [GET notas-consumo](GET-notas-consumo) : lista as notas fiscais de consumo, como: contas de água, energia elétrica e gás
+ * [GET notas-mercadoria](GET-notas-mercadoria) : lista as notas fiscais de mercadoria
+ * [GET notas-servico](GET-notas-servico) : lista as notas fiscais de serviço
+ * [GET cupons-fiscais-emitidos](GET-cupons-fiscais-emitidos) : lista os cupons fiscais emitidos pela empresa
+ * [GET conhecimentos-transporte](GET-conhecimentos-transporte) : lista os conhecimentos de transporte
+
+Alterações em APIs:
+ * [GET produtos](GET-produtos) : inclusão de dados da grade de produtos
 
 ### 08/11/2012
 
