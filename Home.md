@@ -7,7 +7,7 @@
 
 ### API's
 * Administrativas
- * Login
+ * [GET dados-login](GET-dados-login)
  * [GET entidades](wiki/GET entidades)
  * [GET terceiros](wiki/GET terceiros)
  * [POST terceiros](wiki/POST terceiros)
@@ -25,13 +25,17 @@
  * [GET planos-gerenciais/:id/demonstrativo-contabil](wiki/GET demonstrativo-contabil)
  * [GET planos-gerenciais/:id/demonstrativo-financeiro](wiki/GET demonstrativo-financeiro)
  * [POST provisoes](wiki/POST-provisoes)
+* Fiscais
+ * [GET conhecimentos-transporte](GET-conhecimentos-transporte)
+ * [GET cupons-fiscais-emitidos](GET-cupons-fiscais-emitidos)
+ * [GET notas-consumo](GET-notas-consumo)
+ * [GET notas-mercadoria](GET-notas-mercadoria)
+ * [GET notas-servico](GET-notas-servico)
 * Operacionais
- * Grades
- * Tabela de Preço (...)
-
  * [GET classificacoes-clientes](wiki/GET classificacoes-clientes)
  * [GET categorias-produto](wiki/GET categorias-produto)
  * [GET categorias-servico](wiki/GET categorias-servico)
+ * [GET grades](GET-grades)
  * [GET pedidos](wiki/GET pedidos)
  * [POST pedidos](wiki/POST pedidos)
  * [POST pedidos/:id/cancelar](wiki/POST-pedidos-cancelar)
@@ -40,12 +44,14 @@
  * [GET representantes](wiki/GET representantes)
  * [GET saldos-mercadorias](wiki/GET saldos-mercadorias)
  * [GET servicos](wiki/GET servicos)
+ * [GET tabelas-preco](GET-tabelas-preco)
+ * [GET tabelas-preco/:id/produtos](GET-tabelas-preco-produtos)
+ * [GET tabelas-preco/:id/servicos](GET-tabelas-preco-servicos)
 * Filtros
  * [Paginação] (wiki/Paginação de resultados)
  * [Datas] (wiki/Filtro-de-Datas)
  * [Entidades] (wiki/Filtro-de-Entidades)
-* FISCAIS
- * Notas(...)
+
 ### Atualizações
 
 * [Change Log] (wiki/Change Log)
