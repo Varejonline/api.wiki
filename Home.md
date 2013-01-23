@@ -7,6 +7,7 @@
 
 ### API's
 * Administrativas
+ * Login
  * [GET entidades](wiki/GET entidades)
  * [GET terceiros](wiki/GET terceiros)
  * [POST terceiros](wiki/POST terceiros)
@@ -25,6 +26,9 @@
  * [GET planos-gerenciais/:id/demonstrativo-financeiro](wiki/GET demonstrativo-financeiro)
  * [POST provisoes](wiki/POST-provisoes)
 * Operacionais
+ * Grades
+ * Tabela de Preço (...)
+
  * [GET classificacoes-clientes](wiki/GET classificacoes-clientes)
  * [GET categorias-produto](wiki/GET categorias-produto)
  * [GET categorias-servico](wiki/GET categorias-servico)
@@ -40,7 +44,8 @@
  * [Paginação] (wiki/Paginação de resultados)
  * [Datas] (wiki/Filtro-de-Datas)
  * [Entidades] (wiki/Filtro-de-Entidades)
-
+* FISCAIS
+ * Notas(...)
 ### Atualizações
 
 * [Change Log] (wiki/Change Log)
