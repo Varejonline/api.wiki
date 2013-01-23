@@ -7,7 +7,7 @@
 
 ### API's
 * Administrativas
- * [GET dados-login](GET-dados-login)
+ * [GET dados-login](wiki/GET-dados-login)
  * [GET entidades](wiki/GET entidades)
  * [GET terceiros](wiki/GET terceiros)
  * [POST terceiros](wiki/POST terceiros)
