@@ -61,7 +61,9 @@ Exemplos:
 POST https://www.vpsa.com.br/apps/oauth/token
 Content-Type: application/x-www-form-urlencoded
 
-client_id=506329c6d93aab197a000013&client_secret=9182dcef5abc948c845236c0dad0b3c6201f56545a232a9c21803e3a2433372b&code=21111f6f88fb5d70a6441f862a2342d40f8345fa7cf75ca45654a7b21381049&grant_type=authorization_code&redirect_uri=http%3A%2F%2Fmeudominio%2Foauth%2Fcallback
+client_id=506329c6d93aab197a000013&client_secret=9182dcef5abc948c845236c0dad0b3c6201f56545a232a9c21803e3a2433372b&
+code=21111f6f88fb5d70a6441f862a2342d40f8345fa7cf75ca45654a7b21381049&grant_type=authorization_code&
+redirect_uri=http%3A%2F%2Fmeudominio%2Foauth%2Fcallback
 </pre>
 
 <pre>
