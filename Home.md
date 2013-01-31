@@ -24,6 +24,7 @@
  * [GET planos-gerenciais](wiki/GET planos-gerenciais)
  * [GET planos-gerenciais/:id/demonstrativo-contabil](wiki/GET demonstrativo-contabil)
  * [GET planos-gerenciais/:id/demonstrativo-financeiro](wiki/GET demonstrativo-financeiro)
+ * [GET previsoes](wiki/GET-previsoes)
  * [POST provisoes](wiki/POST-provisoes)
 * Fiscais
  * [GET conhecimentos-transporte](wiki/GET-conhecimentos-transporte)
@@ -60,5 +61,4 @@
 ### Ferramentas da comunidade
 
 * [Gem para integração Ruby on Rails](https://github.com/jpjcjbr/omniauth-vpsa)
-
 
