@@ -1,4 +1,10 @@
 Veja abaixo as últimas alterações da API.
+
+### 24/01/2013
+
+Novas APIs:
+ * [GET previsoes](GET-previsoes) : lista as previsões por período
+
 ### 22/01/2013
 
 Novas APIs:
