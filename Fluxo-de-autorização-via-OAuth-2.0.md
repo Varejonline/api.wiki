@@ -2,16 +2,16 @@ Para acessar as APIs do VPSA, o aplicativo deve solicitar a permissão do seu us
 
 ## Cadastro do aplicativo
 
-Para conseguir acessar os dados no VPSA, o desenvolvedor deve criar uma conta no [DevCenter da VPSA](https://www.vpsa.com.br/store/devcenter/aplicativos) e cadastrar seu aplicativo. Este cadastro gerará duas informações:
+Para acessar os dados no VPSA, o desenvolvedor deve criar uma conta no [DevCenter](https://www.vpsa.com.br/store/devcenter/aplicativos) e cadastrar seu aplicativo. Este cadastro gerará duas informações:
 
-* **client_id:** O ID do aplicativo no VPSA
-* **client_secret:** A chave do aplicativo para acesso à API. Esta chave deve ser mantida em segredo.
+* **client_id:** o ID do aplicativo no VPSA
+* **client_secret:** a chave do aplicativo para acesso à API. Esta chave deve ser mantida em segredo.
 
 Ambas as informações serão necessárias para realizar o fluxo de autorização.
 
 ## Fluxo de autorização
 
-A obtenção do token se dá em duas etapas. Na primeira, o aplicativo obtem um authorization code. Na segunda, o aplicativo usa o authorization code para obter o token.
+A obtenção do token se dá em duas etapas. Na primeira, o aplicativo obtém um authorization code. Na segunda, o aplicativo usa o authorization code para obter o token.
 
 ### Obtendo o authorization code
 
@@ -23,8 +23,8 @@ https://www.vpsa.com.br/apps/oauth/authorization?response_type=code&client_id=<b
 
 Onde:
 
-* **client_id:** informar o client_id gerado no cadastro do aplicativo
-* **redirect_uri:** URL do aplicativo para onde o usuário deve ser redirecionado após a obtenção do authorization code. Exemplo: http://www.meuapp.com.br/oauth/callback
+* **client_id:** o client_id gerado no cadastro do aplicativo
+* **redirect_uri:** URL do aplicativo para onde o usuário deve ser redirecionado de volta. Exemplo: http://www.meuapp.com.br/oauth/callback
 
 Quando o usuário é redirecionado, o VPSA solicita o seu login e pergunta se ele permite que o aplicativo acesse seus dados. Se o usuário aceitar, o VPSA o redireciona para a redirect_uri informada.
 
@@ -42,10 +42,10 @@ http://www.meuapp.com.br/oauth/callback?code=<b>AUTHORIZATION_CODE</b>
 Ao receber a requisição na redirect_uri o aplicativo deve guardar o authorization_code recebido e realizar a seguinte chamada para obter o token, direto do seu servidor para o servidor da VPSA:
 
 <pre>
-POST: https://www.vpsa.com.br/apps/oauth/token
+POST https://www.vpsa.com.br/apps/oauth/token
 </pre>
 
-Passando no body da requisição um JSON com os seguintes parâmetros:
+Passando no corpo da requisição os seguintes parâmetros:
 
 * **grant_type:** usar o texto "authorization_code".
 * **client_id:** O ID do aplicativo no VPSA, obtido no cadastro.
@@ -53,9 +53,21 @@ Passando no body da requisição um JSON com os seguintes parâmetros:
 * **redirect_uri:** a mesma redirect_uri utilizada na obtenção do authorization code.
 * **code**: o authorization_code obtido no passo anterior.
 
-Exemplo:
+Esses parâmetros podem ser enviados tanto com "Content-Type: application/x-www-form-urlencoded" quanto com "Content-Type: application/json".
+
+Exemplos:
 
 <pre>
+POST https://www.vpsa.com.br/apps/oauth/token
+Content-Type: application/x-www-form-urlencoded
+
+client_id=506329c6d93aab197a000013&client_secret=9182dcef5abc948c845236c0dad0b3c6201f56545a232a9c21803e3a2433372b&code=21111f6f88fb5d70a6441f862a2342d40f8345fa7cf75ca45654a7b21381049&grant_type=authorization_code&redirect_uri=http%3A%2F%2Fmeudominio%2Foauth%2Fcallback
+</pre>
+
+<pre>
+POST https://www.vpsa.com.br/apps/oauth/token
+Content-Type: application/json
+
 {
   "grant_type":"authorization_code",
   "client_id":"502e7de8d93a4b4aad000010",
@@ -64,7 +76,6 @@ Exemplo:
   "code":"5d27be8e3bc6fac6ecfcd30c46188da0223b1b7df2e451a7f8aa643058c362cf"
 }
 </pre>
-> Lembre-se de incluir um header para informar que o Content-Type da requisição é "application/json".
 
 A resposta desta requisição trará um JSON, contendo os seguintes parâmetros:
 
