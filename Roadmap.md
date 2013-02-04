@@ -5,5 +5,5 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 Alteração de APIs:
  * [GET categorias-produto](%5BNOVO%5D-GET categorias-produto) : trazer id da categoria de produto pai
  * [GET categorias-servico](%5BNOVO%5D-GET categorias-servico) : trazer id da categoria de serviço pai
- * [GET produtos](%5BNOVO%5D-GET-produtos) : inclusão do código de barras do produto
+ * [GET produtos](%5BNOVO%5D-GET-produtos) : inclusão do código de barras e código interno do produto
  * [GET saldos-mercadorias](%5BNOVO%5D-GET-saldos-mercadorias) : inclusão parâmetro data, que permite consultar saldos do passado.
