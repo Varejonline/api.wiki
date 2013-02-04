@@ -17,6 +17,7 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **descricao:** descrição do produto, contendo nome e sigla da unidade (string)
 * **especificacao:** especificação do produto (string)
 * **codigoBarras:** código de barras do produto (string)
+* **codigoInterno:** código interno do produto na empresa (string)
 * **unidade:** sigla da unidade de venda do produto (string)
 * **categoria:** descrição da categoria à qual o produto pertence, contendo id e nome da categoria (string)
 * **classificacao:** classificacao do produto, podendo assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
@@ -48,6 +49,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "descricao":"GRANOLA 20G",
       "especificacao":"GRANOLA 20G SACHE",
       "codigoBarras":"6445662344598",
+      "codigoInterno":"12322",
       "unidade":"UN",
       "categoria":"273 - ALIMENTOS",
       "classificacao":"CONSUMO",
@@ -66,6 +68,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "descricao":"CAMISETA AZUL P",
       "especificacao":"CAMISETA POLO AZUL P",
       "codigoBarras":"6465464654567",
+      "codigoInterno":"12002",
       "unidade":"UN",
       "categoria":"273 - VESTUARIO",
       "classificacao":"REVENDA",
