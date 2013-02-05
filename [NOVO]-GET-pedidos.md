@@ -35,6 +35,8 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
  * **quantidade:** quantidade vendida do produto na unidade informada (decimal)
  * **valorTotal:** valor total do item (decimal)
  * **valorDesconto:** valor de desconto oferecido no item (decimal)
+ * **valorIPI:** valor do IPI aplicado ao item (decimal)
+ * **valorICMSST:** valor do ICMS ST aplicado ao item (decimal)
  * **lote:** o lote de origem do item, contendo
   * **id:** id do lote (long)
   * **codigo:** código do lote (string)
@@ -77,7 +79,9 @@ GET https://www.vpsa.com.br/apps/api/pedidos
             "unidade":"pote",
             "quantidade":7,
             "valorTotal":28,
-            "valorDesconto":0
+            "valorDesconto":0,
+            "valorIPI":1.30,
+            "valorICMSST":3.00
          },
          {
             "idProduto":245,
