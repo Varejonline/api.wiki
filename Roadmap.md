@@ -11,5 +11,5 @@ Alteração de APIs:
 Alteração de APIs:
  * [GET categorias-produto](%5BNOVO%5D-GET categorias-produto) : trazer id da categoria de produto pai
  * [GET categorias-servico](%5BNOVO%5D-GET categorias-servico) : trazer id da categoria de serviço pai
- * [GET pedidos](%5BNOVO%5D-GET pedidos) : inclusão do horário do pedido
+ * [GET pedidos](%5BNOVO%5D-GET pedidos) : inclusão do horário do pedido, ICMS ST e IPI
  * [POST pedidos](%5BNOVO%5D-POST pedidos) : inclusão do horário do pedido
