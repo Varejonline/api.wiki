@@ -1,0 +1,66 @@
+### URL
+
+POST https://www.vpsa.com.br/apps/api/pedidos
+
+### Parâmetros
+
+Envie um JSON no corpo da requisição, contendo:
+* **data:** data de criação do pedido (string)
+* **horario:** horário de criação do pedido, no formato hh:mm:ss (string)
+* **idEntidade:** id da entidade utlizada (long)
+* **idPlanoPagamento:** id do plano de pagamento utilizado (long)
+* **idRepresentante:** id to representante utilizado (long)
+* **idTerceiro:** id to terceiro utilizado (long)
+* **observacao:** observações do pedido (string)
+* **valorFrete:** valor de frete do pedido (decimal)
+* **valorOutros:** valor de outros do pedido (decimal)
+* **valorSeguro:** valor de seguro do pedido (decimal)
+* **itens:** lista de itens do pedido, contendo:
+ * **idProduto:** id do produto (long)
+ * **quantidade:** quantidade do item (long)
+ * **valorDesconto:** valor de desconto do item (decimal)
+ * **valorUnitario:** valor unitário do item (decimal)
+
+### Retorno
+
+Sucesso:
+* HTTP STATUS 201 – CREATED
+* Body: id do pedido gerado
+
+Requisição inválida: 
+* HTTP STATUS 400 – BAD REQUEST
+* Body: mensagem de erro
+
+### Exemplo
+
+POST https://www.vpsa.com.br/apps/api/pedidos
+
+'Content-Type'='application/json'
+<pre>
+{
+  "data":"04-09-2012",
+  "horario":"15:28:05",
+  "idEntidade":2,
+  "idTerceiro":475,
+  "idRepresentante":32,
+  "idPlanoPagamento":1,
+  "observacao":"Novo pedido",
+  "valorFrete":23.80,
+  "valorOutros":10,
+  "valorSeguro":1.50,
+  "itens":[
+    {
+      "idProduto":264,
+      "quantidade":1,
+      "valorUnitario":10.90,
+      "valorDesconto":0.90
+    },
+    {
+      "idProduto":435,
+      "quantidade":3,
+      "valorUnitario":34.05,
+      "valorDesconto":0
+    }
+  ]
+}
+</pre>
