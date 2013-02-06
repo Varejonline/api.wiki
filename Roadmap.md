@@ -1,11 +1,5 @@
 Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas definidas aqui são apenas previsões da disponibilização em produção e podem ser alteradas. Geralmente, as alterações são efetuadas nas terças e quintas-feiras à noite.
 
-### 05/02/2013
-
-Alteração de APIs:
- * [GET produtos](%5BNOVO%5D-GET-produtos) : inclusão do código de barras e do código interno do produto
- * [GET saldos-mercadorias](%5BNOVO%5D-GET-saldos-mercadorias) : inclusão parâmetro data, que permite consultar saldos do passado.
-
 ### 07/02/2013
 
 Alteração de APIs:
