@@ -11,7 +11,7 @@ Alteração de APIs:
 ### 14/02/2013
 
 Novas APIs:
- * [GET empresas](%5BNOVO-2%5D-GET empresas) : lista de empresas do cliente VPSA
+ * [GET empresas](%5BNOVO%5D-GET-empresas) : lista de empresas do cliente VPSA
 
 Alteração de APIs:
  * [GET categorias-produto](%5BNOVO%5D-GET categorias-produto) : trazer id da categoria de produto pai
