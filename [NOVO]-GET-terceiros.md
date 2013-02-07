@@ -10,7 +10,7 @@ GET https://www.vpsa.com.br/apps/api/terceiros/:id
 
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
-* **classes:** lista de classes de terceiro desejadas.
+* **classes:** lista de classes de terceiro desejadas, separadas por vírgula.
 
 ### Retorno
 
