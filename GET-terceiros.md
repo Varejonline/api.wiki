@@ -1,11 +1,5 @@
 Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. Estão neste grupo os clientes, funcionários, fornecedores e todas pessoas com as quais a empresa tem relação.
 
-#### Changelog
-26/10/2012:
-* Campo "identificacao" mudou para "documento".
-* Inclusão dos campos: "tipo", "numero", "complemento" e "cep" no endereço.
-* Inclusão do campo "ramal" no telefone.
-
 ### URLs
 
 GET https://www.vpsa.com.br/apps/api/terceiros
