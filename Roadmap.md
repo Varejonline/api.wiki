@@ -17,3 +17,4 @@ Alteração de APIs:
  * [GET categorias-produto](%5BNOVO%5D-GET categorias-produto) : trazer id da categoria de produto pai
  * [GET categorias-servico](%5BNOVO%5D-GET categorias-servico) : trazer id da categoria de serviço pai
  * [GET entidades](%5BNOVO%5D-GET-entidades) : trazer id da empresa e indicar se a entidade está ativa
+ * [GET terceiros](%5BNOVO%5D-GET-terceiros) : inclusão do filtro de classes
