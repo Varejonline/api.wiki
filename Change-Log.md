@@ -1,5 +1,13 @@
 Veja abaixo as últimas alterações da API.
 
+### 07/02/2013
+
+Alteração de APIs:
+
+ * [GET pedidos](GET pedidos) : inclusão do horário do pedido, ICMS ST e IPI
+ * [POST pedidos](POST pedidos) : inclusão do horário do pedido
+ * [GET produtos](GET-produtos) : inclusão do custo referencial do produto
+
 ### 05/02/2013
 
 Alteração de APIs:
