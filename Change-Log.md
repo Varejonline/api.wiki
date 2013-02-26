@@ -5,7 +5,7 @@ Veja abaixo as últimas alterações da API.
 Alteração de APIs:
 
  * [GET categorias-produto](GET categorias-produto) : inclusão do id da categoria pai, caso existir
- * [GET categorias-servico](getcategorias-produto) : inclusão do id da categoria pai, caso existir
+ * [GET categorias-servico](GET categorias-servico) : inclusão do id da categoria pai, caso existir
 
 
 ### 07/02/2013
