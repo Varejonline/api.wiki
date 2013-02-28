@@ -2,10 +2,14 @@ Veja abaixo as últimas alterações da API.
 
 ### 22/02/2013
 
-Alteração de APIs:
+Novas APIs:
+ * [GET empresas](GET-empresas) : lista de empresas do cliente VPSA
 
- * [GET categorias-produto](GET categorias-produto) : inclusão do id da categoria pai, caso existir
- * [GET categorias-servico](GET categorias-servico) : inclusão do id da categoria pai, caso existir
+Alteração de APIs:
+ * [GET categorias-produto](GET categorias-produto) : trazer id da categoria de produto pai
+ * [GET categorias-servico](GET categorias-servico) : trazer id da categoria de serviço pai
+ * [GET entidades](GET-entidades) : trazer id da empresa e indicar se a entidade está ativa
+ * [GET terceiros](GET-terceiros) : inclusão do filtro de classes
 
 
 ### 07/02/2013
