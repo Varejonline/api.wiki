@@ -8,11 +8,14 @@ GET https://www.vpsa.com.br/apps/api/representantes/:id
 
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
+* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
 
 ### Retorno
 
 * **id:** id do representante (long)
 * **nome:** nome do representante (string)
+* **dataAlteração:** última data de alteração do representate, no formato dd/mm/aaaa hh:mi:ss (string)
+
 
 ### Exemplo
 
@@ -22,10 +25,12 @@ GET https://www.vpsa.com.br/apps/api/representantes
 [
    {
       "id":1,
-      "nome":"Primeiro Representate da Silva"
+      "nome":"Primeiro Representate da Silva",
+      "dataAlteração":"20-01-2013 11:44:45"
    },
    {
       "id":2,
-      "nome":"Segundo Representante da Silva"
+      "nome":"Segundo Representante da Silva",
+      "dataAlteração":"20-01-2013 18:36:22"
    }
 ]</pre>
