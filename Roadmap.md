@@ -2,4 +2,11 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
 
 
-No momento não há mudanças programadas nas APIs da VPSA Store
+### 07/03/2013
+
+Alterações em APIs:
+ * [GET Pedidos]([NOVO] GET pedidos) : trazer id da categoria de produto pai
+ * [GET planos pagamento]([NOVO] GET planos-pagamento) : trazer id da categoria de serviço pai
+ * [GET produtos]([NOVO] GET-produtos) : trazer id da empresa e indicar se a entidade está ativa
+ * [GET representantes]([NOVO] GET-representantes) : inclusão do filtro de classes
+ * [GET terceiros]([NOVO] GET-terceiros) : inclusão do filtro de classes
