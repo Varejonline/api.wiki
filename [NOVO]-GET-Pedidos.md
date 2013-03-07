@@ -11,7 +11,8 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
 * **desde:** [veja o filtro de datas] (Filtro-de-Datas)
 * **ate:** [veja o filtro de datas] (Filtro-de-Datas)
 * **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
-* **alteradoApos: [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+
 ### Retorno
     
 * **id:** id do pedido (long)
