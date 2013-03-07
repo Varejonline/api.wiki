@@ -11,10 +11,12 @@ GET https://www.vpsa.com.br/apps/api/terceiros/:id
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
 * **classes:** lista de classes de terceiro desejadas, separadas por vírgula.
+* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
 
 ### Retorno
 
 * **id**: id do terceiro (long)
+* **dataAlteração:** última data de alteração do terceiro, no formato dd/mm/aaaa hh:mi:ss 
 * **nome:** nome do terceiro (string)
 * **documento:** cpf ou cnpj do terceiro formatado (string)
 * **emails:** lista de emails do terceiro (string)
@@ -47,6 +49,7 @@ GET https://www.vpsa.com.br/apps/api/terceiros?classes=PRESTADOR_SERVICO,CLIENTE
 [
    {
       "id":1,
+      "dataAlteração":"21-01-2013 15:28:05",
       "nome":"Empresa Exemplo",
       "documento":"12.123.123/0001-12",
       "emails":[
