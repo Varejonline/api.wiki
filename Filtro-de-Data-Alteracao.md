@@ -11,4 +11,4 @@ Serão retornados registros que foram criados ou alterados com uma data (e horá
 
 GET [https://www.vpsa.com.br/apps/api/pedidos/?alteradoApos=01/01/2013 12:00:00](https://www.vpsa.com.br/apps/api/pedidos/?alteradoApos=01/01/2013 12:00:00)
 
->Essa busca retornará apenas os pedidos de venda criados ou alterados (cancelados, por exemplo), a partir do meio dia de 01/01/2013.
+>Essa busca retornará apenas os pedidos de venda criados ou alterados (cancelados, por exemplo), a partir do meio dia de 01/01/2013, no horário de Brasília.
