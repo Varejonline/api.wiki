@@ -27,7 +27,6 @@ GET https://www.vpsa.com.br/apps/api/planos-pagamento
       "id":1,
       "descricao":"A VISTA",
       "dataAlteração":"21-01-2013 15:28:05"
-
    },
    {
       "id":2,
