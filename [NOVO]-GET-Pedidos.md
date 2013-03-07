@@ -11,13 +11,14 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
 * **desde:** [veja o filtro de datas] (Filtro-de-Datas)
 * **ate:** [veja o filtro de datas] (Filtro-de-Datas)
 * **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
-
+* **alteradoApos: [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
 ### Retorno
     
 * **id:** id do pedido (long)
 * **numero:** número do pedido (string)
 * **data:** data de emissão do pedido (string)
 * **horario:** horário de criação do pedido, no formato hh:mm:ss (string)
+* **dataAlteração:** última data de alteração do pedido, no formato dd/mm/aaaa hh:mi:ss (string)
 * **cancelado:** informa se o pedido está cancelado (boolean)
 * **idEntidade:** id da entidade à qual o pedido pertence (long)
 * **idRepresentante:** id do representante da empresa na venda (long)
@@ -62,6 +63,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos
       "numero":"0001-0000005",
       "data":"19-06-2012",
       "horario":"15:28:05",
+      "dataAlteração":"19-06-2012 15:28:05",
       "cancelado":"false",
       "idEntidade":3,
       "idRepresentante":144,
