@@ -1,5 +1,16 @@
 Veja abaixo as últimas alterações da API.
 
+### 07/03/2013
+
+Incluído novo atributo e filtro para mostrar quando o recurso foi atualizado pela última vez nas seguintes APIS:
+
+ * [GET Pedidos]([NOVO] GET pedidos)
+ * [GET planos pagamento]([NOVO] GET planos-pagamento)
+ * [GET produtos]([NOVO] GET-produtos)
+ * [GET representantes]([NOVO] GET-representantes)
+ * [GET terceiros]([NOVO] GET-terceiros)
+
+
 ### 22/02/2013
 
 Novas APIs:
