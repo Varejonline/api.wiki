@@ -51,7 +51,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
 [
    {
       "id":241,
-      "ativo": true,
+      "ativo": false,
       "dataAlteração":"21-01-2013 15:28:05",
       "descricao":"GRANOLA 20G",
       "especificacao":"GRANOLA 20G SACHE",
