@@ -1,5 +1,12 @@
 Veja abaixo as últimas alterações da API.
 
+### 12/03/2013
+
+Incluído novo atributo e filtro para mostrar quando o recurso foi atualizado pela última vez nas seguintes APIS:
+
+ * [GET Produtos]([NOVO]-GET-produtos) : incluído novo atributo: código sistema
+ * [GET tabelas preco]([NOVO]-GET-tabelas-preco): incluído novo parâmetro: entidades
+
 ### 07/03/2013
 
 Incluído novo atributo e filtro para mostrar quando o recurso foi atualizado pela última vez nas seguintes APIS:
