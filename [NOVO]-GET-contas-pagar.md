@@ -29,7 +29,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar/:id
 * **contaPagar:** conta contabil que indica o pagamento da conta no passivo da empresa
 * **classificacaoContabil:** classificações contábeis que indicam como a conta a pagar está distribuida nas despesas ou custos da empresa.
  * **contaContabil:** conta contabil onde foi lançado a despesa/custo(string)
- * **valorApropriado:** valor da conta a pagar a ser apropriado na conta (string)
+ * **porcentagemApropriada:** porcentagem da conta a pagar a ser apropriado na conta contábil(string)
 ### Exemplo
 
 GET https://www.vpsa.com.br/apps/api/contas-pagar
@@ -52,7 +52,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
       "classificaoContabil":[
          {
             "contaContabil":"11215 - CAIXA DESPESAS DIARIAS"",
-            "valorApropriado":5834.72
+            "porcentagemApropriada":100.0
          }
       ]
    },
@@ -70,7 +70,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
       "classificaoContabil":[
          {
             "contaContabil":"11215 - CAIXA DESPESAS DIARIAS"",
-            "valorApropriado":5834.72
+            "porcentagemApropriada":100.0
          }
       ]
    }
