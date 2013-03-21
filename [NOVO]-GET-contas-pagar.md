@@ -26,7 +26,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar/:id
 * **baixada:** indica se já foi dada a baixa da conta (boolean)
 * **valorBaixado:** valor pago ao terceiro, caso a conta esteja baixada (decimal)
 * **dataBaixa:** data em que foi dada a baixa da conta (string)
-* **contaPagar:** conta contabil que indica o pagamento da conta no passivo da empresa
+* **contaContabilDebito:** conta contabil que indica o pagamento da conta no passivo da empresa
 * **classificacaoContabil:** classificações contábeis que indicam como a conta a pagar está distribuida nas despesas ou custos da empresa.
  * **contaContabil:** conta contabil onde foi lançado a despesa/custo(string)
  * **porcentagemApropriada:** porcentagem da conta a pagar a ser apropriado na conta contábil(string)
@@ -48,7 +48,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
       "baixada":true,
       "valorBaixado":5834.72,
       "dataBaixa":"05-07-2012"
-      "contaPagar":"22601 - CONTAS A PAGAR DIVERSAS",
+      "contaContabilDebito":"22601 - CONTAS A PAGAR DIVERSAS",
       "classificaoContabil":[
          {
             "contaContabil":"11215 - CAIXA DESPESAS DIARIAS"",
@@ -66,7 +66,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
       "numeroDocumento":"248",
       "tipoDocumento":"NOTA FISCAL",
       "baixada":false,
-      "contaPagar":"22601 - CONTAS A PAGAR DIVERSAS",
+      "contaContabilDebito":"22601 - CONTAS A PAGAR DIVERSAS",
       "classificaoContabil":[
          {
             "contaContabil":"11215 - CAIXA DESPESAS DIARIAS"",
