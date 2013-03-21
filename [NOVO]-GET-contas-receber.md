@@ -30,7 +30,7 @@ GET https://www.vpsa.com.br/apps/api/contas-receber/:id
 * **contaReceber:** conta contabil que indica o recebimento da conta no ativo da empresa
 * **classificacaoContabil:** classificacoes contabeis que indicam como a conta a receber está distribuida nas receitas da empresa.
  * **contaContabil:** conta contabil onde foi lançado a receita (string)
- * **valorApropriado:** valor da conta a receber a ser apropriado na conta (string)
+ * **porcentagemApropriada:** porcentagem da conta a receber a ser apropriado na conta contábil(string)
 
 ### Exemplo
 
@@ -55,7 +55,7 @@ GET https://www.vpsa.com.br/apps/api/contas-receber
       "classificaoContabil":[
          {
             "contaContabil":"41201 - VENDAS DE PRODUTOS",
-            "valorApropriado":5834.72
+            "porcentagemApropriada":100.0
          }
       ]
    },
@@ -74,7 +74,7 @@ GET https://www.vpsa.com.br/apps/api/contas-receber
       "classificaoContabil":[
          {
             "contaContabil":"41201 - VENDAS DE PRODUTOS",
-            "valorApropriado":850.0
+            "porcentagemApropriada":100.0
          }
       ]
    }
