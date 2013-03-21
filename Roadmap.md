@@ -2,7 +2,6 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
 ### 26/03/2013
 
-
  * [GET contas receber]([NOVO]-GET contas receber) : incluído novo atributo: data emissão
 
 
