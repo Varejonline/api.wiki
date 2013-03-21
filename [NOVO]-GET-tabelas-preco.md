@@ -12,7 +12,7 @@ GET https://www.vpsa.com.br/apps/api/tabelas-preco/:id
 
 ### Retorno
 
-* **id:** id da tabela de preços (long)
+* **id:** id da tabela de preços (long). A tabela de ID "1" é sempre a tabela padrão do sistema.
 * **nome:** nome da tabela de preços (String)
 * **idsEntidades:** ids das entidades para as quais a tabela de preços é válida (array)
 * **idsClassificacoesClientes:** ids das classificações de cliente para as quais a tabela de preços é válida (array)
