@@ -1,0 +1,78 @@
+Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empresa já pagou quanto as que ela ainda não pagou.
+
+### URLs
+
+GET https://www.vpsa.com.br/apps/api/contas-pagar
+
+GET https://www.vpsa.com.br/apps/api/contas-pagar/:id
+
+### Parâmetros
+
+* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
+* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
+* **desde:** dataVencimento inicial, [veja o filtro de datas] (Filtro-de-Datas)
+* **ate:** dataVencimento final, [veja o filtro de datas] (Filtro-de-Datas)
+
+### Retorno
+
+* **id:** id da conta (long)
+* **idTerceiro:** id do terceiro a quem a conta será paga (long)
+* **valor:** valor da conta (decimal)
+* **dataVencimento:** data de vencimento da conta (string)
+* **numeroParcela:** número desta parcela (long)
+* **totalParcelas:** número total de parcelas (long)
+* **numeroDocumento:** número de documento da conta (string)
+* **tipoDocumento:** tipo de documento da conta (string)
+* **baixada:** indica se já foi dada a baixa da conta (boolean)
+* **valorBaixado:** valor pago ao terceiro, caso a conta esteja baixada (decimal)
+* **dataBaixa:** data em que foi dada a baixa da conta (string)
+* **contaPagar:** conta contabil que indica o pagamento da conta no passivo da empresa
+* **classificacaoContabil:** classificações contábeis que indicam como a conta a pagar está distribuida nas despesas ou custos da empresa.
+ * **contaContabil:** conta contabil onde foi lançado a despesa/custo(string)
+ * **valorApropriado:** valor da conta a pagar a ser apropriado na conta (string)
+### Exemplo
+
+GET https://www.vpsa.com.br/apps/api/contas-pagar
+
+<pre>
+[
+   {
+      "id":331,
+      "idTerceiro":12,
+      "valor":5834.72,
+      "dataVencimento":"06-07-2012",
+      "numeroParcela":1,
+      "totalParcelas":2,
+      "numeroDocumento":"00332187300000002940",
+      "tipoDocumento":"BOLETO",
+      "baixada":true,
+      "valorBaixado":5834.72,
+      "dataBaixa":"05-07-2012"
+      "contaPagar":"22601 - CONTAS A PAGAR DIVERSAS",
+      "classificaoContabil":[
+         {
+            "contaContabil":"11215 - CAIXA DESPESAS DIARIAS"",
+            "valorApropriado":5834.72
+         }
+      ]
+   },
+   {
+      "id":332,
+      "idTerceiro":12,
+      "valor":850.0,
+      "dataVencimento":"06-08-2012",
+      "numeroParcela":2,
+      "totalParcelas":2,
+      "numeroDocumento":"248",
+      "tipoDocumento":"NOTA FISCAL",
+      "baixada":false,
+      "contaPagar":"22601 - CONTAS A PAGAR DIVERSAS",
+      "classificaoContabil":[
+         {
+            "contaContabil":"11215 - CAIXA DESPESAS DIARIAS"",
+            "valorApropriado":5834.72
+         }
+      ]
+   }
+]
+</pre>
