@@ -16,6 +16,7 @@ GET https://www.vpsa.com.br/apps/api/contas-receber/:id
 ### Retorno
 
 * **id:** id da conta (long)
+* **idEntidade:** id da entidade que será recebida (long)
 * **idTerceiro:** id do terceiro de quem a conta será recebida (long)
 * **valor:** valor da conta (decimal)
 * **dataVencimento:** data de vencimento da conta (string)
@@ -40,6 +41,7 @@ GET https://www.vpsa.com.br/apps/api/contas-receber
 [
    {
       "id":331,
+      "idEntidade":2,
       "idTerceiro":12,
       "valor":5834.72,
       "dataVencimento":"06-07-2012",
@@ -61,6 +63,7 @@ GET https://www.vpsa.com.br/apps/api/contas-receber
    },
    {
       "id":332,
+      "idEntidade":2,
       "idTerceiro":12,
       "valor":850.0,
       "dataVencimento":"06-08-2012",
