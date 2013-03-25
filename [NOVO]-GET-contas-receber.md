@@ -28,7 +28,7 @@ GET https://www.vpsa.com.br/apps/api/contas-receber/:id
 * **baixada:** indica se já foi dada a baixa da conta (boolean)
 * **valorBaixado:** valor pago pelo terceiro (decimal)
 * **dataBaixa:** data em que foi dada a baixa da conta (string)
-* **contaContabilCredito:** conta contabil que indica o recebimento da conta no ativo da empresa
+* **contaContabilDebito:** conta contabil que indica o recebimento da conta no ativo da empresa
 * **classificacoesContabeis:** classificacoes contabeis que indicam como a conta a receber está distribuida nas receitas da empresa.
  * **contaContabil:** conta contabil onde foi lançado a receita (string)
  * **porcentagemApropriada:** porcentagem da conta a receber a ser apropriado na conta contábil(string)
@@ -53,7 +53,7 @@ GET https://www.vpsa.com.br/apps/api/contas-receber
       "baixada":true,
       "valorBaixado":5834.72,
       "dataBaixa":"05-07-2012",
-      "contaContabilCredito":"13102 - CONTAS A RECEBER DIVERSAS",
+      "contaContabilDebito":"13102 - CONTAS A RECEBER DIVERSAS",
       "classificacoesContabeis":[
          {
             "contaContabil":"41201 - VENDAS DE PRODUTOS",
@@ -73,7 +73,7 @@ GET https://www.vpsa.com.br/apps/api/contas-receber
       "numeroDocumento":"248",
       "tipoDocumento":"NOTA FISCAL",
       "baixada":false,
-      "contaContabilCredito":"13102 - CONTAS A RECEBER DIVERSAS",
+      "contaContabilDebito":"13102 - CONTAS A RECEBER DIVERSAS",
       "classificacoesContabeis":[
          {
             "contaContabil":"41201 - VENDAS DE PRODUTOS",
