@@ -27,7 +27,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar/:id
 * **valorBaixado:** valor pago ao terceiro, caso a conta esteja baixada (decimal)
 * **dataBaixa:** data em que foi dada a baixa da conta (string)
 * **contaContabilDebito:** conta contabil que indica o pagamento da conta no passivo da empresa
-* **classificacaoContabil:** classificações contábeis que indicam como a conta a pagar está distribuida nas despesas ou custos da empresa.
+* **classificacoesContabeis:** classificações contábeis que indicam como a conta a pagar está distribuida nas despesas ou custos da empresa.
  * **contaContabil:** conta contabil onde foi lançado a despesa/custo(string)
  * **porcentagemApropriada:** porcentagem da conta a pagar a ser apropriado na conta contábil(string)
 ### Exemplo
@@ -38,6 +38,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
 [
    {
       "id":331,
+      "idEntidade":2,
       "idTerceiro":12,
       "valor":5834.72,
       "dataVencimento":"06-07-2012",
@@ -49,7 +50,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
       "valorBaixado":5834.72,
       "dataBaixa":"05-07-2012"
       "contaContabilDebito":"22601 - CONTAS A PAGAR DIVERSAS",
-      "classificaoContabil":[
+      "classificacoesContabeis":[
          {
             "contaContabil":"11215 - CAIXA DESPESAS DIARIAS"",
             "porcentagemApropriada":100.0
@@ -58,6 +59,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
    },
    {
       "id":332,
+      "idEntidade":2,
       "idTerceiro":12,
       "valor":850.0,
       "dataVencimento":"06-08-2012",
@@ -67,7 +69,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
       "tipoDocumento":"NOTA FISCAL",
       "baixada":false,
       "contaContabilDebito":"22601 - CONTAS A PAGAR DIVERSAS",
-      "classificaoContabil":[
+      "classificacoesContabeis":[
          {
             "contaContabil":"11215 - CAIXA DESPESAS DIARIAS"",
             "porcentagemApropriada":100.0
