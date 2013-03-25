@@ -16,6 +16,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar/:id
 ### Retorno
 
 * **id:** id da conta (long)
+* **idEntidade:** id da entidade que será paga (long)
 * **idTerceiro:** id do terceiro a quem a conta será paga (long)
 * **valor:** valor da conta (decimal)
 * **dataVencimento:** data de vencimento da conta (string)
