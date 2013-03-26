@@ -18,9 +18,9 @@ GET https://www.vpsa.com.br/apps/api/previsoes
 * **realizada:** indica se esta previsão foi realizada (boolean)
 * **tipoOperacao:** indica se a operação é de "PAGAMENTO" ou "RECEBIMENTO"  (string)
 * **contaContabilPrevisao:** conta contábil utilizada na previsão (string)
-* **classificacoesContabeis:** classificações contábeis que indicam como a conta a pagar está distribuida nas despesas ou custos da empresa.
- * **contaContabil:** conta contabil onde foi lançado a despesa/custo(string)
- * **porcentagemApropriada:** porcentagem da conta a pagar a ser apropriado na conta contábil(string)
+* **classificacoesContabeis:** classificações contábeis que indicam como a conta está distribuida.
+ * **contaContabil:** conta contábil onde foi realizado o lançado(string)
+ * **porcentagemApropriada:** porcentagem a ser apropriado na conta contábil(string)
 
 ### Exemplo
 
