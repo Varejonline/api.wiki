@@ -29,7 +29,15 @@ GET https://www.vpsa.com.br/apps/api/previsoes?desde=01-01-2013&ate=30-04-2013
       "valor":4500.0,
       "data":"20-02-2013",
       "tipoDocumento":"NOTA FISCAL",
-      "realizada":false
+      "tipoOperacao":"PAGAMENTO",
+      "realizada":false,
+      "contaContabilPrevisao":"13102 - CONTAS A RECEBER DIVERSAS",
+      "classificacoesContabeis":[
+          {
+              "contaContabil":"41201 - VENDAS DE PRODUTOS",
+              "valorApropriado":100.0
+          }
+      ]
    }
 ]
 </pre>
