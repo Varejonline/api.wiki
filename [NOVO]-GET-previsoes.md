@@ -16,6 +16,8 @@ GET https://www.vpsa.com.br/apps/api/previsoes
 * **data:** data da previsão (string)
 * **tipoDocumento:** tipo de documento da previsão (string)
 * **realizada:** indica se esta previsão foi realizada (boolean)
+* **tipoOperacao:** indica se a operação é de "PAGAMENTO" ou "RECEBIMENTO"  (string)
+
 
 ### Exemplo
 
