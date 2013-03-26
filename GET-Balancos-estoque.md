@@ -1,0 +1,57 @@
+Balanço de estoque é o aferimento da quantidade em estoque físico real com a quantidade demonstrada no inventário do VPSA.
+
+### URLs
+
+GET https://www.vpsa.com.br/apps/api/balancos-estoque
+
+### Parâmetros
+
+* **entidade:** id da entidade da qual se deseja obter os balanços de estoque.
+
+### Retorno
+
+* **id:** identificador do balanço de estoque (long)
+* **idEntidade:** identificador da entidade na qual o balanço de estoque se refere (long)
+* **descricao:** descricao do balanço de estoque (string)
+* **contagens:** lista de produtos relacionados ao balanço de estoque, contendo:
+	* **idProduto:** id do produto (long)
+	* **quantidade:** quantidade da contagem de mercadorias realizadas (decimal)
+	* **codigoEAN:** informação de codigo EAN da mercadoria (string)
+	* **descricao:** nome da mercadoria (string)
+	* **siglaUnidade:** sigla da unidade relacionada a mercadoria(string)
+
+
+
+### Exemplo
+
+GET https://www.vpsa.com.br/apps/api/balancos-estoque?entidade=1
+
+<pre>
+[
+   {
+      "id":1,
+      "idEntidade":1,
+      "descricao":”Balanço de Final de Ano FILIAL 1”,
+      "contagens":[{
+			     "idProduto":7,
+			     "quantidade":0.00,
+			     "codigoEAN":"2012547855447",
+			     "descricao":"Extrato de Tomate",
+			     "siglaUnidade":"UN"
+			}]
+   },
+   {
+      "id":2,
+      "idEntidade":1,
+      "descricao":”Balanço de Final de Ano 2”,
+      "contagens":[{
+			     "idProduto":9,
+			     "quantidade":0.00,
+			     "codigoEAN":"9874555554",
+			     "descricao":"Oléo de Cozinha",
+			     "siglaUnidade":"UN"
+			}]
+   }
+]
+
+</pre>
