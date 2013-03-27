@@ -1,5 +1,11 @@
 Veja abaixo as últimas alterações da API.
 
+### 26/03/2013
+ * [GET contas receber](GET contas receber) : incluído novos atributos: data emissão, contaContabilDebito e classificacoesContabeis
+ * [GET contas pagar](GET contas pagar) : incluído novos atributos: data emissão, contaContabilCredito e classificacoesContabeis
+ * [GET previsoes](GET-previsoes) : incluído novos atributos: tipoOperacao (pagamento ou recebimento), contaContabilPrevisao e classificacoesContabeis
+
+
 ### 12/03/2013
 
 Incluído novo atributo e filtro para mostrar quando o recurso foi atualizado pela última vez nas seguintes APIS:
