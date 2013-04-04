@@ -16,6 +16,7 @@ GET https://www.vpsa.com.br/apps/api/contas-receber/:id
 ### Retorno
 
 * **id:** id da conta (long)
+* **dataAlteração:** última data de alteração da conta a receber, no formato dd/mm/aaaa hh:mi:ss (string)
 * **idEntidade:** id da entidade que será recebida (long)
 * **idTerceiro:** id do terceiro de quem a conta será recebida (long)
 * **valor:** valor da conta (decimal)
@@ -41,6 +42,7 @@ GET https://www.vpsa.com.br/apps/api/contas-receber
 [
    {
       "id":331,
+      "dataAlteração":"19-06-2012 15:28:05",
       "idEntidade":2,
       "idTerceiro":12,
       "valor":5834.72,
@@ -63,6 +65,7 @@ GET https://www.vpsa.com.br/apps/api/contas-receber
    },
    {
       "id":332,
+      "dataAlteração":"12-01-2011 13:45:15",
       "idEntidade":2,
       "idTerceiro":12,
       "valor":850.0,
