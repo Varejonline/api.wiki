@@ -46,8 +46,8 @@
  * [GET saldos-mercadorias](wiki/GET saldos-mercadorias)
  * [GET servicos](wiki/GET servicos)
  * [GET tabelas-preco](wiki/GET-tabelas-preco)
- * [GET tabelas-preco/:id/produtos](GET-tabelas-preco-produtos)
- * [GET tabelas-preco/:id/servicos](GET-tabelas-preco-servicos)
+ * [GET tabelas-preco/:id/produtos](wiki/GET-tabelas-preco-produtos)
+ * [GET tabelas-preco/:id/servicos](wiki/GET-tabelas-preco-servicos)
 * Filtros
  * [Paginação] (wiki/Paginação de resultados)
  * [Datas] (wiki/Filtro-de-Datas)
