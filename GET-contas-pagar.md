@@ -12,10 +12,12 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar/:id
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
 * **desde:** dataVencimento inicial, [veja o filtro de datas] (Filtro-de-Datas)
 * **ate:** dataVencimento final, [veja o filtro de datas] (Filtro-de-Datas)
+* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
 
 ### Retorno
 
 * **id:** id da conta (long)
+* **dataAlteração:** última data de alteração do conta a pagar, no formato dd/mm/aaaa hh:mi:ss (string)
 * **idEntidade:** id da entidade que será paga (long)
 * **idTerceiro:** id do terceiro a quem a conta será paga (long)
 * **valor:** valor da conta (decimal)
@@ -39,6 +41,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
 [
    {
       "id":331,
+      "dataAlteração":"19-06-2012 15:28:05",
       "idEntidade":2,
       "idTerceiro":12,
       "valor":5834.72,
@@ -60,6 +63,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
    },
    {
       "id":332,
+      "dataAlteração":"24-02-2013 08:44:11",
       "idEntidade":2,
       "idTerceiro":12,
       "valor":850.0,
