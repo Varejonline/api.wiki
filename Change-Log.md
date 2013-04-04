@@ -3,8 +3,8 @@ Veja abaixo as últimas alterações da API.
 ### 02/04/2013
  * [GET contas receber](GET contas receber) : incluído novo atributo e filtro para mostrar quando a conta a receber foi atualizado pela última vez
  * [GET contas pagar](GET contas pagar) : incluído novo atributo e filtro para mostrar quando a conta a pagar foi atualizado pela última vez
- * [GET previsoes](GET categorias produto) : incluido novo atributo para indicar se a categoria está inativa (ou se foi excluída)
- * [GET previsoes](GET categorias servico): incluido novo atributo para indicar se a categoria está inativa (ou se foi excluída)
+ * [GET categorias produto](GET categorias produto) : incluido novo atributo para indicar se a categoria está inativa (ou se foi excluída)
+ * [GET categorias servico](GET categorias servico): incluido novo atributo para indicar se a categoria está inativa (ou se foi excluída)
 
 ### 26/03/2013
  * [GET contas receber](GET contas receber) : incluído novos atributos: data emissão, contaContabilDebito e classificacoesContabeis
