@@ -2,26 +2,24 @@
 
 GET https://www.vpsa.com.br/apps/api/classificacoes-fiscais
 
-GET https://www.vpsa.com.br/apps/api/classificacoes-fiscais/
-
 ### Parâmetros
 
-* **entidades:**  id da Entidade onde se aplica a classificação fiscal
-* **uf:** filtrar para buscar apenas classificações fiscais associadas com participantes de um estado específico (sigla)
+* **entidades:**  [veja como funciona este filtro] (Filtro-de-Entidades)
+* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
+* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
+* **uf:** filtro para buscar apenas classificações fiscais associadas com participantes de um estado específico (sigla)
 * **idProduto:** filtro para buscar apenas as classificações relacionadas a um produto específico
 * **idServico:** filtro para buscar apenas as classificações relacionadas a um serviço específico
 * **idOperacao:** filtro para buscar apenas as classificações relacionadas a um operação de entrada ou saída específica
-* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
-* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
 
 ### Retorno
 
-* **idEntidade:** tipo da nota (string). Os valores possíveis são: ENTRADA e SAIDA
-* **uf:** modelo da nota (string). Até o momento, existe apenas o modelo: MERCADORIA.
-* **idProduto:** data de emissão da nota (string)
-* **idServico:** id do terceiro remetente da nota (long)
-* **cfop:** id do terceiro destinatário da nota (long)
-* **idOperacao:** status da nota (string). Os valores possíveis são EMITIDO e CANCELADO.
+* **idEntidade:** id da Entidade para qual se aplica a classificação fiscal (long)
+* **uf:** sigla do estado do participante (remetente ou destinatário) onde se aplica a carga tributária retornada na clasisficação fiscal (string)
+* **idProduto:** id do produto para qual se aplica a classificação fiscal (long)
+* **idServico:** id do serviço para qual se aplica a classificação fiscal (long)
+* **cfop:** código CFOP da operação (integer)
+* **idOperacao:** id da operação de entrada ou saída para qual se aplica a carga tributária retornada na classificação fiscai
 * **pis:** dados do PIS aplicado ao item (segue a estrutura comum abaixo)
 * **cofins:** dados do COFINS aplicado ao item (segue a estrutura comum abaixo)
 * **iss:** dados do ISS aplicado ao item - existe somente ser a classificação fiscal for de um serviço (segue a estrutura comum abaixo)
