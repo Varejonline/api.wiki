@@ -19,11 +19,11 @@ GET https://www.vpsa.com.br/apps/api/classificacoes-fiscais
 * **idProduto:** id do produto para qual se aplica a classificação fiscal (long)
 * **idServico:** id do serviço para qual se aplica a classificação fiscal (long)
 * **cfop:** código CFOP da operação (integer)
-* **idOperacao:** id da operação de entrada ou saída para qual se aplica a carga tributária retornada na classificação fiscai
+* **idOperacao:** id da operação de entrada ou saída para qual se aplica a carga tributária retornada na classificação fiscal (long)
 * **pis:** dados do PIS aplicado ao item (segue a estrutura comum abaixo)
 * **cofins:** dados do COFINS aplicado ao item (segue a estrutura comum abaixo)
 * **iss:** dados do ISS aplicado ao item - existe somente ser a classificação fiscal for de um serviço (segue a estrutura comum abaixo)
-* **icms:** dados do ICMSST aplicado ao item  - existe saomente se a classificação for de uma mercadoria(segue a estrutura comum abaixo)
+* **icms:** dados do ICMSST aplicado ao item  - existe saomente se a classificação for de uma mercadoria (segue a estrutura comum abaixo)
 * **icmssn:**  dados do ICMSSN aplicado ao item - pode opcionalmente existir somente se a classificação for de uma mercadoria (segue a estrutura comum abaixo)
 * **icmsst:** dados do ICMSST - pode opcionalmente existir somente se a classificação for de uma mercadoria 
  * **cst:** código de situação tributária  (string)
