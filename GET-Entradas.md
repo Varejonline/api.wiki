@@ -15,7 +15,6 @@ GET https://www.vpsa.com.br/apps/api/entradas/:id
 * **id:** identificador da entrada (long)
 * **idEntidade:** identificador da entidade onde ocorreu a entrada (long)
 * **data:** data em que a entrada foi efetuada, no formato dd-mm-aaaa(string)
-* **itensNaoEstocaveis:** ?????
 * **numeroDocumento:** número do documento associado com a entrada (string)
 * **valorTotal:** valor total da entrada(decimal)
 * **itensDisponiveis:** lista de itens disponíveis da entrada, cada um contendo:
@@ -24,6 +23,19 @@ GET https://www.vpsa.com.br/apps/api/entradas/:id
 	* **unidade:** unidade utilizada na venda (string)
 	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
 	* **codigo:** valor total do item (decimal)
+* **itensIndisponiveis:** lista de itens disponíveis da entrada, cada um contendo:
+	* **idProduto:** id do produto (long)
+	* **descricao:** descrição do produto (string)
+	* **unidade:** unidade utilizada na venda (string)
+	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
+	* **codigo:** valor total do item (decimal)
+* **itensNaoEstocaveis:** lista de itens disponíveis da entrada, cada um contendo:
+	* **idProduto:** id do produto (long)
+	* **descricao:** descrição do produto (string)
+	* **unidade:** unidade utilizada na venda (string)
+	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
+	* **codigo:** valor total do item (decimal)
+
 ### Exemplo
 
 GET https://www.vpsa.com.br/apps/api/entradas?entidades=1
