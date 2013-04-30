@@ -16,7 +16,7 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 
 * **id:** id do produto (long)
 * **ativo:** indica se o produto está ativo ou não (boolean)
-* **dataAlteração:** última data de alteração do produto, no formato dd/mm/aaaa hh:mi:ss (string)
+* **dataAlteracao:** última data de alteração do produto, no formato dd/mm/aaaa hh:mi:ss (string)
 * **descricao:** descrição do produto, contendo nome e sigla da unidade (string)
 * **especificacao:** especificação do produto (string)
 * **codigoBarras:** código de barras do produto (string)
@@ -52,7 +52,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
    {
       "id":241,
       "ativo": false,
-      "dataAlteração":"21-01-2013 15:28:05",
+      "dataAlteracao":"21-01-2013 15:28:05",
       "descricao":"GRANOLA 20G",
       "especificacao":"GRANOLA 20G SACHE",
       "codigoBarras":"6445662344598",
@@ -75,7 +75,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
    {
       "id":242,
       "ativo": true,
-      "dataAlteração":"22-01-2013 17:21:05",
+      "dataAlteracao":"22-01-2013 17:21:05",
       "descricao":"CAMISETA AZUL P",
       "especificacao":"CAMISETA POLO AZUL P",
       "codigoBarras":"6465464654567",
