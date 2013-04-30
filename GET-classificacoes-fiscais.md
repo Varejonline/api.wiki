@@ -61,7 +61,7 @@ GET https://www.vpsa.com.br/apps/api/notas-mercadoria
 			"cst": "00" ,
 			"iva":55,
 			"base":100,
-			"aliq":12,
+			"aliquota":12,
 			"pauta": false
 		},
 		"icmssn":
