@@ -8,7 +8,7 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
 ### Alterações em APIs existentes
 
- * [GET Classificacoes Terceiros]([NOVO]GET-terceiros) : adicionado novo atributo "nomeFantasia" para terceiros Pessoa Jurídica
+ * [GET Classificacoes Terceiros]([NOVO] GET-terceiros) : adicionado novo atributo "nomeFantasia" para terceiros Pessoa Jurídica
 
 
 
