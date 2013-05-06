@@ -54,6 +54,7 @@ GET https://www.vpsa.com.br/apps/api/terceiros?classes=PRESTADOR_SERVICO,CLIENTE
       "ativo":true,
       "dataAlteração":"21-01-2013 15:28:05",
       "nome":"Empresa Exemplo",
+      "nomeFantasia":"Nome Fantasia da Empresa"
       "documento":"12.123.123/0001-12",
       "emails":[
          "contato@empresaexemplo.com.br",
