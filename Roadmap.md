@@ -6,6 +6,11 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
  * [GET Classificacoes Fiscais](GET-classificacoes-fiscais) : nova API para retornar a carga tributária de um produto ou serviço
 
+### Alterações em APIs existentes
+
+ * [GET Classificacoes Terceiros]([NOVO]GET-terceiros) : adicionado novo atributo "nomeFantasia" para terceiros Pessoa Jurídica
+
+
 
 
 
