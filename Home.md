@@ -8,6 +8,7 @@
 ### API's
 * Administrativas
  * [GET dados-login](wiki/GET-dados-login)
+ * [GET empresas](wiki/GET empresas)
  * [GET entidades](wiki/GET entidades)
  * [GET terceiros](wiki/GET terceiros)
  * [POST terceiros](wiki/POST terceiros)
@@ -33,9 +34,13 @@
  * [GET notas-mercadoria](wiki/GET-notas-mercadoria)
  * [GET notas-servico](wiki/GET-notas-servico)
 * Operacionais
+
+ * [GET balancos-estoque](wiki/GET balancos-estoque)
+ * [POST balancos-estoque](wiki/POST balancos-estoque)
  * [GET classificacoes-clientes](wiki/GET classificacoes-clientes)
  * [GET categorias-produto](wiki/GET categorias-produto)
  * [GET categorias-servico](wiki/GET categorias-servico)
+ * [GET entradas](wiki/GET entradas)
  * [GET grades](wiki/GET-grades)
  * [GET pedidos](wiki/GET pedidos)
  * [POST pedidos](wiki/POST pedidos)
@@ -61,4 +66,3 @@
 ### Ferramentas da comunidade
 
 * [Gem para integração Ruby on Rails](https://github.com/jpjcjbr/omniauth-vpsa)
-
