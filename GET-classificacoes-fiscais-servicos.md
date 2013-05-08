@@ -30,7 +30,7 @@ Estrutura comum para os tributos das classificações fiscais:
 
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/notas-mercadoria
+GET https://www.vpsa.com.br/apps/api/classificacoes-fiscais-servicos
 
 <pre>
 [
