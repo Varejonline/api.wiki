@@ -1,6 +1,6 @@
 ### URLs
 
-GET https://www.vpsa.com.br/apps/api/classificacoes-fiscais
+GET https://www.vpsa.com.br/apps/api/classificacoes-fiscais-mercadorias
 
 ### Parâmetros
 
@@ -9,7 +9,6 @@ GET https://www.vpsa.com.br/apps/api/classificacoes-fiscais
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
 * **uf:** filtro para buscar apenas classificações fiscais associadas com participantes de um estado específico (sigla)
 * **idProduto:** filtro para buscar apenas as classificações relacionadas a um produto específico
-* **idServico:** filtro para buscar apenas as classificações relacionadas a um serviço específico
 * **idOperacao:** filtro para buscar apenas as classificações relacionadas a um operação de entrada ou saída específica
 
 ### Retorno
@@ -17,12 +16,10 @@ GET https://www.vpsa.com.br/apps/api/classificacoes-fiscais
 * **idEntidade:** id da Entidade para qual se aplica a classificação fiscal (long)
 * **uf:** sigla do estado do participante (remetente ou destinatário) onde se aplica a carga tributária retornada na clasisficação fiscal (string)
 * **idProduto:** id do produto para qual se aplica a classificação fiscal (long)
-* **idServico:** id do serviço para qual se aplica a classificação fiscal (long)
 * **cfop:** código CFOP da operação (integer)
 * **idOperacao:** id da operação de entrada ou saída para qual se aplica a carga tributária retornada na classificação fiscal (long)
 * **pis:** dados do PIS aplicado ao item (segue a estrutura comum abaixo)
 * **cofins:** dados do COFINS aplicado ao item (segue a estrutura comum abaixo)
-* **iss:** dados do ISS aplicado ao item - existe somente ser a classificação fiscal for de um serviço (segue a estrutura comum abaixo)
 * **icms:** dados do ICMSST aplicado ao item  - existe saomente se a classificação for de uma mercadoria (segue a estrutura comum abaixo)
 * **icmssn:**  dados do ICMSSN aplicado ao item - pode opcionalmente existir somente se a classificação for de uma mercadoria (segue a estrutura comum abaixo)
 * **icmsst:** dados do ICMSST - pode opcionalmente existir somente se a classificação for de uma mercadoria 
@@ -91,23 +88,36 @@ GET https://www.vpsa.com.br/apps/api/notas-mercadoria
 	},
 	{
 		"idEntidade":1,
-		"uf": "RJ",
-		"idServico":244,
+		"uf": "SP",	
+		"idProduto":1,
 		"cfop": "1102 - Vendas de mercadorias",
 		"idOperacao": 1,
-		"iss":
-		[
-			{
-				"cidade": "256759 - São José dos Campos"
-				"base":100,
-				"aliquota":6
-			},
-			{
-				"cidade": "256758 - São Paulo"
-				"base":100,
-				"aliquota":6.5
-			}	
-		],
+		"icms":
+		{
+			"cst": "00",
+			"base":100,
+			"aliquota":12
+		},
+		"icmsst":
+		{
+			"cst": "00" ,
+			"iva":55,
+			"base":100,
+			"aliquota":12,
+			"pauta": false
+		},
+		"icmssn":
+		{
+			"cst": "00",
+			"base":100,
+			"aliquota":18	
+		},
+		"ipi":
+		{
+			"cst": "00"
+			"base":100,
+			"aliquota":10,
+		},
 		"pis":
 		{
 			"cst": "00"
