@@ -1,8 +1,5 @@
 Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas definidas aqui são apenas previsões da disponibilização em produção e podem ser alteradas. Geralmente, as alterações são efetuadas nas terças e quintas-feiras à noite.
 
-### 15/05/2013
- * [GET Terceiros]([NOVO] GET-terceiros) : adicionado novo atributo "nomeFantasia" para terceiros Pessoa Jurídica
-
 ### 17/05/2013
  * [POST Pedidos]([NOVO] POST-pedidos) : adicionado novo atributo opcional "vendaConsumidorFinal" para indicar se a venda será feita para um consumidor final, além do cálculo dos tributos de IPI e ICMS ST ao receber um POST de pedido
  * [GET Classificacoes Fiscais mercadorias](GET-classificacoes-fiscais-mercadorias) : nova API para retornar a carga tributária de um produto
