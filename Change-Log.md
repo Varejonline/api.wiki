@@ -1,5 +1,8 @@
 Veja abaixo as últimas alterações da API.
 
+### 15/05/2013
+ * [GET Terceiros]([NOVO] GET-terceiros) : adicionado novo atributo "nomeFantasia" para terceiros Pessoa Jurídica
+
 ### 02/04/2013
  * [GET contas receber](GET contas receber) : incluído novo atributo e filtro para mostrar quando a conta a receber foi atualizado pela última vez
  * [GET contas pagar](GET contas pagar) : incluído novo atributo e filtro para mostrar quando a conta a pagar foi atualizado pela última vez
