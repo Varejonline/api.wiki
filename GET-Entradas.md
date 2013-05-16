@@ -44,7 +44,7 @@ GET https://www.vpsa.com.br/apps/api/entradas?entidades=1
 [
    {
       "id":1,
-      "data":”01/01/2013”,
+      "data":”01-01-2013”,
       "idTerceiro":1,
       "nomeTerceiro":”DIVERSOS”,
       "nomeDocumento":”Nota Fiscal”,
@@ -75,7 +75,7 @@ GET https://www.vpsa.com.br/apps/api/entradas?entidades=1
    },   
    {
       "id":3,
-      "data":”15/12/2012”,
+      "data":”15-12-2012”,
       "idTerceiro":1,
       "nomeTerceiro":”DIVERSOS”,
       "nomeDocumento":”Nota Fiscal”,
