@@ -7,8 +7,9 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
  * [GET Produtos]([NOVO] GET-produtos) : alterada máscara de campo de data para dd-mm-aaaa
  * [GET Planos Pagamento]([NOVO] GET-planos-pagamento) : alterada máscara de campo de data para dd-mm-aaaa
  * [GET Representantes]([NOVO] GET-representantes) : alterada máscara de campo de data para dd-mm-aaaa
- * [GET Tabelas Preco]([NOVO] GET-tabelas-preco) : alterada máscara de campo de data para dd-mm-aaaa
-
+ * [GET Terceiros]([NOVO] GET-terceiros) : alterada máscara de campo de data para dd-mm-aaaa
+ * [GET Contas pagar]([NOVO] GET-contas-pagar) : alterada máscara de campo de data para dd-mm-aaaa
+ * [GET Contas Receber]([NOVO] GET-contas-receber) : alterada máscara de campo de data para dd-mm-aaaa
 
 
 
