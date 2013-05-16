@@ -17,7 +17,7 @@ GET https://www.vpsa.com.br/apps/api/terceiros/:id
 
 * **id**: id do terceiro (long)
 * **ativo:** indica se o terceiro está ativo ou não (boolean)
-* **dataAlteração:** última data de alteração do terceiro, no formato dd/mm/aaaa hh:mi:ss 
+* **dataAlteração:** última data de alteração do terceiro, no formato dd-mm-aaaa hh:mi:ss 
 * **nome:** nome do terceiro Pessoa Física ou Razão Social da Pessoa Jurídica (string)
 * **nomeFantasia:** nome fantasia do terceiro. Só é retornado para terceiros PJ (string)
 * **documento:** cpf ou cnpj do terceiro formatado (string)
