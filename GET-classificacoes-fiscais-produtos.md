@@ -4,11 +4,11 @@ GET https://www.vpsa.com.br/apps/api/classificacoes-fiscais-produtos
 
 ### Parâmetros
 
+* **produtos:** OBRIGATÓRIO - filtro para buscar apenas as classificações relacionadas a uma lista de produtos específicos. Máximo de 10 produtos por requisição.
 * **entidades:**  [veja como funciona este filtro] (Filtro-de-Entidades)
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
 * **uf:** filtro para buscar apenas classificações fiscais associadas com participantes de um estado específico (sigla)
-* **produtos:** OBRIGATÓRIO - filtro para buscar apenas as classificações relacionadas a uma lista de produtos específicos. Máximo de 10 produtos por requisição.
 * **idOperacao:** filtro para buscar apenas as classificações relacionadas a um operação de entrada ou saída específica. A operação VENDA tem id 1.
 
 ### Retorno
