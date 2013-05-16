@@ -1,6 +1,6 @@
 ### URLs
 
-GET https://www.vpsa.com.br/apps/api/classificacoes-fiscais-mercadorias
+GET https://www.vpsa.com.br/apps/api/classificacoes-fiscais-produtos
 
 ### Parâmetros
 
@@ -37,7 +37,7 @@ Estrutura comum para os tributos das classificações fiscais:
 
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/classificacoes-fiscais-mercadorias
+GET https://www.vpsa.com.br/apps/api/classificacoes-fiscais-produtos
 
 <pre>
 [
