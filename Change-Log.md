@@ -1,5 +1,16 @@
 Veja abaixo as últimas alterações da API.
 
+### 17/05/2013
+ * [POST Pedidos](POST-pedidos) : adicionado novo atributo opcional "vendaConsumidorFinal" para indicar se a venda será feita para um consumidor final, além do cálculo dos tributos de IPI e ICMS ST ao receber um POST de pedido
+ * [GET Classificacoes Fiscais produtos](GET-classificacoes-fiscais-produtos) : nova API para retornar a carga tributária de um produto
+ * [GET Pedidos](GET-pedidos) : alterada máscara de campo de data para dd-mm-aaaa
+ * [GET Produtos](GET-produtos) : alterada máscara de campo de data para dd-mm-aaaa
+ * [GET Planos Pagamento](GET-planos-pagamento) : alterada máscara de campo de data para dd-mm-aaaa
+ * [GET Representantes](GET-representantes) : alterada máscara de campo de data para dd-mm-aaaa
+ * [GET Terceiros](GET-terceiros) : alterada máscara de campo de data para dd-mm-aaaa
+ * [GET Contas pagar](GET-contas-pagar) : alterada máscara de campo de data para dd-mm-aaaa
+ * [GET Contas Receber](GET-contas-receber) : alterada máscara de campo de data para dd-mm-aaaa
+
 ### 15/05/2013
  * [GET Terceiros]([NOVO] GET-terceiros) : adicionado novo atributo "nomeFantasia" para terceiros Pessoa Jurídica
 
