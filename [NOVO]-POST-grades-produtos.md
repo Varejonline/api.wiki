@@ -1,0 +1,45 @@
+### URL
+
+POST https://www.vpsa.com.br/apps/api/grades produtos
+
+### Parâmetros
+
+Envie um JSON no corpo da requisição, contendo:
+* **nome:** nome da grade de produtos (string)
+* **atributos:** lista de atributos da grade
+ * **nome:** nome do atributo da grade (string)
+ * **valores:** lista de valores possíveis para o atributo (string)
+
+### Retorno
+
+Sucesso:
+* HTTP STATUS 201 – CREATED
+* Body: id da provisão gerada
+
+Requisição inválida: 
+* HTTP STATUS 400 – BAD REQUEST
+* Body: mensagem de erro
+
+### Exemplo
+
+POST https://www.vpsa.com.br/apps/api/grades produtos
+
+'Content-Type'='application/json'
+
+<pre>
+[
+   {
+      "nome":"BLUSA",
+      "atributos":[
+         {
+            "nome":"CORTE",
+            "valores":["GOLA V", "GOLA U"]
+         },
+         {
+            "nome":"TAMANHO",
+            "valores":["P", "M", "G"]
+         }
+      ]
+   }
+]
+</pre>
