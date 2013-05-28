@@ -7,6 +7,7 @@ GET https://www.vpsa.com.br/apps/api/devolucoes
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
 * **data:** 
+* **idProduto:** 
 
 ### Retorno
 
