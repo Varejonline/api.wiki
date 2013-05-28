@@ -2,6 +2,8 @@
 
 GET https://www.vpsa.com.br/apps/api/devolucoes
 
+GET https://www.vpsa.com.br/apps/api/devolucoes/:id
+
 ### Parâmetros
 
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
@@ -10,6 +12,17 @@ GET https://www.vpsa.com.br/apps/api/devolucoes
 * **idProduto:** 
 
 ### Retorno
+
+* **id:** id da devolução (long)
+* **data:** data de realização da devolução (string)
+* **idEntidade:** id da entidade à qual a devolução pertence (long)
+* **idTerceiro:** id do terceiro que realizou a devolução (long)
+* **idPedidoOrigem:** id do pedido do item que foi devolvido (long)
+* **idEntradaGerada:** id da entrada gerada pela devolução (long)
+* **itensDevolvidos:** lista de itens devolvidos, cada um contendo:
+	* **idProduto:** id do produto devolvido (long)
+	* **quantidade:** quantidade devolvida do produto (decimal)
+	* **valor:** valor devolvido do produto (decimal)
 
 ### Exemplo
 
