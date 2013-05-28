@@ -1,6 +1,6 @@
 ### URL
 
-POST https://www.vpsa.com.br/apps/api/categorias-produtos
+POST https://www.vpsa.com.br/apps/api/categorias-produto
 
 ### Parâmetros
 
