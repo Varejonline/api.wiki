@@ -18,7 +18,7 @@ GET https://www.vpsa.com.br/apps/api/devolucoes/:id
 * **data:** data de realização da devolução (string)
 * **idEntidade:** id da entidade à qual a devolução pertence (long)
 * **idTerceiro:** id do terceiro que realizou a devolução (long)
-* **idPedidoOrigem:** id do pedido do item que foi devolvido (long)
+* **idPedidoOrigem:** id do pedido de venda do item que foi devolvido (long)
 * **idEntradaGerada:** id da entrada gerada pela devolução (long)
 * **itensDevolvidos:** lista de itens devolvidos, cada um contendo:
 	* **idProduto:** id do produto devolvido (long)
