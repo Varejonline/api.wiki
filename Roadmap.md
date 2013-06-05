@@ -1,9 +1,5 @@
 Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas definidas aqui são apenas previsões da disponibilização em produção e podem ser alteradas. Geralmente, as alterações são efetuadas nas terças e quintas-feiras à noite.
 
-### 29/05/2013
-
- * [GET Produtos]([NOVO] GET-produtos): inclusão do atributo "idsFornecedores" que retorna uma lista com os ids dos terceiros fornecedores do produto
- 
 
 ### Data a ser definida
 
