@@ -7,7 +7,7 @@ POST https://www.vpsa.com.br/apps/api/categorias-produto
 Envie um JSON no corpo da requisição, contendo:
 * **nome:** nome da categoria produto (string)
 * **classificacao:** classificacao da categoria de produto, podendo assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, CONSUMO, INSUMO (string)
-* **unidadePadrao:** nome da unidade principal da categoria produto, podendo assumir um dos seguintes valores:UNIDADE,LITRO,PECA,CAIXA,METRO,METRO_QUADRADO,METRO_CUBICO,CENTIMETRO,QUILOGRAMA,PACOTE,ROLO,TONELADA (string)
+* **unidade:** nome da unidade principal da categoria produto, podendo assumir um dos seguintes valores:UNIDADE,LITRO,PECA,CAIXA,METRO,METRO_QUADRADO,METRO_CUBICO,CENTIMETRO,QUILOGRAMA,PACOTE,ROLO,TONELADA (string)
 * **metodoControle:** metodo de controle da categoria de produto, podendo assumir um dos seguintes valores:ESTOCAVEL,LOTE,SERIE,NAO_ESTOCAVEL (string)
 * **origem:** origem da categoria de produto, podendo assumir valores de 0 a 7 (inteiro)
 sendo o valor 0: Nacional, exceto as indicadas nos códigos 3 a 5.
@@ -41,7 +41,7 @@ POST https://www.vpsa.com.br/apps/api/categorias-produto
    {
       "nome":"CATEGORIA LIMPEZA",
       "classificacao":"REVENDA",
-      "unidadePadrao":"CAIXA",
+      "unidade":"CAIXA",
       "metodoControle":"ESTOCAVEL",
       "origem":0
    }
