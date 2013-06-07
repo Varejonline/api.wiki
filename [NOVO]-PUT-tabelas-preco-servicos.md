@@ -25,10 +25,8 @@ PUT https://www.vpsa.com.br/apps/api/tabelas-preco/:id_tabela_preco/servicos
 'Content-Type'='application/json'
 
 <pre>
-[
    {
       "idServico":23,
       "preco":780.0
    }
-]
 </pre>
