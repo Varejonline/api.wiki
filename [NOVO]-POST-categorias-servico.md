@@ -26,11 +26,9 @@ POST https://www.vpsa.com.br/apps/api/categorias-servico
 'Content-Type'='application/json'
 
 <pre>
-[
    {
       "nome":"CATEGORIA SERVIÇO",
       "classificacao":"SERVICO_ISS",
       "unidade":"CAIXA"
    }
-]
 </pre>
