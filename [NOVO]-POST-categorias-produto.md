@@ -37,7 +37,6 @@ POST https://www.vpsa.com.br/apps/api/categorias-produto
 'Content-Type'='application/json'
 
 <pre>
-[
    {
       "nome":"CATEGORIA LIMPEZA",
       "classificacao":"REVENDA",
@@ -45,5 +44,4 @@ POST https://www.vpsa.com.br/apps/api/categorias-produto
       "metodoControle":"ESTOCAVEL",
       "origem":0
    }
-]
 </pre>
