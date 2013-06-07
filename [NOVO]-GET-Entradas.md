@@ -14,7 +14,7 @@ GET https://www.vpsa.com.br/apps/api/entradas/:id
     
 * **id:** identificador da entrada (long)
 * **idEntidade:** identificador da entidade onde ocorreu a entrada (long)
-* **tipoEntrada:** identificador do tipo da entrada(string)
+* **tipoEntrada:** identificador do tipo da entrada: TRANSFERENCIA, PRODUTO_COMPOSTO, COMPRA, DEVOLUCAO_VENDA, SALDO_INICIAL, ENTRADA_PRODUTOS, AJUSTE_ESTOQUE, ENTRADA_DIVERSA(string)
 * **data:** data em que a entrada foi efetuada, no formato dd-mm-aaaa(string)
 * **numeroDocumento:** número do documento associado com a entrada (string)
 * **valorTotal:** valor total da entrada(decimal)
@@ -45,6 +45,7 @@ GET https://www.vpsa.com.br/apps/api/entradas?entidades=1
 [
    {
       "id":1,
+      "tipoEntrada": "COMPRA",
       "data":”01-01-2013”,
       "idTerceiro":1,
       "nomeTerceiro":”DIVERSOS”,
@@ -78,6 +79,7 @@ GET https://www.vpsa.com.br/apps/api/entradas?entidades=1
       "id":3,
       "data":”15-12-2012”,
       "idTerceiro":1,
+      "tipoEntrada": "TRANSFERENCIA",
       "nomeTerceiro":”DIVERSOS”,
       "nomeDocumento":”Nota Fiscal”,
       "numeroDocumento":”456789”,
