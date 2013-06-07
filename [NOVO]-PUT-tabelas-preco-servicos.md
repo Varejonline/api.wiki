@@ -10,7 +10,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 ### Retorno
 
-Será retornado o id do serviço que foi definido o preço.
+Será retornado o id do serviço que teve o preço definido.
 
 Sucesso:
 * HTTP STATUS 200 – OK
