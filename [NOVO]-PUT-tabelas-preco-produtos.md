@@ -25,10 +25,8 @@ PUT https://www.vpsa.com.br/apps/api/tabelas-preco/:id_tabela_preco/produtos
 'Content-Type'='application/json'
 
 <pre>
-[
    {
       "idProduto":119,
       "preco":26.5
    }
-]
 </pre>
