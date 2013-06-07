@@ -29,7 +29,6 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
 * **valorFrete:** valor de frete do pedido (decimal)
 * **valorSeguro:** valor de seguro do pedido (decimal)
 * **valorOutros:** outros valores do pedido (decimal)
-* **valorCusto:** valor apurado de quanto custou a mercadoria vendida para a empresa (decimal)
 * **observacao:** observações incluídas no pedido (string)
 * **itens:** lista de itens do pedido, cada um contendo:
 	* **idProduto:** id do produto (long)
@@ -40,6 +39,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
 	* **valorDesconto:** valor de desconto oferecido no item (decimal)
 	* **valorIPI:** valor do IPI aplicado ao item (decimal)
 	* **valorICMSST:** valor do ICMS ST aplicado ao item (decimal)
+	* **valorCusto:** valor apurado de quanto custou a mercadoria vendida para a empresa (decimal)
 	* **lote:** o lote de origem do item, contendo
 		* **id:** id do lote (long)
 		* **codigo:** código do lote (string)
