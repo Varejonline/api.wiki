@@ -5,33 +5,33 @@ POST https://www.vpsa.com.br/apps/api/produtos
 ### Parâmetros
 Envie um JSON no corpo da requisição, contendo:
 
-* **descricao:** descrição do produto, contendo nome e sigla da unidade (string)
-* **idsFornecedores:** lista com os ids dos terceiros que são fornecedores do produto  (lista - long)
-* **descricao:** descrição do produto, contendo nome e sigla da unidade (string)
-* **especificacao:** especificação do produto (string)
+* **descricao:** descrição do produto (string) OBRIGATORIO 
+* **idCategoria:** categoria à qual o produto pertence (long) OBRIGATORIO 
+* **classificacao:** classificacao do produto, podendo assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)  OBRIGATORIO 
+* **origem:** de 0 a 7 (inteiro) OBRIGATORIO 
+* **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (String) OBRIGATORIO 
+* **unidade:** nome da unidade principal da categoria produto, podendo assumir um dos seguintes valores:UNIDADE,LITRO,PECA,CAIXA,METRO,METRO_QUADRADO,METRO_CUBICO,CENTIMETRO,QUILOGRAMA,PACOTE,ROLO,TONELADA (string) OBRIGATORIO
+* **custoReferencial:** valor referencial de custo do produto (decimal) OPCIONAL
+* **codigoNcm:** código ncm da mercadoria é obrigatório e tem que ter 2 ou 8 dígitos. (String)
+
+Caso a o produto seja  INDUSTRIALIZACAO_PROPRIA ou COMERCIALIZACAO_REVENDA, os campos abaixo podem ser preenchidos. 
+Caso não seja, deve ser retornado um erro caso eles sejam preenchidos com valores diferente de 0. 
+
+* **descontoMaximo:** porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal) OPCIONAL
+* **comissao:** comissão percentual recebida pelo representante na venda do produto (decimal) OPCIONAL
+* **preco:** preço padrão do produto (decimal) OPCIONAL
 * **codigoBarras:** código de barras do produto (string)
-* **codigoInterno:** código interno do produto na empresa (string)
-* **codigoSistema:** código do sistema gerado automaticamente para o produto (string)
-* **unidade:** sigla da unidade de venda do produto (string)
-* **categoria:** descrição da categoria à qual o produto pertence, contendo id e nome da categoria (string)
-* **classificacao:** classificacao do produto, podendo assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
-* **permiteVenda:** indica se o produto pode ser vendido através da API de pedidos. Esta regra está relacionada à classificação do produto (boolean)
-* **custoReferencial:** valor referencial de custo do produto (decimal)
-* **preco:** preço padrão do produto (decimal)
-* **descontoMaximo:** porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal)
-* **comissao:** comissão percentual recebida pelo representante na venda do produto (decimal)
-* **margemLucro:** margem percentual de lucro obtida na venda do produto (decimal)
-* **estoqueMaximo:** quantidade máxima de estoque produto (decimal)
-* **estoqueMinimo:** quantidade mínima de estoque do produto (decimal)
-* **quantidadeEmEstoque:** soma da quantidade atual em estoque do produto para as entidades informadas (decimal)
-* **valorTotalEmEstoque:** soma do valor total dos produtos em estoque para as entidades informadas (decimal)
-* **idGrade:** id da grade a partir da qual este produto foi criado (long)
-* **idProdutoBaseGrade:** id do produto que foi usado como base para criação deste produto através da grade (long)
+* **idsFornecedores:** lista com os ids dos terceiros que são fornecedores do produto  (lista - long) OPCIONAL
+* **especificacao:** especificação do produto (string) OPCIONAL
+* **codigoBarras:** código de barras do produto (string) OPCIONAL
+* **codigoInterno:** código interno do produto na empresa (string) OPCIONAL
+* **estoqueMaximo:** quantidade máxima de estoque produto (decimal) OPCIONAL
+* **estoqueMinimo:** quantidade mínima de estoque do produto (decimal) OPCIONAL
+* **idGrade:** id da grade que deseja ser aplicao ao produto (long) OPCIONAL
+* **idProdutoBaseGrade:** id do produto que está sendo usado como base para criação deste produto através da grade (long)
 * **atributosGrade:** combinação de atributos da grade que geraram este produto.
  * **nome:** nome do atributo da grade (string)
  * **valor:** valor do atributo para este produto (string)
-
-> *A quantidadeEmEstoque e o valorTotalEmEstoque variam de acordo com as entidades informadas como parâmetro.
 
 ### Retorno
 
@@ -51,42 +51,32 @@ POST https://www.vpsa.com.br/apps/api/produtos
 [
    {
       "id":241,
-      "ativo": false,
       "idFornecedores": [55,90,102],
-      "dataAlteracao":"21-01-2013 15:28:05",
       "descricao":"GRANOLA 20G",
       "especificacao":"GRANOLA 20G SACHE",
       "codigoBarras":"6445662344598",
       "codigoInterno":"12322",
-      "codigoSistema":"01.0000",
-      "unidade":"UN",
-      "categoria":"273 - ALIMENTOS",
+      "unidade":"UNIDADE",
+      "categoria":273,
       "classificacao":"CONSUMO",
-      "permiteVenda":false,
       "custoReferencial":30,
       "preco":65,
       "descontoMaximo":10.0,
       "comissao":0,
       "margemLucro":30.0,
       "estoqueMaximo":700,
-      "estoqueMinimo":100,
-      "quantidadeEmEstoque":27,
-      "valorTotalEmEstoque":33168
+      "estoqueMinimo":100
    },
    {
       "id":242,
-      "ativo": true,
       "idFornecedores": [10],
-      "dataAlteracao":"22-01-2013 17:21:05",
       "descricao":"CAMISETA AZUL P",
       "especificacao":"CAMISETA POLO AZUL P",
       "codigoBarras":"6465464654567",
       "codigoInterno":"12002",
-      "codigoSistema":"02.0000",
-      "unidade":"UN",
-      "categoria":"273 - VESTUARIO",
+      "unidade":"UNIDADE",
+      "categoria":273,
       "classificacao":"REVENDA",
-      "permiteVenda":true,
       "custoReferencial":28.20,
       "preco":40.50,
       "descontoMaximo":0,
@@ -94,8 +84,6 @@ POST https://www.vpsa.com.br/apps/api/produtos
       "margemLucro":60.0,
       "estoqueMaximo":100,
       "estoqueMinimo":10,
-      "quantidadeEmEstoque":125,
-      "valorTotalEmEstoque":3125,
       "idGrade":289,
       "idProdutoBaseGrade":26085,
       "atributosGrade":[
