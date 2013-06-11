@@ -70,8 +70,8 @@ POST https://www.vpsa.com.br/apps/api/produtos
    {
       "id":242,
       "idFornecedores": [10],
-      "descricao":"CAMISETA AZUL P",
-      "especificacao":"CAMISETA POLO AZUL P",
+      "descricao":"CAMISETA",
+      "especificacao":"CAMISETA",
       "codigoBarras":"6465464654567",
       "codigoInterno":"12002",
       "unidade":"UNIDADE",
