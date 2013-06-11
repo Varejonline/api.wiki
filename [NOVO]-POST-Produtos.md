@@ -12,8 +12,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (String) OBRIGATORIO 
 * **unidade:** nome da unidade principal da categoria produto, podendo assumir um dos seguintes valores:UNIDADE,LITRO,PECA,CAIXA,METRO,METRO_QUADRADO,METRO_CUBICO,CENTIMETRO,QUILOGRAMA,PACOTE,ROLO,TONELADA (string) OBRIGATORIO
 * **custoReferencial:** valor referencial de custo do produto (decimal) OPCIONAL
-* **codigoNcm:** código ncm da mercadoria é obrigatório e tem que ter 2 ou 8 dígitos. (String)
-
+* **codigoNcm:** código ncm da mercadoria é obrigatório e tem que ter 2 ou 8 dígitos,string "numérica", que permite zeros a esquerda. (String)
 Caso a o produto seja  INDUSTRIALIZACAO_PROPRIA ou COMERCIALIZACAO_REVENDA, os campos abaixo podem ser preenchidos. 
 Caso não seja, deve ser retornado um erro caso eles sejam preenchidos com valores diferente de 0. 
 
