@@ -1,22 +1,11 @@
 ### URLs
 
-GET https://www.vpsa.com.br/apps/api/produtos
-
-GET https://www.vpsa.com.br/apps/api/produtos/:id
+POST https://www.vpsa.com.br/apps/api/produtos
 
 ### Parâmetros
+Envie um JSON no corpo da requisição, contendo:
 
-* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
-* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
-* **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
-* **categoria:** id da categoria de produto [veja a API de categorias de produto] ([NOVO] GET categorias produto)
-* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
-
-###Retorno 
-
-* **id:** id do produto (long)
-* **ativo:** indica se o produto está ativo ou não (boolean)
-* **dataAlteracao:** última data de alteração do produto, no formato dd-mm-aaaa hh:mi:ss (string)
+* **descricao:** descrição do produto, contendo nome e sigla da unidade (string)
 * **idsFornecedores:** lista com os ids dos terceiros que são fornecedores do produto  (lista - long)
 * **descricao:** descrição do produto, contendo nome e sigla da unidade (string)
 * **especificacao:** especificação do produto (string)
@@ -44,9 +33,19 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 
 > *A quantidadeEmEstoque e o valorTotalEmEstoque variam de acordo com as entidades informadas como parâmetro.
 
+### Retorno
+
+Sucesso:
+* HTTP STATUS 201 – CREATED
+* Body: id da categoria gerada
+
+Requisição inválida: 
+* HTTP STATUS 400 – BAD REQUEST
+* Body: mensagem de erro
+
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/produtos
+POST https://www.vpsa.com.br/apps/api/produtos
 
 <pre>
 [
