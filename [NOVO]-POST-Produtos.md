@@ -48,7 +48,6 @@ Requisição inválida:
 POST https://www.vpsa.com.br/apps/api/produtos
 
 <pre>
-[
    {
       "id":241,
       "idFornecedores": [55,90,102],
@@ -66,7 +65,8 @@ POST https://www.vpsa.com.br/apps/api/produtos
       "margemLucro":30.0,
       "estoqueMaximo":700,
       "estoqueMinimo":100
-   },
+   }
+ou
    {
       "id":242,
       "idFornecedores": [10],
@@ -97,5 +97,4 @@ POST https://www.vpsa.com.br/apps/api/produtos
          }
       ]
    }
-]
 </pre>
