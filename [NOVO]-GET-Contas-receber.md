@@ -22,6 +22,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar/:id
 * **idTerceiro:** id do terceiro a quem a conta será paga (long)
 * **valor:** valor da conta (decimal)
 * **dataVencimento:** data de vencimento da conta (string)
+* **dataEmissao:** data de emissão da conta a receber (string)
 * **numeroParcela:** número desta parcela (long)
 * **totalParcelas:** número total de parcelas (long)
 * **numeroDocumento:** número de documento da conta (string)
@@ -51,6 +52,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
       "idTerceiro":12,
       "valor":5834.72,
       "dataVencimento":"06-07-2012",
+      "dataEmissao":"06-06-2012",
       "numeroParcela":1,
       "totalParcelas":2,
       "numeroDocumento":"00332187300000002940",
@@ -79,6 +81,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
       "idTerceiro":12,
       "valor":850.0,
       "dataVencimento":"06-08-2012",
+      "dataEmissao":"01-01-2012",
       "numeroParcela":2,
       "totalParcelas":2,
       "numeroDocumento":"248",
