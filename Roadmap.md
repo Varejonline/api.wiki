@@ -1,5 +1,9 @@
 Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas definidas aqui são apenas previsões da disponibilização em produção e podem ser alteradas. Geralmente, as alterações são efetuadas nas terças e quintas-feiras à noite.
 
+### 20/06/2013
+
+ * [GET Produtos]([NOVO2]GET-produtos) : adicionado campo idFabricante, que retorno o ID do terceiro que fabrica o produto (se existir)
+
 
 ### Data a ser definida
 
@@ -7,7 +11,6 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
  * [GET Contas Pagar]([NOVO]GET-contas-pagar) : adicionado novo campo "composicaoValorBaixa" que indica como a baixa foi paga entre dinheiro, cheque e outras formas de pagamento.
  * [GET Contas Receber]([NOVO]GET-contas-receber) : adicionado novo campo "composicaoValorBaixa" que indica como a baixa foi paga entre dinheiro, cheque, cartões e outras formas de pagamento.
  * [POST Grade Produtos]([NOVO]POST-Grade-produtos) : Novo API que permite a criação de novas Grades de Produtos
-
 
 
 
