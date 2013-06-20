@@ -2,7 +2,7 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
 ### 20/06/2013
 
- * [GET Produtos]([NOVO2]GET-produtos) : adicionado campo idFabricante, que retorno o ID do terceiro que fabrica o produto (se existir)
+ * [GET Produtos]([NOVO2] GET-produtos) : adicionado campo idFabricante, que retorno o ID do terceiro que fabrica o produto (se existir)
 
 
 ### Data a ser definida
