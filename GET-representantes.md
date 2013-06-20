@@ -15,6 +15,7 @@ GET https://www.vpsa.com.br/apps/api/representantes/:id
 * **id:** id do representante (long)
 * **nome:** nome do representante (string)
 * **dataAlteracao:** última data de alteração do representate, no formato dd-mm-aaaa hh:mi:ss (string)
+* **ativo:** indica se o representante está ativo sim ou não (booleano)
 
 
 ### Exemplo
@@ -25,11 +26,13 @@ GET https://www.vpsa.com.br/apps/api/representantes
 [
    {
       "id":1,
+      "ativo":true,
       "nome":"Primeiro Representate da Silva",
       "dataAlteracao":"20-01-2013 11:44:45"
    },
    {
       "id":2,
+      "ativo":true,
       "nome":"Segundo Representante da Silva",
       "dataAlteracao":"20-01-2013 18:36:22"
    }
