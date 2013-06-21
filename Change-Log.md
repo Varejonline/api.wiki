@@ -3,7 +3,7 @@ Veja abaixo as últimas alterações da API.
 
 ### 20/06/2013
 
- * [GET Produtos]([NOVO2] GET-produtos) : adicionado campo idFabricante, que retorno o ID do terceiro que fabrica o produto (se existir)
+ * [GET Produtos](GET-produtos) : adicionado campo idFabricante, que retorno o ID do terceiro que fabrica o produto (se existir)
 
 ### 29/05/2013
 
@@ -25,7 +25,7 @@ Veja abaixo as últimas alterações da API.
  * [GET Contas Receber](GET-contas-receber) : alterada máscara de campo de data para dd-mm-aaaa
 
 ### 15/05/2013
- * [GET Terceiros]([NOVO] GET-terceiros) : adicionado novo atributo "nomeFantasia" para terceiros Pessoa Jurídica
+ * [GET Terceiros](GET-terceiros) : adicionado novo atributo "nomeFantasia" para terceiros Pessoa Jurídica
 
 ### 02/04/2013
  * [GET contas receber](GET contas receber) : incluído novo atributo e filtro para mostrar quando a conta a receber foi atualizado pela última vez
