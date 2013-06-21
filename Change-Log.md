@@ -1,12 +1,17 @@
 Veja abaixo as últimas alterações da API.
 
-### 18/05/2013
 
- * [GET Representantes](GET-representantes): inclusão do atributo ativo para indicar se o representante está ativo ou não
+### 20/06/2013
+
+ * [GET Produtos]([NOVO2] GET-produtos) : adicionado campo idFabricante, que retorno o ID do terceiro que fabrica o produto (se existir)
 
 ### 29/05/2013
 
  * [GET Produtos](GET-produtos): inclusão do atributo "idsFornecedores" que retorna uma lista com os ids dos terceiros fornecedores do produto
+
+### 18/05/2013
+
+ * [GET Representantes](GET-representantes): inclusão do atributo ativo para indicar se o representante está ativo ou não
 
 ### 17/05/2013
  * [POST Pedidos](POST-pedidos) : adicionado novo atributo opcional "vendaConsumidorFinal" para indicar se a venda será feita para um consumidor final, além do cálculo dos tributos de IPI e ICMS ST ao receber um POST de pedido
