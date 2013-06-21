@@ -1,10 +1,5 @@
 Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas definidas aqui são apenas previsões da disponibilização em produção e podem ser alteradas. Geralmente, as alterações são efetuadas nas terças e quintas-feiras à noite.
 
-### 20/06/2013
-
- * [GET Produtos]([NOVO2] GET-produtos) : adicionado campo idFabricante, que retorno o ID do terceiro que fabrica o produto (se existir)
-
-
 ### Data a ser definida
 
  * [GET Pedidos]([NOVO] GET-pedidos) : adicionado campo que indica o valor de custo (quando o item vendido custou para a empresa)
