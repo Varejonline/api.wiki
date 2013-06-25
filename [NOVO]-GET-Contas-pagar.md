@@ -29,7 +29,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar/:id
 * **baixada:** indica se já foi dada a baixa da conta (boolean)
 * **valorBaixado:** valor pago ao terceiro, caso a conta esteja baixada (decimal)
 * **dataBaixa:** data em que foi dada a baixa da conta (string)
-* **composicaoBaixa:** mostra como o pagamento foi dividido entre cartão, cheque, dinheiro ou outras formas de pagamento
+* **composicaoValorBaixado:** mostra como o pagamento foi dividido entre cartão, cheque, dinheiro ou outras formas de pagamento
  * **dinheiro:** valor pago em dinheiro (decimal)
  * **cheque:** valor pago em cheque(decimal)
  * **cartao:** valor pago em cartão(decimal)
@@ -59,7 +59,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
       "baixada":true,
       "valorBaixado":5834.72,
       "dataBaixa":"05-07-2012"
-      "composicaoBaixa":[
+      "composicaoValorBaixado":[
           "dinheiro":834.72,
           "cheque":0,
           "cartao":5000.00,
