@@ -7,7 +7,7 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
  * [GET Contas Receber]([NOVO] GET-contas-receber) : adicionado novo campo "composicaoValorBaixa" que indica como a baixa foi paga entre dinheiro, cheque, cartões e outras formas de pagamento.
  * [GET Entradas]([NOVO] GET Entradas) : Adicionado campo que indica o tipo de operação que gerou a entrada de estoque
 
-### Data a ser definida
+### 27/06/2013
 
 
  * [POST Grades Produtos]([NOVO] POST-Grades-produtos) : Nova API que permite a criação de novas Grades de Produtos
