@@ -14,8 +14,8 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
  * [POST Categorias Produto]([NOVO] POST-Categorias-Produto) : Nova API que permite a criação de novas Categorias de Produto
  * [POST Categorias Servico]([NOVO] POST-Categorias-Servico) : Novo API que permite a criação de novas Categorias de Serviço
  * [POST Produtos]([NOVO] POST-Produtos) : Novo API que permite a criação de novos produtos
- * [POST Tabelas Preco Produto]([NOVO] PUT-Tabelas-Preco-Produtos) : Novo API que permite criar ou atualizar preços de produtos em uma tabela de preço
- * [POST Tabelas Preco Servicos]([NOVO] PUT-Tabelas-Preco-servicos) : Novo API que permite criar ou atualizar preços de serviços em uma tabela de preço
+ * [PUT Tabelas Preco Produto]([NOVO] PUT-Tabelas-Preco-Produtos) : Novo API que permite criar ou atualizar preços de produtos em uma tabela de preço
+ * [PUT Tabelas Preco Servicos]([NOVO] PUT-Tabelas-Preco-servicos) : Novo API que permite criar ou atualizar preços de serviços em uma tabela de preço
  * [GET Devolucoes]([NOVO] GET Devolucoes) : Nova API que permite visualizar as devoluções de pedidos de venda que ocorreram
 
 
