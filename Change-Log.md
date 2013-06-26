@@ -3,10 +3,10 @@ Veja abaixo as últimas alterações da API.
 
 ###25/06/2013
 
- * [GET Pedidos]([NOVO] GET-pedidos) : adicionado campo que indica o valor de custo (quando o item vendido custou para a empresa)
- * [GET Contas Pagar]([NOVO] GET-contas-pagar) : adicionado novo campo "composicaoValorBaixa" que indica como a baixa foi paga entre dinheiro, cheque e outras formas de pagamento.
- * [GET Contas Receber]([NOVO] GET-contas-receber) : adicionado novo campo "composicaoValorBaixa" que indica como a baixa foi paga entre dinheiro, cheque, cartões e outras formas de pagamento.
- * [GET Entradas]([NOVO] GET Entradas) : Adicionado campo que indica o tipo de operação que gerou a entrada de estoque
+ * [GET Pedidos](GET-pedidos) : adicionado campo que indica o valor de custo (quando o item vendido custou para a empresa)
+ * [GET Contas Pagar]([GET-contas-pagar) : adicionado novo campo "composicaoValorBaixa" que indica como a baixa foi paga entre dinheiro, cheque e outras formas de pagamento.
+ * [GET Contas Receber](GET-contas-receber) : adicionado novo campo "composicaoValorBaixa" que indica como a baixa foi paga entre dinheiro, cheque, cartões e outras formas de pagamento.
+ * [GET Entradas](GET Entradas) : Adicionado campo que indica o tipo de operação que gerou a entrada de estoque
 
 ### 20/06/2013
 
