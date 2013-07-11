@@ -1,6 +1,6 @@
 Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas definidas aqui são apenas previsões da disponibilização em produção e podem ser alteradas. Geralmente, as alterações são efetuadas nas terças e quintas-feiras à noite.
 
-### 02/07/2013
+### Data a ser definida
 
 
  * [POST Grades Produtos]([NOVO] POST-Grades-produtos) : Nova API que permite a criação de novas Grades de Produtos
