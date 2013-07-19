@@ -19,7 +19,6 @@ Caso não seja, deve ser retornado um erro caso eles sejam preenchidos com valor
 * **descontoMaximo:** porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal) OPCIONAL
 * **comissao:** comissão percentual recebida pelo representante na venda do produto (decimal) OPCIONAL
 * **preco:** preço padrão do produto (decimal) OPCIONAL
-* **codigoBarras:** código de barras do produto (string)
 * **idsFornecedores:** lista com os ids dos terceiros que são fornecedores do produto  (lista - long) OPCIONAL
 * **especificacao:** especificação do produto (string) OPCIONAL
 * **codigoBarras:** código de barras do produto (string) OPCIONAL
@@ -48,7 +47,6 @@ POST https://www.vpsa.com.br/apps/api/produtos
 
 <pre>
    {
-      "id":241,
       "idFornecedores": [55,90,102],
       "descricao":"GRANOLA 20G",
       "especificacao":"GRANOLA 20G SACHE",
@@ -70,7 +68,6 @@ POST https://www.vpsa.com.br/apps/api/produtos
    }
 ou
    {
-      "id":242,
       "idFornecedores": [10],
       "descricao":"CAMISETA",
       "especificacao":"CAMISETA",
