@@ -35,7 +35,8 @@ GET https://www.vpsa.com.br/apps/api/categorias-produto
       "metodoControle":"ESTOCAVEL",
       "classificacao":"REVENDA",
       "unidade":"UN",
-      "ativo": true
+      "ativo": true,
+      "dataAlteracao": "31-07-2013 11:13:04"
    },
    {
       "id":2,
@@ -45,7 +46,8 @@ GET https://www.vpsa.com.br/apps/api/categorias-produto
       "classificacao":"REVENDA",
       "unidade":"UN",
       "categoriaPai": 1,
-      "ativo": true
+      "ativo": true,
+      "dataAlteracao": "31-07-2011 10:10:00"
    },
    {
       "id":3,
@@ -55,7 +57,8 @@ GET https://www.vpsa.com.br/apps/api/categorias-produto
       "classificacao":"REVENDA",
       "unidade":"UN",
       "categoriaPai": 1,
-      "ativo": false
+      "ativo": false,
+      "dataAlteracao": "01-01-2013 02:55:14"
    },
    {
       "id":4,
@@ -65,7 +68,8 @@ GET https://www.vpsa.com.br/apps/api/categorias-produto
       "classificacao":"REVENDA",
       "unidade":"UN",
       "categoriaPai": 3,
-      "ativo": true
+      "ativo": true,
+      "dataAlteracao": "01-01-2013 02:55:13"
    },
    {
       "id":5,
@@ -74,6 +78,7 @@ GET https://www.vpsa.com.br/apps/api/categorias-produto
       "metodoControle":"ESTOCAVEL",
       "classificacao":"REVENDA",
       "unidade":"UN",
-      "ativo": true
+      "ativo": true,
+      "dataAlteracao": "01-01-2011 01:01:15"
    }
 ]</pre>
