@@ -2,7 +2,7 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
 ### 02/07/2013
 
- * [GET Produtos]([NOVO] GET ProdutSo) : Adicionados novos campos: origem, metodoControle e codigoNCM
+ * [GET Produtos]([NOVO] GET Produtos) : Adicionados novos campos: origem, metodoControle e codigoNCM
  * [GET Categorias Produto]([NOVO] GET-Categorias-Produto) : Adicionados novos campos: origem, metodoControle, codigoNCM, classificacao, dataAlteracao, unidade e possibilidade de utilizar o filtro "alteradoApos"
 
 ### Data a ser definida
