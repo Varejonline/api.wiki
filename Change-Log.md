@@ -1,6 +1,12 @@
 Veja abaixo as últimas alterações da API.
 
 
+###29/07/2013
+
+ * [GET Contas Pagar](GET-Contas-Pagar) : Adicionado parâmetro que permite especificar se o filtro de data (desde e até) será aplicado na data de emissão, vencimento ou baixa da conta a pagar.
+ * [GET Contas Receber](GET-Contas-Receber) : Adicionado parâmetro que permite especificar se o filtro de data (desde e até) será aplicado na data de emissão, vencimento ou baixa da conta a receber.
+
+
 ###25/06/2013
 
  * [GET Pedidos](GET-pedidos) : adicionado campo que indica o valor de custo (quando o item vendido custou para a empresa)
