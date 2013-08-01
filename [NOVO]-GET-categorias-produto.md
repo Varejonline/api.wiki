@@ -41,18 +41,27 @@ GET https://www.vpsa.com.br/apps/api/categorias-produto
    {
       "id":3,
       "nome":"TÊNIS",
+      "origem":0,
+      "metodoControle":"ESTOCAVEL",
+      "unidade":"UN",
       "categoriaPai": 1,
       "ativo": false
    },
    {
       "id":4,
       "nome":"TÊNIS NIKE",
+      "origem":1,
+      "metodoControle":"LOTE",
+      "unidade":"UN",
       "categoriaPai": 3,
       "ativo": true
    },
    {
       "id":5,
       "nome":"MERCEARIA",
+      "origem":0,
+      "metodoControle":"ESTOCAVEL",
+      "unidade":"UN",
       "ativo": true
    }
 ]</pre>
