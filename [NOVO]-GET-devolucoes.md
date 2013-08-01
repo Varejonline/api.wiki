@@ -9,7 +9,8 @@ GET https://www.vpsa.com.br/apps/api/devolucoes/:id
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
 * **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
-* **data:** data de realização da devolução (string)
+* **desde:** [veja o filtro de datas] (Filtro-de-Datas)
+* **ate:** [veja o filtro de datas] (Filtro-de-Datas)
 * **produto:** id do produto devolvido (long)
 
 ### Retorno
