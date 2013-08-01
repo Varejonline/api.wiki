@@ -30,11 +30,17 @@ GET https://www.vpsa.com.br/apps/api/categorias-produto
    {
       "id":1,
       "nome":"CALÇADOS",
+      "origem":0,
+      "metodoControle":"ESTOCAVEL",
+      "unidade":"UN",
       "ativo": true
    },
    {
       "id":2,
       "nome":"SANDÁLIAS",
+      "origem":0,
+      "metodoControle":"ESTOCAVEL",
+      "unidade":"UN",
       "categoriaPai": 1,
       "ativo": true
    },
