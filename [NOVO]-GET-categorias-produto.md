@@ -19,6 +19,7 @@ GET https://www.vpsa.com.br/apps/api/categorias-produto/:id
 * **origem:** número de 0 a 7 que representa a origem do produto segundo a receita federal (long) [veja a lista de Origens] (Origens)
 * **unidade:** sigla da unidade de venda sugerida aos produtos associados com a categoria (string)
 * **metodoControle:** método de controle de estoque do produto, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (string)
+* **classificacao:** classificacao da categoria a ser sugerida a seus produtos, que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
 * **categoriaPai:** id da categoria de produtos pai, caso houver alguma categoria em um nível hierárquico acima (long)
 
 ### Exemplo
@@ -32,6 +33,7 @@ GET https://www.vpsa.com.br/apps/api/categorias-produto
       "nome":"CALÇADOS",
       "origem":0,
       "metodoControle":"ESTOCAVEL",
+      "classificacao":"REVENDA",
       "unidade":"UN",
       "ativo": true
    },
@@ -40,6 +42,7 @@ GET https://www.vpsa.com.br/apps/api/categorias-produto
       "nome":"SANDÁLIAS",
       "origem":0,
       "metodoControle":"ESTOCAVEL",
+      "classificacao":"REVENDA",
       "unidade":"UN",
       "categoriaPai": 1,
       "ativo": true
@@ -49,6 +52,7 @@ GET https://www.vpsa.com.br/apps/api/categorias-produto
       "nome":"TÊNIS",
       "origem":0,
       "metodoControle":"ESTOCAVEL",
+      "classificacao":"REVENDA",
       "unidade":"UN",
       "categoriaPai": 1,
       "ativo": false
@@ -58,6 +62,7 @@ GET https://www.vpsa.com.br/apps/api/categorias-produto
       "nome":"TÊNIS NIKE",
       "origem":1,
       "metodoControle":"LOTE",
+      "classificacao":"REVENDA",
       "unidade":"UN",
       "categoriaPai": 3,
       "ativo": true
@@ -67,6 +72,7 @@ GET https://www.vpsa.com.br/apps/api/categorias-produto
       "nome":"MERCEARIA",
       "origem":0,
       "metodoControle":"ESTOCAVEL",
+      "classificacao":"REVENDA",
       "unidade":"UN",
       "ativo": true
    }
