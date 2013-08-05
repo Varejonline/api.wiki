@@ -2,8 +2,8 @@ Veja abaixo as últimas alterações da API.
 
 ### 02/07/2013
 
- * [GET Produtos]([NOVO] GET Produtos) : Adicionados novos campos: origem, metodoControle e codigoNCM
- * [GET Categorias Produto]([NOVO] GET-Categorias-Produto) : Adicionados novos campos: origem, metodoControle, codigoNCM, classificacao, dataAlteracao, unidade e possibilidade de utilizar o filtro "alteradoApos"
+ * [GET Produtos](GET Produtos) : Adicionados novos campos: origem, metodoControle e codigoNCM
+ * [GET Categorias Produto](GET-Categorias-Produto) : Adicionados novos campos: origem, metodoControle, codigoNCM, classificacao, dataAlteracao, unidade e possibilidade de utilizar o filtro "alteradoApos"
 
 
 ###25/06/2013
