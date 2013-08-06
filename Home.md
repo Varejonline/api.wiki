@@ -34,12 +34,12 @@
  * [GET notas-mercadoria](wiki/GET-notas-mercadoria)
  * [GET notas-servico](wiki/GET-notas-servico)
 * Operacionais
-
  * [GET balancos-estoque](wiki/GET balancos-estoque)
  * [POST balancos-estoque](wiki/POST balancos-estoque)
  * [GET classificacoes-clientes](wiki/GET classificacoes-clientes)
  * [GET categorias-produto](wiki/GET categorias-produto)
  * [GET categorias-servico](wiki/GET categorias-servico)
+ * [GET devolucoes](wiki/GET devolucoes)
  * [GET entradas](wiki/GET entradas)
  * [GET grades](wiki/GET-grades)
  * [GET pedidos](wiki/GET pedidos)
