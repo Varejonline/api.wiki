@@ -8,7 +8,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **nome:** nome da categoria produto (string)
 
 * **unidade:** sigla da unidade de medida utilizada pelo produto (string)
-* **origem:** número de 0 a 7 que representa a origem a ser sugerida aos produtos da categoria, segundo a tabela da receita federal (long) [veja a lista de Origens] (Origens)
+* **origem:** número de 0 a 7 que representa a origem a ser sugerida aos produtos da categoria, segundo a tabela da receita federal (long) [veja a lista de Origens] (Origens-de-Mercadoria)
 * **categoriaPai:** id da categoria de produtos pai, caso houver alguma categoria em um nível hierárquico acima (long) OPCIONAL
 * **classificacao:** classificação da categoria de produtos, que indica a finalidade para a qual seus produtos serão utilizados. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
 * **metodoControle:** método de controle de estoque a ser sugerido aos produtos associados à categoria, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (string)
