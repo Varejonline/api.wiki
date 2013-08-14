@@ -71,10 +71,10 @@ POST https://www.vpsa.com.br/apps/api/produtos
       "ativo":true
    }
 
-<pre>
+</pre>
 
 f
-</pre>
+<pre>
    {
       "idFornecedores": [10],
       "descricao":"CAMISETA",
