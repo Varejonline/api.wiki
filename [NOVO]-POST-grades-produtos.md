@@ -1,6 +1,6 @@
 ### URL
 
-POST https://www.vpsa.com.br/apps/api/grades produtos
+POST https://www.vpsa.com.br/apps/api/grades
 
 ### Parâmetros
 
