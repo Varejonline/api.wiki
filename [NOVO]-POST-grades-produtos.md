@@ -25,7 +25,7 @@ Exemplo de retorno:
 }
 </pre>
 
-Sucesso:
+_Sucesso:_
 * HTTP STATUS 201 – CREATED
 * Body:
 <pre>
@@ -36,7 +36,7 @@ Sucesso:
 }
 </pre>
 
-Requisição inválida: 
+_Requisição inválida: _
 * HTTP STATUS 400 – BAD REQUEST
 * Body: 
 <pre>
