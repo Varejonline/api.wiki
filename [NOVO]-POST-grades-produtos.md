@@ -11,7 +11,7 @@ Envie um JSON no corpo da requisição, contendo:
  * **valores:** lista de valores possíveis para o atributo (string)
 
 ### Retorno
-
+Retorna Json com informações da operação realizada
  * **idRecurso:** id de identificação do recurso
  * **codigoMensagem:** Código de identificação do resultado da operação
  * **mensagem:** Mensagem do resultado da operação
