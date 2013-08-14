@@ -27,7 +27,6 @@ POST https://www.vpsa.com.br/apps/api/grades produtos
 'Content-Type'='application/json'
 
 <pre>
-[
    {
       "nome":"BLUSA",
       "atributos":[
@@ -41,5 +40,4 @@ POST https://www.vpsa.com.br/apps/api/grades produtos
          }
       ]
    }
-]
 </pre>
