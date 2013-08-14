@@ -45,7 +45,7 @@ Requisição inválida:
 
 ### Exemplo
 
-PUT https://www.vpsa.com.br/apps/api/produtos
+PUT https://www.vpsa.com.br/apps/api/produtos/1
 
 <pre>
 [
