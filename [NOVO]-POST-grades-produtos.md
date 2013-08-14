@@ -40,13 +40,6 @@ POST https://www.vpsa.com.br/apps/api/grades
 
 
 ### Exemplo de retorno:
-<pre>
-{
-      "idRecurso": 1,
-      "codigoMensagem": 0,
-      "mensagem": "Operação realizada com sucesso."
-}
-</pre>
 
 _Sucesso:_
 * HTTP STATUS 201 – CREATED
