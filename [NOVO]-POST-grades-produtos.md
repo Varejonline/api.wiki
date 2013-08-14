@@ -16,6 +16,12 @@ Sucesso:
 * HTTP STATUS 201 – CREATED
 * Body: id da provisão gerada
 
+ * **idRecurso:** id de identificação do recurso
+ * **codigoMensagem:** Código de identificação 
+ * **mensagem:** Mensagem 
+
+Exemplo de retorno com sucesso:
+
 <pre>
 {
       "idRecurso": 1,
