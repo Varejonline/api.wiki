@@ -2,6 +2,7 @@
 
 * **0:** Operação realizada com sucesso.
 * **3:** Objeto nulo.
+* **42:** Objeto já existe.
 
 ### Produto
 * **10:** Produto sem descrição.
@@ -27,20 +28,13 @@
 
 ### Grade
 * **32:** Grade sem id.
+* **33:** Grade sem nome.
+* **34:** Grade sem atributos.
+* **35:** Grade com atributo inexistente.
 
-
-	
-	public static final Long GRADE_SEM_ID = 32L;
-	public static final Long GRADE_SEM_NOME = 33L;
-	public static final Long GRADE_SEM_ATRIBUTOS = 34L;
-	public static final Long GRADE_ATRIBUTO_INEXISTENTE = 35L;
-	
-	public static final Long CATEGORIA_SEM_NOME = 51L;
-	public static final Long CATEGORIA_UNIDADE_INVALIDA = 52L;
-	public static final Long CATEGORIA_CLASSIFICACAO_INVALIDA = 53L;
-	public static final Long CATEGORIA_ORIGEM_INVALIDA = 54L;
-	public static final Long CATEGORIA_METODO_CONTROLE_INVALIDA = 55L;
-
-
-* **42:** Objeto já existe.
-
+### Categoria
+* **51:** Categoria sem nome.
+* **52:** Categoria com unidade inválida.
+* **53:** Categoria com classificação inválida.
+* **54:** Categoria com origem inválida.
+* **55:** Categoria com método de controle inválido.
