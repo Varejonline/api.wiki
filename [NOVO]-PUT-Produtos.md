@@ -49,7 +49,6 @@ Requisição inválida:
 PUT https://www.vpsa.com.br/apps/api/produtos/1
 
 <pre>
-[
    {
       "idFornecedores": [55,90,102],
       "descricao":"GRANOLA 20G",
@@ -68,8 +67,12 @@ PUT https://www.vpsa.com.br/apps/api/produtos/1
       "comissao":0,
       "margemLucro":30.0,
       "estoqueMaximo":700,
-      "estoqueMinimo":100
-   },
+      "estoqueMinimo":100,
+      "ativo":true
+   }
+</pre>
+
+<pre>
    {
       "idFornecedores": [10],
       "descricao":"CAMISETA",
@@ -91,6 +94,7 @@ PUT https://www.vpsa.com.br/apps/api/produtos/1
       "estoqueMinimo":10,
       "idGrade":289,
       "idProdutoBaseGrade":26085,
+      "ativo":true,
       "atributosGrade":[
          {
             "nome":"COR",
@@ -102,5 +106,4 @@ PUT https://www.vpsa.com.br/apps/api/produtos/1
          }
       ]
    }
-]
 </pre>
