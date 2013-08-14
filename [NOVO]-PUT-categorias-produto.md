@@ -1,6 +1,6 @@
 ### URL
 
-POST https://www.vpsa.com.br/apps/api/categorias-produto
+PUT https://www.vpsa.com.br/apps/api/categorias-produto/:id_categoria_produto
 
 ### Parâmetros
 
@@ -25,7 +25,7 @@ Requisição inválida:
 
 ### Exemplo
 
-PUT https://www.vpsa.com.br/apps/api/categorias-produto
+PUT https://www.vpsa.com.br/apps/api/categorias-produto/1
 
 'Content-Type'='application/json'
 
