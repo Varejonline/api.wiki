@@ -12,16 +12,22 @@ Envie um JSON no corpo da requisição, contendo:
 
 ### Retorno
 
-Sucesso:
-* HTTP STATUS 201 – CREATED
-* Body:
-
  * **idRecurso:** id de identificação do recurso
  * **codigoMensagem:** Código de identificação do resultado da operação
  * **mensagem:** Mensagem do resultado da operação
 
-Exemplo de retorno com sucesso:
+Exemplo de retorno:
+<pre>
+{
+      "idRecurso": 1,
+      "codigoMensagem": 0,
+      "mensagem": "Operacao realizada com sucesso."
+}
+</pre>
 
+Sucesso:
+* HTTP STATUS 201 – CREATED
+* Body:
 <pre>
 {
       "idRecurso": 1,
@@ -32,7 +38,15 @@ Exemplo de retorno com sucesso:
 
 Requisição inválida: 
 * HTTP STATUS 400 – BAD REQUEST
-* Body: mensagem de erro
+* Body: 
+<pre>
+{
+      "idRecurso": 1,
+      "codigoMensagem": 0,
+      "mensagem": "Operacao realizada com sucesso."
+}
+</pre>
+
 
 ### Exemplo
 
