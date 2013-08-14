@@ -2,7 +2,6 @@
 * **0:** Operação realizada com sucesso.
 
 ### **Erros**
-
 * **3:** Objeto nulo.
 * **42:** Objeto já existe.
 
