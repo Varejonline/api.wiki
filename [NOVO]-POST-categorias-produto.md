@@ -5,13 +5,12 @@ POST https://www.vpsa.com.br/apps/api/categorias-produto
 ### Parâmetros
 
 Envie um JSON no corpo da requisição, contendo:
-* **nome:** nome da categoria produto (string)
-
-* **unidade:** sigla da unidade de medida utilizada pelo produto (string)
-* **origem:** número de 0 a 7 que representa a origem a ser sugerida aos produtos da categoria, segundo a tabela da receita federal (long) [veja a lista de Origens] (Origens-de-Mercadoria)
-* **categoriaPai:** id da categoria de produtos pai, caso houver alguma categoria em um nível hierárquico acima (long) OPCIONAL
-* **classificacao:** classificação da categoria de produtos, que indica a finalidade para a qual seus produtos serão utilizados. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
-* **metodoControle:** método de controle de estoque a ser sugerido aos produtos associados à categoria, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (string)
+* **nome:** nome da categoria de produtos (string) _(obrigatório)_
+* **unidade:** sigla da unidade de medida utilizada pelos produtos desta categoria (string) _(obrigatório)_
+* **origem:** número de 0 a 7 que representa a origem a ser sugerida aos produtos da categoria, segundo a tabela da receita federal (long) _(obrigatório)_ [veja a lista de Origens] (Origens-de-Mercadoria)
+* **categoriaPai:** id da categoria de produtos pai, caso a nova categoria a ser criada for uma subcategoria de uma outra categoria de produtos já existente(long) _(opcional)_
+* **classificacao:** classificação a ser sugerida aos produtos desta categoria, que indica a finalidade para a qual eles serão utilizados. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)_(obrigatório)_
+* **metodoControle:** método de controle de estoque a ser sugerido aos produtos associados à categoria, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (string) _(obrigatório)_
 
 ### Retorno
 
