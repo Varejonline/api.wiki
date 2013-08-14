@@ -12,7 +12,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 ### Retorno
 Retorna Json com informações da operação realizada, contendo:
- * **idRecurso:** id de identificação do recurso
+ * **idRecurso:** id de identificação do recurso criado/atualizado
  * **codigoMensagem:** Código de identificação da operação realizada
  * **mensagem:** Mensagem da operação realizada
 
