@@ -39,12 +39,12 @@ POST https://www.vpsa.com.br/apps/api/grades
 </pre>
 
 
-Exemplo de retorno:
+### Exemplo de retorno:
 <pre>
 {
       "idRecurso": 1,
       "codigoMensagem": 0,
-      "mensagem": "Operacao realizada com sucesso."
+      "mensagem": "Operação realizada com sucesso."
 }
 </pre>
 
@@ -55,7 +55,7 @@ _Sucesso:_
 {
       "idRecurso": 1,
       "codigoMensagem": 0,
-      "mensagem": "Operacao realizada com sucesso."
+      "mensagem": "Operação realizada com sucesso."
 }
 </pre>
 
