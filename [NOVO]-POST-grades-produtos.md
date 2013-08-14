@@ -12,7 +12,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 ### Retorno
 Retorna um Json com informações do resultado da operação realizada, contendo:
- * **idRecurso:** id de identificação do recurso criado/atualizado
+ * **idRecurso:** id da grade gerada.
  * **codigoMensagem:** Código de identificação da operação realizada. [veja a lista de Códigos] (Retorno-API)
  * **mensagem:** Mensagem da operação realizada
 
@@ -58,7 +58,7 @@ _Requisição inválida:_
 <pre>
 {
       "idRecurso": 0,
-      "codigoMensagem": 42,
+      "codigoMensagem": 33,
       "mensagem": "Grade sem nome"
 }
 </pre>
