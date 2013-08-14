@@ -1,24 +1,17 @@
-###Códigos
+### Códigos comuns
 
 * **0:** Operação realizada com sucesso.
 * **3:** Objeto nulo.
+
+### Produto
+* **10:** Produto sem descrição.
+* **11:** Produto sem categoria.
+* **12:** Produto sem ncm.
+* **13:** Produto com ncm inválido.
+* **14:** Produto sem classificação.
+* **15:** Produto com classificação inválida.
+
 * **42:** Objeto já existe.
-* **3:** Nacional, mercadoria ou bem com Conteúdo de Importação superior a 40% (quarenta por cento).
-* **4:** Nacional, cuja produção tenha sido feita em conformidade com os processos produtivos básicos de que tratam o Decreto-Lei nº 288/67, e as Leis nº 8.248/91, 8.387/91, 10.176/01 e 11 . 4 8 4 / 0 7.
-* **5:** Nacional, mercadoria ou bem com Conteúdo de Importação inferior ou igual a 40% (quarenta por cento).
-* **6:** Estrangeira - Importação direta, sem similar nacional, constante em lista de Resolução CAMEX.
-* **7:** Estrangeira - Adquirida no mercado interno, sem similar nacional, constante em lista de Resolução CAMEX.
-
-
-	public static final Long CODIGO_SUCESSO = 0L;
-	public static final Long OBJETO_NULO = 3L;
-	public static final Long CODIGO_ERRO_SOLICITAR_PUT = 42L;
-	
-	public static final Long PRODUTO_SEM_DESCRICAO = 10L;
-	public static final Long PRODUTO_SEM_CATEGORIA = 11L;
-	public static final Long PRODUTO_SEM_NCM = 12L;
-	public static final Long PRODUTO_NCM_INVALIDO = 13L;
-	public static final Long PRODUTO_SEM_CLASSIFICACAO = 14L;
 	public static final Long PRODUTO_CLASSIFICACAO_INVALIDA = 15L;
 	public static final Long PRODUTO_SEM_ORIGEM = 16L;
 	public static final Long PRODUTO_ORIGEM_INVALIDA = 17L;
