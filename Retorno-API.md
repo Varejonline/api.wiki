@@ -17,17 +17,18 @@
 * **20:** Produto sem unidade.
 * **21:** Produto com unidade inválida.
 * **22:** Produto com fornecedor inválido.
-* **23:** Produto .
+* **23:** Produto base da grade inválido.
+* **24:** Atributos de grade inválidos.
+* **25:** Grade inválida.
+* **26:** Grade inativa.
+* **27:** Grade desatualizada.
+* **28:** Valores dos atributos de grade são inválidos.
+* **29:** Categoria não encontrada.
 
-* **42:** Objeto já existe.
+### Grade
+* **32:** Grade sem id.
 
-	public static final Long PRODUTO_BASE_GRADE_INVALIDO = 23L;
-	public static final Long PRODUTO_ATRIBUTOS_GRADE_INVALIDO = 24L;
-	public static final Long PRODUTO_GRADE_INVALIDO = 25L;
-	public static final Long PRODUTO_GRADE_INATIVA = 26L;
-	public static final Long PRODUTO_GRADE_DESATUALIZADO = 27L;
-	public static final Long PRODUTO_ATRIBUTOS_GRADE_VALORES_INVALIDO = 28L;
-	public static final Long PRODUTO_IDCATEGORIA_NAO_ENCONTRADO = 29L;
+
 	
 	public static final Long GRADE_SEM_ID = 32L;
 	public static final Long GRADE_SEM_NOME = 33L;
@@ -39,3 +40,7 @@
 	public static final Long CATEGORIA_CLASSIFICACAO_INVALIDA = 53L;
 	public static final Long CATEGORIA_ORIGEM_INVALIDA = 54L;
 	public static final Long CATEGORIA_METODO_CONTROLE_INVALIDA = 55L;
+
+
+* **42:** Objeto já existe.
+
