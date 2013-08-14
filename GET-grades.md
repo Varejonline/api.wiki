@@ -22,6 +22,7 @@ GET https://www.vpsa.com.br/apps/api/grades/:id
 GET https://www.vpsa.com.br/apps/api/grades
 
 <pre>
+[
    {
       "id":16,
       "nome":"BLUSA",
@@ -36,4 +37,5 @@ GET https://www.vpsa.com.br/apps/api/grades
          }
       ]
    }
+]
 </pre>
