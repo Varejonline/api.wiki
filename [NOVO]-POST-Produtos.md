@@ -126,8 +126,7 @@ _Requisição inválida:_
 <pre>
 {
       "idRecurso": 0,
-      "codigoMensagem": 51,
-      "mensagem": "Categoria sem nome"
+      "codigoMensagem": 10,
+      "mensagem": "Produto sem descrição"
 }
 </pre>
-
