@@ -1,10 +1,12 @@
-### Códigos comuns
+
+
+## Códigos comuns
 
 * **0:** Operação realizada com sucesso.
 * **3:** Objeto nulo.
 * **42:** Objeto já existe.
 
-### Produto
+## Produto
 * **10:** Produto sem descrição.
 * **11:** Produto sem categoria.
 * **12:** Produto sem ncm.
@@ -26,13 +28,13 @@
 * **28:** Valores dos atributos de grade são inválidos.
 * **29:** Categoria não encontrada.
 
-### Grade
+## Grade
 * **32:** Grade sem id.
 * **33:** Grade sem nome.
 * **34:** Grade sem atributos.
 * **35:** Grade com atributo inexistente.
 
-### Categoria
+## Categoria
 * **51:** Categoria sem nome.
 * **52:** Categoria com unidade inválida.
 * **53:** Categoria com classificação inválida.
