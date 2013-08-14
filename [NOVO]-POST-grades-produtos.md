@@ -16,6 +16,29 @@ Retorna Json com informações do resultado da operação realizada, contendo:
  * **codigoMensagem:** Código de identificação da operação realizada. [veja a lista de Códigos] (Retorno-API)
  * **mensagem:** Mensagem da operação realizada
 
+### Exemplo
+
+POST https://www.vpsa.com.br/apps/api/grades produtos
+
+'Content-Type'='application/json'
+
+<pre>
+   {
+      "nome":"BLUSA",
+      "atributos":[
+         {
+            "nome":"CORTE",
+            "valores":["GOLA V", "GOLA U"]
+         },
+         {
+            "nome":"TAMANHO",
+            "valores":["P", "M", "G"]
+         }
+      ]
+   }
+</pre>
+
+
 Exemplo de retorno:
 <pre>
 {
@@ -45,27 +68,4 @@ _Requisição inválida:_
       "codigoMensagem": 42,
       "mensagem": "Grade sem nome"
 }
-</pre>
-
-
-### Exemplo
-
-POST https://www.vpsa.com.br/apps/api/grades produtos
-
-'Content-Type'='application/json'
-
-<pre>
-   {
-      "nome":"BLUSA",
-      "atributos":[
-         {
-            "nome":"CORTE",
-            "valores":["GOLA V", "GOLA U"]
-         },
-         {
-            "nome":"TAMANHO",
-            "valores":["P", "M", "G"]
-         }
-      ]
-   }
 </pre>
