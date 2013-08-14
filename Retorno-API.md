@@ -3,7 +3,6 @@
 * **0:** Operação realizada com sucesso.
 * **3:** Objeto nulo.
 * **42:** Objeto já existe.
-
 * **3:** Nacional, mercadoria ou bem com Conteúdo de Importação superior a 40% (quarenta por cento).
 * **4:** Nacional, cuja produção tenha sido feita em conformidade com os processos produtivos básicos de que tratam o Decreto-Lei nº 288/67, e as Leis nº 8.248/91, 8.387/91, 10.176/01 e 11 . 4 8 4 / 0 7.
 * **5:** Nacional, mercadoria ou bem com Conteúdo de Importação inferior ou igual a 40% (quarenta por cento).
