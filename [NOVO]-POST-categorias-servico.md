@@ -5,9 +5,9 @@ POST https://www.vpsa.com.br/apps/api/categorias-servico
 ### Parâmetros
 
 Envie um JSON no corpo da requisição, contendo:
-* **nome:** nome da categoria serviço(string)
-* **classificacao:** classificacao da categoria de serviço, podendo assumir um dos seguintes valores: SERVICO_ISS, SERVICO_ICMS (string)
-* **unidade:** nome da unidade principal da categoria produto, podendo assumir um dos seguintes valores:UNIDADE,LITRO,PECA,CAIXA,METRO,METRO_QUADRADO,METRO_CUBICO,CENTIMETRO,QUILOGRAMA,PACOTE,ROLO,TONELADA (string)
+* **nome:** nome da categoria serviço(string) _(obrigatório)_
+* **classificacao:** classificacao da categoria de serviço, podendo assumir um dos seguintes valores: SERVICO_ISS, SERVICO_ICMS (string) _(obrigatório)_
+* **unidade:** sigla da unidade de medida utilizada padrão pelo serviço(string) (obrigatório)(string) _(obrigatório)_
 
 ### Retorno
 
