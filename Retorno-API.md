@@ -10,16 +10,17 @@
 * **13:** Produto com ncm inválido.
 * **14:** Produto sem classificação.
 * **15:** Produto com classificação inválida.
+* **16:** Produto sem origem.
+* **17:** Produto com origem inválida.
+* **18:** Produto sem método de controle.
+* **19:** Produto com método de controle inválido.
+* **20:** Produto sem unidade.
+* **21:** Produto com unidade inválida.
+* **22:** Produto com fornecedor inválido.
+* **23:** Produto .
 
 * **42:** Objeto já existe.
-	public static final Long PRODUTO_CLASSIFICACAO_INVALIDA = 15L;
-	public static final Long PRODUTO_SEM_ORIGEM = 16L;
-	public static final Long PRODUTO_ORIGEM_INVALIDA = 17L;
-	public static final Long PRODUTO_SEM_METODO_CONTROLE = 18L;
-	public static final Long PRODUTO_METODO_CONTROLE_INVALIDO = 19L;
-	public static final Long PRODUTO_SEM_UNIDADE = 20L;
-	public static final Long PRODUTO_UNIDADE_INVALIDA = 21L;
-	public static final Long PRODUTO_FORNECEDOR_INVALIDO = 22L;
+
 	public static final Long PRODUTO_BASE_GRADE_INVALIDO = 23L;
 	public static final Long PRODUTO_ATRIBUTOS_GRADE_INVALIDO = 24L;
 	public static final Long PRODUTO_GRADE_INVALIDO = 25L;
