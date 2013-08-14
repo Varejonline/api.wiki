@@ -2,6 +2,7 @@
 * **0:** Operação realizada com sucesso.
 
 ## **Erros**
+_Erros Comuns_
 * **3:** Objeto nulo.
 * **42:** Objeto já existe.
 
@@ -28,13 +29,13 @@ _Produto_
 * **28:** Valores dos atributos de grade são inválidos.
 * **29:** Categoria não encontrada.
 
-- Grade
+_Grade_
 * **32:** Grade sem id.
 * **33:** Grade sem nome.
 * **34:** Grade sem atributos.
 * **35:** Grade com atributo inexistente.
 
-- Categoria
+_Categoria_
 * **51:** Categoria sem nome.
 * **52:** Categoria com unidade inválida.
 * **53:** Categoria com classificação inválida.
