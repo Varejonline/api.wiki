@@ -48,6 +48,7 @@ Requisição inválida:
 POST https://www.vpsa.com.br/apps/api/produtos
 
 <pre>
+[
    {
       "idFornecedores": [55,90,102],
       "descricao":"GRANOLA 20G",
@@ -67,8 +68,7 @@ POST https://www.vpsa.com.br/apps/api/produtos
       "margemLucro":30.0,
       "estoqueMaximo":700,
       "estoqueMinimo":100
-   }
-ou
+   },
    {
       "idFornecedores": [10],
       "descricao":"CAMISETA",
@@ -101,4 +101,5 @@ ou
          }
       ]
    }
+]
 </pre>
