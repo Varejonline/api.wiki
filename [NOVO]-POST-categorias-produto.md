@@ -35,6 +35,7 @@ POST https://www.vpsa.com.br/apps/api/categorias-produto
       "classificacao":"REVENDA",
       "unidade":"CAIXA",
       "metodoControle":"ESTOCAVEL",
-      "origem":0
+      "origem":0,
+      "ativo":true
    }
 </pre>
