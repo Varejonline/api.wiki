@@ -6,8 +6,8 @@ POST https://www.vpsa.com.br/apps/api/categorias-servico
 
 Envie um JSON no corpo da requisição, contendo:
 * **nome:** nome da categoria serviço(string) _(obrigatório)_
-* **classificacao:** classificacao da categoria de serviço, podendo assumir um dos seguintes valores: SERVICO_ISS, SERVICO_ICMS (string) _(obrigatório)_
-* **unidade:** sigla da unidade de medida utilizada padrão pelo serviço(string) (obrigatório)(string) _(obrigatório)_
+* **classificacao:** classificacao da categoria de serviço, que indica se é incidido ICMS ou ISS sobre o serviço prestado. Pode assumir um dos seguintes valores: SERVICO_ISS, SERVICO_ICMS (string) _(obrigatório)_
+* **unidade:** sigla da unidade de medida utilizada padrão pelo serviço(string) (obrigatório)
 
 ### Retorno
 
