@@ -41,9 +41,9 @@ Requisição inválida:
 * Body: 
 <pre>
 {
-      "idRecurso": 1,
-      "codigoMensagem": 0,
-      "mensagem": "Operacao realizada com sucesso."
+      "idRecurso": 0,
+      "codigoMensagem": 42,
+      "mensagem": "Grade sem nome"
 }
 </pre>
 
