@@ -18,7 +18,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 
 ### Exemplo
 
-POST https://www.vpsa.com.br/apps/api/grades produtos
+POST https://www.vpsa.com.br/apps/api/grades
 
 'Content-Type'='application/json'
 
