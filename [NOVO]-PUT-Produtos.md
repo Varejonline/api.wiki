@@ -31,7 +31,7 @@ Caso não seja, os mesmos não devem ser preenchidos com qualquer valor diferent
 * **descontoMaximo:** porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal) _(opcional)_
 * **comissao:** comissão percentual recebida pelo representante na venda do produto (decimal) OPCIONAL
 * **preco:** preço padrão do produto (decimal) OPCIONAL
-* **ativo:** indica se o produto está ativo ou não (boolean)
+* **ativo:** indica se o produto está ativo ou não (boolean) (caso não informado assume valor "true")
 
 
 ### Retorno
