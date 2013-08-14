@@ -16,6 +16,14 @@ Sucesso:
 * HTTP STATUS 201 – CREATED
 * Body: id da provisão gerada
 
+<pre>
+{
+      "idRecurso": 1,
+      "codigoMensagem": 0,
+      "mensagem": "Operacao realizada com sucesso."
+}
+</pre>
+
 Requisição inválida: 
 * HTTP STATUS 400 – BAD REQUEST
 * Body: mensagem de erro
