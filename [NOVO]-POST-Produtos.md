@@ -36,13 +36,10 @@ Caso não seja, os mesmos não devem ser preenchidos com qualquer valor diferent
 
 ### Retorno
 
-Sucesso:
-* HTTP STATUS 201 – CREATED
-* Body: id da categoria gerada
-
-Requisição inválida: 
-* HTTP STATUS 400 – BAD REQUEST
-* Body: mensagem de erro
+Retorna um Json com informações do resultado da operação realizada, contendo:
+ * **idRecurso:** id do produto gerado.
+ * **codigoMensagem:** Código de identificação da operação realizada. [veja a lista de Códigos] (Retorno-API)
+ * **mensagem:** Mensagem da operação realizada
 
 ### Exemplo
 
@@ -108,3 +105,29 @@ POST https://www.vpsa.com.br/apps/api/produtos
       ]
    }
 </pre>
+
+
+### Exemplo de retorno:
+
+_Sucesso:_
+* HTTP STATUS 201 – CREATED
+* Body:
+<pre>
+{
+      "idRecurso": 1,
+      "codigoMensagem": 0,
+      "mensagem": "Operação realizada com sucesso."
+}
+</pre>
+
+_Requisição inválida:_
+* HTTP STATUS 400 – BAD REQUEST
+* Body: 
+<pre>
+{
+      "idRecurso": 0,
+      "codigoMensagem": 51,
+      "mensagem": "Categoria sem nome"
+}
+</pre>
+
