@@ -36,7 +36,7 @@ _Sucesso:_
 }
 </pre>
 
-_Requisição inválida: _
+_Requisição inválida:_
 * HTTP STATUS 400 – BAD REQUEST
 * Body: 
 <pre>
