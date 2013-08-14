@@ -14,11 +14,11 @@ Envie um JSON no corpo da requisição, contendo:
 
 Sucesso:
 * HTTP STATUS 201 – CREATED
-* Body: id da provisão gerada
+* Body:
 
  * **idRecurso:** id de identificação do recurso
- * **codigoMensagem:** Código de identificação 
- * **mensagem:** Mensagem 
+ * **codigoMensagem:** Código de identificação do resultado da operação
+ * **mensagem:** Mensagem do resultado da operação
 
 Exemplo de retorno com sucesso:
 
