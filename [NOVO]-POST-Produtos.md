@@ -5,31 +5,33 @@ POST https://www.vpsa.com.br/apps/api/produtos
 ### Parâmetros
 Envie um JSON no corpo da requisição, contendo:
 
-* **descricao:** descrição do produto (string) OBRIGATORIO 
-* **idCategoria:** categoria à qual o produto pertence (long) OBRIGATORIO 
-* **classificacao:** classificacao do produto, podendo assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)  OBRIGATORIO 
-* **origem:** de 0 a 7 (inteiro) OBRIGATORIO 
-* **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (String) OBRIGATORIO 
-* **unidade:** nome da unidade principal da categoria produto, podendo assumir um dos seguintes valores:UNIDADE,LITRO,PECA,CAIXA,METRO,METRO_QUADRADO,METRO_CUBICO,CENTIMETRO,QUILOGRAMA,PACOTE,ROLO,TONELADA (string) OBRIGATORIO
-* **custoReferencial:** valor referencial de custo do produto (decimal) OPCIONAL
-* **codigoNcm:** código ncm da mercadoria é obrigatório e tem que ter 2 ou 8 dígitos,string "numérica", que permite zeros a esquerda. (String)
-Caso a o produto seja  INDUSTRIALIZACAO_PROPRIA ou COMERCIALIZACAO_REVENDA, os campos abaixo podem ser preenchidos. 
-Caso não seja, deve ser retornado um erro caso eles sejam preenchidos com valores diferente de 0. 
-
-* **descontoMaximo:** porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal) OPCIONAL
-* **comissao:** comissão percentual recebida pelo representante na venda do produto (decimal) OPCIONAL
-* **preco:** preço padrão do produto (decimal) OPCIONAL
-* **idsFornecedores:** lista com os ids dos terceiros que são fornecedores do produto  (lista - long) OPCIONAL
-* **especificacao:** especificação do produto (string) OPCIONAL
-* **codigoBarras:** código de barras do produto (string) OPCIONAL
-* **codigoInterno:** código interno do produto na empresa (string) OPCIONAL
-* **estoqueMaximo:** quantidade máxima de estoque produto (decimal) OPCIONAL
-* **estoqueMinimo:** quantidade mínima de estoque do produto (decimal) OPCIONAL
-* **idGrade:** id da grade que deseja ser aplicao ao produto (long) OPCIONAL
-* **idProdutoBaseGrade:** id do produto que está sendo usado como base para criação deste produto através da grade (long)
-* **atributosGrade:** combinação de atributos da grade que geraram este produto.
+* **descricao:** descrição do produto (string) _(obrigatório)_
+* **idCategoria:** id da categoria à qual o produto pertence (long) _(obrigatório)_
+* **classificacao:** classificação que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string) _(obrigatório)_
+* **origem:** número de 0 a 7 que representa a origem a ser sugerida aos produtos da categoria, segundo a tabela da receita federal (long) _(obrigatório)_ [veja a lista de Origens] (Origens-de-Mercadoria) 
+* **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (string) _(obrigatório)_
+* **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string)_(obrigatório)_
+* **custoReferencial:** valor referencial de qual é o custo do produto (decimal) _(opcional)_
+* **codigoNcm:** código ncm da mercadoria de acordo com a tabela da receita federal.(String) _(obrigatório)_
+* **idsFornecedores:** lista com os ids dos terceiros que são fornecedores do produto  (lista - long) _(opcional)_
+* **especificacao:** texto contendo uma especificação para o produto (string) _(opcional)_
+* **codigoBarras:** código de barras do produto (string) _(opcional)_
+* **codigoInterno:** código interno do produto na empresa (string) _(opcional)_
+* **estoqueMaximo:** quantidade máxima de estoque produto (decimal) _(opcional)_
+* **estoqueMinimo:** quantidade mínima de estoque do produto (decimal) _(opcional)_
+* **idGrade:** id da grade que deseja ser aplicao ao produto (long) _(opcional)_
+* **idProdutoBaseGrade:** id do produto que está sendo usado como base para criação deste produto através da grade (long)_(opcional)_
+* **atributosGrade:** combinação de atributos da grade que geraram este produto. _(opcional)_
  * **nome:** nome do atributo da grade (string)
  * **valor:** valor do atributo para este produto (string)
+
+Caso a classificação do produto seja INDUSTRIALIZACAO_PROPRIA ou COMERCIALIZACAO_REVENDA, os campos abaixo podem ser preenchidos. 
+Caso não seja, os mesmos não devem ser preenchidos com qualquer valor diferente de zero. 
+
+* **descontoMaximo:** porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal) _(opcional)_
+* **comissao:** comissão percentual recebida pelo representante na venda do produto (decimal) OPCIONAL
+* **preco:** preço padrão do produto (decimal) OPCIONAL
+
 
 ### Retorno
 
