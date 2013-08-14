@@ -36,7 +36,7 @@ Caso não seja, os mesmos não devem ser preenchidos com qualquer valor diferent
 ### Retorno
 
 Sucesso:
-* HTTP STATUS 201 – CREATED
+* HTTP STATUS 200 – OK
 * Body: id da categoria gerada
 
 Requisição inválida: 
@@ -45,7 +45,7 @@ Requisição inválida:
 
 ### Exemplo
 
-POST https://www.vpsa.com.br/apps/api/produtos
+PUT https://www.vpsa.com.br/apps/api/produtos
 
 <pre>
 [
