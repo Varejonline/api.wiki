@@ -68,7 +68,8 @@ POST https://www.vpsa.com.br/apps/api/produtos
       "comissao":0,
       "margemLucro":30.0,
       "estoqueMaximo":700,
-      "estoqueMinimo":100
+      "estoqueMinimo":100,
+      "ativo":true
    },
    {
       "idFornecedores": [10],
@@ -91,6 +92,7 @@ POST https://www.vpsa.com.br/apps/api/produtos
       "estoqueMinimo":10,
       "idGrade":289,
       "idProdutoBaseGrade":26085,
+      "ativo":true,
       "atributosGrade":[
          {
             "nome":"COR",
