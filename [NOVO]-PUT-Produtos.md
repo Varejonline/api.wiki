@@ -1,6 +1,6 @@
 ### URLs
 
-POST https://www.vpsa.com.br/apps/api/produtos
+PUT https://www.vpsa.com.br/apps/api/produtos/:id_produto
 
 ### Parâmetros
 Envie um JSON no corpo da requisição, contendo:
