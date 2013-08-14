@@ -73,7 +73,6 @@ POST https://www.vpsa.com.br/apps/api/produtos
 
 </pre>
 
-f
 <pre>
    {
       "idFornecedores": [10],
