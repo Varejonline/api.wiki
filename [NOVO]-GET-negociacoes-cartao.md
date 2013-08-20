@@ -1,124 +1,50 @@
-Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. Estão neste grupo os clientes, funcionários, fornecedores e todas pessoas com as quais a empresa tem relação.
+Negociações de Cartão são qualquer negociação feita com a operadora de cartão cadastradas no sistema.
 
 ### URLs
 
-GET https://www.vpsa.com.br/apps/api/terceiros
+GET https://www.vpsa.com.br/apps/api/negociacoes-cartao
 
-GET https://www.vpsa.com.br/apps/api/terceiros/:id
+GET https://www.vpsa.com.br/apps/api/negociacoes-cartao/:id
 
 ### Parâmetros
 
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
-* **classes:** lista de classes de terceiro desejadas, separadas por vírgula.
+* **tipoCartao:** tipo de cartão desejado, podendo ser CREDITO,DEBITO ou OUTROS.
+* **baneiraCartao:** [veja como funciona este filtro] (Filtro-de-Bandeira-Cartao)
 * **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
 
 ### Retorno
 
-* **id**: id do terceiro (long)
-* **ativo:** indica se o terceiro está ativo ou não (boolean)
-* **dataAlteração:** última data de alteração do terceiro, no formato dd-mm-aaaa hh:mi:ss 
-* **nome:** nome do terceiro Pessoa Física ou Razão Social da Pessoa Jurídica (string)
-* **nomeFantasia:** nome fantasia do terceiro. Só é retornado para terceiros PJ (string)
-* **documento:** cpf ou cnpj do terceiro formatado (string)
-* **emails:** lista de emails do terceiro (string)
-* **enderecos:** lista de endereços do terceiro, contendo:
-
- * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro)
- * **logradouro:** logradouro do endereço (string)
- * **numero:** número do endereço (string)
- * **complemento:** complemento do endereço (string)
- * **bairro:** bairro do endereço (string)
- * **cep:** CEP do endereço (string)
- * **cidade:** cidade do endereço (string)
- * **siglaEstado:** UF do endereço (string)
- * **pais:** país do endereço (string)
-
-* **telefones:** lista de telefones do terceiro, contendo:
-
- * **ddd:** Código do DDD (integer)
- * **ddi:** Código do DDI (integer)
- * **numero:** Número do telefone (string)
- * **ramal:** Número do ramal (string)
-
-* **classes:** lista de classes às quais o terceiro pertence. As classes existentes são: CLIENTE, COOPERADO, ACIONISTA, FORNECEDOR, FUNCIONARIO, OUTROS, PRESTADOR_SERVICO, SOCIO_PROPRIETARIO e TECNICO.
+* **id**: id da negociação do cartão (long)
+* **ativo:** indica se a negociação do cartão está ativo ou não (boolean)
+* **dataAlteração:** última data de alteração da negociação do cartão, no formato dd-mm-aaaa hh:mi:ss 
+* **descricao:** descrição da negociação do cartão (string)
+* **operadora:** nome da operadora de cartão associado a negociação de cartão (string)
+* **bandeira:** nome da bandeira do cartão associado a negociação de cartão (string)
+* **tipoCartao:** tipo do cartão cadastrado na negociação de cartão (string). Exemplos: CREDITO, DEBITO, OUTROS.
 
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/terceiros?classes=PRESTADOR_SERVICO,CLIENTE
+GET https://www.vpsa.com.br/apps/api/negociacoes-cartao?tipoCartao=DEBITO
 
 <pre>
 [
    {
-      "id":1,
-      "ativo":true,
-      "dataAlteração":"21-01-2013 15:28:05",
-      "nome":"Empresa Exemplo",
-      "nomeFantasia":"Nome Fantasia da Empresa"
-      "documento":"12.123.123/0001-12",
-      "emails":[
-         "contato@empresaexemplo.com.br",
-         "comercial@empresaexemplo.com.br"
-      ],
-      "enderecos":[
-         {
-            "tipo":"AVENIDA",
-            "logradouro":"Lineu de Moura",
-            "numero":"900",
-            "complemento":"Sala 45",
-            "bairro":"Chácara Condomínio Eucaliptos",
-            "cep":"32600134",
-            "cidade":"São José dos Campos",
-            "siglaEstado":"SP",
-            "pais":"Brasil"
-         }
-      ],
-      "telefones":[
-         {
-            "ddd":12,
-            "ddi":55,
-            "numero":"99998888",
-            "ramal":"1002"
-         }
-      ],
-      "classes":[
-         "PRESTADOR_SERVICO"
-      ]
+      "id":7,
+      "bandeira":"VISA",
+      "descricao":"VISA DEBITO",
+      "operadoradora":"CIELO",
+      "tipoCartao":"DEBITO",
+      "ativo":true
    },
    {
-      "id":2,
-      "ativo":true,
-      "nome":"Cliente Exemplo",
-      "documento":"123.123.123-12",
-      "emails":[
-         "cliente@exemplo.com.br",
-         "clienteexemplo@teste.com.br"
-      ],
-      "enderecos":[
-         {
-            "tipo":"AVENIDA",
-            "logradouro":"São João",
-            "numero":"2045",
-            "complemento":"Apto 203",
-            "bairro":"Jardim Colinas",
-            "cep":"32600134",
-            "cidade":"São José dos Campos",
-            "siglaEstado":"SP",
-            "pais":"Brasil"
-         }
-      ],
-      "telefones":[
-         {
-            "ddd":12,
-            "ddi":55,
-            "numero":"88888888",
-            "ramal":"1002"
-         }
-      ],
-      "classes":[
-         "CLIENTE",
-         "OUTROS"
-      ]
+      "id":6,
+      "bandeira":"MASTERCARD",
+      "descricao":"MASTER DEBITO",
+      "operadoradora":"CIELO",
+      "tipoCartao":"DEBITO",
+      "ativo":true
    }
 ]
 </pre>
