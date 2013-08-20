@@ -10,8 +10,8 @@ GET https://www.vpsa.com.br/apps/api/negociacoes-cartao/:id
 
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
-* **tipoCartao:** tipo de cartão desejado, podendo ser CREDITO,DEBITO ou OUTROS.
-* **baneiraCartao:** [veja como funciona este filtro] (Filtro-de-Bandeira-Cartao)
+* **tipoCartao:** tipo de cartão desejado, podendo assumir valores entre CREDITO,DEBITO ou OUTROS.
+* **bandeiraCartao:** tipo de bandeira desejado [veja os tipos de bandeira disponíveis] (Bandeiras-de-Cartao)
 * **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
 
 ### Retorno
@@ -21,8 +21,8 @@ GET https://www.vpsa.com.br/apps/api/negociacoes-cartao/:id
 * **dataAlteração:** última data de alteração da negociação do cartão, no formato dd-mm-aaaa hh:mi:ss 
 * **descricao:** descrição da negociação do cartão (string)
 * **operadora:** nome da operadora de cartão associado a negociação de cartão (string)
-* **bandeira:** nome da bandeira do cartão associado a negociação de cartão (string)
-* **tipoCartao:** tipo do cartão cadastrado na negociação de cartão (string). Exemplos: CREDITO, DEBITO, OUTROS.
+* **bandeira:** nome da bandeira do cartão associado a negociação de cartão (string) [veja os tipos de bandeira disponíveis] (Bandeiras-de-Cartao)
+* **tipoCartao:** tipo do cartão cadastrado na negociação de cartão (string). Os valores disponíveis são: CREDITO, DEBITO, OUTROS.
 
 ### Exemplo
 
