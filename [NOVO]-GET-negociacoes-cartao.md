@@ -32,19 +32,21 @@ GET https://www.vpsa.com.br/apps/api/negociacoes-cartao?tipoCartao=DEBITO
 [
    {
       "id":7,
-      "bandeira":"VISA",
+      "ativo":true,
+      "dataAlteracao":"12-05-2010 12:05:56",
       "descricao":"VISA DEBITO",
       "operadoradora":"CIELO",
-      "tipoCartao":"DEBITO",
-      "ativo":true
+      "bandeira":"VISA",
+      "tipoCartao":"DEBITO"
    },
    {
       "id":6,
-      "bandeira":"MASTERCARD",
+      "ativo":true,
+      "dataAlteracao":"12-04-2010 11:45:20",
       "descricao":"MASTER DEBITO",
       "operadoradora":"CIELO",
-      "tipoCartao":"DEBITO",
-      "ativo":true
+      "bandeira":"MASTERCARD",
+      "tipoCartao":"DEBITO"
    }
 ]
 </pre>
