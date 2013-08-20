@@ -12,7 +12,7 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar/:id
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
 * **desde:** dataVencimento inicial, [veja o filtro de datas] (Filtro-de-Datas)
 * **ate:** dataVencimento final, [veja o filtro de datas] (Filtro-de-Datas)
-* **filtrarDataPor:** especifica qual data será analizada pelos parâmetros desde e até. Este parâmetro é opcional, e pode receber os valores "dataVencimento", "dataEmissao" ou "dataBaixa". Se não for especificado o parâmetro com nenhum desses valores, por padrão o filtro desde a até será aplicado à data de vencimento da conta a receber.
+* **filtroData:** especifica qual data será analizada pelos parâmetros desde e até. Este parâmetro é opcional, e pode receber os valores "dataVencimento", "dataEmissao" ou "dataBaixa". Se não for especificado o parâmetro com nenhum desses valores, por padrão o filtro desde a até será aplicado à data de vencimento da conta a receber.
 * **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
 
 ### Retorno
