@@ -1,6 +1,6 @@
 Para informar a bandeira de cartão desejado , basta incluir na requisição algum dos seguintes parâmetro:
 
-* **bandeiraCartao:** VISA, MASTERCARD,	OUTROS,	AMERICAN_EXPRESS, BANRISUL, CSHOP, AURA, ELO, HIPERCARD, SOROCRED, BNDES, DINERS_CLUB, CABAL, AGIPLAN, CREDIZ"
+* **bandeiraCartao:** VISA, MASTERCARD,	OUTROS,	AMERICAN_EXPRESS, BANRISUL, CSHOP, AURA, ELO, HIPERCARD, SOROCRED, BNDES, DINERS_CLUB, CABAL, AGIPLAN, CREDIZ
 
 Serão retornados registros que foram criados ou alterados com a bandeira de cartão informada.
 
