@@ -1,14 +1,11 @@
 Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas definidas aqui são apenas previsões da disponibilização em produção e podem ser alteradas. Geralmente, as alterações são efetuadas nas terças e quintas-feiras à noite.
 
-### Data a ser definida
+### 10/08/2013
 
- * [POST Grades Produtos]([NOVO] POST-Grades-produtos) : Nova API que permite a criação de novas Grades de Produtos
- * [POST Categorias Produto]([NOVO] POST-Categorias-Produto) : Nova API que permite a criação de novas Categorias de Produto
- * [POST Categorias Servico]([NOVO] POST-Categorias-Servico) : Novo API que permite a criação de novas Categorias de Serviço
- * [POST Produtos]([NOVO] POST-Produtos) : Novo API que permite a criação de novos produtos
- * [PUT Tabelas Preco Produto]([NOVO] PUT-Tabelas-Preco-Produtos) : Novo API que permite criar ou atualizar preços de produtos em uma tabela de preço
- * [PUT Tabelas Preco Servicos]([NOVO] PUT-Tabelas-Preco-servicos) : Novo API que permite criar ou atualizar preços de serviços em uma tabela de preço
- * [GET Devolucoes]([NOVO] GET Devolucoes) : Nova API que permite visualizar as devoluções de pedidos de venda que ocorreram
- * [GET Contas Pagar](GET-Contas-Pagar) : Adicionado parâmetro que permite especificar se o filtro de data (desde e até) será aplicado na data de emissão, vencimento ou baixa da conta a pagar.
- * [GET Contas Receber](GET-Contas-Receber) : Adicionado parâmetro que permite especificar se o filtro de data (desde e até) será aplicado na data de emissão, vencimento ou baixa da conta a receber.
-
+ * GET negociacoes cartao : Nova API que permite visualizar as negociações com as diferentes operadoras de cartões de débito e crédito utilizados na base de um cliente
+ * POST baixas : Alterações para permitir que sejam utilizados instrumentos diferentes de dinheiro, como por exemplo adiantamentos, cheques e cartões para baixar uma conta a receber ou a pagar.
+ * GET planos de pagamento: Adição de detalhes como o acréscimo e valor de juros e multas a ser aplicado na utilização de um plano de pagamento
+ * GET terceiros: Adição de parâmetro que permite filtrar terceiros por número de documento (CNPJ ou CPF)
+ * GET Contas Pagar: Adição do valor de retenção relacionado com a conta a pagar
+ * GET Contas Receber: Adição do valor de retenção relacionado com a conta a receber
+ * GET Produtos: Adição de novo campo que mostra o peso do produto
