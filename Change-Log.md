@@ -6,7 +6,7 @@ Veja abaixo as últimas alterações da API.
  * [PUT Produtos](PUT Produtos) : Adicionada nova API que permite atualizar produtos existentes
  * [POST Categorias Produto](POST Categorias Produto) : Adicionada nova API para a criação de categorias de produto
  * [PUT Categorias Produto](PUT Categorias Produto) : Adicionada nova API para atualizar categorias de produto existentes
- * [POST Grades Produto](POST Grades Produto) : Adicionada nova API para a criação de grades de produto
+ * [POST Grades](POST Grades) : Adicionada nova API para a criação de grades de produto
  * [POST Categorias Servico](POST Categorias Servico) : Adicionada nova API que permite criar novas categorias de serviço
  * [PUT Categorias Servico](PUT Categorias Servico) : Adicionada nova API que permite alterar categorias de serviço existentes
  * [GET Contas Pagar](GET Contas Pagar) : Adicionado nova tipo de filtro que permite especificar se as datas de busca são por datas de vencimento, baixa ou emissão.
