@@ -29,6 +29,6 @@ POST https://www.vpsa.com.br/apps/api/categorias-servico
    {
       "nome":"CATEGORIA SERVIÇO",
       "classificacao":"SERVICO_ISS",
-      "unidade":"CAIXA"
+      "unidade":"HR"
    }
 </pre>
