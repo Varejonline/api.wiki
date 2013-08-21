@@ -3,6 +3,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
 ### URLs
 
 GET https://www.vpsa.com.br/apps/api/contas-pagar
+
 GET https://www.vpsa.com.br/apps/api/contas-pagar/:id
 
 ### Parâmetros
@@ -11,12 +12,14 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar/:id
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
 * **desde:** dataVencimento inicial, [veja o filtro de datas] (Filtro-de-Datas)
 * **ate:** dataVencimento final, [veja o filtro de datas] (Filtro-de-Datas)
+* **filtrarDataPor:** especifica qual data será analizada pelos parâmetros desde e até. Este parâmetro é opcional, e pode receber os valores "dataVencimento", "dataEmissao" ou "dataBaixa". Se não for especificado o parâmetro com nenhum desses valores, por padrão o filtro desde a até será aplicado à data de vencimento da conta a pagar.
 * **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+
 
 ### Retorno
 
 * **id:** id da conta (long)
-* **dataAlteração:** última data de alteração do conta a pagar, no formato dd-mm-aaaa hh:mi:ss (string)
+* **dataAlteracao:** última data de alteração do conta a pagar, no formato dd-mm-aaaa hh:mi:ss (string)
 * **idEntidade:** id da entidade que será paga (long)
 * **idTerceiro:** id do terceiro a quem a conta será paga (long)
 * **valor:** valor da conta (decimal)
