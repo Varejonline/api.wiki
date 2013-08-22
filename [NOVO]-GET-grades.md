@@ -13,6 +13,7 @@ GET https://www.vpsa.com.br/apps/api/grades/:id
 
 * **id:** id da grade de produtos (long)
 * **nome:** nome da grade de produtos (string)
+* **versaoAtual:** indica se a grade de produtos é a que está sendo utilizada atualmente (boleano)
 * **atributos:** lista de atributos da grade
  * **nome:** nome do atributo da grade (string)
  * **valores:** lista de valores possíveis para o atributo (string)
@@ -26,6 +27,7 @@ GET https://www.vpsa.com.br/apps/api/grades
    {
       "id":16,
       "nome":"BLUSA",
+      "versaoAtual":false,
       "atributos":[
          {
             "nome":"CORTE",
@@ -34,6 +36,25 @@ GET https://www.vpsa.com.br/apps/api/grades
          {
             "nome":"TAMANHO",
             "valores":["P", "M", "G"]
+         }
+      ]
+   },
+   {
+      "id":17,
+      "nome":"BLUSA",
+      "versaoAtual":true,
+      "atributos":[
+         {
+            "nome":"CORTE",
+            "valores":["GOLA V", "GOLA U"]
+         },
+         {
+            "nome":"TAMANHO",
+            "valores":["P", "M", "G"]
+         },
+         {
+            "nome":"COR",
+            "valores":["AZUL", "AMARELO", "VERDE"]
          }
       ]
    }
