@@ -19,6 +19,7 @@ GET https://www.vpsa.com.br/apps/api/planos-pagamento/:id
 * **juros:** juros do plano de pagamento (decimal)
 * **acrescimo:** acréscimo do plano de pagamento (decimal)
 * **multa:** multa do plano de pagamento (decimal)
+* **ativo:** indica o se o plano de pagamento está ativo ou inativo (booleano)
 
 ### Exemplo
 
@@ -32,7 +33,8 @@ GET https://www.vpsa.com.br/apps/api/planos-pagamento
       "dataAlteracao":"21-01-2013 15:28:05",
       "juros": 0.0,
       "acrescimo": 0.0,
-      "multa":0.0
+      "multa":0.0,
+      "ativo":true
    },
    {
       "id":2,
@@ -40,7 +42,8 @@ GET https://www.vpsa.com.br/apps/api/planos-pagamento
       "dataAlteracao":"11-01-2013 14:44:32",
       "juros": 1.50,
       "acrescimo": 3.70,
-      "multa":2.30
+      "multa":2.30,
+      "ativo":false
    }
 ]
 </pre>
