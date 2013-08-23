@@ -16,9 +16,9 @@ GET https://www.vpsa.com.br/apps/api/planos-pagamento/:id
 * **id:** id do plano de pagamento (long)
 * **descricao:** descrição do plano de pagamento (string)
 * **dataAlteracao:** última data de alteração do plano de pagamento, no formato dd-mm-aaaa hh:mi:ss (string)
-* **juros:** juros do plano de pagamento (decimal)
-* **acrescimo:** acréscimo do plano de pagamento (decimal)
-* **multa:** multa do plano de pagamento (decimal)
+* **juros:** indica a porcentagem de juros a ser cobrado pelo plano de pagamento, em caso de atraso de pagamento (decimal)
+* **acrescimo:** indica a porcentagem de acréscimo a ser adicionado em um pedido de venda quando o plano de pagamento é utilizado (decimal)
+* **multa:** indica a porcentagem de multa a ser cobrada pelo plano depagamento, em caso de atraso de pagamento(decimal)
 * **ativo:** indica o se o plano de pagamento está ativo ou inativo (booleano)
 
 ### Exemplo
