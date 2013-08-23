@@ -1,6 +1,6 @@
 Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas definidas aqui são apenas previsões da disponibilização em produção e podem ser alteradas. Geralmente, as alterações são efetuadas nas terças e quintas-feiras à noite.
 
-### Agosto
+### 10/10/2013
 
  * GET negociacoes cartao : Nova API que permite visualizar as negociações com as diferentes operadoras de cartões de débito e crédito utilizados na base de um cliente
  * POST baixas : Alterações para permitir que sejam utilizados instrumentos diferentes de dinheiro, como por exemplo adiantamentos, cheques e cartões para baixar uma conta a receber ou a pagar.
