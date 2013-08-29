@@ -32,7 +32,7 @@ Caso não seja, os mesmos não devem ser preenchidos com qualquer valor diferent
 * **comissao:** comissão percentual recebida pelo representante na venda do produto (decimal) OPCIONAL
 * **preco:** preço padrão do produto (decimal) OPCIONAL
 * **ativo:** indica se o produto está ativo ou não (boolean) (caso não informado assume valor "true")
-* **referenciaBase:** lista de ids de categorias que compõem a referência base do produto, deve ser preenchido utilizando categorias relacionadas de diferentes níveis (long) _(opcional)_
+* **referenciaBase:** lista de ids de categorias que compõem a referência base do produto, deve ser preenchido utilizando categorias relacionadas de níveis diferentes (long) _(opcional)_
 
 ### Retorno
 
@@ -65,7 +65,8 @@ POST https://www.vpsa.com.br/apps/api/produtos
       "margemLucro":30.0,
       "estoqueMaximo":700,
       "estoqueMinimo":100,
-      "ativo":true
+      "ativo":true,
+      "referenciaBase":[1,10,20]
    }
 
 </pre>
@@ -93,6 +94,7 @@ POST https://www.vpsa.com.br/apps/api/produtos
       "idGrade":289,
       "idProdutoBaseGrade":26085,
       "ativo":true,
+      "referenciaBase":[1,10,20],
       "atributosGrade":[
          {
             "nome":"COR",
