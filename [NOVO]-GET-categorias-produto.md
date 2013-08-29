@@ -20,7 +20,9 @@ GET https://www.vpsa.com.br/apps/api/categorias-produto/:id
 * **unidade:** sigla da unidade de venda sugerida aos produtos associados com a categoria (string)
 * **metodoControle:** método de controle de estoque do produto, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (string)
 * **classificacao:** classificacao da categoria a ser sugerida a seus produtos, que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
-* **categoriaPai:** id da categoria de produtos pai, caso houver alguma categoria em um nível hierárquico acima (long)
+* **categoriaPai:** lista de ids das categorias de produtos pai, caso houverem categorias em um nível hierárquico acima (long)
+* **nivel:** número no nível da categoria de produto (int)
+
 
 ### Exemplo
 
@@ -36,7 +38,8 @@ GET https://www.vpsa.com.br/apps/api/categorias-produto
       "classificacao":"REVENDA",
       "unidade":"UN",
       "ativo": true,
-      "dataAlteracao": "31-07-2013 11:13:04"
+      "dataAlteracao": "31-07-2013 11:13:04",
+      "nivel": 1
    },
    {
       "id":2,
@@ -45,9 +48,10 @@ GET https://www.vpsa.com.br/apps/api/categorias-produto
       "metodoControle":"ESTOCAVEL",
       "classificacao":"REVENDA",
       "unidade":"UN",
-      "categoriaPai": 1,
+      "categoriaPai": [1],
       "ativo": true,
-      "dataAlteracao": "31-07-2011 10:10:00"
+      "dataAlteracao": "31-07-2011 10:10:00",
+      "nivel": 2
    },
    {
       "id":3,
@@ -56,20 +60,22 @@ GET https://www.vpsa.com.br/apps/api/categorias-produto
       "metodoControle":"ESTOCAVEL",
       "classificacao":"REVENDA",
       "unidade":"UN",
-      "categoriaPai": 1,
+      "categoriaPai": [1],
       "ativo": false,
-      "dataAlteracao": "01-01-2013 02:55:14"
+      "dataAlteracao": "01-01-2013 02:55:14",
+      "nivel": 2
    },
    {
       "id":4,
-      "nome":"TÊNIS NIKE",
+      "nome":"NIKE",
       "origem":1,
       "metodoControle":"LOTE",
       "classificacao":"REVENDA",
       "unidade":"UN",
-      "categoriaPai": 3,
+      "categoriaPai": [2,3],
       "ativo": true,
-      "dataAlteracao": "01-01-2013 02:55:13"
+      "dataAlteracao": "01-01-2013 02:55:13",
+      "nivel": 3
    },
    {
       "id":5,
@@ -79,6 +85,7 @@ GET https://www.vpsa.com.br/apps/api/categorias-produto
       "classificacao":"REVENDA",
       "unidade":"UN",
       "ativo": true,
-      "dataAlteracao": "01-01-2011 01:01:15"
+      "dataAlteracao": "01-01-2011 01:01:15",
+      "nivel": 1
    }
 ]</pre>
