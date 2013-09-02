@@ -11,7 +11,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **data:**  data da baixa (string) _(obrigatório)_
 * **formaPagamento:** indica como o pagamento será dividido entre cartão, cheque, dinheiro ou adiantamento
  * **dinheiro:** forma de pagamento em dinheiro 
-  * ** * **valor:**** valor pago em dinheiro (decimal)
+* **valor:** valor pago em dinheiro (decimal)
  * **cheques:** forma de pagamento em cheques
   * **idTerceiroTitular:** terceiro relacionado ao cheque (long) _(obrigatório)_
   * **agencia:** agencia do banco relacionado ao cheque  (string)
