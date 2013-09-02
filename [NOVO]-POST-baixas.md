@@ -9,6 +9,26 @@ Envie um JSON no corpo da requisição, contendo:
 * **codigoContaDisponibilidade:** código da conta disponibilidade na qual será efetuada a baixa (string) _(obrigatório)_
 * **valor:**  valor da baixa (decimal) _(obrigatório)_
 * **data:**  data da baixa (string) _(obrigatório)_
+* **formaPagamento:** indica como o pagamento será dividido entre cartão, cheque, dinheiro ou adiantamento
+ * **dinheiro:** forma de pagamento em dinheiro 
+ * * **valor:** valor pago em dinheiro (decimal)
+ * **cheques:** forma de pagamento em cheques
+ * * **idTerceiroTitular:** terceiro relacionado ao cheque (long) _(obrigatório)_
+ * * **agencia:** agencia do banco relacionado ao cheque  (string)
+ * * **nroBanco:** numero do banco relacionado ao cheque  (string)
+ * * **numeroCheque:** numero do cheque  (long)
+ * * **codigoCheque:** numero do cheque  (long)
+ * * **contaCorrente:** numero do cheque  (long)
+ * * **dataVencimento:** numero do cheque  (long)
+ * * **valor:** valor pago em dinheiro (decimal)
+ * **cartoes:** valor pago em cartão(decimal)
+ * * **idNegociacao:** valor pago em dinheiro (decimal)
+ * * **numeroParcelas:** valor pago em dinheiro (decimal)
+ * * **valor:** valor pago em dinheiro (decimal)
+ * **adiantamentos:** valor pago em outras formas de pagamento(decimal)
+ * * **idAdiantamento:** valor pago em dinheiro (decimal)
+ * * **valor:** valor pago em dinheiro (decimal)
+
 
 ### Retorno
 
