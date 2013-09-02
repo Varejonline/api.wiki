@@ -13,7 +13,7 @@ Envie um JSON no corpo da requisição, contendo:
  * **dinheiro:** forma de pagamento em dinheiro 
 		* **valor:** valor pago em dinheiro (decimal)
  * **cheques:** forma de pagamento em cheques
-		* **idTerceiroTitular:** terceiro relacionado ao cheque (long) _(obrigatório)_
+		* **idTerceiroTitular:** terceiro titular do cheque (long) _(obrigatório)_
 		* **agencia:** agencia relacionado ao cheque  (string)
 		* **nroBanco:** numero do banco relacionado ao cheque  (string)
 		* **numeroCheque:** numero do cheque  (long)
