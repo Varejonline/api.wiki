@@ -16,18 +16,18 @@ Envie um JSON no corpo da requisição, contendo:
   * **idTerceiroTitular:** terceiro relacionado ao cheque (long) _(obrigatório)_
   * **agencia:** agencia relacionado ao cheque  (string)
   * **nroBanco:** numero do banco relacionado ao cheque  (string)
- * **numeroCheque:** numero do cheque  (long)
- * * **codigoCheque:** codigo do cheque  (string)
- * * **contaCorrente:** numero de conta corrente relacionado aocheque  (string)
- * * **dataVencimento:** data de vencimento do cheque  (string)
- * * **valor:** valor do cheque (decimal)
+  * **numeroCheque:** numero do cheque  (long)
+  * **codigoCheque:** codigo do cheque  (string)
+  * **contaCorrente:** numero de conta corrente relacionado aocheque  (string)
+  * **dataVencimento:** data de vencimento do cheque  (string)
+  * **valor:** valor do cheque (decimal)
  * **cartoes:** forma de pagamento em cartões
- * * **idNegociacao:** id da negociação do cartão a ser utilizado na baixa (long)
- * * **numeroParcelas:** numero de parcelas da negociação de cartão (inteiro)
- * * **valor:** valor a ser baixado em cartão (decimal)
+  * **idNegociacao:** id da negociação do cartão a ser utilizado na baixa (long)
+  * **numeroParcelas:** numero de parcelas da negociação de cartão (inteiro)
+  * **valor:** valor a ser baixado em cartão (decimal)
  * **adiantamentos:** forma de pagamento em adiantamentos
- * * **idAdiantamento:** id do adiantamento a ser utilizado na baixa (long)
- * * **valor:** valor pago em adiantamento (decimal)
+  * **idAdiantamento:** id do adiantamento a ser utilizado na baixa (long)
+  * **valor:** valor pago em adiantamento (decimal)
 
 
 ### Retorno
