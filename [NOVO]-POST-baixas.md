@@ -13,10 +13,10 @@ Envie um JSON no corpo da requisição, contendo:
  * **dinheiro:** forma de pagamento em dinheiro 
   * **valor:** valor pago em dinheiro (decimal)
  * **cheques:** forma de pagamento em cheques
- * * **idTerceiroTitular:** terceiro relacionado ao cheque (long) _(obrigatório)_
- * * **agencia:** agencia do banco relacionado ao cheque  (string)
- * * **nroBanco:** numero do banco relacionado ao cheque  (string)
- * * **numeroCheque:** numero do cheque  (long)
+  * **idTerceiroTitular:** terceiro relacionado ao cheque (long) _(obrigatório)_
+  * **agencia:** agencia do banco relacionado ao cheque  (string)
+  * **nroBanco:** numero do banco relacionado ao cheque  (string)
+ * **numeroCheque:** numero do cheque  (long)
  * * **codigoCheque:** numero do cheque  (long)
  * * **contaCorrente:** numero do cheque  (long)
  * * **dataVencimento:** numero do cheque  (long)
@@ -48,9 +48,42 @@ POST https://www.vpsa.com.br/apps/api/baixas
 
 <pre>
 {
-   "idContaBaixar":278,
-   "codigoContaDisponibilidade":"947-1",
-   "valor":2494.34,
-   "data":"29-10-2012"
+   "idContaBaixar":6,
+   "data":"30/08/13",
+   "formaPagamento":{
+      "dinheiro":{
+         "valor":5
+      },
+      "cheques":[
+         {
+            "idTerceiroTitular":8395,
+            "codigoCheque":"121324878946587",
+            "dataVencimento":"31/08/2013",
+            "valor":10
+         },
+         {
+            "idTerceiroTitular":1,
+            "agencia":"1231",
+            "nroBanco":"57894",
+            "numeroCheque":1,
+            "contaCorrente":"546878",
+            "dataVencimento":"31/08/2013",
+            "valor":10
+         }
+      ],
+      "cartoes":[
+         {
+            "idNegociacao":1,
+            "numeroParcelas":1,
+            "valor":10
+         }
+      ],
+      "adiantamentos":[
+         {
+            "idAdiantamento":45,
+            "valor":1
+         }
+      ]
+   }
 }
 </pre>
