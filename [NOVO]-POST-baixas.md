@@ -49,6 +49,7 @@ POST https://www.vpsa.com.br/apps/api/baixas
 <pre>
 {
    "idContaBaixar":6,
+   "codigoContaDisponibilidade":"947-1",
    "data":"30/08/13",
    "formaPagamento":{
       "dinheiro":{
