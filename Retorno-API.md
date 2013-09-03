@@ -41,3 +41,12 @@ _Categoria_
 * **53:** Categoria com classificação inválida.
 * **54:** Categoria com origem inválida.
 * **55:** Categoria com método de controle inválido.
+* **56:** Categoria não encontrada.
+* **57:** Nível não encontrado.
+* **58:** Não é possível cadastrar/atualizar uma Categoria no mesmo Nível da Categorias Pai.
+* **59:** Existem Categorias sem Nível vínculado.
+* **60:** Existem Categorias Pais em níveis diferentes.
+* **61:** Não foi possível cadastrar um novo nível.
+* **62:** Categoria pai não vinculada com um nível.
+* **63:** Categoria pai em nível inferior ao nível da categoria atual.
+
