@@ -48,6 +48,7 @@ _Requisição inválida:_
 <pre>
 {
       "idRecurso": 0,
+      "codigoMensagem": 0,
       "mensagem": "Unidade Inválida"
 }
 </pre>
