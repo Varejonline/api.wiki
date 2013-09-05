@@ -28,6 +28,7 @@ _Produto_
 * **27:** Grade desatualizada.
 * **28:** Valores dos atributos de grade são inválidos.
 * **29:** Categoria não encontrada.
+* **31:** Existem Categorias com múltiplos pais, utilize a referencia base.
 
 _Grade_
 * **32:** Grade sem id.
