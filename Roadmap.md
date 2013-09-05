@@ -12,12 +12,9 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
 ### 12/10/2013
 
- * GET categorias produto ([NOVO] GET categorias produto): 
- * POST categorias produto: 
- * PUT categorias produto: 
- * GET Produtos: 
- * POST Produtos: 
- * PUT Produtos: 
+ * GET categorias produto: Adição do nível da categoria e alteração do campo "categoriaPai" para lista
+ * POST e PUT categorias produto: Alteração do campo "categoriaPai" para lista
+ * GET, POST e PUT de Produtos: Adição das categorias que formam a referência base dos produtos
 
 
 
