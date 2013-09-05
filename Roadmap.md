@@ -9,3 +9,17 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
  * GET Contas Pagar: Adição do valor de retenção relacionado com a conta a pagar
  * GET Contas Receber: Adição do valor de retenção relacionado com a conta a receber
  * GET Produtos: Adição de novo campo que mostra o peso do produto
+
+### 12/10/2013
+
+ * GET categorias produto ([NOVO] GET categorias produto): 
+ * POST categorias produto: 
+ * PUT categorias produto: 
+ * GET Produtos: 
+ * POST Produtos: 
+ * PUT Produtos: 
+
+
+
+
+
