@@ -31,6 +31,7 @@ Caso não seja, os mesmos não devem ser preenchidos com qualquer valor diferent
 * **descontoMaximo:** porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal) _(opcional)_
 * **comissao:** comissão percentual recebida pelo representante na venda do produto (decimal) OPCIONAL
 * **preco:** preço padrão do produto (decimal) OPCIONAL
+* **peso:** peso do produto (decimal)
 * **ativo:** indica se o produto está ativo ou não (boolean) (caso não informado assume valor "true")
 
 
@@ -61,6 +62,7 @@ PUT https://www.vpsa.com.br/apps/api/produtos/1
       "classificacao":"CONSUMO",
       "custoReferencial":30,
       "preco":65,
+      "peso":65.00,
       "descontoMaximo":10.0,
       "comissao":0,
       "margemLucro":30.0,
@@ -85,6 +87,7 @@ PUT https://www.vpsa.com.br/apps/api/produtos/1
       "classificacao":"REVENDA",
       "custoReferencial":28.20,
       "preco":40.50,
+      "peso":65.00,
       "descontoMaximo":0,
       "comissao":5.0,
       "margemLucro":60.0,
@@ -130,4 +133,3 @@ _Requisição inválida:_
       "mensagem": "Produto sem descrição"
 }
 </pre>
-
