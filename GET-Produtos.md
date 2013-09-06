@@ -33,6 +33,7 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **permiteVenda:** indica se o produto pode ser vendido através da API de pedidos. Esta regra está relacionada à classificação do produto (boolean)
 * **custoReferencial:** valor referencial de custo do produto (decimal)
 * **preco:** preço padrão do produto (decimal)
+* **peso:** peso do produto (decimal)
 * **descontoMaximo:** porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal)
 * **comissao:** comissão percentual recebida pelo representante na venda do produto (decimal)
 * **margemLucro:** margem percentual de lucro obtida na venda do produto (decimal)
@@ -74,6 +75,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "permiteVenda":false,
       "custoReferencial":30,
       "preco":65,
+      "peso":65.00,
       "descontoMaximo":10.0,
       "comissao":0,
       "margemLucro":30.0,
@@ -101,6 +103,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "permiteVenda":true,
       "custoReferencial":28.20,
       "preco":40.50,
+      "peso":65.00,
       "descontoMaximo":0,
       "comissao":5.0,
       "margemLucro":60.0,
