@@ -6,9 +6,8 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
  * [POST baixas] ([NOVO] POST-baixas) : Alterações para permitir que sejam utilizados instrumentos diferentes de dinheiro, como por exemplo adiantamentos, cheques e cartões para baixar uma conta a receber ou a pagar.
  * [GET planos de pagamento] ([NOVO] GET-planos-pagamento): Adição de detalhes como o acréscimo e valor de juros e multas a ser aplicado na utilização de um plano de pagamento
  * [GET Terceiros] (GET terceiros): Adição de parâmetro que permite filtrar terceiros por número de documento (CNPJ ou CPF)
- * [GET Contas Pagar] (GET Contas Pagar): Adição do valor de retenção relacionado com a conta a pagar
- * [GET Contas Receber] (GET Contas Receber): Adição do valor de retenção relacionado com a conta a receber
-
+ * [GET Contas Pagar] (GET Contas Pagar): Adição de novos campos: valorTotalParcelas, valorTotalRetencoes e idOperacaoFinanceira que indicam os valores da conta a receber no contexto de todas as parcelas geradas em uma mesma operação financeira.
+ * [GET Contas Receber] (GET Contas Receber):  Adição de novos campos: valorTotalParcelas, valorTotalRetencoes e idOperacaoFinanceira que indicam os valores da conta a receber no contexto de todas as parcelas geradas em uma mesma operação financeira.
 
 ### 12/10/2013
 
