@@ -21,6 +21,7 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **idFabricante:** lista com os id dos terceiros que fabrica o produto, se existir (long)
 * **descricao:** descrição do produto, contendo nome e sigla da unidade (string)
 * **especificacao:** especificação do produto (string)
+* **peso:** peso do produto (decimal)
 * **codigoBarras:** código de barras do produto (string)
 * **codigoInterno:** código interno do produto na empresa (string)
 * **codigoSistema:** código do sistema gerado automaticamente para o produto (string)
@@ -63,6 +64,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "idFabricante":155,
       "descricao":"GRANOLA 20G",
       "especificacao":"GRANOLA 20G SACHE",
+      "peso":65.00,
       "codigoBarras":"6445662344598",
       "codigoInterno":"12322",
       "codigoSistema":"01.0000",
@@ -91,6 +93,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "idsFornecedores":[12,55,60],
       "descricao":"CAMISETA AZUL P",
       "especificacao":"CAMISETA POLO AZUL P",
+      "peso":45.00,
       "codigoBarras":"6465464654567",
       "codigoInterno":"12002",
       "codigoSistema":"02.0000",
