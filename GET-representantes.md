@@ -7,7 +7,6 @@ GET https://www.vpsa.com.br/apps/api/representantes/:id
 ### Parâmetros
 
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
-* **entidades:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
 * **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
 
