@@ -8,7 +8,7 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
  * [GET Terceiros] (GET terceiros): Adição de parâmetro que permite filtrar terceiros por número de documento (CNPJ ou CPF)
  * [GET Contas Pagar] (GET Contas Pagar): Adição do valor de retenção relacionado com a conta a pagar
  * [GET Contas Receber] (GET Contas Receber): Adição do valor de retenção relacionado com a conta a receber
- * [GET Produtos] (GET Produtos): Adição de novo campo que mostra o peso do produto
+
 
 ### 12/10/2013
 
