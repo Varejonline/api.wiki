@@ -22,7 +22,7 @@ GET https://www.vpsa.com.br/apps/api/conhecimentos-transporte/:id
 * **status:** status do conhecimento de transporte (string). Os valores possíveis são EMITIDO e CANCELADO.
 * **cfop:** código CFOP da operação (integer)
 * **valorTotal:** valor total do conhecimento de transporte (decimal)
-* **valorDesconto:** valor do desconto aplicado ao conhecimento de transporte
+* **valorDesconto:** valor do desconto aplicado ao conhecimento de transporte (decimal)
 * **icms:** dados do ICMS aplicado ao conhecimento de transporte (segue a estrutura comum abaixo)
 * **cofins:** dados do COFINS aplicado ao conhecimento de transporte (segue a estrutura comum abaixo)
 * **pis:** dados do PIS aplicado ao conhecimento de transporte (segue a estrutura comum abaixo)
