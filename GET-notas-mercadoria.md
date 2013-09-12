@@ -30,6 +30,7 @@ GET https://www.vpsa.com.br/apps/api/notas-mercadoria/:id
  * **valorOutros:** outros valores do item (decimal)
  * **valorSeguro:** valor de seguro do item (decimal)
  * **valorTotal:** valor total do item (decimal)
+ * **valorDesconto:** valor do desconto do item (decimal)
  * **icms:** dados do ICMS aplicado ao item (segue a estrutura comum abaixo)
  * **cofins:** dados do COFINS aplicado ao item (segue a estrutura comum abaixo)
  * **pis:** dados do PIS aplicado ao item (segue a estrutura comum abaixo)
@@ -71,6 +72,7 @@ GET https://www.vpsa.com.br/apps/api/notas-mercadoria
             "valorOutros":0,
             "valorSeguro":0,
             "valorTotal":14000,
+            "valorDesconto":0,
             "icms":{
                "base":14000,
                "valor":2520,
