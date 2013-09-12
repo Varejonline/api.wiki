@@ -25,6 +25,7 @@ GET https://www.vpsa.com.br/apps/api/notas-servico/:id
  * **quantidade:** quantidade do serviço prestado (decimal)
  * **valorUnitario:** valor unitário do serviço na nota (decimal)
  * **valorTotal:** valor total do item (decimal)
+ * **valorDesconto:** valor do desconto do item (decimal)
  * **cofins:** dados do COFINS aplicado ao item (segue a estrutura comum abaixo)
  * **pis:** dados do PIS aplicado ao item (segue a estrutura comum abaixo)
  * **iss:** dados do ISS aplicado ao item (segue a estrutura comum abaixo)
@@ -60,6 +61,7 @@ GET https://www.vpsa.com.br/apps/api/notas-servico
             "quantidade":10,
             "valorUnitario":300.0000,
             "valorTotal":3000,
+            "valorDesconto":0,
             "cofins":{
                "base":0,
                "valor":0,
