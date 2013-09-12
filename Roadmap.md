@@ -1,12 +1,5 @@
 Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas definidas aqui são apenas previsões da disponibilização em produção e podem ser alteradas. Geralmente, as alterações são efetuadas nas terças e quintas-feiras à noite.
 
-### 10/10/2013
-
- * [GET negociacoes cartao] ([NOVO] GET-negociacoes-cartao): Nova API que permite visualizar as negociações com as diferentes operadoras de cartões de débito e crédito utilizados na base de um cliente
- * [GET planos de pagamento] ([NOVO] GET-planos-pagamento): Adição de detalhes como o acréscimo e valor de juros e multas a ser aplicado na utilização de um plano de pagamento
- * [GET Terceiros] (GET terceiros): Adição de parâmetro que permite filtrar terceiros por número de documento (CNPJ ou CPF)
- * [GET Contas Pagar] (GET Contas Pagar): Adição de novos campos: valorTotalParcelas, valorTotalRetencoes e idOperacaoFinanceira que indicam os valores da conta a receber no contexto de todas as parcelas geradas em uma mesma operação financeira.
- * [GET Contas Receber] (GET Contas Receber):  Adição de novos campos: valorTotalParcelas, valorTotalRetencoes e idOperacaoFinanceira que indicam os valores da conta a receber no contexto de todas as parcelas geradas em uma mesma operação financeira.
 
 ### 12/10/2013
 
