@@ -76,6 +76,7 @@ GET https://www.vpsa.com.br/apps/api/notas-consumo
       "idTerceiroDestinatario":46,
       "cfop":2303,
       "valorTotal":5000,
+      "valorDesconto":0,
       "icms":{
          "base":0,
          "aliquota":0,
