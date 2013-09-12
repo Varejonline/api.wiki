@@ -25,6 +25,7 @@ GET https://www.vpsa.com.br/apps/api/conhecimentos-transporte/:id
 * **icms:** dados do ICMS aplicado ao conhecimento de transporte (segue a estrutura comum abaixo)
 * **cofins:** dados do COFINS aplicado ao conhecimento de transporte (segue a estrutura comum abaixo)
 * **pis:** dados do PIS aplicado ao conhecimento de transporte (segue a estrutura comum abaixo)
+* **valorDesconto:** valor do desconto aplicado ao conhecimento de transporte (segue a estrutura comum abaixo)
 
 Estrutura comum para tributos:
    * **base:** valor da base de cálculo do tributo (decimal)
@@ -48,6 +49,7 @@ GET https://www.vpsa.com.br/apps/api/conhecimentos-transporte
       "status":"EMITIDO",
       "cfop":2116,
       "valorTotal":10,
+      "valorDesconto":0,
       "icms":{
          "base":1120,
          "valor":134.4,
