@@ -29,6 +29,9 @@ GET https://www.vpsa.com.br/apps/api/contas-receber/:id
 * **valorTotalParcelas:** valor total das parcelas(decimal) 
 * **valorTotalRetencoes:** valor total das retenções (decimal) 
 * **idOperacaoFinanceira:** número da operação financeira (long)
+* **valorTotalParcelas:** valor total das parcelas(decimal) 
+* **valorTotalRetencoes:** valor total das retenções (decimal) 
+* **idOperacaoFinanceira:** número da operação financeira (long)
 * **numeroDocumento:** número de documento da conta (string)
 * **tipoDocumento:** tipo de documento da conta (string)
 * **baixada:** indica se já foi dada a baixa da conta (boolean)
@@ -54,11 +57,14 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
       "dataAlteração":"19-06-2012 15:28:05",
       "idEntidade":2,
       "idTerceiro":12,
-      "valor":5834.72,
+      "valor":5734.72,
       "dataVencimento":"06-07-2012",
       "dataEmissao":"06-06-2012",
       "numeroParcela":1,
       "totalParcelas":2,
+      "valorTotalParcelas":5834.72,
+      "valorTotalRetencoes":0,
+      "idOperacaoFinanceira":39,
       "numeroDocumento":"00332187300000002940",
       "tipoDocumento":"BOLETO",
       "baixada":true,
@@ -83,11 +89,14 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
       "dataAlteração":"24-02-2013 08:44:11",
       "idEntidade":2,
       "idTerceiro":12,
-      "valor":850.0,
+      "valor":100.0,
       "dataVencimento":"06-08-2012",
       "dataEmissao":"01-01-2012",
       "numeroParcela":2,
       "totalParcelas":2,
+      "valorTotalParcelas":5834.72,
+      "valorTotalRetencoes":0,
+      "idOperacaoFinanceira":39,
       "numeroDocumento":"248",
       "tipoDocumento":"NOTA FISCAL",
       "baixada":false,
