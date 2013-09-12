@@ -1,7 +1,7 @@
 Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas definidas aqui são apenas previsões da disponibilização em produção e podem ser alteradas. Geralmente, as alterações são efetuadas nas terças e quintas-feiras à noite.
 
 
-### 12/10/2013
+### 12/09/2013
 
  * [GET categorias produto] ([NOVO] GET Categorias produto): Adição do nível da categoria e alteração do campo "categoriaPai" para lista para seguir uma alteração no VPSA onde será possível associar uma mesma categoria de produto a vários pais.
  * [POST categorias produto] ([NOVO] POST Categorias produto): Alteração do campo "categoriaPai" para lista para seguir uma alteração no VPSA onde será possível associar uma mesma categoria de produto a vários pais.
