@@ -1,12 +1,15 @@
 Veja abaixo as últimas alterações da API.
 
-### 10/10/2013
+### 10/09/2013
 
  * [GET negociacoes cartao] ([NOVO] GET-negociacoes-cartao): Nova API que permite visualizar as negociações com as diferentes operadoras de cartões de débito e crédito utilizados na base de um cliente
  * [GET planos de pagamento] ([NOVO] GET-planos-pagamento): Adição de detalhes como o acréscimo e valor de juros e multas a ser aplicado na utilização de um plano de pagamento
  * [GET Terceiros] (GET terceiros): Adição de parâmetro que permite filtrar terceiros por número de documento (CNPJ ou CPF)
  * [GET Contas Pagar] (GET Contas Pagar): Adição de novos campos: valorTotalParcelas, valorTotalRetencoes e idOperacaoFinanceira que indicam os valores da conta a receber no contexto de todas as parcelas geradas em uma mesma operação financeira.
  * [GET Contas Receber] (GET Contas Receber):  Adição de novos campos: valorTotalParcelas, valorTotalRetencoes e idOperacaoFinanceira que indicam os valores da conta a receber no contexto de todas as parcelas geradas em uma mesma operação financeira.
+ * [GET Unidades] (GET Unidades):  Criada nova API para listar as unidades cadastradas no VPSA
+ * [POST Unidades] (POST Unidades):  API que permite criar novas unidades no sistema
+ * [PUT Unidades] (PUT Unidades):  API que permite atualizar as unidades existentes no sistema.
 
 
 ### 02/07/2013
