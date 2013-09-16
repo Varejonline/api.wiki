@@ -21,7 +21,6 @@ GET https://www.vpsa.com.br/apps/api/notas-mercadoria/:id
 * **status:** status da nota (string). Os valores possíveis são EMITIDO e CANCELADO.
 * **valorTotal:** valor total da nota (decimal)
 * **dataAlteracao:** data da última alteração da nota (string)
-* **dataCriacao:** data de cadastro da nota (string)
 * **itens:** lista de itens da nota
  * **idProduto:** id do produto (long)
  * **cfop:** código CFOP da operação (integer)
@@ -62,7 +61,6 @@ GET https://www.vpsa.com.br/apps/api/notas-mercadoria
       "status":"EMITIDO",
       "valorTotal":16622.20,
       "dataAlteracao":"15-10-2012",
-      "dataCriacao":"20-08-2012",
       "itens":[
          {
             "idProduto":1,
