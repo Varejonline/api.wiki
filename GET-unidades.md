@@ -16,6 +16,7 @@ GET https://www.vpsa.com.br/apps/api/unidades/:id
 * **nome:** nome da unidade (string)
 * **sigla:** sigla da unidade (string)
 * **ativo:** indica se a unidade está ativa ou não (boolean)
+* **dataAlteracao:** última data de alteração do representante, no formato dd-mm-aaaa hh:mi:ss (string)
 
 ### Exemplo
 
@@ -27,12 +28,14 @@ GET https://www.vpsa.com.br/apps/api/unidades
       "id":1002,
       "nome":"UNIDADE TESTE",
       "sigla":"UT",
-      "ativo": true
+      "ativo": true,
+      "dataAlteracao":"20-01-2013 11:44:45"
    },
    {
       "id":1122,
       "nome":"TESTE UNIDADE",
       "sigla":"TU",
-      "ativo": false
+      "ativo": false,
+      "dataAlteracao":"20-01-2013 11:44:45"
    }
 ]</pre>
