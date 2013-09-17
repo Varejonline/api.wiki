@@ -60,6 +60,9 @@
  * [GET tabelas-preco](wiki/GET-tabelas-preco)
  * [GET tabelas-preco/:id/produtos](wiki/GET-tabelas-preco-produtos)
  * [GET tabelas-preco/:id/servicos](wiki/GET-tabelas-preco-servicos)
+ * [GET unidades](wiki/GET-unidades)
+ * [POST unidades](wiki/POST-unidades)
+ * [PUT unidades](wiki/PUT-unidades)
 * Filtros
  * [Paginação] (wiki/Paginação de resultados)
  * [Datas] (wiki/Filtro-de-Datas)
