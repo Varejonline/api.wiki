@@ -11,4 +11,10 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
  * [PUT Produtos] ([NOVO] PUT Produtos): Adição de um novo campo que permite indicar as categorias que formam a referência base dos produtos.
  * [POST baixas] ([NOVO] POST-baixas) : Alterações para permitir que sejam utilizados instrumentos diferentes de dinheiro, como por exemplo adiantamentos, cheques e cartões para baixar uma conta a receber ou a pagar.
 
+### 24/09/2013
 
+ * [GET conhecimentos transporte] ([NOVO] GET-Conhecimentos-transporte): Adição de novos campos: serie, modalidadeFrete
+ * [GET notas mercadoria] ([NOVO] GET-Notas-Mercadoria):  Adição do campo serie
+ * [GET notas consumo] ([NOVO] GET-Notas-consumo): Adição do campo serie
+ * [GET Entidades] ([NOVO] GET Entidades): Adição de campo modalidadeTributacao
+ 
