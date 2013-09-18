@@ -15,6 +15,7 @@ GET https://www.vpsa.com.br/apps/api/notas-mercadoria/:id
 * **id:** id da nota (long)
 * **tipo:** tipo da nota (string). Os valores possíveis são: ENTRADA e SAIDA
 * **modelo:** modelo da nota (string). Até o momento, existe apenas o modelo: MERCADORIA.
+* **serie:** número de série associado com o documento da nota fiscal de mercadoria.
 * **data:** data de emissão da nota (string)
 * **idTerceiroRemetente:** id do terceiro remetente ad nota (long)
 * **idTerceiroDestinatario:** id do terceiro destinatário da nota (long)
