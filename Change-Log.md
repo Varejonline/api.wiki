@@ -1,5 +1,16 @@
 Veja abaixo as últimas alterações da API.
 
+### 19/09/2013
+
+ * [GET categorias produto] (GET Categorias produto): Adição do nível da categoria e alteração do campo "categoriaPai" para lista para seguir uma alteração no VPSA onde será possível associar uma mesma categoria de produto a vários pais.
+ * [POST categorias produto] (POST Categorias produto): Alteração do campo "categoriaPai" para lista para seguir uma alteração no VPSA onde será possível associar uma mesma categoria de produto a vários pais.
+ * [PUT categorias produto] (PUT Categorias produto): Alteração do campo "categoriaPai" para lista para seguir uma alteração no VPSA onde será possível associar uma mesma categoria de produto a vários pais.
+ * [GET Produtos] (GET Produtos): Adição de novo campo que mostra todas categorias que formam a referência base dos produtos
+ * [POST Produtos] (POST Produtos): Adição de um novo campo que permite indicar as categorias que formam a referência base dos produtos.
+ * [PUT Produtos] (PUT Produtos): Adição de um novo campo que permite indicar as categorias que formam a referência base dos produtos.
+ * [POST baixas] (POST-baixas) : Alterações para permitir que sejam utilizados instrumentos diferentes de dinheiro, como por exemplo adiantamentos, cheques e cartões para baixar uma conta a receber ou a pagar.
+
+
 ### 10/09/2013
 
  * [GET negociacoes cartao] (GET-negociacoes-cartao): Nova API que permite visualizar as negociações com as diferentes operadoras de cartões de débito e crédito utilizados na base de um cliente
