@@ -22,6 +22,7 @@
  * [GET contas-pagar](wiki/GET contas-pagar)
  * [GET contas-receber](wiki/GET contas-receber)
  * [GET lancamentos-padroes](wiki/GET lancamentos-padroes)
+ * [GET negociacoes-cartao](wiki/GET-negociacoes-cartao)
  * [GET planos-gerenciais](wiki/GET planos-gerenciais)
  * [GET planos-gerenciais/:id/demonstrativo-contabil](wiki/GET demonstrativo-contabil)
  * [GET planos-gerenciais/:id/demonstrativo-financeiro](wiki/GET demonstrativo-financeiro)
