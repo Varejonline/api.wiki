@@ -6,9 +6,28 @@ POST https://www.vpsa.com.br/apps/api/baixas
 
 Envie um JSON no corpo da requisição, contendo:
 * **idContaBaixar:** id da conta a pagar ou a receber que será alvo da baixa (long) _(obrigatório)_
-* **codigoContaDisponibilidade:** código da conta disponibilidade na qual será efetuada a baixa (string) _(obrigatório)_
-* **valor:**  valor da baixa (decimal) _(obrigatório)_
+* **codigoContaDisponibilidade:** código da conta disponibilidade na qual será efetuada a baixa (string)  _(obrigatório)_
+* **valor:**  valor da baixa (decimal)  _(obrigatório)_
 * **data:**  data da baixa (string) _(obrigatório)_
+* **formaPagamento:** indica como o pagamento será dividido entre cartão, cheque, dinheiro ou adiantamento
+ * **dinheiro:** forma de pagamento em dinheiro 
+		* **valor:** valor da baixa em dinheiro (decimal)
+ * **cheques:** forma de pagamento em cheques
+		* **idTerceiroTitular:** terceiro titular do cheque (long) 
+		* **agencia:** agencia relacionado ao cheque  (string)
+		* **nroBanco:** numero do banco relacionado ao cheque  (string)
+		* **numeroCheque:** numero do cheque  (long)
+		* **codigoCheque:** codigo do cheque  (string)
+		* **contaCorrente:** numero de conta corrente relacionado ao cheque  (string)
+		* **dataVencimento:** data de vencimento do cheque  (string)
+		* **valor:** valor do cheque (decimal)
+ * **cartoes:** forma de pagamento em cartões
+		* **idNegociacao:** id da negociação do cartão a ser utilizado na baixa (long)
+		* **numeroParcelas:** numero de parcelas da negociação de cartão (inteiro)
+		* **valor:** valor a ser baixado em cartão (decimal)
+ * **adiantamentos:** forma de pagamento em adiantamentos
+		* **idAdiantamento:** id do adiantamento a ser utilizado na baixa (long)
+		* **valor:** valor pago em adiantamento (decimal)
 
 ### Retorno
 
@@ -28,9 +47,43 @@ POST https://www.vpsa.com.br/apps/api/baixas
 
 <pre>
 {
-   "idContaBaixar":278,
+   "idContaBaixar":6,
    "codigoContaDisponibilidade":"947-1",
-   "valor":2494.34,
-   "data":"29-10-2012"
+   "data":"30/08/13",
+   "formaPagamento":{
+      "dinheiro":{
+         "valor":5
+      },
+      "cheques":[
+         {
+            "idTerceiroTitular":8395,
+            "codigoCheque":"121324878946587",
+            "dataVencimento":"31/08/2013",
+            "valor":10
+         },
+         {
+            "idTerceiroTitular":1,
+            "agencia":"1231",
+            "nroBanco":"57894",
+            "numeroCheque":1,
+            "contaCorrente":"546878",
+            "dataVencimento":"31/08/2013",
+            "valor":10
+         }
+      ],
+      "cartoes":[
+         {
+            "idNegociacao":1,
+            "numeroParcelas":1,
+            "valor":10
+         }
+      ],
+      "adiantamentos":[
+         {
+            "idAdiantamento":45,
+            "valor":1
+         }
+      ]
+   }
 }
 </pre>
