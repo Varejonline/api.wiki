@@ -20,8 +20,8 @@ que estiver consumindo recursos da API do VPSA. Utilizando o Firefox (Navegador 
 ![teste](https://raw.github.com/VPSA/api/master/images/2.jpg)
 
 
-5. Antes de enviar a requisição para a API do VPSA é necessário realizar algumas configurações.
-	A. Definir o Header da chamada.<br/>
+5. Antes de enviar a requisição para a API do VPSA é necessário realizar algumas configurações.<br/>
+	'A. Definir o Header da chamada.'<br/>
 	B. Definir o médoto da requisição.<br/>
 	   POST - Para inserir dados no VPSA.<br/>
 	   PUT - Para atualizar dados no VPSA.<br/>
