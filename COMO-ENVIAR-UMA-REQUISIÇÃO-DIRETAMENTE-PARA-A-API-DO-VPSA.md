@@ -12,18 +12,18 @@ que estiver consumindo recursos da API do VPSA. Utilizando o Firefox (Navegador 
 
 ###3. Abrir o plugin Restclient
 
-![teste](https://raw.github.com/VPSA/api/master/images/1.jpg|center)
+![](https://raw.github.com/VPSA/api/master/images/1.jpg)
 
 
 ###4. Visualização padrão do plugin Restclient
 
-![testsdfsdfsdfdsfsdfsdfe](https://raw.github.com/VPSA/api/master/images/2.jpg)
+![](https://raw.github.com/VPSA/api/master/images/2.jpg)
 
 
 ###5. Antes de enviar a requisição para a API do VPSA é necessário realizar algumas configurações<br/>
 * 	**A.** Definir o Header da chamada.<br/>	   
 
-	   ![Definir o Header da chamada](https://raw.github.com/VPSA/api/master/images/3.jpg)
+	   ![](https://raw.github.com/VPSA/api/master/images/3.jpg)
 
 * 	**B.** Definir o médoto da requisição.<br/>
  	   POST - Para inserir dados no VPSA.<br/>
@@ -36,7 +36,7 @@ que estiver consumindo recursos da API do VPSA. Utilizando o Firefox (Navegador 
            Obs.: É necessário adicionar um CPF/CNPJ válido.
  	   Maiores informações em: http://www.json.org.<br/>
 
-	   ![Definir a URL do serviço](https://raw.github.com/VPSA/api/master/images/4.jpg)
+	   ![](https://raw.github.com/VPSA/api/master/images/4.jpg)
 	
 
 ###6. Executar a requisição clicando no botão "SEND"<br/>
