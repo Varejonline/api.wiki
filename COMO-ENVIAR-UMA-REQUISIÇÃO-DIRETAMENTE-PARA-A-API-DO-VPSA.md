@@ -12,7 +12,7 @@ que estiver consumindo recursos da API do VPSA. Utilizando o Firefox (Navegador 
 
 ###3. Abrir o plugin Restclient
 
-![](https://raw.github.com/VPSA/api/master/images/1.jpg)
+![](https://raw.github.com/VPSA/api/master/images/7.jpg)
 
 
 ###4. Visualização padrão do plugin Restclient
