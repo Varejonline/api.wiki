@@ -1,7 +1,7 @@
 Esse tutorial é um passo-a-passo para demonstrar como enviar requisições diretamente para a API do VPSA.
 É muito interessante executar esses passos para desacoplar algum problema que possa ocorrer em alguma aplicação
 que estiver consumindo recursos da API do VPSA. Utilizando o Firefox (Navegador de Internet) e o REST Client (Plugin REST para Firefox) 
-é possível simular as requisições que devem ser realizadas pela aplicação. Maiores informações sobre o padrão REST: http://pt.wikipedia.org/wiki/REST.
+é possível simular as requisições que devem ser enviadas da aplicação para o VPSA. Maiores informações sobre o padrão REST: http://pt.wikipedia.org/wiki/REST.
 
 ## PROCEDIMENTO
 ###1. Instalar o Firefox e o plugin Restclient do Firefox
