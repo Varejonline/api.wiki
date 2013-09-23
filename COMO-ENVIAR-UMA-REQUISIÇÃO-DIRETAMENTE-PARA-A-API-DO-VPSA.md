@@ -21,7 +21,10 @@ que estiver consumindo recursos da API do VPSA. Utilizando o Firefox (Navegador 
 
 
 ###5. Antes de enviar a requisição para a API do VPSA é necessário realizar algumas configurações<br/>
-* 	**A.** Definir o Header da chamada.<br/>
+* 	**A.** Definir o Header da chamada.<br/>	   
+
+	   ![Definir o Header da chamada](https://raw.github.com/VPSA/api/master/images/3.jpg)
+
 * 	**B.** Definir o médoto da requisição.<br/>
  	   POST - Para inserir dados no VPSA.<br/>
  	   PUT - Para atualizar dados no VPSA.<br/>
@@ -31,9 +34,6 @@ que estiver consumindo recursos da API do VPSA. Utilizando o Firefox (Navegador 
  	   Maiores informações em: https://github.com/VPSA/api/wiki.<br/>
 * 	**D.** Definir o corpo (body) em formato JSON da mensagem que será enviada.<br/>
  	   Maiores informações em: http://www.json.org.<br/>
-	   
-
-	   ![Definir o Header da chamada](https://raw.github.com/VPSA/api/master/images/3.jpg)
 
 	   ![Definir a URL do serviço](https://raw.github.com/VPSA/api/master/images/4.jpg)
 	
