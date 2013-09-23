@@ -4,15 +4,21 @@ que estiver consumindo recursos da API do VPSA. Utilizando o Firefox (Navegador 
 é possível simular as requisições que devem ser realizadas pela aplicação. Maiores informações sobre o padrão REST: http://pt.wikipedia.org/wiki/REST.
 
 ## PROCEDIMENTO
-1. Instalar o Firefox (https://addons.mozilla.org/pt-br/firefox/addon/restclient).
+1. Instalar o Firefox 
+ https://addons.mozilla.org/pt-br/firefox/addon/restclient.
 
-2. Instalar o plugin Restclient do Firefox (https://addons.mozilla.org/En-us/firefox/addon/restclient).
+2. Instalar o plugin Restclient do Firefox
+ https://addons.mozilla.org/En-us/firefox/addon/restclient.
 
 3. Abrir o plugin Restclient.
+
 ![teste](https://raw.github.com/VPSA/api/master/images/1.jpg)
 
+
 4. Visualização padrão do plugin Restclient.
+
 ![teste](https://raw.github.com/VPSA/api/master/images/2.jpg)
+
 
 5. Antes de enviar a requisição para a API do VPSA é necessário realizar algumas configurações.
 	A. Definir o Header da chamada.
@@ -26,7 +32,10 @@ que estiver consumindo recursos da API do VPSA. Utilizando o Firefox (Navegador 
 	D. Definir o corpo (body) em formato JSON da mensagem que será enviada. 4.jpg	    
 	   Maiores informações em: http://www.json.org.
 	   
+
 	   ![Definir o Header da chamada](https://raw.github.com/VPSA/api/master/images/3.jpg)
+
 	   ![Definir a URL do serviço](https://raw.github.com/VPSA/api/master/images/4.jpg)
 	
+
 6. Executar a requisição clicando no botão "SEND".
