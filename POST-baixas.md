@@ -6,7 +6,7 @@ POST https://www.vpsa.com.br/apps/api/baixas
 
 Envie um JSON no corpo da requisição, contendo:
 * **idContaBaixar:** id da conta a pagar ou a receber que será alvo da baixa (long) _(obrigatório)_
-* **codigoContaDisponibilidade:** código da conta disponibilidade na qual será efetuada a baixa (string)  _(obrigatório)_
+* **codigoContaDisponibilidade:** código da conta disponibilidade na qual será efetuada a baixa (string)  _(obrigatório)_ [veja a API GET Contas Disponibilidade] (GET Contas Disponibilidade)
 * **data:**  data da baixa (string) _(obrigatório)_
 * **formaPagamento:** indica como o pagamento será dividido entre cartão, cheque, dinheiro ou adiantamento
  * **dinheiro:** forma de pagamento em dinheiro 
