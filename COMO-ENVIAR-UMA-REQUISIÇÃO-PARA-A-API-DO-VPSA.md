@@ -9,7 +9,7 @@ que estiver consumindo recursos da API do VPSA. Utilizando o Firefox (Navegador 
 2. Instalar o plugin Restclient do Firefox (https://addons.mozilla.org/En-us/firefox/addon/restclient).
 
 3. Abrir o plugin Restclient.
-1.jpg
+https://github.com/VPSA/api/wiki/COMO-ENVIAR-UMA-REQUISI%C3%87%C3%83O-PARA-A-API-DO-VPSA/_edit#
 
 4. Visualização padrão do plugin Restclient.
 2.jpg
