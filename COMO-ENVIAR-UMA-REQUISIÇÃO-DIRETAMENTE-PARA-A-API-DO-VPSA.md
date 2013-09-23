@@ -11,8 +11,7 @@ https://addons.mozilla.org/En-us/firefox/addon/restclient.
 
 ##Abrir o plugin Restclient.
 1.jpg
-
-##Visualização padrão do plugin Restclient.
+Visualização padrão do plugin Restclient.
 2.jpg
 
 ##Antes de enviar a requisição para a API do VPSA é necessário realizar algumas configurações.
