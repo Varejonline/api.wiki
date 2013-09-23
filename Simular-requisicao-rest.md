@@ -1,1 +1,1 @@
-![teste](https://github.com/VPSA/api/blob/master/images/1.jpg)
+![teste](https://raw.github.com/VPSA/api/master/images/1.jpg)
