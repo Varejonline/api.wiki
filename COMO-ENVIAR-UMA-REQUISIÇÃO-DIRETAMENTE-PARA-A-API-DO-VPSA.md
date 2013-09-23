@@ -30,7 +30,7 @@ que estiver consumindo recursos da API do VPSA. Utilizando o Firefox (Navegador 
  	   PUT - Para atualizar dados no VPSA.<br/>
  	   GET - Para consultar dados no VPSA.<br/>
 * 	**C.** Definir a URL do serviço.<br/>
- 	   O tutorial está monstrando um exemplo para inserir (POST) um novo terceiro no VPSA.<br/>
+ 	   O exemplo abaixo demonstra a inserção (POST) de um novo terceiro no VPSA.<br/>
  	   Maiores informações em: https://github.com/VPSA/api/wiki.<br/>
 * 	**D.** Definir o corpo (body) em formato JSON da mensagem que será enviada.<br/>
            Obs.: É necessário adicionar um CPF/CNPJ válido.
