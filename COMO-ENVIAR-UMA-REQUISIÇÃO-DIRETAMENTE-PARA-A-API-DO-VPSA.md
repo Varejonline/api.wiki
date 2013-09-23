@@ -33,6 +33,7 @@ que estiver consumindo recursos da API do VPSA. Utilizando o Firefox (Navegador 
  	   O tutorial está monstrando um exemplo para inserir (POST) um novo terceiro no VPSA.<br/>
  	   Maiores informações em: https://github.com/VPSA/api/wiki.<br/>
 * 	**D.** Definir o corpo (body) em formato JSON da mensagem que será enviada.<br/>
+           Obs.: É necessário adicionar um CPF/CNPJ válido.
  	   Maiores informações em: http://www.json.org.<br/>
 
 	   ![Definir a URL do serviço](https://raw.github.com/VPSA/api/master/images/4.jpg)
