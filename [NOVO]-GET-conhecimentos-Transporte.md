@@ -16,7 +16,7 @@ GET https://www.vpsa.com.br/apps/api/conhecimentos-transporte/:id
 * **id:** id do conhecimento de transporte (long)
 * **tipo:** tipo do conhecimento de transporte (string). Os valores possíveis são: ENTRADA e SAIDA
 * **modelo:** modelo do conhecimento de transporte (string). Os modelos existentes são: CTE e IMPRESSO.
-* **numeroSerie:** número de série associado com o documento do conhecimento de transporte.
+* **serie:** número de série associado com o documento do conhecimento de transporte.
 * **numeroConhecimentoTransporte:** número do documento do conhecimento de transporte.
 * **modalidadeFrete:** Modalidade de frete utilizado para o conhecimento de transporte que representa o responsável pelo transporte. Os valores disponíveis são SEM_FRETE, POR_DESTINATARIO, POR_REMETENTE, POR_TERCEIRO.
 * **data:** data de emissão do conhecimento de transporte (string)
@@ -46,7 +46,7 @@ GET https://www.vpsa.com.br/apps/api/conhecimentos-transporte
       "id":1,
       "tipo":"ENTRADA",
       "modelo":"IMPRESSO",
-      "numeroSerie":"100",
+      "serie":"100",
       "numeroConhecimentoTransporte":"6692",
       "data":"20-12-2012",
       "idTerceiroRemetente":383,
