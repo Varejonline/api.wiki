@@ -13,4 +13,3 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
  * [GET notas mercadoria] ([NOVO] GET-Notas-Mercadoria):  Adição do campo serie
  * [GET notas consumo] ([NOVO] GET-Notas-consumo): Adição do campo serie
  * [GET Entidades] ([NOVO] GET Entidades): Adição de campo modalidadeTributacao
- * [GET Representantes] ([NOVO] GET Representantes): Adicionado campo entidades, que indica as entidades nas quais um representante está atrelado para realizar vendas.
