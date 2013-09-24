@@ -13,7 +13,7 @@ GET https://www.vpsa.com.br/apps/api/entidades/:id
 
 * **id:** id da entidade (long)
 * **nome:** nome da entidade (string)
-* **modalidadeTributacao:** modalidade de tributação da empresa. Pode assumir os seguintes valores: SIMPLES_NACIONAL, LUCRO_PRESUMIDO, LUCRO_REAL, LUCRO_ARBRITADO, IMUNE, ISENTO (string)
+* **modalidadeTributacao:** modalidade de tributação da empresa. Pode assumir os seguintes valores: SIMPLES_NACIONAL, LUCRO_PRESUMIDO, LUCRO_REAL, LUCRO_ARBRITADO, IMUNE, PESSOA_FISICA, ISENTO (string)
 * **ativa:** indica se a entidade está ativa (boolean)
 * **idEmpresa:** id da empresa à qual a entidade pertence (long)
 
