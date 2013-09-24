@@ -9,7 +9,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **atributos:** lista de atributos da grade
  * **nome:** nome do atributo da grade (string)
  * **valores:** lista de valores possíveis para o atributo 
-		* **codigo:** código informado do valor para o atributo(inteiro)
+		* **codigo:** código informado do valor para o atributo (inteiro)
 		* **nome:** nome informado do valor para o atributo (string)
 
 ### Retorno
