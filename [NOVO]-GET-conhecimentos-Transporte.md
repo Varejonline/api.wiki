@@ -47,6 +47,8 @@ GET https://www.vpsa.com.br/apps/api/conhecimentos-transporte
       "tipo":"ENTRADA",
       "modelo":"IMPRESSO",
       "data":"20-12-2012",
+      "numeroSerie":"100",
+      "numeroConhecimentoTransporte":"6692",
       "idTerceiroRemetente":383,
       "idTerceiroDestinatario":479,
       "status":"EMITIDO",
