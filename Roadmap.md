@@ -4,7 +4,7 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
  * [GET adiantamentos-pagos] ([NOVO] GET-Adiantamentos-Pagos): Adição de novos campos que indica se o adiantamento está excluído ou não
  * [GET adiantamentos-recebidos] ([NOVO] GET-Adiantamentos-Recebidos):  Adição de novos campos que indica se o adiantamento está excluído ou não
- * [GET representantes] ([NOVO] Representantes): Adição do campo entidades, que lista as entidades nas quais um representante pode realizar vendas
+ * [GET representantes] ([NOVO] GET Representantes): Adição do campo entidades, que lista as entidades nas quais um representante pode realizar vendas
 
 
 ### 26/09/2013
