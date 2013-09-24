@@ -9,8 +9,8 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
 ### 26/09/2013
 
- * [GET conhecimentos transporte] ([NOVO] GET-Conhecimentos-transporte): Adição de novos campos: serie, numeroConhecimentoTransporte, modalidadeFrete
- * [GET notas mercadoria] ([NOVO] GET-Notas-Mercadoria):  Adição do campo serie, numeroNotaFiscal
- * [GET notas servico] ([NOVO] GET-Notas-Servico):  Adição do campo numeroNotaFiscal
- * [GET notas consumo] ([NOVO] GET-Notas-consumo): Adição do campo serie, numeroNotaConsumo
+ * [GET conhecimentos transporte] ([NOVO] GET-Conhecimentos-transporte): Adição de novos campos: serie, numeroConhecimentoTransporte, modalidadeFrete, valorDesconto
+ * [GET notas mercadoria] ([NOVO] GET-Notas-Mercadoria):  Adição do campo serie, numeroNotaFiscal, valorDesconto e dataAlteracao. Também é possível utilizar o parâmetro "alteradoApos" para buscar apenas notas fiscais novas e alteradas.
+ * [GET notas servico] ([NOVO] GET-Notas-Servico):  Adição do campo numeroNotaFiscal, valorDesconto
+ * [GET notas consumo] ([NOVO] GET-Notas-consumo): Adição do campo serie, numeroNotaConsumo, valorDesconto
  * [GET Entidades] ([NOVO] GET Entidades): Adição de campo modalidadeTributacao
