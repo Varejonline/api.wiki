@@ -1,6 +1,7 @@
 ### URLs
 
 GET https://www.vpsa.com.br/apps/api/reducoes-z
+
 GET https://www.vpsa.com.br/apps/api/reducoes-z/:id
 
 ### Parâmetros
