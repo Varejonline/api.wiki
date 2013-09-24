@@ -17,7 +17,7 @@ GET https://www.vpsa.com.br/apps/api/grades/:id
 * **atributos:** lista de atributos da grade
  * **nome:** nome do atributo da grade (string)
  * **valores:** lista de valores possíveis para o atributo (string)
-		* **codigo:** código informado do valor para o atributo(inteiro)
+		* **codigo:** código informado do valor para o atributo (inteiro)
 		* **nome:** nome informado do valor para o atributo (string)
 
 ### Exemplo
