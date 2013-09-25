@@ -17,6 +17,7 @@ GET https://www.vpsa.com.br/apps/api/adiantamentos-pagos/:id
 * **idEntidade:** id da entidade do adiantamento (long)
 * **idTerceiro:** id do terceiro do adiantamento (long)
 * **disponivel:** chave para verificar se o adiantamento pode ser utilizado (boolean)
+* **excluido:** chave para verificar se o adiantamento foi excluído (boolean)
 * **valorTotal:** valor total (valor de criação) do adiantamento (decimal)
 * **valorDisponivel:** valor disponível (diferença entre o valor total e o já utilizado) do adiantamento (decimal)
 
@@ -31,6 +32,7 @@ GET https://www.vpsa.com.br/apps/api/adiantamentos-pagos
       "idEntidade":2,
       "idTerceiro":12,
       "disponivel":true,
+      "excluido":false,
       "valorTotal":947.5,
       "valorDisponivel":510
    },
@@ -39,6 +41,7 @@ GET https://www.vpsa.com.br/apps/api/adiantamentos-pagos
       "idEntidade":1,
       "idTerceiro":12,
       "disponivel":false,
+      "excluido":true,
       "valorTotal":437.5,
       "valorDisponivel":0
    }
