@@ -13,7 +13,7 @@ GET https://www.vpsa.com.br/apps/api/entidades/:id
 
 * **id:** id da entidade (long)
 * **nome:** nome da entidade (string)
-* **modalidadeTributacao:** modalidade de tributação da empresa. Pode assumir os seguintes valores: SIMPLES_NACIONAL, LUCRO_PRESUMIDO, LUCRO_REAL, LUCRO_ARBRITADO, IMUNE, PESSOA_FISICA, ISENTO (string)
+* **modalidadeTributacao:** modalidade de tributação da empresa. Pode assumir os seguintes valores: SIMPLES_NACIONAL, LUCRO_PRESUMIDO, LUCRO_REAL, LUCRO_ARBITRADO, IMUNE, PESSOA_FISICA, ISENTO, PESSOA_FISICA (string)
 * **ativa:** indica se a entidade está ativa (boolean)
 * **idEmpresa:** id da empresa à qual a entidade pertence (long)
 
@@ -33,7 +33,7 @@ GET https://www.vpsa.com.br/apps/api/entidades?inicio=0&quantidade=3
   {
       "id": 2,
       "nome": "VPSA (LUCRO ARBITRADO)",
-      "modalidadeTributacao":"LUCRO_ARBRITADO",
+      "modalidadeTributacao":"LUCRO_ARBITRADO",
       "ativa": false,
       "idEmpresa":1
   },
