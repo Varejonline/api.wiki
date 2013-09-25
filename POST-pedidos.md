@@ -8,7 +8,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **data:** data de criação do pedido (string)
 * **horario:** horário de criação do pedido, no formato hh:mm:ss (string)
 * **idEntidade:** id da entidade utlizada (long)
-* **idPlanoPagamento:** id do plano de pagamento utilizado (long)
+* **idPlanoPagamento:** id do plano de pagamento utilizado (long). Utilizar a API https://github.com/VPSA/api/wiki/GET%20planos-pagamento para obter o id do Plano de Pagamentos.
 * **idRepresentante:** id to representante utilizado (long)
 * **idTerceiro:** id to terceiro utilizado (long)
 * **observacao:** observações do pedido (string)
