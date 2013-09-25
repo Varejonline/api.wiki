@@ -1,5 +1,11 @@
 Veja abaixo as últimas alterações da API.
 
+### 24/09/2013
+
+ * [GET adiantamentos-pagos] (GET-Adiantamentos-Pagos): Adição de novos campos que indica se o adiantamento está excluído ou não
+ * [GET adiantamentos-recebidos] (GET-Adiantamentos-Recebidos):  Adição de novos campos que indica se o adiantamento está excluído ou não
+ * [GET representantes] (GET Representantes): Adição do campo entidades, que lista as entidades nas quais um representante pode realizar vendas
+
 ### 19/09/2013
 
  * [GET categorias produto] (GET Categorias produto): Adição do nível da categoria e alteração do campo "categoriaPai" para lista para seguir uma alteração no VPSA onde será possível associar uma mesma categoria de produto a vários pais.
