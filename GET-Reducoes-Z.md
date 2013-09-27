@@ -39,7 +39,7 @@ GET https://www.vpsa.com.br/apps/api/reducoes-z
       "dataEmissao":"24/09/2013 19:42:55",
       "dataReducaoZ":"24/09/2013",
       "vendaBrutaDiaria":9842.55,
-      "numeroSerieECF":4286795094356
+      "numeroSerieECF":4286795094356,
       "detalhesReducaoZ":[
          {
             "codigo":1,
