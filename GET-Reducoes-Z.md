@@ -16,10 +16,10 @@ GET https://www.vpsa.com.br/apps/api/reducoes-z/:id
 * **id:** id da redução z(long)
 * **coo:** Número COO (Contador de Ordem de Operação) obtido na redução Z (long)
 * **crz:** Número COO (Contador de Redução Z) obtido na redução Z(long)
-* **dataMovimento:** Número COO (Contador de Redução Z) obtido na redução Z(string)
-* **dataEmissao:** Número COO (Contador de Redução Z) obtido na redução Z(string)
-* **dataReducaoZ:** Número COO (Contador de Redução Z) obtido na redução Z(string)
-* **vendaBrutaDiaria:** Número COO (Contador de Redução Z) obtido na redução Z(string)
+* **dataMovimento:** data de movimento da redução Z
+* **dataEmissao:** data de emissão da redução Z
+* **dataReducaoZ:** data da  redução Z
+* **vendaBrutaDiaria:** valor da venad Bruta Diária realizada para o movimento da redução Z
 * **numeroSerieECF:** indica se a grade de produtos é a que está sendo utilizada atualmente (boleano)
  * **detalhesReducaoZ:** lista com os detalhes da reducaoZ
 		* **codigo:** código informado do valor para o atributo (inteiro)
