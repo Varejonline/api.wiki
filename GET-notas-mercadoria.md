@@ -8,17 +8,21 @@ GET https://www.vpsa.com.br/apps/api/notas-mercadoria/:id
 
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
+* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
 
 ### Retorno
 
 * **id:** id da nota (long)
 * **tipo:** tipo da nota (string). Os valores possíveis são: ENTRADA e SAIDA
 * **modelo:** modelo da nota (string). Até o momento, existe apenas o modelo: MERCADORIA.
+* **serie:** número de série associado com o documento da nota fiscal de mercadoria. (string)
+* **numeroNotaFiscal:** número do documento fiscal da nota de mercadoria. (long)
 * **data:** data de emissão da nota (string)
-* **idTerceiroRemetente:** id do terceiro remetente da nota (long)
+* **idTerceiroRemetente:** id do terceiro remetente ad nota (long)
 * **idTerceiroDestinatario:** id do terceiro destinatário da nota (long)
 * **status:** status da nota (string). Os valores possíveis são EMITIDO e CANCELADO.
 * **valorTotal:** valor total da nota (decimal)
+* **dataAlteracao:** data da última alteração da nota (string)
 * **itens:** lista de itens da nota
  * **idProduto:** id do produto (long)
  * **cfop:** código CFOP da operação (integer)
@@ -53,11 +57,14 @@ GET https://www.vpsa.com.br/apps/api/notas-mercadoria
       "id":281,
       "tipo":"SAIDA",
       "modelo":"MERCADORIA",
+      "serie":"100",
+      "numeroNotaFiscal":9999,
       "data":"26-08-2012",
       "idTerceiroRemetente":46,
       "idTerceiroDestinatario":46,
       "status":"EMITIDO",
       "valorTotal":16622.20,
+      "dataAlteracao":"15-10-2012",
       "itens":[
          {
             "idProduto":1,
