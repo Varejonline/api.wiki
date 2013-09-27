@@ -16,6 +16,8 @@ GET https://www.vpsa.com.br/apps/api/notas-consumo/:id
 * **id:** id da nota (long)
 * **tipo:** tipo da nota (string). Os valores possíveis são: ENTRADA e SAIDA
 * **modelo:** modelo da nota (string). Os modelos existentes são: AGUA, ENERGIA_ELETRICA, GAS, COMUNICACAO e TELECOMUNICACAO.
+* **serie:** número de série associado com o documento de nota de consumo. (string)
+* **numeroNotaConsumo:** número do documento de nota de consumo. (string)
 * **data:** data de emissão da conta (string)
 * **idTerceiroRemetente:** id do terceiro remetente da nota (long)
 * **idTerceiroDestinatario:** id do terceiro destinatário da nota (long)
@@ -43,6 +45,8 @@ GET https://www.vpsa.com.br/apps/api/notas-consumo
       "id":757,
       "tipo":"ENTRADA",
       "modelo":"ENERGIA_ELETRICA",
+      "serie":"100",
+      "numeroNotaConsumo":9999,
       "data":"19-06-2012",
       "idTerceiroRemetente":17,
       "idTerceiroDestinatario":151,
@@ -72,6 +76,8 @@ GET https://www.vpsa.com.br/apps/api/notas-consumo
       "id":424,
       "tipo":"ENTRADA",
       "modelo":"COMUNICACAO",
+      "serie":"100",
+      "numeroNotaConsumo":9998,
       "idTerceiroRemetente":54,
       "idTerceiroDestinatario":46,
       "cfop":2303,
