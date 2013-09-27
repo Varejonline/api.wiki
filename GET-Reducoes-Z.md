@@ -35,7 +35,7 @@ GET https://www.vpsa.com.br/apps/api/reducoes-z
       "id":16,
       "coo":9986,
       "crz":102,
-      "dataMovimentao":"24/09/2013"
+      "dataMovimento":"24/09/2013"
       "dataEmissao":"24/09/2013 19:42:55",
       "dataReducaoZ":"24/09/2013",
       "vendaBrutaDiaria":9842.55,
