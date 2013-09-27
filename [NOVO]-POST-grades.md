@@ -9,7 +9,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **atributos:** lista de atributos da grade
  * **nome:** nome do atributo da grade (string)
  * **valores:** lista de valores possíveis para o atributo 
-		* **codigo:** código informado do valor para o atributo (inteiro)
+		* **codigo:** código informado do valor para o atributo (string)
 		* **nome:** nome informado do valor para o atributo (string)
 
 ### Retorno
@@ -32,11 +32,11 @@ POST https://www.vpsa.com.br/apps/api/grades
          "nome":"CORTE",
          "valores":[
             {
-               "codigo":1,
+               "codigo":"1",
                "nome":"GOLA V"
             },
             {
-               "codigo":2,
+               "codigo":"2",
                "nome":"GOLA U"
             }
          ]
@@ -45,15 +45,15 @@ POST https://www.vpsa.com.br/apps/api/grades
          "nome":"TAMANHO",
          "valores":[
             {
-               "codigo":3,
+               "codigo":"3",
                "nome":"P"
             },
             {
-               "codigo":4,
+               "codigo":"4",
                "nome":"M"
             },
             {
-               "codigo":5,
+               "codigo":"5",
                "nome":"G"
             }
          ]
