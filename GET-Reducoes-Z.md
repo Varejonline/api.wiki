@@ -19,7 +19,7 @@ GET https://www.vpsa.com.br/apps/api/reducoes-z/:id
 * **dataMovimento:** data de movimento da redução Z
 * **dataEmissao:** data de emissão da redução Z
 * **dataReducaoZ:** data da  redução Z
-* **vendaBrutaDiaria:** valor da venad Bruta Diária realizada para o movimento da redução Z
+* **vendaBrutaDiaria:** valor da venda Bruta Diária realizada para o movimento da redução Z
 * **numeroSerieECF:** indica se a grade de produtos é a que está sendo utilizada atualmente (boleano)
  * **detalhesReducaoZ:** lista com os detalhes da reducaoZ
 		* **codigo:** código informado do valor para o atributo (inteiro)
