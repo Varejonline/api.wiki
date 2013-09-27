@@ -1,5 +1,13 @@
 Veja abaixo as últimas alterações da API.
 
+### 26/09/2013
+
+ * [GET conhecimentos transporte] (GET-Conhecimentos-transporte): Adição de novos campos: serie, numeroConhecimentoTransporte, modalidadeFrete, valorDesconto
+ * [GET notas mercadoria] (GET-Notas-Mercadoria):  Adição do campo serie, numeroNotaFiscal, valorDesconto e dataAlteracao. Também é possível utilizar o parâmetro "alteradoApos" para buscar apenas notas fiscais novas e alteradas.
+ * [GET notas servico] (GET-Notas-Servico):  Adição do campo numeroNotaFiscal, valorDesconto
+ * [GET notas consumo] (GET-Notas-consumo): Adição do campo serie, numeroNotaConsumo, valorDesconto
+ * [GET Entidades] (GET Entidades): Adição de campo modalidadeTributacao
+
 ### 24/09/2013
 
  * [GET adiantamentos-pagos] (GET-Adiantamentos-Pagos): Adição de novos campos que indica se o adiantamento está excluído ou não
