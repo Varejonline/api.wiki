@@ -6,7 +6,7 @@ POST https://www.vpsa.com.br/apps/api/baixas
 
 Envie um JSON no corpo da requisição, contendo:
 * **idContaBaixar:** id da conta a pagar ou a receber que será alvo da baixa (long) _(obrigatório)_
-* **codigoContaDisponibilidade:** código da conta disponibilidade na qual será efetuada a baixa (string)  _(obrigatório)_ [veja a API GET Contas Disponibilidade] (GET Contas Disponibilidade)
+* **codigoContaDisponibilidade:** código da conta disponibilidade na qual será efetuada a baixa (string)  _(obrigatório)_. Veja a API [GET Contas Disponibilidade] (GET Contas Disponibilidade)
 * **data:**  data da baixa (string) _(obrigatório)_
 * **formaPagamento:** indica como o pagamento será dividido entre cartão, cheque, dinheiro ou adiantamento
  * **dinheiro:** forma de pagamento em dinheiro 
@@ -21,10 +21,10 @@ Envie um JSON no corpo da requisição, contendo:
 		* **dataVencimento:** data de vencimento do cheque  (string)
 		* **valor:** valor do cheque (decimal)
  * **cartoes:** forma de pagamento em cartões
-		* **idNegociacao:** id da negociação do cartão a ser utilizado na baixa (long)
+		* **idNegociacao:** id da negociação do cartão a ser utilizado na baixa (long). Veja a API [GET Negociacoes Cartao] (GET Negociacoes Cartao)
 		* **numeroParcelas:** numero de parcelas da negociação de cartão (inteiro)
 		* **valor:** valor a ser baixado em cartão (decimal)
- * **adiantamentos:** forma de pagamento em adiantamentos
+ * **adiantamentos:** forma de pagamento em adiantamentos. Veja a API [GET Adiantamentos Pagos] (GET Adiantamentos Pagos) / [GET Adiantamentos Recebidos] (GET Adiantamentos Recebidos)
 		* **idAdiantamento:** id do adiantamento a ser utilizado na baixa (long)
 		* **valor:** valor pago em adiantamento (decimal)
 
