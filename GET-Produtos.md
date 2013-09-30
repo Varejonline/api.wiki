@@ -86,7 +86,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "quantidadeEmEstoque":27,
       "valorTotalEmEstoque":33168,
       "referenciaBase":[1,10,20],
-      "urlsFotosProduto":["http://foto1.jpg","http://foto2.jpg"],
+      "urlsFotosProduto":["http://foto1.jpg","http://foto2.jpg"]
    },
    {
       "id":242,
@@ -128,7 +128,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
             "valor":"P"
          }
       ],
-      "urlsFotosProduto":["http://foto1.jpg","http://foto2.jpg"],
+      "urlsFotosProduto":["http://foto1.jpg","http://foto2.jpg"]
    }
 ]
 </pre>
