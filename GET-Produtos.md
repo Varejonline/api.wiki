@@ -47,6 +47,7 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
  * **nome:** nome do atributo da grade (string)
  * **valor:** valor do atributo para este produto (string)
 * **referenciaBase:** lista de ids de categorias que compõem a referência base do produto (long)
+* **urlsFotosProduto:** lista de urls das imagens vinculadas ao produto.
 
 > *A quantidadeEmEstoque e o valorTotalEmEstoque variam de acordo com as entidades informadas como parâmetro.
 
@@ -84,7 +85,8 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "estoqueMinimo":100,
       "quantidadeEmEstoque":27,
       "valorTotalEmEstoque":33168,
-      "referenciaBase":[1,10,20] 
+      "referenciaBase":[1,10,20],
+      "urlsFotosProduto":["http://foto1.jpg","http://foto2.jpg"],
    },
    {
       "id":242,
@@ -125,7 +127,8 @@ GET https://www.vpsa.com.br/apps/api/produtos
             "nome":"TAMANHO",
             "valor":"P"
          }
-      ]
+      ],
+      "urlsFotosProduto":["http://foto1.jpg","http://foto2.jpg"],
    }
 ]
 </pre>
