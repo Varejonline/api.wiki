@@ -9,7 +9,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **idCategoria:** id da categoria à qual o produto pertence (long) _(obrigatório)_
 * **classificacao:** classificação que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string) _(obrigatório)_
 * **origem:** número de 0 a 8 que representa a origem a ser sugerida aos produtos da categoria, segundo a tabela da receita federal (long) _(obrigatório)_ [veja a lista de Origens] (Origens-de-Mercadoria) 
-* **fci:** campo que para bens e mercadorias importadas que utilizam a origem tributária 3, 5 ou 8.
+* **fci:**  número de controle da Ficha de Conteúdo de Importação. (string)
 * **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (string) _(obrigatório)_
 * **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string) _(obrigatório)_
 * **custoReferencial:** valor referencial de qual é o custo do produto (decimal) _(opcional)_
