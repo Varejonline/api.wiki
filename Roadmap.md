@@ -2,8 +2,8 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
 ### 01/10/2013
 
- * [GET Grades] (GET-Grades): A lista de valores de um atributo de uma grade passa a ser uma estrutura complexa, com código e nome, e não apenas uma lista de descrição de valores.
- * [POST Grades] (POST Grades): A lista de valores de um atributo de uma grade passa a ser uma estrutura complexa, com código e nome, e não apenas uma lista de descrição de valores.
+ * [GET Grades] ([NOVO] GET-Grades): A lista de valores de um atributo de uma grade passa a ser uma estrutura complexa, com código e nome, e não apenas uma lista de descrição de valores.
+ * [POST Grades] ([NOVO] POST Grades): A lista de valores de um atributo de uma grade passa a ser uma estrutura complexa, com código e nome, e não apenas uma lista de descrição de valores.
 
 ### 03/10/2013
 
