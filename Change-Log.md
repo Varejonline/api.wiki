@@ -1,5 +1,11 @@
 Veja abaixo as últimas alterações da API.
 
+### 01/10/2013
+
+ * [GET Grades] (GET-Grades): A lista de valores de um atributo de uma grade passa a ser uma estrutura complexa, com código e nome, e não apenas uma lista de descrição de valores.
+ * [POST Grades] (POST Grades): A lista de valores de um atributo de uma grade passa a ser uma estrutura complexa, com código e nome, e não apenas uma lista de descrição de valores.
+
+
 ### 26/09/2013
 
  * [GET conhecimentos transporte] (GET-Conhecimentos-transporte): Adição de novos campos: serie, numeroConhecimentoTransporte, modalidadeFrete, valorDesconto
