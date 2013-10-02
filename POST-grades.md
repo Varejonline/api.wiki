@@ -8,7 +8,9 @@ Envie um JSON no corpo da requisição, contendo:
 * **nome:** nome da grade de produtos (string)
 * **atributos:** lista de atributos da grade
  * **nome:** nome do atributo da grade (string)
- * **valores:** lista de valores possíveis para o atributo (string)
+ * **valores:** lista de valores possíveis para o atributo 
+		* **codigo:** código informado do valor para o atributo (string)
+		* **nome:** nome informado do valor para o atributo (string)
 
 ### Retorno
 Retorna um Json com informações do resultado da operação realizada, contendo:
@@ -23,19 +25,41 @@ POST https://www.vpsa.com.br/apps/api/grades
 'Content-Type'='application/json'
 
 <pre>
-   {
-      "nome":"BLUSA",
-      "atributos":[
-         {
-            "nome":"CORTE",
-            "valores":["GOLA V", "GOLA U"]
-         },
-         {
-            "nome":"TAMANHO",
-            "valores":["P", "M", "G"]
-         }
-      ]
-   }
+{
+   "nome":"BLUSA",
+   "atributos":[
+      {
+         "nome":"CORTE",
+         "valores":[
+            {
+               "codigo":"1",
+               "nome":"GOLA V"
+            },
+            {
+               "codigo":"2",
+               "nome":"GOLA U"
+            }
+         ]
+      },
+      {
+         "nome":"TAMANHO",
+         "valores":[
+            {
+               "codigo":"3",
+               "nome":"P"
+            },
+            {
+               "codigo":"4",
+               "nome":"M"
+            },
+            {
+               "codigo":"5",
+               "nome":"G"
+            }
+         ]
+      }
+   ]
+}
 </pre>
 
 
