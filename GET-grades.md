@@ -13,9 +13,12 @@ GET https://www.vpsa.com.br/apps/api/grades/:id
 
 * **id:** id da grade de produtos (long)
 * **nome:** nome da grade de produtos (string)
+* **versaoAtual:** indica se a grade de produtos é a que está sendo utilizada atualmente (boleano)
 * **atributos:** lista de atributos da grade
  * **nome:** nome do atributo da grade (string)
  * **valores:** lista de valores possíveis para o atributo (string)
+		* **codigo:** código informado do valor para o atributo (string)
+		* **nome:** nome informado do valor para o atributo (string)
 
 ### Exemplo
 
@@ -26,14 +29,91 @@ GET https://www.vpsa.com.br/apps/api/grades
    {
       "id":16,
       "nome":"BLUSA",
+      "versaoAtual":false,
       "atributos":[
          {
             "nome":"CORTE",
-            "valores":["GOLA V", "GOLA U"]
+            "valores":[
+               {
+                  "codigo":"1",
+                  "nome":"GOLA V"
+               },
+               {
+                  "codigo":"2",
+                  "nome":"GOLA U"
+               }
+            ]
          },
          {
             "nome":"TAMANHO",
-            "valores":["P", "M", "G"]
+            "valores":[
+               {
+                  "codigo":"3",
+                  "nome":"P"
+               },
+               {
+                  "codigo":"4",
+                  "nome":"M"
+               },
+               {
+                  "codigo":"5",
+                  "nome":"G"
+               }
+            ]
+         }
+      ]
+   },
+   {
+      "id":17,
+      "nome":"BLUSA",
+      "versaoAtual":true,
+      "atributos":[
+         {
+            "nome":"CORTE",
+            "valores":[
+               {
+                  "codigo":"6",
+                  "nome":"GOLA V"
+               },
+               {
+                  "codigo":"7",
+                  "nome":"GOLA U"
+               }
+            ]
+         },
+         {
+            "nome":"TAMANHO",
+            "valores":[
+               {
+                  "codigo":"8",
+                  "nome":"P"
+               },
+               {
+                  "codigo":"9",
+                  "nome":"M"
+               },
+               {
+                  "codigo":"10",
+                  "nome":"G"
+               }
+            ]
+         },
+         {
+            "nome":"COR",
+            "valores":[
+               {
+                  "codigo":"11",
+                  "nome":"AZUL"
+               },
+               {
+                  "codigo":"12",
+                  "nome":"AMARELO"
+               },
+               {
+                  "codigo":"13",
+                  "nome":"VERDE"
+               }
+            ]
          }
       ]
    }
