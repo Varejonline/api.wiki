@@ -26,7 +26,7 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **codigoInterno:** código interno do produto na empresa (string)
 * **codigoSistema:** código do sistema gerado automaticamente para o produto (string)
 * **unidade:** sigla da unidade de venda do produto (string)
-* **categoria:** descrição da categoria à qual o produto pertence, contendo id e nome da categoria (string)
+* **idCategoria:** id da categoria deste produto (long)
 * **classificacao:** classificacao do produto, que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
 * **origem:** número de 0 a 7 que representa a origem do produto segundo a receita federal (long) [veja a lista de Origens] (Origens)
 * **codigoNcm:** código do NCM( Nomenclature Comum Mercosul) que identifica a natureza do produto (string)
@@ -70,7 +70,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "codigoInterno":"12322",
       "codigoSistema":"01.0000",
       "unidade":"UN",
-      "categoria":"273 - ALIMENTOS",
+      "idCategoria":273,
       "classificacao":"CONSUMO",
       "origem":0,
       "metodoControle":"ESTOCAVEL",
@@ -100,7 +100,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "codigoInterno":"12002",
       "codigoSistema":"02.0000",
       "unidade":"UN",
-      "categoria":"273 - VESTUARIO",
+      "idCategoria":273,
       "classificacao":"REVENDA",
       "origem":0,
       "metodoControle":"ESTOCAVEL",
