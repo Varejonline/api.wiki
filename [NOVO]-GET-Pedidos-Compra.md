@@ -34,15 +34,6 @@ GET https://www.vpsa.com.br/apps/api/pedidos-compra/:id
 	* **valorIPI:** valor do IPI aplicado ao item (decimal)
 	* **valorICMSST:** valor do ICMS ST aplicado ao item (decimal)
 	* **valorCusto:** valor apurado de quanto custou a mercadoria vendida para a empresa (decimal)
-	* **lote:** o lote de origem do item, contendo
-		* **id:** id do lote (long)
-		* **codigo:** código do lote (string)
-		* **dataFabricacao:** data de fabricação do lote (string)
-		* **dataVencimento:** data de vencimento do lote (string)
-	* **serie:** lista de séries dos produtos vendidos, cada uma contendo:
-		* **id:** id da série (long)
-		* **numero:** número de série do produto (string)
-		* **dataFabricacao:** data de fabricação do produto (string)
 
 ### Exemplo
 
