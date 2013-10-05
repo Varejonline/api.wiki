@@ -16,8 +16,8 @@ GET https://www.vpsa.com.br/apps/api/pedidos-compra/:id
 ### Retorno
     
 * **id:** id do pedido (long)
-* **numero:** número do pedido de compras (string)
-* **data:** data do pedido de compras (string)
+* **numeroPedidoCompra:** número do pedido de compras (string)
+* **dataCompra:** data do pedido de compras (string)
 * **status:** status do pedido de compras (string)
 * **idFornecedor:** id do terceiro fornecedor do pedido de compras (string)
 * **dataAlteracao:** última data de alteração do pedido, no formato dd-mm-aaaa hh:mi:ss (string)
