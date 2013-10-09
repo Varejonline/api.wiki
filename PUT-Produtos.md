@@ -50,6 +50,10 @@ PUT https://www.vpsa.com.br/apps/api/produtos/1
 <pre>
    {
       "idFornecedores": [55,90,102],
+      "urlsFotosProduto":[
+            "http://foto1.jpg",
+            "http://foto2.jpg",
+            "http://foto3.jpg"],
       "descricao":"GRANOLA 20G",
       "especificacao":"GRANOLA 20G SACHE",
       "metodoControle":"ESTOCAVEL",
@@ -75,6 +79,10 @@ PUT https://www.vpsa.com.br/apps/api/produtos/1
 <pre>
    {
       "idFornecedores": [10],
+      "urlsFotosProduto":[
+            "http://foto1.jpg",
+            "http://foto2.jpg",
+            "http://foto3.jpg"],
       "descricao":"CAMISETA",
       "especificacao":"CAMISETA",
       "metodoControle":"ESTOCAVEL",
