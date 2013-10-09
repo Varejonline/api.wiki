@@ -14,6 +14,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **custoReferencial:** valor referencial de qual é o custo do produto (decimal) _(opcional)_
 * **codigoNcm:** código ncm da mercadoria de acordo com a tabela da receita federal.(String) _(obrigatório)_
 * **idsFornecedores:** lista com os ids dos terceiros que são fornecedores do produto  (lista - long) _(opcional)_
+* **urlsFotosProduto:** lista com as URLs das fotos do produto (lista - string) _(opcional)_
 * **especificacao:** texto contendo uma especificação para o produto (string) _(opcional)_
 * **codigoBarras:** código de barras do produto (string) _(opcional)_
 * **codigoInterno:** código interno do produto na empresa (string) _(opcional)_
