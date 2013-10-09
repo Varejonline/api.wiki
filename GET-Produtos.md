@@ -18,6 +18,7 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **ativo:** indica se o produto está ativo ou não (boolean)
 * **dataAlteracao:** última data de alteração do produto, no formato dd-mm-aaaa hh:mi:ss (string)
 * **idsFornecedores:** lista com os ids dos terceiros que são fornecedores do produto.
+* **urlsFotosProduto:** lista com as URLs das fotos do produto (lista - string)
 * **idFabricante:** lista com os id dos terceiros que fabrica o produto, se existir (long)
 * **descricao:** descrição do produto, contendo nome e sigla da unidade (string)
 * **especificacao:** especificação do produto (string)
@@ -47,7 +48,6 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
  * **nome:** nome do atributo da grade (string)
  * **valor:** valor do atributo para este produto (string)
 * **referenciaBase:** lista de ids de categorias que compõem a referência base do produto (long)
-* **urlsFotosProduto:** lista de urls das imagens vinculadas ao produto.
 
 > *A quantidadeEmEstoque e o valorTotalEmEstoque variam de acordo com as entidades informadas como parâmetro.
 
@@ -62,6 +62,10 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "ativo": false,
       "dataAlteracao":"21-01-2013 15:28:05",
       "idsFornecedores":[1],
+      "urlsFotosProduto":[
+            "http://foto1.jpg",
+            "http://foto2.jpg",
+            "http://foto3.jpg"],
       "idFabricante":155,
       "descricao":"GRANOLA 20G",
       "especificacao":"GRANOLA 20G SACHE",
@@ -93,6 +97,10 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "ativo": true,
       "dataAlteracao":"22-01-2013 17:21:05",
       "idsFornecedores":[12,55,60],
+      "urlsFotosProduto":[
+            "http://foto1.jpg",
+            "http://foto2.jpg",
+            "http://foto3.jpg"],
       "descricao":"CAMISETA AZUL P",
       "especificacao":"CAMISETA POLO AZUL P",
       "peso":45.00,
