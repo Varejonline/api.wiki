@@ -14,6 +14,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **custoReferencial:** valor referencial de qual é o custo do produto (decimal) _(opcional)_
 * **codigoNcm:** código ncm da mercadoria de acordo com a tabela da receita federal.(String) _(obrigatório)_
 * **idsFornecedores:** lista com os ids dos terceiros que são fornecedores do produto  (lista - long) _(opcional)_
+* **urlsFotosProduto:** lista com as URLs das fotos do produto (lista - string) _(opcional)_
 * **especificacao:** texto contendo uma especificação para o produto (string) _(opcional)_
 * **codigoBarras:** código de barras do produto (string) _(opcional)_
 * **codigoInterno:** código interno do produto na empresa (string) _(opcional)_
@@ -48,6 +49,10 @@ POST https://www.vpsa.com.br/apps/api/produtos
 <pre>
    {
       "idFornecedores": [55,90,102],
+      "urlsFotosProduto":[
+            "http://foto1.jpg",
+            "http://foto2.jpg",
+            "http://foto3.jpg"],
       "descricao":"GRANOLA 20G",
       "especificacao":"GRANOLA 20G SACHE",
       "metodoControle":"ESTOCAVEL",
@@ -74,6 +79,10 @@ POST https://www.vpsa.com.br/apps/api/produtos
 <pre>
    {
       "idFornecedores": [10],
+      "urlsFotosProduto":[
+            "http://foto1.jpg",
+            "http://foto2.jpg",
+            "http://foto3.jpg"],
       "descricao":"CAMISETA",
       "especificacao":"CAMISETA",
       "metodoControle":"ESTOCAVEL",
