@@ -49,7 +49,6 @@ GET https://www.vpsa.com.br/apps/api/reducao-z
       "numeroSerieECF":"123",
       "totalizadores":[
          {
-            "id":1,
             "codigo":"1",
             "valorAcumulado":100
          }
