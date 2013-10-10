@@ -25,7 +25,7 @@ GET https://www.vpsa.com.br/apps/api/reducao-z/:id
 * **horaEmissao:** hora da emissão (string)
 * **vendaBrutaDiaria:** venda bruta diária (decimal)
 * **numeroSerieECF:** número de dérie ECF(string)
-* **totalizadores:** número de dérie ECF(string)
+* **totalizadores:** totalizadores(string)
  * **id:** id do totalizador(long)
  * **codigo:** código do totalizador(string)
  * **valorAcumulado:** valor acumulado(decimal)
