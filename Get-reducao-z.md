@@ -1,1 +1,61 @@
-teste
+### URLs
+
+GET https://www.vpsa.com.br/apps/api/reducao-z
+
+GET https://www.vpsa.com.br/apps/api/reducao-z/:id
+
+### Parâmetros
+
+* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
+* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
+* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+* **desde:** dataVencimento inicial, [veja o filtro de datas] (Filtro-de-Datas)
+* **ate:** dataVencimento final, [veja o filtro de datas] (Filtro-de-Datas)
+
+###Retorno 
+
+* **idRecurso:** id da redução z(long)
+* **ativo:** indica se a redução z é válida(boolean)
+* **dataAlteracao:** última data de alteração da redução z, no formato dd-mm-aaaa hh:mi:ss (string)
+* **dataCriacao:** data de criação da redução z, no formato dd-mm-aaaa hh:mi:ss 
+* **dataMovimento:** data do movimento, no formato dd-mm-aaaa hh:mi:ss 
+* **dataReducaoZ:** data da redução z, no formato dd-mm-aaaa hh:mi:ss 
+* **coo:** cco (string)
+* **crz:** crz (string)
+* **horaEmissao:** hora da emissão (string)
+* **vendaBrutaDiaria:** venda bruta diária (decimal)
+* **numeroSerieECF:** número de dérie ECF(string)
+* **totalizadores:** número de dérie ECF(string)
+ * **id:** id do totalizador(long)
+ * **codigo:** código do totalizador(string)
+ * **valorAcumulado:** valor acumulado(decimal)
+
+### Exemplo
+
+GET https://www.vpsa.com.br/apps/api/reducao-z
+
+<pre>
+[
+   {
+      "ativo":true,
+      "dataCriacao":"09-10-2013 19:13:16",
+      "dataEmissao":"09-10-2013 00:00:00",
+      "coo":"1",
+      "crz":"1",
+      "dataMovimento":"09-10-2013 00:00:00",
+      "horaEmissao":"12:00",
+      "vendaBrutaDiaria":10,
+      "dataReducaoZ":"09-10-2013 19:13:16",
+      "numeroSerieECF":"123",
+      "totalizadores":[
+         {
+            "id":1,
+            "codigo":"1",
+            "valorAcumulado":100
+         }
+      ],
+      "dataAlteracao":"09-10-2013 19:13:16",
+      "idRecurso":1
+   }
+]
+</pre>
