@@ -28,6 +28,8 @@ GET https://www.vpsa.com.br/apps/api/reducao-z/:id
 * **totalizadores:** lista de totalizadores, contendo:
  * **codigo:** código do totalizador(string)
  * **valorAcumulado:** valor acumulado(decimal)
+* **codigoErro:** Código de erro retornado pela aplicação (string)
+* **descricaoErro:** Descrição do erro (string)
 
 ### Exemplo
 
