@@ -23,6 +23,16 @@ GET https://www.vpsa.com.br/apps/api/negociacoes-cartao/:id
 * **operadora:** nome da operadora de cartão associado a negociação de cartão (string)
 * **bandeira:** nome da bandeira do cartão associado a negociação de cartão (string) [veja os tipos de bandeira disponíveis] (Bandeiras-de-Cartao)
 * **tipoCartao:** tipo do cartão cadastrado na negociação de cartão (string). Os valores disponíveis são: CREDITO, DEBITO, OUTROS.
+* **idTerceiro:** id do terceiro da negociação do cartão (long)
+* **entidades:** ids das entidades da negociação do cartão (array)
+* **vigencias:** lista as vigências cadastrados na negociação do cartão
+ * **tarifaOperacao:** valor tarifa operacional da vigência (decimal)
+ * **prazoRecebimento:** prazo de recebimento da vigência (long)
+ * **tipoPrazoRecebimento:** tipo do prazo de recebimento da vigência (string)
+ * **listaTaxas:** lista as taxas da negociação do cartão referentes ao número de parcelas
+  * **taxa:** taxa da negociação do cartão para determinado número de parcelas (decimal)
+  * **numeroMinimoParcelas:** número mínimo de parcelas da negociação do cartão para esta taxa (long)
+  * **numeroMaximoParcelas:** número máximo de parcelas da negociação do cartão para esta taxa (long)
 
 ### Exemplo
 
@@ -37,7 +47,23 @@ GET https://www.vpsa.com.br/apps/api/negociacoes-cartao?tipoCartao=DEBITO
       "descricao":"VISA DEBITO",
       "operadoradora":"CIELO",
       "bandeira":"VISA",
-      "tipoCartao":"DEBITO"
+      "tipoCartao":"DEBITO",
+      "vigencias":[
+         {
+            "tarifaOperacao":0,
+            "prazoRecebimento":2,
+            "tipoPrazoRecebimento":"VARIAVEL",
+            "listaTaxas":[
+               {
+                  "taxa":1.8,
+                  "numeroMaximoParcelas":12,
+                  "numeroMinimoParcelas":1
+               }
+            ]
+         }
+      ],
+      "entidades":[1,2,5,10],
+      "idTerceiro":21
    },
    {
       "id":6,
@@ -46,7 +72,28 @@ GET https://www.vpsa.com.br/apps/api/negociacoes-cartao?tipoCartao=DEBITO
       "descricao":"MASTER DEBITO",
       "operadoradora":"CIELO",
       "bandeira":"MASTERCARD",
-      "tipoCartao":"DEBITO"
+      "tipoCartao":"DEBITO",
+      "vigencias":[
+         {
+            "tarifaOperacao":1.5,
+            "prazoRecebimento":10,
+            "tipoPrazoRecebimento":"FIXO",
+            "listaTaxas":[
+               {
+                  "taxa":2.5,
+                  "numeroMaximoParcelas":3,
+                  "numeroMinimoParcelas":1
+               },
+               {
+                  "taxa":3.5,
+                  "numeroMaximoParcelas":10,
+                  "numeroMinimoParcelas":4
+               }
+            ]
+         }
+      ],
+      "entidades":[1,3],
+      "idTerceiro":1
    }
 ]
 </pre>
