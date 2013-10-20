@@ -41,6 +41,7 @@ GET https://www.vpsa.com.br/apps/api/reducao-z
 <pre>
 [
    {
+      "id":1,
       "ativo":true,
       "dataCriacao":"09-10-2013 19:13:16",
       "dataEmissao":"09-10-2013 00:00:00",
@@ -57,8 +58,7 @@ GET https://www.vpsa.com.br/apps/api/reducao-z
             "valorAcumulado":100
          }
       ],
-      "dataAlteracao":"09-10-2013 19:13:16",
-      "idRecurso":1
+      "dataAlteracao":"09-10-2013 19:13:16"      
    }
 ]
 </pre>
