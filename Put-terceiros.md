@@ -65,7 +65,7 @@ PUT https://www.vpsa.com.br/apps/api/terceiros/:id_terceiro
          "numero":"1020",
          "bairro":"JD. MARIA",
          "cep":"12600123",
-         "codigoIBGECidade":"3554102"
+         "codigoIBGECidade":"3554102",
          "tipoEndereco":"ENDERECO_SEDE"
       }
    ],
