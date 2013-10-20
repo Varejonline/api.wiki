@@ -2,9 +2,10 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 
 ### URL
 
-POST https://www.vpsa.com.br/apps/api/terceiros
+PUT https://www.vpsa.com.br/apps/api/terceiros/:id_terceiro
 
 ### Parâmetros
+Envie um JSON no corpo da requisição, contendo:
 
 Envie um JSON no corpo da requisição, contendo:
 * **nome:** nome do terceiro (string) _(obrigatório)_
@@ -27,8 +28,8 @@ Envie um JSON no corpo da requisição, contendo:
 
 ###Retorno
 Sucesso:
-* HTTP STATUS 201 – CREATED
-* Body: id do terceiro gerado
+* HTTP STATUS 200 – OK
+* Body: id do terceiro atualizado
 
 Requisição inválida: 
 * HTTP STATUS 400 – BAD REQUEST
@@ -36,7 +37,7 @@ Requisição inválida:
 
 ### Exemplo
 
-POST https://www.vpsa.com.br/apps/api/terceiros
+PUT https://www.vpsa.com.br/apps/api/terceiros/:id_terceiro
 
 'Content-Type'='application/json'
 
@@ -56,6 +57,7 @@ POST https://www.vpsa.com.br/apps/api/terceiros
          "bairro":"CENTRO",
          "cep":"12000111",
          "codigoIBGECidade":"3554102"
+         "tipoEndereco":"ENREDECO_CORRESPONDENCIA"
       },
       {
          "tipo":"RUA",
@@ -64,6 +66,7 @@ POST https://www.vpsa.com.br/apps/api/terceiros
          "bairro":"JD. MARIA",
          "cep":"12600123",
          "codigoIBGECidade":"3554102"
+         "tipoEndereco":"ENDERECO_SEDE"
       }
    ],
    "telefones":[
