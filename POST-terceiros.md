@@ -55,7 +55,7 @@ POST https://www.vpsa.com.br/apps/api/terceiros
          "numero":"900",
          "bairro":"CENTRO",
          "cep":"12000111",
-         "codigoIBGECidade":"3554102"
+         "codigoIBGECidade":"3554102",
          "tipoEndereco":"ENDERECO_COBRANCA"
       },
       {
