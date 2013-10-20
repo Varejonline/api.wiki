@@ -56,6 +56,7 @@ POST https://www.vpsa.com.br/apps/api/terceiros
          "bairro":"CENTRO",
          "cep":"12000111",
          "codigoIBGECidade":"3554102"
+         "tipoEndereco":"ENDERECO_COBRANCA"
       },
       {
          "tipo":"RUA",
@@ -64,6 +65,7 @@ POST https://www.vpsa.com.br/apps/api/terceiros
          "bairro":"JD. MARIA",
          "cep":"12600123",
          "codigoIBGECidade":"3554102"
+         "tipoEndereco":"ENDERECO_SEDE"
       }
    ],
    "telefones":[
