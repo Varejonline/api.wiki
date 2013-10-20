@@ -13,6 +13,7 @@
  * [GET entidades](wiki/GET entidades)
  * [GET terceiros](wiki/GET terceiros)
  * [POST terceiros](wiki/POST terceiros)
+ * [PUT terceiros](wiki/PUT terceiros)
 * Financeiras
  * [GET adiantamentos-pagos](wiki/GET-adiantamentos-pagos)
  * [POST adiantamentos-pagos](wiki/POST-adiantamentos-pagos)
