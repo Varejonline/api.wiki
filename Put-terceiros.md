@@ -56,7 +56,7 @@ PUT https://www.vpsa.com.br/apps/api/terceiros/:id_terceiro
          "numero":"900",
          "bairro":"CENTRO",
          "cep":"12000111",
-         "codigoIBGECidade":"3554102"
+         "codigoIBGECidade":"3554102",
          "tipoEndereco":"ENREDECO_CORRESPONDENCIA"
       },
       {
