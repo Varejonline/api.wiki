@@ -14,7 +14,8 @@ GET https://www.vpsa.com.br/apps/api/reducao-z/:id
 
 ###Retorno 
 
-* **idRecurso:** id da redução z(long)
+Sucesso:
+* **id:** id da redução z(long)
 * **ativo:** indica se a redução z é válida(boolean)
 * **dataAlteracao:** última data de alteração da redução z, no formato dd-mm-aaaa hh:mi:ss (string)
 * **dataCriacao:** data de criação da redução z, no formato dd-mm-aaaa hh:mi:ss 
@@ -28,6 +29,8 @@ GET https://www.vpsa.com.br/apps/api/reducao-z/:id
 * **totalizadores:** lista de totalizadores, contendo:
  * **codigo:** código do totalizador(string)
  * **valorAcumulado:** valor acumulado(decimal)
+
+Falha:
 * **codigoErro:** Código de erro retornado pela aplicação (string)
 * **descricaoErro:** Descrição do erro (string)
 
