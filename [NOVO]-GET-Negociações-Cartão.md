@@ -30,9 +30,9 @@ GET https://www.vpsa.com.br/apps/api/negociacoes-cartao/:id
  * **prazoRecebimento:** prazo de recebimento da vigência (long)
  * **tipoPrazoRecebimento:** tipo do prazo de recebimento da vigência (string)
  * **listaTaxas:** lista as taxas da negociação do cartão referentes ao número de parcelas
-  * **taxa:** taxa da negociação do cartão para determinado número de parcelas (decimal)
-  * **numeroMinimoParcelas:** número mínimo de parcelas da negociação do cartão para esta taxa (long)
-  * **numeroMaximoParcelas:** número máximo de parcelas da negociação do cartão para esta taxa (long)
+		* **taxa:** taxa da negociação do cartão para determinado número de parcelas (decimal)
+		* **numeroMinimoParcelas:** número mínimo de parcelas da negociação do cartão para esta taxa (long)
+		* **numeroMaximoParcelas:** número máximo de parcelas da negociação do cartão para esta taxa (long)
 
 ### Exemplo
 
