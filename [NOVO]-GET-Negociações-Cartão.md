@@ -26,6 +26,7 @@ GET https://www.vpsa.com.br/apps/api/negociacoes-cartao/:id
 * **idTerceiro:** id do terceiro da negociação do cartão (long)
 * **entidades:** ids das entidades da negociação do cartão (array)
 * **vigencias:** lista as vigências cadastrados na negociação do cartão
+ * **dataVigencia:** data de vigência da negociação do cartão, no formato dd-mm-aaaa hh:mi:ss 
  * **tarifaOperacao:** valor tarifa operacional da vigência (decimal)
  * **prazoRecebimento:** prazo de recebimento da vigência (long)
  * **tipoPrazoRecebimento:** tipo do prazo de recebimento da vigência (string)
@@ -50,6 +51,7 @@ GET https://www.vpsa.com.br/apps/api/negociacoes-cartao?tipoCartao=DEBITO
       "tipoCartao":"DEBITO",
       "vigencias":[
          {
+            "dataVigencia":"01-01-2012 08:50:00",
             "tarifaOperacao":0,
             "prazoRecebimento":2,
             "tipoPrazoRecebimento":"VARIAVEL",
@@ -75,6 +77,7 @@ GET https://www.vpsa.com.br/apps/api/negociacoes-cartao?tipoCartao=DEBITO
       "tipoCartao":"DEBITO",
       "vigencias":[
          {
+            "dataVigencia":"01-09-2013 10:00:00",
             "tarifaOperacao":1.5,
             "prazoRecebimento":10,
             "tipoPrazoRecebimento":"FIXO",
