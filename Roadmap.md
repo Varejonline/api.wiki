@@ -3,7 +3,7 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
 ### 22/10/2013
 
- * [GET Terceiros] (GET Terceiros): Incluido campo em enderecos para indicar o tipo de endereço do terceiro (Sede, cobrança, correspondencia, etc)
+ * [GET Terceiros] (GET Terceiros): Incluido novo campo "tipoEndereco" em enderecos para indicar o tipo de endereço do terceiro (Sede, cobrança, correspondencia, etc)
  * [GET Negociações Cartão] ([NOVO] GET Negociações Cartão): Incluído novos campos para indicar todos os detalhes da negociação do cartao, conforme a documentação.
 
 ### Data a ser definida
