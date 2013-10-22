@@ -27,7 +27,7 @@ Sucesso:
 * **vendaBrutaDiaria:** venda bruta diária (decimal)
 * **numeroSerieECF:** número de dérie ECF(string)
 * **totalizadores:** lista de totalizadores, contendo:
- * **codigo:** código do totalizador(string)
+ * **codigo:** código do totalizador(string) [veja os códigos de totalizadores] (Totalizadores-Reducao-Z)
  * **valorAcumulado:** valor acumulado(decimal)
 
 Falha:
@@ -54,7 +54,7 @@ GET https://www.vpsa.com.br/apps/api/reducao-z
       "numeroSerieECF":"123",
       "totalizadores":[
          {
-            "codigo":"1",
+            "codigo":"N1",
             "valorAcumulado":100
          }
       ],
