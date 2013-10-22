@@ -22,7 +22,7 @@ GET https://www.vpsa.com.br/apps/api/reducoes-z/:id
 * **vendaBrutaDiaria:** valor da venda Bruta Diária realizada para o movimento da redução Z
 * **numeroSerieECF:** indica se a grade de produtos é a que está sendo utilizada atualmente (boleano)
  * **detalhesReducaoZ:** lista com os detalhes da reducaoZ
-		* **codigo:** código informado do valor para o atributo (inteiro)
+		* **codigo:** código informado do valor para o atributo (string)
 		* **valorAcumulado:** nome informado do valor para o atributo (string)
 
 ### Exemplo
@@ -42,11 +42,11 @@ GET https://www.vpsa.com.br/apps/api/reducoes-z
       "numeroSerieECF":4286795094356,
       "detalhesReducaoZ":[
          {
-            "codigo":1,
+            "codigo": "01T1800",
             "valorAcumulado":892.42
          },
          {
-            "codigo":2,
+            "codigo":"02T1200",
             "valorAcumulado":455.11
          }
       ]
