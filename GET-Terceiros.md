@@ -34,6 +34,7 @@ GET https://www.vpsa.com.br/apps/api/terceiros/:id
  * **cidade:** cidade do endereço (string)
  * **siglaEstado:** UF do endereço (string)
  * **pais:** país do endereço (string)
+ * **tipoEndereco:** tipo de endereço (string). Exemplos: ENREDECO_CORRESPONDENCIA. [Veja a lista completa] (Tipos-de-Endereço)
 
 * **telefones:** lista de telefones do terceiro, contendo:
 
