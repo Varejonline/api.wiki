@@ -9,7 +9,7 @@
 
 ### Códigos de totalizadores de redução Z onde é tributado ICMS
 
-Para cada aliquota diferente encontrada onde houve tributação de ICMS, em cada redução Z, é gerado um código com um sequêncial, um T que indica que houve tributacao ICMS seguido por aliquota. Por exemplo:
+Para cada aliquota diferente encontrada onde houve tributação de ICMS, em cada redução Z, é gerado um código com um sequêncial, um T que indica que houve tributacao ICMS seguido pela alíquota. Por exemplo:
 
 ReduçãoZ 1, onde há registros tributados no ICMS com 3 alíquotas diferentes:
 
