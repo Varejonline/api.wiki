@@ -7,7 +7,7 @@
 * **"FS1":** Substituição Tributária tipo 1 de ISSQN.
 * **"NS1":** Não – Tributável tipo 1 de ISSQN.
 
-### Códigos de totalizadores de redução Z
+### Códigos de totalizadores de redução Z onde é tributado ICMS
 
 Para cada aliquota diferente encontrada onde houve tributação de ICMS, em cada redução Z, é gerado um código com um sequêncial, um T que indica que houve tributacao ICMS seguido por aliquota. Por exemplo:
 
