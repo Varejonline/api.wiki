@@ -6,8 +6,6 @@
 * **"IS1":** Isento de Tributação tipo 1 de ISSQN.
 * **"FS1":** Substituição Tributária tipo 1 de ISSQN.
 * **"NS1":** Não – Tributável tipo 1 de ISSQN.
-* **6:** Estrangeira - Importação direta, sem similar nacional, constante em lista de Resolução CAMEX.
-* **7:** Estrangeira - Adquirida no mercado interno, sem similar nacional, constante em lista de Resolução CAMEX.
 
 ### Códigos de totalizadores de redução Z
 
