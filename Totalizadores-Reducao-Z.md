@@ -19,4 +19,4 @@ ReduçãoZ 1, onde há registros tributados no ICMS com 3 alíquotas diferentes:
 
 ReduçãoZ 2, onde só foram encontrados registros tributados no ICMS com uma alíquota:
 
-* **"02T1700":** Código de totalizador parcial onde houve tributação a 17% de ICMS.
+* **"01T1700":** Código de totalizador parcial onde houve tributação a 17% de ICMS.
