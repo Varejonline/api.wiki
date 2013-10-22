@@ -1,5 +1,12 @@
 Veja abaixo as últimas alterações da API.
 
+### 03/10/2013
+
+ * [GET Produtos] ([NOVO] GET Produtos): Adicionado novo campo "fci" (ficha de conteúdo de importação) no cadastro de produtos.
+ * [POST Produtos] ([NOVO] POST Produtos): Adicionado novo campo "fci" (ficha de conteúdo de importação) no cadastro de produtos.
+ * [PUT Produtos] ([NOVO] PUT Produtos): Adicionado novo campo "fci" (ficha de conteúdo de importação) no cadastro de produtos.
+
+
 ### 01/10/2013
 
  * [GET Grades] (GET-Grades): A lista de valores de um atributo de uma grade passa a ser uma estrutura complexa, com código e nome, e não apenas uma lista de descrição de valores.
