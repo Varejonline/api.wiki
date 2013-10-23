@@ -54,6 +54,7 @@ POST https://www.vpsa.com.br/apps/api/terceiros
          "logradouro":"9 de Julho",
          "numero":"900",
          "bairro":"CENTRO",
+         "complemento":"APTO 1",
          "cep":"12000111",
          "codigoIBGECidade":"3554102",
          "tipoEndereco":"ENDERECO_COBRANCA"
@@ -63,6 +64,7 @@ POST https://www.vpsa.com.br/apps/api/terceiros
          "logradouro":"15 de Novembro",
          "numero":"1020",
          "bairro":"JD. MARIA",
+         "complemento":"APTO 1",
          "cep":"12600123",
          "codigoIBGECidade":"3554102",
          "tipoEndereco":"ENDERECO_SEDE"
