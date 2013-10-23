@@ -48,7 +48,7 @@ POST https://www.vpsa.com.br/apps/api/produtos
 
 <pre>
    {
-      "idFornecedores": [55,90,102],
+      "idsFornecedores": [55,90,102],
       "urlsFotosProduto":[
             "http://foto1.jpg",
             "http://foto2.jpg",
@@ -78,7 +78,7 @@ POST https://www.vpsa.com.br/apps/api/produtos
 
 <pre>
    {
-      "idFornecedores": [10],
+      "idsFornecedores": [10],
       "urlsFotosProduto":[
             "http://foto1.jpg",
             "http://foto2.jpg",
