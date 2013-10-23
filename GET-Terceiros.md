@@ -72,7 +72,8 @@ GET https://www.vpsa.com.br/apps/api/terceiros?classes=PRESTADOR_SERVICO,CLIENTE
             "cep":"32600134",
             "cidade":"São José dos Campos",
             "siglaEstado":"SP",
-            "pais":"Brasil"
+            "pais":"Brasil",
+            "tipoEndereco":"ENREDECO_CORRESPONDENCIA"
          }
       ],
       "telefones":[
