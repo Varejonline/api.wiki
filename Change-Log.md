@@ -1,5 +1,18 @@
 Veja abaixo as últimas alterações da API.
 
+
+### 22/10/2013
+
+ * [GET Terceiros] (GET Terceiros): Incluido novo campo "tipoEndereco" em enderecos para indicar o tipo de endereço do terceiro (Sede, cobrança, correspondencia, etc)
+ * [POST Terceiros] (POST Terceiros): Incluido novo campo "tipoEndereco" em enderecos para indicar o tipo de endereço do terceiro (Sede, cobrança, correspondencia, etc)
+ * [PUT Terceiros] (PUT Terceiros): criada nova API para atualizar terceiros, nos moldes da POST Terceiros.
+ * [GET Negociações Cartão] ([NOVO] GET Negociações Cartão): Incluído novos campos para indicar todos os detalhes da negociação do cartao, conforme a documentação.
+
+### 22/10/2013
+
+ * [GET Reducoes Z] (GET-Reducoes-Z): Criação de nova API para visualizar reduções Z efetuadas em emissores de cupom fiscal.
+
+
 ### 03/10/2013
 
  * [GET Produtos] ([NOVO] GET Produtos): Adicionado novo campo "fci" (ficha de conteúdo de importação) no cadastro de produtos.
