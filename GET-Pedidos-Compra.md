@@ -26,7 +26,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos-compra/:id
 * **valorTotal:** valor total do pedido de compras(decimal)
 * **itens:** lista de itens do pedido, cada um contendo:
 	* **idProduto:** id do produto (long)
-	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
+	* **quantidade:** quantidade total do produto solicitada no pedido de compras, na unidade informada (decimal)
 	* **unidade:** unidade do produto comprado (decimal)
 	* **valorUnitario:** valor unitário do item (decimal)
 	* **valorDesconto:** valor de desconto oferecido no item (decimal)
@@ -36,7 +36,8 @@ GET https://www.vpsa.com.br/apps/api/pedidos-compra/:id
 	* **valorICMSST:** valor do ICMS ST aplicado ao item (decimal)
 	* **valorPis:** valor do PIS aplicado ao item (decimal)
 	* **valorCofins:** valor do cofins aplicado ao item (decimal)
-	* **operacao:** valor que indica a operação de compra do produto (string) >> Veja lista de Operacoes <<
+	* **operacao:** valor que indica a operação de compra do produto (string) >> Veja lista de Operacoes 
+	* **quantidadeRecebida:** quantidade que já foi recebida deste produto no pedido de compras (decimal)<<
 * **parcelas:** lista de parcelas do pagamento do pedido de compras:
 	* **numeroParcela:** numero da parcel (long)
 	* **dataVencimento:** data de vencimento da parcela de pagamento do pedido de compras (string)
@@ -71,7 +72,8 @@ GET https://www.vpsa.com.br/apps/api/pedidos
             "valorICMSST":0.00,
             "valorPis":800.00,
             "valorCofins":1200.00,
-            "operacao":1
+            "operacao":1,
+            "quantidadeRecebida":20,
          }
       ],
       "parcelas":[
