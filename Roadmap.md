@@ -3,4 +3,4 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
 ### 05/11/2013
 
- * [GET Pedidos Compras] (GET Pedidos Compras): Nova API para consultar os pedidos de compras criados em uma base do VPSA
+ * [GET Pedidos Compra] (GET Pedidos Compra): Nova API para consultar os pedidos de compras criados em uma base do VPSA
