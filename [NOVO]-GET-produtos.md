@@ -25,6 +25,8 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **codigoBarras:** código de barras do produto (string)
 * **codigoInterno:** código interno do produto na empresa (string)
 * **codigoSistema:** código do sistema gerado automaticamente para o produto (string)
+* **codigoReferenciaBase:** código do sistema gerado automaticamente para o produto (string)
+* **codigoSKU:** código SKU do produto(string)
 * **unidade:** sigla da unidade de venda do produto (string)
 * **categoria:** descrição da categoria à qual o produto pertence, contendo id e nome da categoria (string)
 * **classificacao:** classificacao do produto, que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
@@ -69,6 +71,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "codigoBarras":"6445662344598",
       "codigoInterno":"12322",
       "codigoSistema":"01.0000",
+      "codigoReferenciaBase":"40.165.41.177.0002",
       "unidade":"UN",
       "categoria":"273 - ALIMENTOS",
       "classificacao":"CONSUMO",
@@ -99,6 +102,8 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "codigoBarras":"6465464654567",
       "codigoInterno":"12002",
       "codigoSistema":"02.0000",
+      "codigoReferenciaBase":"40.165.41.179.0002",
+      "codigoSKU":"40.165.41.179.6.0002",
       "unidade":"UN",
       "categoria":"273 - VESTUARIO",
       "classificacao":"REVENDA",
