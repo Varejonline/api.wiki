@@ -18,6 +18,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **especificacao:** texto contendo uma especificação para o produto (string) _(opcional)_
 * **codigoBarras:** código de barras do produto (string) _(opcional)_
 * **codigoInterno:** código interno do produto na empresa (string) _(opcional)_
+* **codigoReferenciaBase:** código referencia base do produto na empresa utilizado quando configuração de sku for manual (string) _(opcional)_
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal) _(opcional)_
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal) _(opcional)_
 * **idGrade:** id da grade que deseja ser aplicao ao produto (long) _(opcional)_
@@ -83,6 +84,7 @@ POST https://www.vpsa.com.br/apps/api/produtos
       "fci":"B01F70AF-10BF-4B1F-848C-65FF57F616FE",
       "codigoBarras":"6465464654567",
       "codigoInterno":"12002",
+      "codigoReferenciaBase":"40.165.41.179.0002",
       "unidade":"UNIDADE",
       "idCategoria":273,
       "classificacao":"REVENDA",
