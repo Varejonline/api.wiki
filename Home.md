@@ -15,7 +15,7 @@
  * [POST terceiros](wiki/POST terceiros)
  * [PUT terceiros](wiki/PUT terceiros)
 * Compras
- * [GET pedidos-compras](wiki/GET-pedidos-compras)
+ * [GET pedidos-compra](wiki/GET-pedidos-compra)
 * Financeiras
  * [GET adiantamentos-pagos](wiki/GET-adiantamentos-pagos)
  * [POST adiantamentos-pagos](wiki/POST-adiantamentos-pagos)
