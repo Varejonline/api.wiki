@@ -1,5 +1,8 @@
 Veja abaixo as últimas alterações da API.
 
+### 05/11/2013
+
+ * [GET Pedidos Compra] (GET Pedidos Compra): Nova API para consultar os pedidos de compras criados em uma base do VPSA
 
 ### 22/10/2013
 
