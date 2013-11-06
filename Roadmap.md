@@ -2,6 +2,11 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
 
 
-### TBD
+### 12/11/2013
 
  * GET Contas-Receber: Adicionado detalhamento dos campos de como uma conta baixada foi recebida com cartão e cheque
+* GET Empresas: Adicionado id do terceiro da empresa, que pode indicar o endereço, estado, documento e demais dados cadastrais da empresa.
+* GET Produtos: adicionado campo dataCadastramento (data em que o produto foi criado), codigoReferenciaBase e codigoSKU.
+* POST Produtos: Permitir especificar codigoReferenciaBase para produtos base e codigoSKU para produtos gerados a partir de uma grade
+* PUT Produtos: Permitir especificar codigoReferenciaBase para produtos base e codigoSKU para produtos gerados a partir de uma grade (quando a geração destes códigos estiver configurada no sistema como manual)
+
