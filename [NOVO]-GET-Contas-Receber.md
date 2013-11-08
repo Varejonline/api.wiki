@@ -40,16 +40,16 @@ GET https://www.vpsa.com.br/apps/api/contas-receber/:id
 * **composicaoValorBaixado:** mostra como o pagamento foi dividido entre cartão, cheque, dinheiro ou outras formas de pagamento
  * **dinheiro:** valor pago em dinheiro (decimal)
  * **cheque:** detalhes do pagamento em cheque
-     * **valor:**
-     * **dataVencimento:**
-     * **numeroCheque:**
-     * **agencia:**
-     * **conta:**
-     * **banco:**
+     * **valor:** valor pago com cheque
+     * **dataVencimento:** data de compensação do cheque
+     * **numeroCheque:** número do cheque
+     * **agencia:** número da agência
+     * **conta:** número da conta
+     * **banco:** número do banco
  * **cartao:** detalhes do pagamento em cartão
-     * **valor:** 
-     * **idNegociacao:**
-     * **nsu:** 
+     * **valor:** valor pago com cartão
+     * **idNegociacao:** id da negociação do cartão
+     * **nsu:** NSU do pagamento com cartão
  * **outros:** valor pago em outras formas de pagamento(decimal)
 * **contaContabilCredito:** conta contabil que indica o pagamento da conta no passivo da empresa
 * **classificacoesContabeis:** classificações contábeis que indicam como a conta a pagar está distribuida nas despesas ou custos da empresa.
