@@ -125,6 +125,48 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
             "porcentagemApropriada":100.0
          }
       ]
-   }
+   },
+   {
+      "id": 6
+      "valor": 2577,
+      "dataAlteracao": "04-04-2013 12:37:11",
+      "contaContabilDebito": "13101 - CLIENTES ",
+      "classificacoesContabeis": [
+          {
+            "porcentagemApropriada": 71.42,
+            "contaContabil": "41301 - VENDAS DE MERCADORIAS"
+          },
+          {
+            "porcentagemApropriada": 28.57,
+            "contaContabil": "14201 - MERCADORIAS"
+          }
+      ],
+      "idOperacaoFinanceira": 0,
+      "valorTotalParcelas": 2577,
+      "valorTotalRetencoes": 0,
+      "totalParcelas": 1,
+      "idEntidade": 7,
+      "idTerceiro": 1,
+      "tipoDocumento": "CUPOM FISCAL",
+      "dataVencimento": "04-04-2013",
+      "dataEmissao": "04-04-2013",
+      "valorBaixado": 2577,
+      "numeroDocumento": "0003-0000040",
+      "numeroParcela": 0,
+      "dataBaixa": "04-04-2013",
+      "baixada": true,
+      "composicaoValorBaixado": {
+        "valorTotal": 2577,
+        "dinheiro": 0,
+        "cartoes": [
+            {
+                "valor": 2577,
+                "idNegociacao": 8,
+                "nsu": "teste"
+            }
+        ],
+        "outros": 0
+    }
+  }
 ]
 </pre>
