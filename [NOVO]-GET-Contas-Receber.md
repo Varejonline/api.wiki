@@ -39,7 +39,8 @@ GET https://www.vpsa.com.br/apps/api/contas-receber/:id
 * **dataBaixa:** data em que foi dada a baixa da conta (string)
 * **composicaoValorBaixado:** mostra como o pagamento foi dividido entre cartão, cheque, dinheiro ou outras formas de pagamento
  * **dinheiro:** valor pago em dinheiro (decimal)
- * **cheque:** valor pago em cheque(decimal)
+ * **cheque:** dados de pagamento em cheque
+   * ** teste
  * **cartao:** valor pago em cartão(decimal)
  * **outros:** valor pago em outras formas de pagamento(decimal)
 * **contaContabilCredito:** conta contabil que indica o pagamento da conta no passivo da empresa
@@ -72,7 +73,24 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
       "dataBaixa":"05-07-2012"
       "composicaoValorBaixado":[
           "dinheiro":5000.00,
-          "cheque":0,
+          "cheque": [
+              {
+                "valor": 1000,
+                "dataVencimento": "03-07-2013",
+                "numeroCheque": "4296",
+                "agencia": "3647",
+                "conta": "0202975",
+                "banco": "237"
+              },
+              {
+                "valor": 4000,
+                "dataVencimento": "19-06-2013",
+                "numeroCheque": "850030",
+                "agencia": "6831",
+                "conta": "93394",
+                "banco": "001"
+              }
+          ],
           "cartao":834.72,
           "outros":0
       ]
