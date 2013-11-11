@@ -28,7 +28,7 @@ GET https://www.vpsa.com.br/apps/api/negociacoes-cartao/:id
 * **vigencias:** lista as vigências cadastrados na negociação do cartão
  * **dataVigencia:** data de vigência da negociação do cartão, no formato dd-mm-aaaa hh:mi:ss 
  * **tarifaOperacao:** valor tarifa operacional da vigência (decimal)
- * **prazoRecebimento:** prazo de recebimento da vigência (long)
+ * **prazoRecebimento:** prazo de recebimento da vigência (string), recebendo os valores "FIXO" ou "VARIAVEL"
  * **tipoPrazoRecebimento:** tipo do prazo de recebimento da vigência (string)
  * **listaTaxas:** lista as taxas da negociação do cartão referentes ao número de parcelas
 		* **taxa:** taxa da negociação do cartão para determinado número de parcelas (decimal)
