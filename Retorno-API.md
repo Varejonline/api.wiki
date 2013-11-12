@@ -29,6 +29,7 @@ _Produto_
 * **28:** Valores dos atributos de grade são inválidos.
 * **29:** Categoria não encontrada.
 * **31:** Existem Categorias com múltiplos pais, utilize a referencia base.
+* **39:** Não é permitido alterar o código referência base ou código SKU.
 
 _Grade_
 * **32:** Grade sem id.
@@ -50,4 +51,3 @@ _Categoria_
 * **61:** Não foi possível cadastrar um novo nível.
 * **62:** Categoria pai não vinculada com um nível.
 * **63:** Categoria pai em nível inferior ao nível da categoria atual.
-
