@@ -23,6 +23,7 @@ GET https://www.vpsa.com.br/apps/api/cupons-fiscais-emitidos/:id
 * **coo:** número COO do cupom fiscal (long)
 * **valorTotal:** valor total do cupom fiscal (decimal)
 * **cancelado:** indica se o cupom foi cancelado (boolean)
+* **numeroSerieECF:** número de série da ECF (string)
 * **itens:** lista de itens do cupom fiscal
  * **idProduto:** id do produto (long)
  * **cfop:** código CFOP da operação (integer)
@@ -62,6 +63,7 @@ GET https://www.vpsa.com.br/apps/api/cupons-fiscais-emitidos
       "coo":4794,
       "valorTotal":1120,
       "cancelado":true,
+      "numeroSerieECF":9812,
       "itens":[
          {
             "idProduto":69,
