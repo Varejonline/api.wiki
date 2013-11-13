@@ -29,6 +29,7 @@ _Produto_
 * **28:** Valores dos atributos de grade são inválidos.
 * **29:** Categoria não encontrada.
 * **31:** Existem Categorias com múltiplos pais, utilize a referencia base.
+* **38:** Código referência base ou código SKU inválido.
 * **39:** Não é permitido alterar o código referência base ou código SKU.
 * **40:** Tipo de geração de código atual não permite a inserção do código referência base ou código SKU manualmente.
 
