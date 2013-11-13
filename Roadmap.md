@@ -8,3 +8,6 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
  * [GET Empresas] ([NOVO] GET Empresas): Adicionado id do terceiro da empresa, que pode indicar o endereço, estado, documento e demais dados cadastrais da empresa.
  * [GET Produtos] ([NOVO] GET Produtos): adicionado campos codigoReferenciaBase e codigoSKU.
  * [POST Produtos] ([NOVO] POST Produtos): Permitir especificar codigoReferenciaBase para produtos base e para produtos gerados a partir de uma grade (quando a geração destes códigos estiver configurada no sistema como manual)
+
+### A SER DEFINIDO
+ * [GET Produtos] ([NOVO][SIERRA] GET Produtos): adicionado o campo dataCriacao.
