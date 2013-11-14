@@ -11,3 +11,4 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
 ### A SER DEFINIDO
  * [GET Produtos] ([NOVO][SIERRA] GET Produtos): adicionado o campo dataCriacao.
+ * [GET Pedidos] ([NOVO] GET Pedidos): adicionado o campo composto notasFiscais.
