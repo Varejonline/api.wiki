@@ -53,7 +53,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
  * **id:** id da parcela (long)
  * **dataVencimento:** data de vencimento da parcela (string)
  * **valor:** valor total da parcela (decimal)
-* **Notas Fiscais:** 
+* **notasFiscais:** 
  * **idNotaFiscal:** id da nota fiscal (long)
  * **tipoNotaFiscal:** tipo da nota fiscal (string)
  
