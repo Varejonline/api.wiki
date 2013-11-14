@@ -2,7 +2,7 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
 
 
-### 13/11/2013
+### 14/11/2013
 
  * [GET Contas-Receber] ([NOVO] GET Contas-Receber): Adicionado detalhamento dos campos de como uma conta baixada foi recebida com cartão e cheque
  * [GET Empresas] ([NOVO] GET Empresas): Adicionado id do terceiro da empresa, que pode indicar o endereço, estado, documento e demais dados cadastrais da empresa.
