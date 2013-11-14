@@ -53,7 +53,10 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
  * **id:** id da parcela (long)
  * **dataVencimento:** data de vencimento da parcela (string)
  * **valor:** valor total da parcela (decimal)
-
+* **Notas Fiscais:** 
+ * **idNotaFiscal:** id da nota fiscal (long)
+ * **tipoNotaFiscal:** tipo da nota fiscal (string)
+ 
 ### Exemplo
 
 GET https://www.vpsa.com.br/apps/api/pedidos
@@ -125,6 +128,12 @@ GET https://www.vpsa.com.br/apps/api/pedidos
             "id":6,
             "valor":28,
             "dataVencimento":"19-06-2012"
+         }
+      ]
+	  "notasFiscais":[
+         {
+            "idNotaFiscal":1452,
+            "tipoNotaFiscal":"SERVICO",
          }
       ]
    }
