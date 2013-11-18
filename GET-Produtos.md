@@ -18,7 +18,6 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **ativo:** indica se o produto está ativo ou não (boolean)
 * **dataAlteracao:** última data de alteração do produto, no formato dd-mm-aaaa hh:mi:ss (string)
 * **idsFornecedores:** lista com os ids dos terceiros que são fornecedores do produto.
-* **urlsFotosProduto:** lista com as URLs das fotos do produto (lista - string)
 * **idFabricante:** lista com os id dos terceiros que fabrica o produto, se existir (long)
 * **descricao:** descrição do produto, contendo nome e sigla da unidade (string)
 * **especificacao:** especificação do produto (string)
@@ -26,10 +25,13 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **codigoBarras:** código de barras do produto (string)
 * **codigoInterno:** código interno do produto na empresa (string)
 * **codigoSistema:** código do sistema gerado automaticamente para o produto (string)
+* **codigoReferenciaBase:** código do sistema gerado automaticamente para o produto (string)
+* **codigoSKU:** código SKU do produto(string)
 * **unidade:** sigla da unidade de venda do produto (string)
-* **idCategoria:** id da categoria deste produto (long)
+* **categoria:** descrição da categoria à qual o produto pertence, contendo id e nome da categoria (string)
 * **classificacao:** classificacao do produto, que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
-* **origem:** número de 0 a 7 que representa a origem do produto segundo a receita federal (long) [veja a lista de Origens] (Origens)
+* **origem:** número de 0 a 8 que representa a origem do produto segundo a receita federal (long) [veja a lista de Origens] (Origens)
+* **fci:**  número de controle da Ficha de Conteúdo de Importação. (string)
 * **codigoNcm:** código do NCM( Nomenclature Comum Mercosul) que identifica a natureza do produto (string)
 * **metodoControle:** método de controle de estoque do produto, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (string)
 * **permiteVenda:** indica se o produto pode ser vendido através da API de pedidos. Esta regra está relacionada à classificação do produto (boolean)
@@ -62,10 +64,6 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "ativo": false,
       "dataAlteracao":"21-01-2013 15:28:05",
       "idsFornecedores":[1],
-      "urlsFotosProduto":[
-            "http://foto1.jpg",
-            "http://foto2.jpg",
-            "http://foto3.jpg"],
       "idFabricante":155,
       "descricao":"GRANOLA 20G",
       "especificacao":"GRANOLA 20G SACHE",
@@ -73,10 +71,12 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "codigoBarras":"6445662344598",
       "codigoInterno":"12322",
       "codigoSistema":"01.0000",
+      "codigoReferenciaBase":"40.165.41.177.0002",
       "unidade":"UN",
-      "idCategoria":273,
+      "categoria":"273 - ALIMENTOS",
       "classificacao":"CONSUMO",
-      "origem":0,
+      "origem":3,
+      "fci":"B01F70AF-10BF-4B1F-848C-65FF57F616FE",
       "metodoControle":"ESTOCAVEL",
       "codigoNCM":"9999.99.99",
       "permiteVenda":false,
@@ -89,26 +89,23 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "estoqueMinimo":100,
       "quantidadeEmEstoque":27,
       "valorTotalEmEstoque":33168,
-      "referenciaBase":[1,10,20],
-      "urlsFotosProduto":["http://foto1.jpg","http://foto2.jpg"]
+      "referenciaBase":[1,10,20] 
    },
    {
       "id":242,
       "ativo": true,
       "dataAlteracao":"22-01-2013 17:21:05",
       "idsFornecedores":[12,55,60],
-      "urlsFotosProduto":[
-            "http://foto1.jpg",
-            "http://foto2.jpg",
-            "http://foto3.jpg"],
       "descricao":"CAMISETA AZUL P",
       "especificacao":"CAMISETA POLO AZUL P",
       "peso":45.00,
       "codigoBarras":"6465464654567",
       "codigoInterno":"12002",
       "codigoSistema":"02.0000",
+      "codigoReferenciaBase":"40.165.41.179.0002",
+      "codigoSKU":"40.165.41.179.6.0002",
       "unidade":"UN",
-      "idCategoria":273,
+      "categoria":"273 - VESTUARIO",
       "classificacao":"REVENDA",
       "origem":0,
       "metodoControle":"ESTOCAVEL",
@@ -135,8 +132,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
             "nome":"TAMANHO",
             "valor":"P"
          }
-      ],
-      "urlsFotosProduto":["http://foto1.jpg","http://foto2.jpg"]
+      ]
    }
 ]
 </pre>
