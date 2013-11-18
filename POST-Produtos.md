@@ -8,16 +8,17 @@ Envie um JSON no corpo da requisição, contendo:
 * **descricao:** descrição do produto (string) _(obrigatório)_
 * **idCategoria:** id da categoria à qual o produto pertence (long) _(obrigatório)_
 * **classificacao:** classificação que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string) _(obrigatório)_
-* **origem:** número de 0 a 7 que representa a origem a ser sugerida aos produtos da categoria, segundo a tabela da receita federal (long) _(obrigatório)_ [veja a lista de Origens] (Origens-de-Mercadoria) 
+* **origem:** número de 0 a 8 que representa a origem a ser sugerida aos produtos da categoria, segundo a tabela da receita federal (long) _(obrigatório)_ [veja a lista de Origens] (Origens-de-Mercadoria) 
+* **fci:**  número de controle da Ficha de Conteúdo de Importação, utilizado para origens 3, 5 e 8. (string)
 * **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (string) _(obrigatório)_
 * **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string) _(obrigatório)_
 * **custoReferencial:** valor referencial de qual é o custo do produto (decimal) _(opcional)_
 * **codigoNcm:** código ncm da mercadoria de acordo com a tabela da receita federal.(String) _(obrigatório)_
 * **idsFornecedores:** lista com os ids dos terceiros que são fornecedores do produto  (lista - long) _(opcional)_
-* **urlsFotosProduto:** lista com as URLs das fotos do produto (lista - string) _(opcional)_
 * **especificacao:** texto contendo uma especificação para o produto (string) _(opcional)_
 * **codigoBarras:** código de barras do produto (string) _(opcional)_
 * **codigoInterno:** código interno do produto na empresa (string) _(opcional)_
+* **codigoReferenciaBase:** código referencia base do produto na empresa utilizado quando configuração de sku for manual (string) _(opcional)_
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal) _(opcional)_
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal) _(opcional)_
 * **idGrade:** id da grade que deseja ser aplicao ao produto (long) _(opcional)_
@@ -48,11 +49,7 @@ POST https://www.vpsa.com.br/apps/api/produtos
 
 <pre>
    {
-      "idsFornecedores": [55,90,102],
-      "urlsFotosProduto":[
-            "http://foto1.jpg",
-            "http://foto2.jpg",
-            "http://foto3.jpg"],
+      "idFornecedores": [55,90,102],
       "descricao":"GRANOLA 20G",
       "especificacao":"GRANOLA 20G SACHE",
       "metodoControle":"ESTOCAVEL",
@@ -60,7 +57,7 @@ POST https://www.vpsa.com.br/apps/api/produtos
       "origem":0,
       "codigoBarras":"6445662344598",
       "codigoInterno":"12322",
-      "unidade":"UN",
+      "unidade":"UNIDADE",
       "idCategoria":273,
       "classificacao":"CONSUMO",
       "custoReferencial":30,
@@ -78,19 +75,17 @@ POST https://www.vpsa.com.br/apps/api/produtos
 
 <pre>
    {
-      "idsFornecedores": [10],
-      "urlsFotosProduto":[
-            "http://foto1.jpg",
-            "http://foto2.jpg",
-            "http://foto3.jpg"],
+      "idFornecedores": [10],
       "descricao":"CAMISETA",
       "especificacao":"CAMISETA",
       "metodoControle":"ESTOCAVEL",
       "codigoNcm": "2313.23.23",	
-      "origem":0,
+      "origem":3,
+      "fci":"B01F70AF-10BF-4B1F-848C-65FF57F616FE",
       "codigoBarras":"6465464654567",
       "codigoInterno":"12002",
-      "unidade":"UN",
+      "codigoReferenciaBase":"40.165.41.179.0002",
+      "unidade":"UNIDADE",
       "idCategoria":273,
       "classificacao":"REVENDA",
       "custoReferencial":28.20,
