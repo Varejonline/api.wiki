@@ -1,5 +1,14 @@
 Veja abaixo as últimas alterações da API.
 
+### 14/11/2013
+
+ * [GET Contas-Receber] (GET Contas-Receber): Adicionado detalhamento dos campos de como uma conta baixada foi recebida com cartão e cheque
+ * [GET Empresas] (GET Empresas): Adicionado id do terceiro da empresa, que pode indicar o endereço, estado, documento e demais dados cadastrais da empresa.
+ * [GET Produtos] (GET Produtos): adicionado campos codigoReferenciaBase e codigoSKU.
+ * [POST Produtos] (POST Produtos): Permitir especificar codigoReferenciaBase para produtos base e para produtos gerados a partir de uma grade (quando a geração destes códigos estiver configurada no sistema como manual)
+
+
+
 ### 05/11/2013
 
  * [GET Pedidos Compra] (GET Pedidos Compra): Nova API para consultar os pedidos de compras criados em uma base do VPSA
