@@ -15,6 +15,7 @@ GET https://www.vpsa.com.br/apps/api/empresas/:id
 * **nome:** nome da empresa (string)
 * **documento:** cpf ou cnpj da empresa formatado (string)
 * **ativa:** indica se a empresa está ativa (boolean)
+* **idTerceiro** id do terceiro associado com a empresa (long)
 
 ### Exemplo
 
@@ -26,13 +27,15 @@ GET https://www.vpsa.com.br/apps/api/empresas?inicio=0&quantidade=3
       "id":1,
       "nome":"Empresa Exemplo",
       "documento":"12.123.123/0001-12",
-      "ativa": true
+      "ativa": true,
+      "idTerceiro": 12
   },
   {
       "id": 2,
       "nome": "VPSA LTDA",
       "documento":"19.100.999/0001-12",
-      "ativa": false
+      "ativa": false,
+      "idTerceiro": 121
   }
 ]
 </pre>
