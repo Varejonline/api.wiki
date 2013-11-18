@@ -39,8 +39,17 @@ GET https://www.vpsa.com.br/apps/api/contas-receber/:id
 * **dataBaixa:** data em que foi dada a baixa da conta (string)
 * **composicaoValorBaixado:** mostra como o pagamento foi dividido entre cartão, cheque, dinheiro ou outras formas de pagamento
  * **dinheiro:** valor pago em dinheiro (decimal)
- * **cheque:** valor pago em cheque(decimal)
- * **cartao:** valor pago em cartão(decimal)
+ * **cheque:** detalhes do pagamento em cheque
+     * **valor:** valor pago com cheque (decimal)
+     * **dataVencimento:** data de compensação do cheque, no formato 'dd-mm-aaaa' (string)
+     * **numeroCheque:** número do cheque (string)
+     * **agencia:** número da agência (string)
+     * **conta:** número da conta (string)
+     * **banco:** número do banco (string)
+ * **cartao:** detalhes do pagamento em cartão
+     * **valor:** valor pago com cartão (decimal)
+     * **idNegociacao:** id da negociação do cartã (long)
+     * **nsu:** NSU do pagamento com cartão (string)
  * **outros:** valor pago em outras formas de pagamento(decimal)
 * **contaContabilCredito:** conta contabil que indica o pagamento da conta no passivo da empresa
 * **classificacoesContabeis:** classificações contábeis que indicam como a conta a pagar está distribuida nas despesas ou custos da empresa.
@@ -72,7 +81,24 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
       "dataBaixa":"05-07-2012"
       "composicaoValorBaixado":[
           "dinheiro":5000.00,
-          "cheque":0,
+          "cheque": [
+              {
+                "valor": 1000,
+                "dataVencimento": "03-07-2013",
+                "numeroCheque": "4296",
+                "agencia": "3647",
+                "conta": "0202975",
+                "banco": "237"
+              },
+              {
+                "valor": 4000,
+                "dataVencimento": "19-06-2013",
+                "numeroCheque": "850030",
+                "agencia": "6831",
+                "conta": "93394",
+                "banco": "001"
+              }
+          ],
           "cartao":834.72,
           "outros":0
       ]
@@ -107,6 +133,48 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
             "porcentagemApropriada":100.0
          }
       ]
-   }
+   },
+   {
+      "id": 6
+      "valor": 2577,
+      "dataAlteracao": "04-04-2013 12:37:11",
+      "contaContabilDebito": "13101 - CLIENTES ",
+      "classificacoesContabeis": [
+          {
+            "porcentagemApropriada": 71.42,
+            "contaContabil": "41301 - VENDAS DE MERCADORIAS"
+          },
+          {
+            "porcentagemApropriada": 28.57,
+            "contaContabil": "14201 - MERCADORIAS"
+          }
+      ],
+      "idOperacaoFinanceira": 0,
+      "valorTotalParcelas": 2577,
+      "valorTotalRetencoes": 0,
+      "totalParcelas": 1,
+      "idEntidade": 7,
+      "idTerceiro": 1,
+      "tipoDocumento": "CUPOM FISCAL",
+      "dataVencimento": "04-04-2013",
+      "dataEmissao": "04-04-2013",
+      "valorBaixado": 2577,
+      "numeroDocumento": "0003-0000040",
+      "numeroParcela": 0,
+      "dataBaixa": "04-04-2013",
+      "baixada": true,
+      "composicaoValorBaixado": {
+        "valorTotal": 2577,
+        "dinheiro": 0,
+        "cartoes": [
+            {
+                "valor": 2577,
+                "idNegociacao": 8,
+                "nsu": "teste"
+            }
+        ],
+        "outros": 0
+    }
+  }
 ]
 </pre>
