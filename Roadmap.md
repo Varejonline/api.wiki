@@ -5,3 +5,6 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 ### 26/11/2013
  * [GET Produtos] ([NOVO][SIERRA] GET Produtos): adicionado o campo dataCriacao.
  * [GET Pedidos] ([NOVO] GET Pedidos): adicionado o campo composto notasFiscais.
+
+### 26/11/2013
+ * [GET Reducao Z] ([NOVO] GET Reducao Z): adicionados os campos cro, numeroSequencialECF e totalizadorGeral.
