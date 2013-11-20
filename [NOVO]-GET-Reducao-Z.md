@@ -23,9 +23,12 @@ Sucesso:
 * **dataReducaoZ:** data da redução z, no formato dd-mm-aaaa hh:mi:ss 
 * **coo:** cco (string)
 * **crz:** crz (string)
+* **cro:** cro (string)
+* **numeroSequencialECF:** número sequencial do ECF (string)
+* **totalizadorGeral:** totalizador geral da redução (decimal)
 * **horaEmissao:** hora da emissão (string)
 * **vendaBrutaDiaria:** venda bruta diária (decimal)
-* **numeroSerieECF:** número de dérie ECF(string)
+* **numeroSerieECF:** número de dérie ECF (string)
 * **totalizadores:** lista de totalizadores, contendo:
  * **codigo:** código do totalizador(string) [veja os códigos de totalizadores] (Totalizadores-Reducao-Z)
  * **valorAcumulado:** valor acumulado(decimal)
@@ -58,7 +61,10 @@ GET https://www.vpsa.com.br/apps/api/reducao-z
             "valorAcumulado":100
          }
       ],
-      "dataAlteracao":"09-10-2013 19:13:16"      
+      "dataAlteracao":"09-10-2013 19:13:16",
+      "totalizadorGeral": "30482.99",
+      "cro": "012185222",
+      "numeroSequencialECF": "123456789" 
    }
 ]
 </pre>
