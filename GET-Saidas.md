@@ -13,17 +13,25 @@ GET https://www.vpsa.com.br/apps/api/entradas/:id
 ### Retorno
     
 * **id:** identificador da entrada (long)
+* **dataAlteracao:** data em que a entrada foi efetuada, no formato dd-mm-aaaa hh:mi:ss(string)
+* **cancelado:** indicador se a saida esta cancelada sim ou não(booleano)
 * **idEntidade:** identificador da entidade onde ocorreu a entrada (long)
-* **tipoSaida:** identificador do tipo da entrada: TRANSFERENCIA, PRODUTO_COMPOSTO, COMPRA, DEVOLUCAO_VENDA, SALDO_INICIAL, ENTRADA_PRODUTOS, AJUSTE_ESTOQUE, ENTRADA_DIVERSA(string)
+* **idTerceiro:** id do terceiro associado com o documento de saída (long)
+* **tipoSaida:** identificador do tipo da saida: TRANSFERENCIA, PRODUTO_COMPOSTO, COMPRA, DEVOLUCAO_VENDA, SALDO_INICIAL, ENTRADA_PRODUTOS, AJUSTE_ESTOQUE, ENTRADA_DIVERSA(string)
 * **data:** data em que a entrada foi efetuada, no formato dd-mm-aaaa hh:mi:ss(string)
-* **numeroDocumento:** número do documento associado com a entrada (string)
-* **valorTotal:** valor total da entrada(decimal)
-* **itens:** lista de itens disponíveis da saida, cada um contendo:
+* **dataEmissao:** data de emissão do documento de saídano formato dd-mm-aaaa hh:mi:ss(string)
+* **numeroDocumento:** número do documento associado com a saida(string)
+* **valorTotal:** valor total da saida(decimal)
+* **mercadorias:** lista de itens disponíveis da saida, cada um contendo:
 	* **idProduto:** id do produto (long)
 	* **unidade:** unidade utilizada na venda (string)
 	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
 	* **valorTotal:** valor total do item (decimal)
-
+* **servicos:** lista de serviços prestados com a saida, cada um contendo:
+	* **idServico:** id do produto (long)
+	* **unidade:** unidade utilizada na venda (string)
+	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
+	* **valorTotal:** valor total do item (decimal)
 ### Exemplo
 
 GET https://www.vpsa.com.br/apps/api/saidas?entidades=1
@@ -32,67 +40,27 @@ GET https://www.vpsa.com.br/apps/api/saidas?entidades=1
 [
    {
       "id":1,
-      "tipoEntrada": "COMPRA",
-      "data":”01-01-2013”,
-      "idTerceiro":1,
-      "nomeTerceiro":”DIVERSOS”,
-      "nomeDocumento":”Nota Fiscal”,
+      "dataAlteracao":"01-01-2013",
+      "cancelado":false,
+      "tipoSaida": "VENDA_PRODUTOS",
+      "dataSaida":"01-01-2013 00:00:00",
+      "dataEmissao":"01-01-2013 00:00:00",
+      "idTerceiro":105
+      "idEntidade":2,
       "numeroDocumento":”124578”,
-      "itensDisponiveis":[{
+      "valorTotal":500.00,
+      "mercadorias":[{
 			     "idProduto":7,
-			     "descricao":"Extrato de Tomate",
-			     "codigo":"2012547855447",
-			     "unidade":"Unidade",
-			     "quantidade":5.00
+			     "unidade":"UN",
+			     "quantidade":1.00,
+                             "valorTotal":250.00
 			}],
-      "itensIndisponiveis":[{
-			     "idProduto":8,
-			     "descricao":"Feijão em Lata",
-			     "codigo":"2012547859",
-			     "unidade":"Unidade",
-			     "quantidade":3.00
-			}],
-      "itensNaoEstocaveis":[{
-			     "idProduto":6,
-			     "descricao":"Presunto",
-			     "codigo":"201254785333",
-			     "unidade":"Unidade",
-			     "quantidade":4.00
-			}],
-
-
-   },   
-   {
-      "id":3,
-      "data":”15-12-2012”,
-      "idTerceiro":1,
-      "tipoEntrada": "TRANSFERENCIA",
-      "nomeTerceiro":”DIVERSOS”,
-      "nomeDocumento":”Nota Fiscal”,
-      "numeroDocumento":”456789”,
-      "itensDisponiveis":[{
-			     "idProduto":7,
-			     "descricao":"Extrato de Tomate",
-			     "codigo":"2012547855447",
-			     "unidade":"Unidade",
-			     "quantidade":5.00
-			}],
-      "itensIndisponiveis":[{
-			     "idProduto":8,
-			     "descricao":"Feijão em Lata",
-			     "codigo":"2012547859",
-			     "unidade":"Unidade",
-			     "quantidade":3.00
-			}],
-      "itensNaoEstocaveis":[{
-			     "idProduto":6,
-			     "descricao":"Presunto",
-			     "codigo":"201254785333",
-			     "unidade":"Unidade",
-			     "quantidade":4.00
-			}],
-
-
+      "servicos":[{
+			     "idServico":8,
+			     "unidade":"MES",
+			     "quantidade":3.00,
+                             "valorTotal":250.00
+			}]
    }
 ]
 </pre>
