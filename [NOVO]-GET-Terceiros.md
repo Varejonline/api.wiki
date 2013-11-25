@@ -24,8 +24,8 @@ GET https://www.vpsa.com.br/apps/api/terceiros/:id
 * **nomeFantasia:** nome fantasia do terceiro. Retornado apenas para terceiros Pessoa Jurídica (string)
 * **documento:** cpf ou cnpj do terceiro formatado (string)
 * **emails:** lista de emails do terceiro (string)
-* **rg:** número do RG do terceiro. Retornado apenas para terceiros Pessoa Física (string)
-* **ie:** número da Inscrição Estadual do terceiro. Retornado apenas para terceiros Pessoa Jurídica (string)
+* **rg:** número do RG do terceiro. Retornado apenas para terceiros Pessoa Física, se existir (string)
+* **ie:** número da Inscrição Estadual do terceiro. Retornado apenas para terceiros Pessoa Jurídica, se existir (string)
 * **enderecos:** lista de endereços do terceiro, contendo:
 
  * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro)
