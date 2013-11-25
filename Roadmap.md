@@ -8,3 +8,6 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
 ### A DEFINIR
  * [GET Reducao Z] ([NOVO] GET Reducao Z): adicionados os campos cro, numeroSequencialECF e totalizadorGeral.
+ * [GET Terceiros] ([NOVO] GET Terceiros): adicionados os campos RG e IE.
+ * [POST Terceiros] ([NOVO] POST terceiros): adicionados os parâmetros RG e IE. 
+ * [PUT terceiros] ([NOVO] PUT terceiros): adicionados os parâmetros RG e IE.
