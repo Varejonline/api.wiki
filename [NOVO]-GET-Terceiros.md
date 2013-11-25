@@ -13,8 +13,7 @@ GET https://www.vpsa.com.br/apps/api/terceiros/:id
 * **classes:** lista de classes de terceiro desejadas, separadas por vírgula.
 * **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
 * **documento:** [eja como funciona este filtro] (Filtro-Documento)
-* **rg:** [veja como funciona este filtro] (Filtro-RG)
-* **ie:** [veja como funciona este filtro] (Filtro-IE)
+
 
 ### Retorno
 
