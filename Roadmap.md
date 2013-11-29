@@ -11,3 +11,4 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
  * [GET Terceiros] ([NOVO] GET Terceiros): adicionados os campos RG e IE.
  * [POST Terceiros] ([NOVO] POST terceiros): adicionados os parâmetros RG e IE. 
  * [PUT terceiros] ([NOVO] PUT terceiros): adicionados os parâmetros RG e IE.
+ * [GET contas disponibilidade] ([NOVO] GET contas disponibilidade): retornando também as contas do tipo Aplicação Financeira, não somente Caixa e Banco.
