@@ -18,7 +18,7 @@ GET https://www.vpsa.com.br/apps/api/entradas/:id
 * **idEntidade:** identificador da entidade onde ocorreu a entrada (long)
 * **idTerceiro:** id do terceiro associado com o documento de saída (long)
 * **tipoSaida:** identificador do tipo da saida: TRANSFERENCIA, PRODUTO_COMPOSTO, COMPRA, DEVOLUCAO_VENDA, SALDO_INICIAL, ENTRADA_PRODUTOS, AJUSTE_ESTOQUE, ENTRADA_DIVERSA(string)
-* **data:** data em que a entrada foi efetuada, no formato dd-mm-aaaa hh:mi:ss(string)
+* **data:** data em que a saida foi efetuada, no formato dd-mm-aaaa hh:mi:ss(string)
 * **dataEmissao:** data de emissão do documento de saídano formato dd-mm-aaaa hh:mi:ss(string)
 * **numeroDocumento:** número do documento associado com a saida(string)
 * **valorTotal:** valor total da saida(decimal)
