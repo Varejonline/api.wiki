@@ -2,13 +2,13 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
 
 
-### 26/11/2013
+### 03/11/2013
  * [GET Produtos] ([NOVO][SIERRA] GET Produtos): adicionado o campo dataCriacao.
  * [GET Pedidos] ([NOVO] GET Pedidos): adicionado o campo composto notasFiscais.
-
-### A DEFINIR
- * [GET Reducao Z] ([NOVO] GET Reducao Z): adicionados os campos cro, numeroSequencialECF e totalizadorGeral.
  * [GET Terceiros] ([NOVO] GET Terceiros): adicionados os campos RG e IE.
  * [POST Terceiros] ([NOVO] POST terceiros): adicionados os parâmetros RG e IE. 
  * [PUT terceiros] ([NOVO] PUT terceiros): adicionados os parâmetros RG e IE.
  * [GET contas disponibilidade] ([NOVO] GET contas disponibilidade): retornando também as contas do tipo Aplicação Financeira, não somente Caixa e Banco.
+
+### A ser definido
+ * [GET Reducao Z] ([NOVO] GET Reducao Z): adicionados os campos cro, numeroSequencialECF e totalizadorGeral.
