@@ -18,6 +18,8 @@ GET https://www.vpsa.com.br/apps/api/saldos-mercadorias
 * **idEntidade:** id da entidade à qual o saldo se refere (long)
 * **idProduto:** id do produto ao qual o saldo se refere (long)
 * **quantidade:** quantidade em estoque do produto (decimal)
+* **dataAlteração:** última data de alteração do saldo, no formato dd-mm-aaaa hh:mi:ss 
+* **data:** data de referência do saldo, no formato dd-mm-aaaa 
 
 ### Exemplo
 
@@ -28,12 +30,16 @@ GET https://www.vpsa.com.br/apps/api/saldos-mercadorias?produtos=11,4,5&entidade
    {
       "idEntidade":1,
       "idProduto":11,
-      "quantidade":500
+      "quantidade":500,
+      "dataAlteração": "12/12/2012 23:30:00",
+      "data": "12/12/2012"
    },
    {
       "idEntidade":2,
       "idProduto":4,
-      "quantidade":0
+      "quantidade":0,
+      "dataAlteração": "12/12/2012 23:30:00",
+      "data": "12/12/2012"
    }
 ]
 </pre>
