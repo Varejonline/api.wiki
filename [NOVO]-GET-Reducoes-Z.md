@@ -1,8 +1,8 @@
 ### URLs
 
-GET https://www.vpsa.com.br/apps/api/reducao-z
+GET https://www.vpsa.com.br/apps/api/reducoes-z
 
-GET https://www.vpsa.com.br/apps/api/reducao-z/:id
+GET https://www.vpsa.com.br/apps/api/reducoes-z/:id
 
 ### Parâmetros
 
@@ -39,7 +39,7 @@ Falha:
 
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/reducao-z
+GET https://www.vpsa.com.br/apps/api/reducoes-z
 
 <pre>
 [
