@@ -31,14 +31,14 @@ GET https://www.vpsa.com.br/apps/api/saldos-mercadorias?produtos=11,4,5&entidade
       "idEntidade":1,
       "idProduto":11,
       "quantidade":500,
-      "dataAlteração": "12/12/2012 23:30:00",
+      "dataAlteracao": "12/12/2012 23:30:00",
       "data": "12/12/2012"
    },
    {
       "idEntidade":2,
       "idProduto":4,
       "quantidade":0,
-      "dataAlteração": "12/12/2012 23:30:00",
+      "dataAlteracao": "12/12/2012 23:30:00",
       "data": "12/12/2012"
    }
 ]
