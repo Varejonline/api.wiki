@@ -11,4 +11,4 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
  * [GET contas disponibilidade] ([NOVO] GET contas disponibilidade): retornando também as contas do tipo Aplicação Financeira, não somente Caixa e Banco.
 
 ### A ser definido
- * [GET Reducao Z] ([NOVO] GET Reducao Z): adicionados os campos cro, numeroSequencialECF e totalizadorGeral.
+ * [GET Reducoes Z] ([NOVO] GET Reducoes Z): adicionados os campos cro, numeroSequencialECF e totalizadorGeral.
