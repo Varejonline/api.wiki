@@ -10,6 +10,7 @@ GET https://www.vpsa.com.br/apps/api/saldos-mercadorias
 * **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
+* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
 * **data:** data de referência para o saldo. Se não for informada, será retornado o saldo na data atual.
 
 ### Retorno
