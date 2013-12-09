@@ -1,6 +1,6 @@
 ###Status disponíveis
 
-* **EMITIDO:** Status que indica um documento fiscal já válido e emitido o
+* **EMITIDO:** Status que indica um documento fiscal já foi emitido e é um documento válido, e aceito pelo órgão responsável quando aplicável.
 * **CANCELADO** Status que indica que um documento fiscal foi cancelado e não é mais um documento válido.
 * **ENVIAR:** Este status indica documentos fiscais que devem ser enviados eletrônicamente a um órgão responsável, como é o caso das Notas Fiscais eletrônicas enviadas a Receita Federal. Esse status é temporário, onde o  envio ainda está pendente e terá seu estado atualizado conforme o envio eletrônico para a receita federal ocorrer.
 * **ENVIADO:** Estado que indica que o documento fiscal já foi enviado eletronicamente para o órgão responsável e está aguardando a finalização do processamento.
