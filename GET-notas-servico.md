@@ -18,7 +18,7 @@ GET https://www.vpsa.com.br/apps/api/notas-servico/:id
 * **data:** data de emissão da nota (string)
 * **idTerceiroRemetente:** id do terceiro remetente da nota (long)
 * **idTerceiroDestinatario:** id do terceiro destinatário da nota (long)
-* **status:** status da nota (string). Os valores possíveis são EMITIDO e CANCELADO.
+* **status:** status da nota (string). [veja os valores de status de documentos  fiscais] (Status-Documentos-Fiscais)
 * **valorTotal:** valor total da nota (decimal)
 * **itens:** lista de itens da nota
  * **idServico:** id do servico prestado (long)
