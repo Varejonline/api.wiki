@@ -21,7 +21,7 @@ GET https://www.vpsa.com.br/apps/api/notas-consumo/:id
 * **data:** data de emissão da conta (string)
 * **idTerceiroRemetente:** id do terceiro remetente da nota (long)
 * **idTerceiroDestinatario:** id do terceiro destinatário da nota (long)
-* **status:** status da nota (string). Os valores possíveis são EMITIDO e CANCELADO.
+* **status:** status da nota (string). [veja os valores de status de documentos  fiscais] (Status-Documentos-Fiscais)
 * **cfop:** código CFOP da operação (integer)
 * **valorTotal:** valor total da nota (decimal)
 * **valorDesconto:** valor do desconto da nota (decimal)
