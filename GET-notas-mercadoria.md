@@ -20,7 +20,7 @@ GET https://www.vpsa.com.br/apps/api/notas-mercadoria/:id
 * **data:** data de emissão da nota (string)
 * **idTerceiroRemetente:** id do terceiro remetente ad nota (long)
 * **idTerceiroDestinatario:** id do terceiro destinatário da nota (long)
-* **status:** status da nota (string). Os valores possíveis são EMITIDO e CANCELADO.
+* **status:** status da nota (string). [veja os valores de status de documentos  fiscais] (Status-Documentos-Fiscais)
 * **valorTotal:** valor total da nota (decimal)
 * **dataAlteracao:** data da última alteração da nota (string)
 * **itens:** lista de itens da nota
