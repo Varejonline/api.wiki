@@ -22,7 +22,7 @@ GET https://www.vpsa.com.br/apps/api/conhecimentos-transporte/:id
 * **data:** data de emissão do conhecimento de transporte (string)
 * **idTerceiroRemetente:** id do terceiro remetente (long)
 * **idTerceiroDestinatario:** id do terceiro destinatário (long)
-* **status:** status do conhecimento de transporte (string). Os valores possíveis são EMITIDO e CANCELADO.
+* **status:** status do conhecimento de transporte (string). [veja os valores de status de documentos  fiscais] (Status-Documentos-Fiscais)
 * **cfop:** código CFOP da operação (integer)
 * **valorTotal:** valor total do conhecimento de transporte (decimal)
 * **valorDesconto:** valor do desconto aplicado ao conhecimento de transporte (decimal)
