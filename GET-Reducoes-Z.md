@@ -8,22 +8,34 @@ GET https://www.vpsa.com.br/apps/api/reducoes-z/:id
 
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
-* **desde:** [veja o filtro de paginação] (Paginação de resultados)
-* **ate:** [veja o filtro de paginação] (Paginação de resultados)
+* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+* **desde:** dataVencimento inicial, [veja o filtro de datas] (Filtro-de-Datas)
+* **ate:** dataVencimento final, [veja o filtro de datas] (Filtro-de-Datas)
 
 ###Retorno 
 
+Sucesso:
 * **id:** id da redução z(long)
-* **coo:** Número COO (Contador de Ordem de Operação) obtido na redução Z (long)
-* **crz:** Número CRZ (Contador de Redução Z) obtido na redução Z(long)
-* **dataMovimento:** data de movimento da redução Z
-* **dataEmissao:** data de emissão da redução Z
-* **dataReducaoZ:** data da  redução Z
-* **vendaBrutaDiaria:** valor da venda Bruta Diária realizada para o movimento da redução Z
-* **numeroSerieECF:** indica se a grade de produtos é a que está sendo utilizada atualmente (boleano)
- * **detalhesReducaoZ:** lista com os detalhes da reducaoZ
-		* **codigo:** código informado do valor para o atributo (string)
-		* **valorAcumulado:** nome informado do valor para o atributo (string)
+* **ativo:** indica se a redução z é válida(boolean)
+* **dataAlteracao:** última data de alteração da redução z, no formato dd-mm-aaaa hh:mi:ss (string)
+* **dataCriacao:** data de criação da redução z, no formato dd-mm-aaaa hh:mi:ss 
+* **dataMovimento:** data do movimento, no formato dd-mm-aaaa hh:mi:ss 
+* **dataReducaoZ:** data da redução z, no formato dd-mm-aaaa hh:mi:ss 
+* **coo:** cco (string)
+* **crz:** crz (string)
+* **cro:** cro (string)
+* **numeroSequencialECF:** número sequencial do ECF (string)
+* **totalizadorGeral:** totalizador geral da redução (decimal)
+* **horaEmissao:** hora da emissão (string)
+* **vendaBrutaDiaria:** venda bruta diária (decimal)
+* **numeroSerieECF:** número de dérie ECF (string)
+* **totalizadores:** lista de totalizadores, contendo:
+ * **codigo:** código do totalizador(string) [veja os códigos de totalizadores] (Totalizadores-Reducao-Z)
+ * **valorAcumulado:** valor acumulado(decimal)
+
+Falha:
+* **codigoErro:** Código de erro retornado pela aplicação (string)
+* **descricaoErro:** Descrição do erro (string)
 
 ### Exemplo
 
@@ -32,24 +44,28 @@ GET https://www.vpsa.com.br/apps/api/reducoes-z
 <pre>
 [
    {
-      "id":16,
-      "coo":9986,
-      "crz":102,
-      "dataMovimento":"24/09/2013"
-      "dataEmissao":"24/09/2013 19:42:55",
-      "dataReducaoZ":"24/09/2013",
-      "vendaBrutaDiaria":9842.55,
-      "numeroSerieECF":4286795094356,
-      "detalhesReducaoZ":[
+      "id":1,
+      "ativo":true,
+      "dataCriacao":"09-10-2013 19:13:16",
+      "dataEmissao":"09-10-2013 00:00:00",
+      "coo":"177676",
+      "crz":"154353",
+      "cro":"254356"
+      "dataMovimento":"09-10-2013 00:00:00",
+      "horaEmissao":"12:00",
+      "vendaBrutaDiaria":10,
+      "dataReducaoZ":"09-10-2013 19:13:16",
+      "numeroSerieECF":"123",
+      "totalizadores":[
          {
-            "codigo": "01T1800",
-            "valorAcumulado":892.42
-         },
-         {
-            "codigo":"02T1200",
-            "valorAcumulado":455.11
+            "codigo":"N1",
+            "valorAcumulado":100
          }
-      ]
+      ],
+      "dataAlteracao":"09-10-2013 19:13:16",
+      "totalizadorGeral": "30482.99",
+      "cro": "012185222",
+      "numeroSequencialECF": "123456789" 
    }
 ]
 </pre>
