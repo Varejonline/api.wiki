@@ -14,15 +14,18 @@ GET https://www.vpsa.com.br/apps/api/terceiros/:id
 * **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
 * **documento:** [veja como funciona este filtro] (Filtro-Documento)
 
+
 ### Retorno
 
 * **id**: id do terceiro (long)
 * **ativo:** indica se o terceiro está ativo ou não (boolean)
 * **dataAlteração:** última data de alteração do terceiro, no formato dd-mm-aaaa hh:mi:ss 
 * **nome:** nome do terceiro Pessoa Física ou Razão Social da Pessoa Jurídica (string)
-* **nomeFantasia:** nome fantasia do terceiro. Só é retornado para terceiros PJ (string)
+* **nomeFantasia:** nome fantasia do terceiro. Retornado apenas para terceiros Pessoa Jurídica (string)
 * **documento:** cpf ou cnpj do terceiro formatado (string)
 * **emails:** lista de emails do terceiro (string)
+* **rg:** número do RG do terceiro. Retornado apenas para terceiros Pessoa Física, se existir (string)
+* **ie:** número da Inscrição Estadual do terceiro. Retornado apenas para terceiros Pessoa Jurídica, se existir (string)
 * **enderecos:** lista de endereços do terceiro, contendo:
 
  * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro)
@@ -62,6 +65,7 @@ GET https://www.vpsa.com.br/apps/api/terceiros?classes=PRESTADOR_SERVICO,CLIENTE
          "contato@empresaexemplo.com.br",
          "comercial@empresaexemplo.com.br"
       ],
+      "ie":"493.656.191.721",
       "enderecos":[
          {
             "tipo":"AVENIDA",
@@ -97,6 +101,7 @@ GET https://www.vpsa.com.br/apps/api/terceiros?classes=PRESTADOR_SERVICO,CLIENTE
          "cliente@exemplo.com.br",
          "clienteexemplo@teste.com.br"
       ],
+      "rg":"91.122.534-1",
       "enderecos":[
          {
             "tipo":"AVENIDA",
