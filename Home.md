@@ -38,7 +38,7 @@
  * [GET notas-consumo](wiki/GET-notas-consumo)
  * [GET notas-mercadoria](wiki/GET-notas-mercadoria)
  * [GET notas-servico](wiki/GET-notas-servico)
- * [GET reducao-z](wiki/GET-reducao-z)
+ * [GET reducoes-z](wiki/GET-reducoes-z)
 * Operacionais
  * [GET balancos-estoque](wiki/GET balancos-estoque)
  * [POST balancos-estoque](wiki/POST balancos-estoque)
