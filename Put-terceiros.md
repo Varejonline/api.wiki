@@ -11,6 +11,8 @@ Envie um JSON no corpo da requisição, contendo:
 * **nome:** nome do terceiro (string) _(obrigatório)_
 * **documento:** cpf ou cnpj do terceiro formatado (string) _(obrigatório)_
 * **emails:** lista de emails do terceiro (string)
+* **rg:** número do RG do terceiro. Apenas para terceiro com documento de Pessoa Física (string)
+* **ie:** número da Inscrição Estadual do terceiro. Apenas para terceiro com documento de Pessoa Jurídica (string)
 * **enderecos:** lista de endereços do terceiro, contendo:
  * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro)
  * **logradouro:** nome do logradouro (string)
@@ -49,6 +51,7 @@ PUT https://www.vpsa.com.br/apps/api/terceiros/:id_terceiro
       "terceiro.teste@gmail.com",
       "terceiro.teste@hotmail.com"
    ],
+   "rg":"42.943.412-1",
    "enderecos":[
       {
          "tipo":"AVENIDA",
