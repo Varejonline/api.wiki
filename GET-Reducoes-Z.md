@@ -64,7 +64,6 @@ GET https://www.vpsa.com.br/apps/api/reducoes-z
       ],
       "dataAlteracao":"09-10-2013 19:13:16",
       "totalizadorGeral": "30482.99",
-      "cro": "012185222",
       "numeroSequencialECF": "123456789" 
    }
 ]
