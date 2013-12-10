@@ -1,5 +1,14 @@
 Veja abaixo as últimas alterações da API.
 
+
+### 05/12/2013
+ * [GET Produtos] (GET Produtos): adicionado o campo dataCriacao.
+ * [GET Reducoes Z] (GET Reducoes Z): adicionados os campos cro, numeroSequencialECF e totalizadorGeral.
+ * [GET Terceiros] (GET Terceiros): adicionados os campos RG e IE.
+ * [POST Terceiros] (POST terceiros): adicionados os parâmetros RG e IE. 
+ * [PUT terceiros] (PUT terceiros): adicionados os parâmetros RG e IE.
+ * [GET cupons-fiscais-emitidos] (GET cupons-fiscais-emitidos): adicionados o número de série do ECF que gerou o cupom fiscal.
+
 ### 14/11/2013
 
  * [GET Contas-Receber] (GET Contas-Receber): Adicionado detalhamento dos campos de como uma conta baixada foi recebida com cartão e cheque
