@@ -18,8 +18,8 @@ GET https://www.vpsa.com.br/apps/api/saldos-mercadorias
 * **idEntidade:** id da entidade à qual o saldo se refere (long)
 * **idProduto:** id do produto ao qual o saldo se refere (long)
 * **quantidade:** quantidade em estoque do produto (decimal)
-* **dataAlteracao:** última data de alteração do saldo, no formato dd-mm-aaaa hh:mi:ss (informado quando alteradoApos é enviado)
-* **data:** data de referência do saldo, no formato dd-mm-aaaa (informado quando alteradoApos é enviado)
+* **dataAlteracao:** última data de alteração do saldo, no formato dd-mm-aaaa hh:mi:ss 
+* **data:** data de referência do saldo, no formato dd-mm-aaaa (informado quando alteradoApos não é enviado)
 
 ### Exemplo
 
