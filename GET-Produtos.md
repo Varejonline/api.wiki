@@ -17,6 +17,7 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **id:** id do produto (long)
 * **ativo:** indica se o produto está ativo ou não (boolean)
 * **dataAlteracao:** última data de alteração do produto, no formato dd-mm-aaaa hh:mi:ss (string)
+* **dataCriacao:** data em que o produto foi criado no sistema, no formato dd-mm-aaaa hh:mi:ss (string)
 * **idsFornecedores:** lista com os ids dos terceiros que são fornecedores do produto.
 * **idFabricante:** lista com os id dos terceiros que fabrica o produto, se existir (long)
 * **descricao:** descrição do produto, contendo nome e sigla da unidade (string)
@@ -62,7 +63,8 @@ GET https://www.vpsa.com.br/apps/api/produtos
    {
       "id":241,
       "ativo": false,
-      "dataAlteracao":"21-01-2013 15:28:05",
+      "dataAlteracao":"27-01-2013 15:28:05",
+      "dataCriacao":"21-01-2013 15:28:05",
       "idsFornecedores":[1],
       "idFabricante":155,
       "descricao":"GRANOLA 20G",
@@ -95,6 +97,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "id":242,
       "ativo": true,
       "dataAlteracao":"22-01-2013 17:21:05",
+      "dataCriacao":"21-01-2013 15:28:05",
       "idsFornecedores":[12,55,60],
       "descricao":"CAMISETA AZUL P",
       "especificacao":"CAMISETA POLO AZUL P",
