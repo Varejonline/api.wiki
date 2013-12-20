@@ -43,7 +43,7 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **margemLucro:** margem percentual de lucro obtida na venda do produto (decimal)
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal)
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal)
-* **quantidadeEmEstoque:** soma da quantidade atual em estoque do produto para as entidades informadas (decimal)
+* **quantidadeEmEstoque:** soma da quantidade atual em estoque do produto para as entidades informadas (decimal). _**Este campo está depreciado e será removido em breve. Para consultar o saldo de produtos, utilize a API [GET Saldos Mercadorias](GET-saldos-mercadorias).**_
 * **valorTotalEmEstoque:** soma do valor total dos produtos em estoque para as entidades informadas (decimal)
 * **idGrade:** id da grade a partir da qual este produto foi criado (long)
 * **idProdutoBaseGrade:** id do produto que foi usado como base para criação deste produto através da grade (long)
