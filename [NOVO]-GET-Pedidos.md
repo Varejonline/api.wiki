@@ -84,8 +84,8 @@ GET https://www.vpsa.com.br/apps/api/pedidos
       "observacao":"cliente do grupo x",
       "valeTrocasUtilizados":[
          {
-            "numeroValeTroca":121212,
-            "valorUtilizado":23
+            "numeroValeTroca":"121212",
+            "valorUtilizado":23.0
          }
       ],
       "itens":[
