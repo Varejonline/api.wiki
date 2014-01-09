@@ -1,8 +1,8 @@
 ### URLs
 
-GET https://www.vpsa.com.br/apps/api/entradas
+GET https://www.vpsa.com.br/apps/api/saidas
 
-GET https://www.vpsa.com.br/apps/api/entradas/:id
+GET https://www.vpsa.com.br/apps/api/saidas/:id
 
 ### Parâmetros
 
