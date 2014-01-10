@@ -1,5 +1,10 @@
 Veja abaixo as últimas alterações da API.
 
+### 09/01/2014
+
+ * [GET contas disponibilidade] (GET contas disponibilidade): retornando também as contas do tipo Aplicação Financeira, não somente Caixa e Banco.
+ * [GET Pedidos] (GET Pedidos): adicionado o campo dos documentos fiscais emitidos e lista de vale trocas utilizados. Adicionada informação que mostra que um pedido foi pago com um vale troca.
+ * [GET Saidas] (GET Saidas): criada nova API para consultar as saídas de estoque
 
 ### 05/12/2013
  * [GET Produtos] (GET Produtos): adicionado o campo dataCriacao.
