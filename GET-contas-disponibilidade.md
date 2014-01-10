@@ -7,6 +7,7 @@ GET https://www.vpsa.com.br/apps/api/contas-disponibilidade
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
 * **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
+* **data:** Situação da conta na data especificada (String). Data no formato dd-mm-aaaa.
 
 ### Retorno
 
@@ -14,7 +15,7 @@ GET https://www.vpsa.com.br/apps/api/contas-disponibilidade
 * **idEntidade:** id da entidade à qual a conta pertence (Long)
 * **nome:** nome da conta (string)
 * **valor:** valor disponível na conta (decimal)
-* **tipo:** tipo da conta (string). Os tipos existentes são CAIXA e BANCO.
+* **tipo:** tipo da conta (string). Os tipos existentes são CAIXA, BANCO e APLIC FINANCEIRA
 
 ### Exemplo
 
@@ -42,6 +43,13 @@ GET https://www.vpsa.com.br/apps/api/contas-disponibilidade?entidades=1,2
       "nome":"C/C - BANCO SANTANDER BANESPA - 2181 - 130170",
       "valor":17231.08,
       "tipo":"BANCO"
+   }
+   {
+      "codigo":"137-2",
+      "idEntidade":1,
+      "nome":"APLIC - APLICAÇÃO BB",
+      "valor":100.0,
+      "tipo":"APLIC FINANCEIRA"
    }
 ]
 </pre>
