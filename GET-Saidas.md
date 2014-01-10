@@ -49,18 +49,24 @@ GET https://www.vpsa.com.br/apps/api/saidas?entidades=1
       "idEntidade":2,
       "numeroDocumento":”124578”,
       "valorTotal":500.00,
-      "mercadorias":[{
+      "mercadorias":
+       [
+         {
 			     "idProduto":7,
 			     "unidade":"UN",
 			     "quantidade":1.00,
                              "valorTotal":250.00
-			}],
-      "servicos":[{
+         }
+       ],
+      "servicos":
+       [
+         {
 			     "idServico":8,
 			     "unidade":"MES",
 			     "quantidade":3.00,
                              "valorTotal":250.00
-			}]
+         }
+       ]
    }
 ]
 </pre>
