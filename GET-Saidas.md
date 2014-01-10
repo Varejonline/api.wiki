@@ -55,7 +55,7 @@ GET https://www.vpsa.com.br/apps/api/saidas?entidades=1
 			     "idProduto":7,
 			     "unidade":"UN",
 			     "quantidade":1.00,
-                             "valorTotal":250.00
+                            "valorTotal":250.00
          }
        ],
       "servicos":
@@ -64,7 +64,7 @@ GET https://www.vpsa.com.br/apps/api/saidas?entidades=1
 			     "idServico":8,
 			     "unidade":"MES",
 			     "quantidade":3.00,
-                             "valorTotal":250.00
+                            "valorTotal":250.00
          }
        ]
    }
