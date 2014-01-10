@@ -53,9 +53,12 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
  * **id:** id da parcela (long)
  * **dataVencimento:** data de vencimento da parcela (string)
  * **valor:** valor total da parcela (decimal)
-* **Notas Fiscais:** 
+* **notasFiscais:**  lista de notas fiscais do pedido, cada uma contendo:
  * **idNotaFiscal:** id da nota fiscal (long)
  * **tipoNotaFiscal:** tipo da nota fiscal (string)
+* **valeTrocasUtilizados:** lista de vale trocas utilizados no pagamento do pedido
+ * **numeroValeTroca:** numero do vale troca utilizado (string)
+ * **valorUtilizado:** valor utilizado no pagamento (decimal)
  
 ### Exemplo
 
@@ -79,6 +82,12 @@ GET https://www.vpsa.com.br/apps/api/pedidos
       "valorSeguro":0,
       "valorOutros":0,
       "observacao":"cliente do grupo x",
+      "valeTrocasUtilizados":[
+         {
+            "numeroValeTroca":"121212",
+            "valorUtilizado":23.0
+         }
+      ],
       "itens":[
          {
             "idProduto":244,
