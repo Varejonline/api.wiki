@@ -23,19 +23,19 @@ GET https://www.vpsa.com.br/apps/api/entradas/:id
 	* **descricao:** descrição do produto (string)
 	* **unidade:** unidade utilizada na venda (string)
 	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
-	* **codigo:** valor total do item (decimal)
+	* **codigo:** código do item disponível (string)
 * **itensIndisponiveis:** lista de itens disponíveis da entrada, cada um contendo:
 	* **idProduto:** id do produto (long)
 	* **descricao:** descrição do produto (string)
 	* **unidade:** unidade utilizada na venda (string)
 	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
-	* **codigo:** valor total do item (decimal)
+	* **codigo:** código do item indisponível (string)
 * **itensNaoEstocaveis:** lista de itens disponíveis da entrada, cada um contendo:
 	* **idProduto:** id do produto (long)
 	* **descricao:** descrição do produto (string)
 	* **unidade:** unidade utilizada na venda (string)
 	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
-	* **codigo:** valor total do item (decimal)
+	* **codigo:** código do item não estocável (string)
 
 ### Exemplo
 
