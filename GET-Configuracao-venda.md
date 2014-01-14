@@ -18,8 +18,8 @@ Sucesso:
 * **fim:** indica, caso exista, o fim do período de vigência da configuração de venda, no formato dd-mm-aaaa hh:mi:ss
 * **entidades:** ids das entidades para as quais a configuração de venda é válida (array)
 * **classificacoesClientes:** ids das classificações de cliente para as quais a configuração de venda é válida (array)
-* **planosPagamento:** ids dos planos de pagamento para as quais a configuração de venda é válida (array)
-* **permanente:** indica de a configuração de de venda é permanentemente válida, ou então se só é válida para um determinado período(boolean)
+* **planosPagamento:** ids dos planos de pagamento para os quais a configuração de venda é válida (array)
+* **permanente:** indica se a configuração de venda é permanentemente válida, ou então se só é válida para um determinado período(boolean)
 * **nome:** indica o nome da configuração de venda(string)
 * **dataAlteracao:** indica a data da última alteração feita sobre a configuração de venda, no formato dd-mm-aaaa hh:mi:ss
 * **dataCriacao:** indica a data de criação da configuração de venda, no formato dd-mm-aaaa hh:mi:ss
@@ -27,7 +27,7 @@ Sucesso:
 * **deletado:** indica se a configuração de venda foi deletada(boolean)
 * **limiteDesconto:** indica o limite de desconto definido para a configuração de venda(decimal)
 * **descontoSugerido:** indica o desconto sugerido definido para a configuração de venda(decimal)
-* **alterarPreco:** indicar se a configuração de venda deve ou não alterar os preços dos produtos(boolean)
+* **alterarPreco:** indica se a configuração de venda deve ou não alterar os preços dos produtos(boolean)
 * **tabelaPreco:** id da tabela de preço para a qual a configuração de venda é válida (long)
 
 Falha:
