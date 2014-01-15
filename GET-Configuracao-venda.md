@@ -56,8 +56,7 @@ GET https://www.vpsa.com.br/apps/api/configuracao-venda
       "limiteDesconto":1.25,
       "descontoSugerido":0.08,
       "alterarPreco":false,
-      "tabelaPreco":1112,
-
+      "tabelaPreco":1112
    }
 ]
 </pre>
