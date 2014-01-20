@@ -1,8 +1,8 @@
 ### URLs
 
-GET https://www.vpsa.com.br/apps/api/entradas
+GET https://www.vpsa.com.br/apps/api/saidas
 
-GET https://www.vpsa.com.br/apps/api/entradas/:id
+GET https://www.vpsa.com.br/apps/api/saidas/:id
 
 ### Parâmetros
 
@@ -12,30 +12,26 @@ GET https://www.vpsa.com.br/apps/api/entradas/:id
 
 ### Retorno
     
-* **id:** identificador da entrada (long)
-* **idEntidade:** identificador da entidade onde ocorreu a entrada (long)
-* **tipoEntrada:** identificador do tipo da entrada: TRANSFERENCIA, PRODUTO_COMPOSTO, COMPRA, DEVOLUCAO_VENDA, SALDO_INICIAL, ENTRADA_PRODUTOS, AJUSTE_ESTOQUE, ENTRADA_DIVERSA(string)
-* **data:** data em que a entrada foi efetuada, no formato dd-mm-aaaa(string)
-* **numeroDocumento:** número do documento associado com a entrada (string)
-* **valorTotal:** valor total da entrada(decimal)
-* **itensDisponiveis:** lista de itens disponíveis da entrada, cada um contendo:
+* **id:** identificador da saida (long)
+* **dataAlteracao:** última data de alteração da saída, no formato dd-mm-aaaa hh:mi:ss (string)
+* **cancelado:** informa se a saída está cancelada (boolean)
+* **idEntidade:** identificador da entidade onde ocorreu a saída (long)
+* **idTerceiro:** id to terceiro utilizado (long)
+* **tipoSaida:** identificador do tipo da saída: PEDIDO_VENDA, SAIDA_DIVERSA, ENTRADA_PRODUTOS, ENTRADA_DIVERSA, DEVOLUCAO_VENDA, SALDO_INICIAL, PRODUTO_COMPOSTO, BAIXA_COMPONENTES, ATENDIMENTO_REQUISICAO, TRANSFERENCIA, DEVOLUCAO_COMPRA, AJUSTE_ESTOQUE, SAIDA_PRODUTOS ou NOTA_SUBSTITUTIVA.
+* **data:** data em que a saída foi efetuada, no formato dd-mm-aaaa(string)
+* **dataEmissao:** data em que a saída foi emitida, no formato dd-mm-aaaa(string)
+* **numeroDocumento:** número do documento da Saída (String)
+* **valorTotal:** valor total da saída (decimal)
+* **mercadorias:** lista de mercadorias registradas na saída, cada uma contendo:
 	* **idProduto:** id do produto (long)
-	* **descricao:** descrição do produto (string)
-	* **unidade:** unidade utilizada na venda (string)
-	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
-	* **codigo:** valor total do item (decimal)
-* **itensIndisponiveis:** lista de itens disponíveis da entrada, cada um contendo:
-	* **idProduto:** id do produto (long)
-	* **descricao:** descrição do produto (string)
-	* **unidade:** unidade utilizada na venda (string)
-	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
-	* **codigo:** valor total do item (decimal)
-* **itensNaoEstocaveis:** lista de itens disponíveis da entrada, cada um contendo:
-	* **idProduto:** id do produto (long)
-	* **descricao:** descrição do produto (string)
-	* **unidade:** unidade utilizada na venda (string)
-	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
-	* **codigo:** valor total do item (decimal)
+	* **unidade:** unidade utilizada na saída (string)
+	* **quantidade:** quantidade da mercadoria (decimal)
+	* **valorTotal:** valor total das mercadorias registradas (decimal)
+* **servicos:** lista de serviços registrados na saída, cada um contendo:
+	* **idServico:** id do serviço (long)
+	* **unidade:** unidade utilizada na saída (string)
+	* **quantidade:** quantidade do serviço (decimal)
+	* **valorTotal:** valor total dos serviços registrados (decimal)
 
 ### Exemplo
 
