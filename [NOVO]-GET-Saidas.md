@@ -35,7 +35,7 @@ GET https://www.vpsa.com.br/apps/api/saidas/:id
 
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/entradas?entidades=1
+GET https://www.vpsa.com.br/apps/api/saidas?entidades=1
 
 <pre>
 [
