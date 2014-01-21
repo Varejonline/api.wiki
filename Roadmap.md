@@ -3,3 +3,4 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
 ### 14/01/2014
  * [GET Saldos Mercadoria] ([NOVO] GET Saldos Mercadoria): Adicionado campos data, dataAlteração e filtro "alteradoApos"
+ * [GET Saidas] ([NOVO] GET Saidas): Nova API desenvolvida
