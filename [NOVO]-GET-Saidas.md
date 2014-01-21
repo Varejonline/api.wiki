@@ -17,7 +17,7 @@ GET https://www.vpsa.com.br/apps/api/saidas/:id
 * **cancelado:** informa se a saída está cancelada (boolean)
 * **idEntidade:** identificador da entidade onde ocorreu a saída (long)
 * **idTerceiro:** id to terceiro utilizado (long)
-* **tipoSaida:** identificador do tipo da saída: PEDIDO_VENDA, SAIDA_DIVERSA, ENTRADA_PRODUTOS, ENTRADA_DIVERSA, DEVOLUCAO_VENDA, SALDO_INICIAL, PRODUTO_COMPOSTO, BAIXA_COMPONENTES, ATENDIMENTO_REQUISICAO, TRANSFERENCIA, DEVOLUCAO_COMPRA, AJUSTE_ESTOQUE, SAIDA_PRODUTOS ou NOTA_SUBSTITUTIVA.
+* **tipoSaida:** identificador do tipo da saída: SAIDA_PRODUTOS, NOTA_SUBSTITUTIVA, AJUSTE_ESTOQUE, TRANSFERENCIA, PRODUTO_COMPOSTO, BAIXA_COMPONENTES, ATENDIMENTO_REQUISICAO, PEDIDO_VENDA, SAIDA_DIVERSA.
 * **data:** data em que a saída foi efetuada, no formato dd-mm-aaaa (string)
 * **dataEmissao:** data em que a saída foi emitida, no formato dd-mm-aaaa (string)
 * **numeroDocumento:** número do documento da Saída (String)
