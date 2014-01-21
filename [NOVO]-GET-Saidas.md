@@ -13,13 +13,13 @@ GET https://www.vpsa.com.br/apps/api/saidas/:id
 ### Retorno
     
 * **id:** identificador da saida (long)
-* **dataAlteracao:** última data de alteração da saída, no formato dd-mm-aaaa hh:mi:ss (string)
+* **dataAlteracao:** última data de alteração da saída, no formato dd-mm-aaaa (string)
 * **cancelado:** informa se a saída está cancelada (boolean)
 * **idEntidade:** identificador da entidade onde ocorreu a saída (long)
 * **idTerceiro:** id to terceiro utilizado (long)
 * **tipoSaida:** identificador do tipo da saída: PEDIDO_VENDA, SAIDA_DIVERSA, ENTRADA_PRODUTOS, ENTRADA_DIVERSA, DEVOLUCAO_VENDA, SALDO_INICIAL, PRODUTO_COMPOSTO, BAIXA_COMPONENTES, ATENDIMENTO_REQUISICAO, TRANSFERENCIA, DEVOLUCAO_COMPRA, AJUSTE_ESTOQUE, SAIDA_PRODUTOS ou NOTA_SUBSTITUTIVA.
-* **data:** data em que a saída foi efetuada, no formato dd-mm-aaaa(string)
-* **dataEmissao:** data em que a saída foi emitida, no formato dd-mm-aaaa(string)
+* **data:** data em que a saída foi efetuada, no formato dd-mm-aaaa (string)
+* **dataEmissao:** data em que a saída foi emitida, no formato dd-mm-aaaa (string)
 * **numeroDocumento:** número do documento da Saída (String)
 * **valorTotal:** valor total da saída (decimal)
 * **mercadorias:** lista de mercadorias registradas na saída, cada uma contendo:
@@ -40,68 +40,65 @@ GET https://www.vpsa.com.br/apps/api/saidas?entidades=1
 <pre>
 [
    {
-      "id":1,
-      "tipoEntrada": "COMPRA",
-      "data":”01-01-2013”,
-      "idTerceiro":1,
-      "nomeTerceiro":”DIVERSOS”,
-      "nomeDocumento":”Nota Fiscal”,
-      "numeroDocumento":”124578”,
-      "itensDisponiveis":[{
-			     "idProduto":7,
-			     "descricao":"Extrato de Tomate",
-			     "codigo":"2012547855447",
-			     "unidade":"Unidade",
-			     "quantidade":5.00
-			}],
-      "itensIndisponiveis":[{
-			     "idProduto":8,
-			     "descricao":"Feijão em Lata",
-			     "codigo":"2012547859",
-			     "unidade":"Unidade",
-			     "quantidade":3.00
-			}],
-      "itensNaoEstocaveis":[{
-			     "idProduto":6,
-			     "descricao":"Presunto",
-			     "codigo":"201254785333",
-			     "unidade":"Unidade",
-			     "quantidade":4.00
-			}],
-
-
+        "id": 8,
+        "data": "04-04-2013",       
+        "mercadorias": [
+            {
+                "quantidade": 1,
+                "valorTotal": 108,
+                "unidade": "PC",
+                "idProduto": 41
+            },
+            {
+                "quantidade": 1,
+                "valorTotal": 129,
+                "unidade": "JG",
+                "idProduto": 40
+            }
+        ],
+        "servicos": [],
+        "valorTotal": 237,
+        "numeroDocumento": "0003-0000042",
+        "idEntidade": 7,
+        "dataEmissao": "04-04-2013",
+        "cancelado": false,
+        "dataAlteracao": "04-04-2013",
+        "idTerceiro": 1,
+        "tipoSaida": "NOTA_SUBSTITUTIVA"       
    },   
    {
-      "id":3,
-      "data":”15-12-2012”,
-      "idTerceiro":1,
-      "tipoEntrada": "TRANSFERENCIA",
-      "nomeTerceiro":”DIVERSOS”,
-      "nomeDocumento":”Nota Fiscal”,
-      "numeroDocumento":”456789”,
-      "itensDisponiveis":[{
-			     "idProduto":7,
-			     "descricao":"Extrato de Tomate",
-			     "codigo":"2012547855447",
-			     "unidade":"Unidade",
-			     "quantidade":5.00
-			}],
-      "itensIndisponiveis":[{
-			     "idProduto":8,
-			     "descricao":"Feijão em Lata",
-			     "codigo":"2012547859",
-			     "unidade":"Unidade",
-			     "quantidade":3.00
-			}],
-      "itensNaoEstocaveis":[{
-			     "idProduto":6,
-			     "descricao":"Presunto",
-			     "codigo":"201254785333",
-			     "unidade":"Unidade",
-			     "quantidade":4.00
-			}],
-
-
-   }
+        "id": 436,
+        "data": "09-04-2013",
+        "mercadorias": [
+            {
+                "quantidade": 1,
+                "valorTotal": 33,
+                "unidade": "PC",
+                "idProduto": 886
+            },
+            {
+                "quantidade": 1,
+                "valorTotal": 228,
+                "unidade": "PC",
+                "idProduto": 885
+            }
+        ],
+        "servicos": [
+            {
+                "quantidade": 2,
+                "valorTotal": 574,
+                "unidade": "Mão de Obra",
+                "idServico": 17
+            }
+        ],
+        "valorTotal": 261,
+        "numeroDocumento": "0007-0000038",
+        "idEntidade": 8,
+        "dataEmissao": "09-04-2013",
+        "cancelado": false,
+        "dataAlteracao": "12-04-2013",
+        "idTerceiro": 1,
+        "tipoSaida": "NOTA_SUBSTITUTIVA"
+   }                                              
 ]
 </pre>
