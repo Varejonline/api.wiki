@@ -33,3 +33,17 @@ GET https://www.vpsa.com.br/apps/api/tabelas-preco/425/produtos
    }
 ]
 </pre>
+
+### Exemplo
+
+GET https://www.vpsa.com.br/apps/api/tabelas-preco/237/produtos?alteradoApos=01/01/2013 12:00:00
+
+<pre>
+[
+   {
+      "idProduto":19,
+      "preco":926.5,
+      "dataAlteracao":"09-10-2013 19:13:16"
+   }
+]
+</pre>
