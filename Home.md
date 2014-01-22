@@ -61,6 +61,7 @@
  * [POST produtos](wiki/POST produtos)
  * [PUT produtos](wiki/PUT produtos)
  * [GET representantes](wiki/GET representantes)
+ * [GET saidas](wiki/GET saidas)
  * [GET saldos-mercadorias](wiki/GET saldos-mercadorias)
  * [GET servicos](wiki/GET servicos)
  * [GET tabelas-preco](wiki/GET-tabelas-preco)
