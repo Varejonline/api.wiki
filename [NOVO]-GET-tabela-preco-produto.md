@@ -33,7 +33,6 @@ GET https://www.vpsa.com.br/apps/api/tabelas-preco/425/produtos
 ]
 </pre>
 
-### Exemplo
 
 GET https://www.vpsa.com.br/apps/api/tabelas-preco/237/produtos?alteradoApos=01/01/2013 12:00:00
 
