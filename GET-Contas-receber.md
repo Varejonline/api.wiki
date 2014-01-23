@@ -46,10 +46,11 @@ GET https://www.vpsa.com.br/apps/api/contas-receber/:id
      * **agencia:** número da agência (string)
      * **conta:** número da conta (string)
      * **banco:** número do banco (string)
- * **cartao:** detalhes do pagamento em cartão
+ * **cartoes:** detalhes do pagamento em cartão
      * **valor:** valor pago com cartão (decimal)
      * **idNegociacao:** id da negociação do cartã (long)
      * **nsu:** NSU do pagamento com cartão (string)
+     * **numParcelas:** número de parcelas utilizada na transação do cartão com a operadora (long)
  * **outros:** valor pago em outras formas de pagamento(decimal)
 * **contaContabilCredito:** conta contabil que indica o pagamento da conta no passivo da empresa
 * **classificacoesContabeis:** classificações contábeis que indicam como a conta a pagar está distribuida nas despesas ou custos da empresa.
@@ -99,7 +100,6 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
                 "banco": "001"
               }
           ],
-          "cartao":834.72,
           "outros":0
       ]
       "contaContabilCredito":"22601 - CONTAS A PAGAR DIVERSAS",
