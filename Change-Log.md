@@ -3,7 +3,7 @@ Veja abaixo as últimas alterações da API.
 
 
 ### 14/01/2014
- * [GET Saldos Mercadoria] (GET Saldos Mercadoria): Adicionado campos data, dataAlteração e filtro "alteradoApos"
+ * [GET Saldos Mercadorisa] (GET Saldos Mercadorias): Adicionado campos data, dataAlteração e filtro "alteradoApos"
  * [GET Saidas] (GET Saidas): Nova API desenvolvida
 
 ### 09/01/2014
