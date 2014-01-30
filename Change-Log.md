@@ -1,5 +1,11 @@
 Veja abaixo as últimas alterações da API.
 
+
+
+### 14/01/2014
+ * [GET Saldos Mercadoria] ([NOVO] GET Saldos Mercadoria): Adicionado campos data, dataAlteração e filtro "alteradoApos"
+ * [GET Saidas] ([NOVO] GET Saidas): Nova API desenvolvida
+
 ### 09/01/2014
 
  * [GET contas disponibilidade] (GET contas disponibilidade): retornando também as contas do tipo Aplicação Financeira, não somente Caixa e Banco.
