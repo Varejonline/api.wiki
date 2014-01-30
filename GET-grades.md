@@ -8,10 +8,12 @@ GET https://www.vpsa.com.br/apps/api/grades/:id
 
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
+* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
 
 ###Retorno 
 
 * **id:** id da grade de produtos (long)
+* **dataAlteracao:** última data de alteração do produto, no formato dd-mm-aaaa hh:mi:ss (string)
 * **nome:** nome da grade de produtos (string)
 * **versaoAtual:** indica se a grade de produtos é a que está sendo utilizada atualmente (boleano)
 * **atributos:** lista de atributos da grade
@@ -28,6 +30,7 @@ GET https://www.vpsa.com.br/apps/api/grades
 [
    {
       "id":16,
+      "dataAlteracao":"22-01-2013 17:21:05",
       "nome":"BLUSA",
       "versaoAtual":false,
       "atributos":[
@@ -65,6 +68,7 @@ GET https://www.vpsa.com.br/apps/api/grades
    },
    {
       "id":17,
+      "dataAlteracao":"22-01-2013 17:21:05",
       "nome":"BLUSA",
       "versaoAtual":true,
       "atributos":[
