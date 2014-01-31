@@ -24,11 +24,13 @@ GET https://www.vpsa.com.br/apps/api/tabelas-preco/425/produtos
 [
    {
       "idProduto":119,
-      "preco":26.5
+      "preco":26.5,
+      "dataAlteracao":"09-10-2013 19:13:16"
    },
    {
       "idProduto":118,
-      "preco":79.2
+      "preco":79.2,
+      "dataAlteracao":"09-10-2013 19:13:16"
    }
 ]
 </pre>
