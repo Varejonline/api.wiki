@@ -2,6 +2,10 @@ Veja abaixo as últimas alterações da API.
 
 
 
+### 30/01/2014
+ * [GET Grades] (GET Grades): Adicionado dataAlteração e filtro "alteradoApos"
+ * [GET tabela preco produto] (GET tabela preco produto): Adicionado dataAlteração e filtro "alteradoApos"
+
 ### 14/01/2014
  * [GET Saldos Mercadorias] (GET Saldos Mercadorias): Adicionado campos data, dataAlteração e filtro "alteradoApos"
  * [GET Saidas] (GET Saidas): Nova API desenvolvida
