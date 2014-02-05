@@ -26,9 +26,15 @@ Sucesso:
 * **cro:** cro (string)
 * **numeroSequencialECF:** número sequencial do ECF (string)
 * **totalizadorGeral:** totalizador geral da redução (decimal)
-* **horaEmissao:** hora da emissão (string)
+* **cancelamentoICMS:** totalizador do cancelamento de ICMS (decimal)
+* **descontoICMS:** totalizador do desconto de ICMS (decimal)
+* **acrescimoICMS :** totalizador do acrescimo de ICMS (decimal)
+* **totalISS:** totalizador do total de ISSQN (decimal)
+* **cancelamentoISS:** totalizador do cancelamento de ISSQN (decimal)
+* **descontoISS:** totalizador do desconto de ISSQN (string)
+* **acrescimoISS:** totalizador do acrescimo de ISSQN (string)
 * **vendaBrutaDiaria:** venda bruta diária (decimal)
-* **numeroSerieECF:** número de dérie ECF (string)
+* **numeroSerieECF:** número de série ECF (string)
 * **totalizadores:** lista de totalizadores, contendo:
  * **codigo:** código do totalizador(string) [veja os códigos de totalizadores] (Totalizadores-Reducao-Z)
  * **valorAcumulado:** valor acumulado(decimal)
@@ -53,6 +59,15 @@ GET https://www.vpsa.com.br/apps/api/reducoes-z
       "cro":"254356"
       "dataMovimento":"09-10-2013 00:00:00",
       "horaEmissao":"12:00",
+      "totalizadorGeral": "30482.99",
+      "descontoICMS":0,
+      "cancelamentoICMS":0,
+      "descontoICMS":0,
+      "acrescimoICMS ":0,
+      "totalISS":0,
+      "cancelamentoISS":0,
+      "descontoISS":0,
+      "acrescimoISS ":0,
       "vendaBrutaDiaria":10,
       "dataReducaoZ":"09-10-2013 19:13:16",
       "numeroSerieECF":"123",
@@ -63,7 +78,6 @@ GET https://www.vpsa.com.br/apps/api/reducoes-z
          }
       ],
       "dataAlteracao":"09-10-2013 19:13:16",
-      "totalizadorGeral": "30482.99",
       "numeroSequencialECF": "123456789" 
    }
 ]
