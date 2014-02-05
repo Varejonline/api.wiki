@@ -1,6 +1,8 @@
 Veja abaixo as últimas alterações da API.
 
 
+### 30/01/2014
+ * [GET Reducoes Z] (GET Reducoes Z): Adicionados novos totalizadores de ICMS e ISS relativos a desconto, acrescimo e cancelamentos
 
 ### 30/01/2014
  * [GET Grades] (GET Grades): Adicionado dataAlteração e filtro "alteradoApos"
