@@ -20,7 +20,7 @@ Envie um JSON no corpo da requisição, contendo:
  * **idProduto:** id do produto (long)
  * **quantidade:** quantidade do item (long)
  * **valorDesconto:** valor de desconto do item (decimal)
- * **valorUnitario:** valor unitário do item (decimal)
+ * **valorUnitario:** valor unitário do item antes de ser aplicado desconto (decimal)
 
 ### Retorno
 
