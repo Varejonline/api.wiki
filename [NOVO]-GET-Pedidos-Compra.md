@@ -14,7 +14,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos-compra/:id
 * **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
 * **numeroReferenciaFornecedor:** informar o número de referência do pedido de venda do fornecedor referente ao pedido de compra que deseja buscar
 * **numeroPedido:** informar o número do pedido de compra que deseja buscar
-* **usuarios:** informar o id do usuário do pedido de compra que deseja buscar
+* **usuarios:** informar o id do usuário do pedido de compra que deseja buscar, se for vários usuários informar os ids separado por vírgula.
 * **fornecedor:** informar o id do fornecedor do pedido de compra que deseja buscar
 
 ### Retorno
