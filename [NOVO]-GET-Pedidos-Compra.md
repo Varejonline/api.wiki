@@ -1,0 +1,93 @@
+### URLs
+
+GET https://www.vpsa.com.br/apps/api/pedidos-compra
+
+GET https://www.vpsa.com.br/apps/api/pedidos-compra/:id
+
+### Parâmetros
+
+* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
+* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
+* **desde:** [veja o filtro de datas] (Filtro-de-Datas)
+* **ate:** [veja o filtro de datas] (Filtro-de-Datas)
+* **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
+* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+
+### Retorno
+    
+* **id:** id do pedido (long)
+* **numeroPedidoCompra:** número do pedido de compras (string)
+* **dataPedidoCompra:** data do pedido de compras (string)
+* **dataAlteracao:** última data de alteração do pedido, no formato dd-mm-aaaa hh:mi:ss (string)
+* **status:** status do pedido de compras. Pode receber os valores ABERTO, CANCELADO, ATENDIDO ou EM_ANDAMENTO(string)
+* **idEntidade:** id da entidade à qual o pedido pertence (long)
+* **idFornecedor:** id do terceiro fornecedor do pedido de compras (string)
+* **observacao:** observações incluídas no pedido de compras (string)
+* **valorTotal:** valor total do pedido de compras(decimal)
+* **itens:** lista de itens do pedido, cada um contendo:
+	* **idProduto:** id do produto (long)
+	* **quantidade:** quantidade total do produto solicitada no pedido de compras, na unidade informada (decimal)
+	* **unidade:** unidade do produto comprado (decimal)
+	* **valorUnitario:** valor unitário do item (decimal)
+	* **valorDesconto:** valor de desconto oferecido no item (decimal)
+	* **valorProdutos:** valor total dos produtos (decimal)
+	* **valorIPI:** valor do IPI aplicado ao item (decimal)
+	* **valorICMS:** valor do ICMS aplicado ao item (decimal)
+	* **valorICMSST:** valor do ICMS ST aplicado ao item (decimal)
+	* **valorPis:** valor do PIS aplicado ao item (decimal)
+	* **valorCofins:** valor do cofins aplicado ao item (decimal)
+	* **operacao:** valor que indica o id operação de compra do produto, conforme a lista a seguir (long) [veja a lista de operações] (Operações de Compra)
+	* **quantidadeRecebida:** quantidade que já foi recebida deste produto no pedido de compras (decimal)
+* **parcelas:** lista de parcelas do pagamento do pedido de compras:
+	* **numeroParcela:** numero da parcel (long)
+	* **dataVencimento:** data de vencimento da parcela de pagamento do pedido de compras (string)
+	* **valor:** valor da parcela (decimal)
+
+### Exemplo
+
+GET https://www.vpsa.com.br/apps/api/pedidos
+
+<pre>
+[
+   {
+      "id":4,
+      "numeroPedidoCompra":"0001-0000005",
+      "dataPedidoCompra":"19-06-2012 15:28:05",
+      "dataAlteracao":"19-06-2012 15:28:05",
+      "status":"ABERTO",
+      "idEntidade":3,
+      "idFornecedor":144,
+      "observacao":"Pedido de compras de notebooks para novos colaboradores",
+      "valorTotal":20000.00,
+      "itens":[
+         {
+            "idProduto":245,
+            "quantidade":20,
+            "unidade":"UN",
+            "valorUnitario":1000.00,
+            "valorDesconto":0.00,
+            "valorProdutos":20000.00,
+            "valorIPI":3600.00,
+            "valorICMS":2600.00,
+            "valorICMSST":0.00,
+            "valorPis":800.00,
+            "valorCofins":1200.00,
+            "operacao":1,
+            "quantidadeRecebida":20,
+         }
+      ],
+      "parcelas":[
+         {
+            "numeroParcela":1,
+            "dataVencimento":"19-06-2013"
+            "valor":10000.00
+         },
+         {
+            "numeroParcela":2,
+            "dataVencimento":"19-07-2013"
+            "valor":10000.00
+         },
+      ]
+   }
+]
+</pre>
