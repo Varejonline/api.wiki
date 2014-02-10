@@ -99,7 +99,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos
             "valorPis":800.00,
             "valorCofins":1200.00,
             "operacao":1,
-            "quantidadeRecebida":20,
+            "quantidadeRecebida":20
          }
       ],
       "parcelas":[
