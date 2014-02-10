@@ -105,12 +105,12 @@ GET https://www.vpsa.com.br/apps/api/pedidos
       "parcelas":[
          {
             "numeroParcela":1,
-            "dataVencimento":"19-06-2013"
+            "dataVencimento":"19-06-2013",
             "valor":11817.50
          },
          {
             "numeroParcela":2,
-            "dataVencimento":"19-07-2013"
+            "dataVencimento":"19-07-2013",
             "valor":11817.50
          },
       ]
