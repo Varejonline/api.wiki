@@ -112,7 +112,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos
             "numeroParcela":2,
             "dataVencimento":"19-07-2013",
             "valor":11817.50
-         },
+         }
       ]
    }
 ]
