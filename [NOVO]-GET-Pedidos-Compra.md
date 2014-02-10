@@ -38,7 +38,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos-compra/:id
 * **valorOutros:** valor do outros do pedido de compra(decimal)
 * **valorTotal:** valor total do pedido de compra(decimal)
 * **itens:** lista de itens do pedido, cada um contendo:
-	* **codigo:** código do produto levando em consideração a lógica de precedência (long)
+	* **codigo:** código do produto levando em consideração a lógica de precedência (string)
 	* **idProduto:** id do produto (long)
 	* **descricao:** descrição do produto (string)
 	* **quantidade:** quantidade total do produto solicitada no pedido de compras, na unidade informada (decimal)
@@ -70,13 +70,24 @@ GET https://www.vpsa.com.br/apps/api/pedidos
       "dataPedidoCompra":"19-06-2012 15:28:05",
       "dataAlteracao":"19-06-2012 15:28:05",
       "status":"ABERTO",
+      "previsaoEntrega":"19-07-2012 15:28:05",
+      "limiteEntrega":"20-07-2012 15:28:05",
       "idEntidade":3,
+      "nomeEntidade":"Loja do Centro",
       "idFornecedor":144,
+      "nomeFornecedor":"XPTO LTDA",
+      "idUsuario":10,
+      "nomeUsuario":"João da Silva",
       "observacao":"Pedido de compras de notebooks para novos colaboradores",
-      "valorTotal":20000.00,
+      "valorSeguro":20.00,
+      "valorFrete":10.00,
+      "valorOutros":5.00,
+      "valorTotal":23635.00,
       "itens":[
          {
+            "codigo":"4457.5417",
             "idProduto":245,
+            "descricao":"Notebook Ultra Preto 2GB HD 500GB 14'",
             "quantidade":20,
             "unidade":"UN",
             "valorUnitario":1000.00,
@@ -95,12 +106,12 @@ GET https://www.vpsa.com.br/apps/api/pedidos
          {
             "numeroParcela":1,
             "dataVencimento":"19-06-2013"
-            "valor":10000.00
+            "valor":11817.50
          },
          {
             "numeroParcela":2,
             "dataVencimento":"19-07-2013"
-            "valor":10000.00
+            "valor":11817.50
          },
       ]
    }
