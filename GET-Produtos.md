@@ -31,7 +31,7 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **unidade:** sigla da unidade de venda do produto (string)
 * **categoria:** descrição da categoria à qual o produto pertence, contendo id e nome da categoria (string)
 * **classificacao:** classificacao do produto, que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
-* **origem:** número de 0 a 8 que representa a origem do produto segundo a receita federal (long) [veja a lista de Origens] (Origens)
+* **origem:** número de 0 a 8 que representa a origem do produto segundo a receita federal (long) [veja a lista de Origens] (Origens-de-Mercadoria)
 * **fci:**  número de controle da Ficha de Conteúdo de Importação. (string)
 * **codigoNcm:** código do NCM( Nomenclature Comum Mercosul) que identifica a natureza do produto (string)
 * **metodoControle:** método de controle de estoque do produto, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (string)
