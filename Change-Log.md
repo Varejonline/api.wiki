@@ -1,6 +1,9 @@
 Veja abaixo as últimas alterações da API.
 
 
+### 11/02/2014
+ * [GET Pedidos Compra] (GET Pedidos Compra): Adicionado novos campos, no filtro: "referenciaPedidoFornecedor, numeroPedido, usuarios e fornecedor". No retorno da api: "nomeFornecedor, idUsuario, nomeUsuario, nomeEntidade, previsaoEntrega, limiteEntrega, valorSeguro, valorFrete e valorOutros". Nos itens de retorno: "codigo e descricao".
+
 ### 30/01/2014
  * [GET Reducoes Z] (GET Reducoes Z): Adicionados novos totalizadores de ICMS e ISS relativos a desconto, acrescimo e cancelamentos
 
