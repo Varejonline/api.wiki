@@ -12,6 +12,10 @@ GET https://www.vpsa.com.br/apps/api/pedidos-compra/:id
 * **ate:** [veja o filtro de datas] (Filtro-de-Datas)
 * **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
 * **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+* **referenciaPedidoFornecedor:** informar o número de referência do pedido de venda do fornecedor referente ao pedido de compra que deseja buscar
+* **numeroPedido:** informar o número do pedido de compra que deseja buscar
+* **usuarios:** informar o id do usuário do pedido de compra que deseja buscar, se for vários usuários informar os ids separado por vírgula.
+* **fornecedor:** informar o id do fornecedor do pedido de compra que deseja buscar
 
 ### Retorno
     
@@ -20,12 +24,23 @@ GET https://www.vpsa.com.br/apps/api/pedidos-compra/:id
 * **dataPedidoCompra:** data do pedido de compras (string)
 * **dataAlteracao:** última data de alteração do pedido, no formato dd-mm-aaaa hh:mi:ss (string)
 * **status:** status do pedido de compras. Pode receber os valores ABERTO, CANCELADO, ATENDIDO ou EM_ANDAMENTO(string)
+* **previsaoEntrega:** data de previsão de entrega do pedido, no formato dd-mm-aaaa (string)
+* **limiteEntrega:** data de limite de entrega do pedido, no formato dd-mm-aaaa (string)
 * **idEntidade:** id da entidade à qual o pedido pertence (long)
-* **idFornecedor:** id do terceiro fornecedor do pedido de compras (string)
-* **observacao:** observações incluídas no pedido de compras (string)
-* **valorTotal:** valor total do pedido de compras(decimal)
+* **nomeEntidade:** nome da entidade do pedido de compra (string)
+* **idFornecedor:** id do terceiro fornecedor do pedido de compra (long)
+* **nomeFornecedor:** nome do terceiro fornecedor do pedido de compra (string)
+* **idUsuario:** id do usuário do pedido de compra (long)
+* **nomeUsuario:** nome do usuário do pedido de compra (string)
+* **observacao:** observações incluídas no pedido de compra (string)
+* **valorSeguro:** valor do seguro do pedido de compra(decimal)
+* **valorFrete:** valor do frete do pedido de compra(decimal)
+* **valorOutros:** valor do outros do pedido de compra(decimal)
+* **valorTotal:** valor total do pedido de compra(decimal)
 * **itens:** lista de itens do pedido, cada um contendo:
+	* **codigo:** código do produto levando em consideração a lógica de precedência (string)
 	* **idProduto:** id do produto (long)
+	* **descricao:** descrição do produto (string)
 	* **quantidade:** quantidade total do produto solicitada no pedido de compras, na unidade informada (decimal)
 	* **unidade:** unidade do produto comprado (decimal)
 	* **valorUnitario:** valor unitário do item (decimal)
@@ -55,13 +70,24 @@ GET https://www.vpsa.com.br/apps/api/pedidos
       "dataPedidoCompra":"19-06-2012 15:28:05",
       "dataAlteracao":"19-06-2012 15:28:05",
       "status":"ABERTO",
+      "previsaoEntrega":"19-07-2012 15:28:05",
+      "limiteEntrega":"20-07-2012 15:28:05",
       "idEntidade":3,
+      "nomeEntidade":"Loja do Centro",
       "idFornecedor":144,
+      "nomeFornecedor":"XPTO LTDA",
+      "idUsuario":10,
+      "nomeUsuario":"João da Silva",
       "observacao":"Pedido de compras de notebooks para novos colaboradores",
-      "valorTotal":20000.00,
+      "valorSeguro":20.00,
+      "valorFrete":10.00,
+      "valorOutros":5.00,
+      "valorTotal":23635.00,
       "itens":[
          {
+            "codigo":"4457.5417",
             "idProduto":245,
+            "descricao":"Notebook Ultra Preto 2GB HD 500GB 14'",
             "quantidade":20,
             "unidade":"UN",
             "valorUnitario":1000.00,
@@ -73,20 +99,20 @@ GET https://www.vpsa.com.br/apps/api/pedidos
             "valorPis":800.00,
             "valorCofins":1200.00,
             "operacao":1,
-            "quantidadeRecebida":20,
+            "quantidadeRecebida":20
          }
       ],
       "parcelas":[
          {
             "numeroParcela":1,
-            "dataVencimento":"19-06-2013"
-            "valor":10000.00
+            "dataVencimento":"19-06-2013",
+            "valor":11817.50
          },
          {
             "numeroParcela":2,
-            "dataVencimento":"19-07-2013"
-            "valor":10000.00
-         },
+            "dataVencimento":"19-07-2013",
+            "valor":11817.50
+         }
       ]
    }
 ]
