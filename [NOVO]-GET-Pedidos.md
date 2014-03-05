@@ -12,7 +12,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
 * **ate:** [veja o filtro de datas] (Filtro-de-Datas)
 * **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
 * **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
-* **terceiro:** [veja como funciona este filtro] (Filtro-de-terceiro)
+* **terceiro:** [veja como funciona este filtro] ([NOVO] Filtro-de-terceiro)
 
 ### Retorno
     
