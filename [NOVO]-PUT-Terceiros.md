@@ -12,7 +12,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **documento:** cpf ou cnpj do terceiro formatado (string) _(obrigatório)_
 * **emails:** lista de emails do terceiro (string)
 * **rg:** número do RG do terceiro. Apenas para terceiro com documento de Pessoa Física (string)
-* **dataNascimento** data de nascimento do terceiro quando Pessoa Física (dd-mm-aaaa hh:mi:ss)
+* **dataNascimento** data de nascimento do terceiro quando Pessoa Física (dd-mm-aaaa)
 * **ie:** número da Inscrição Estadual do terceiro. Apenas para terceiro com documento de Pessoa Jurídica (string)
 * **enderecos:** lista de endereços do terceiro, contendo:
  * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro)
