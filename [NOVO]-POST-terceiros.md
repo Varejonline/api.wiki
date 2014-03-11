@@ -1,0 +1,97 @@
+Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. Estão neste grupo os clientes, funcionários, fornecedores e todas pessoas com as quais a empresa tem relação.
+
+### URL
+
+POST https://www.vpsa.com.br/apps/api/terceiros
+
+### Parâmetros
+
+Envie um JSON no corpo da requisição, contendo:
+* **nome:** nome do terceiro (string) _(obrigatório)_
+* **documento:** cpf ou cnpj do terceiro formatado (string) _(obrigatório)_
+* **emails:** lista de emails do terceiro (string)
+* **rg:** número do RG do terceiro. Apenas para terceiro com documento de Pessoa Física (string)
+* **dataNascimento:** data de nascimento do terceiro quando Pessoa Física (dd-mm-aaaa hh:mi:ss)
+* **ie:** número da Inscrição Estadual do terceiro. Apenas para terceiro com documento de Pessoa Jurídica (string)
+* **enderecos:** lista de endereços do terceiro, contendo:
+ * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro)
+ * **logradouro:** nome do logradouro (string)
+ * **numero:** número do endereço (string)
+ * **bairro:** bairro do endereço (string)
+ * **complemento:** complemento do endereço (string)
+ * **cep:** CEP do endereço (string)
+ * **codigoIBGECidade:** código do IBGE da cidade (string)
+ * **tipoEndereco:** tipo de endereço (string). Exemplos: ENREDECO_CORRESPONDENCIA. [Veja a lista completa] (Tipos-de-Endereço)
+* **telefones:** lista de telefones do terceiro, contendo:
+ * **ddd:** Código do DDD (string)
+ * **ddi:** Código do DDI (string)
+ * **numero:** Número do telefone (string)
+ * **ramal:** Número do ramal (string)
+* **classes:** lista de classes às quais o terceiro pertence (string). As classes existentes são: CLIENTE, COOPERADO, ACIONISTA, FORNECEDOR, FUNCIONARIO, OUTROS, PRESTADOR_SERVICO, SOCIO_PROPRIETARIO e TECNICO.
+
+###Retorno
+Sucesso:
+* HTTP STATUS 201 – CREATED
+* Body: id do terceiro gerado
+
+Requisição inválida: 
+* HTTP STATUS 400 – BAD REQUEST
+* Body: mensagem de erro
+
+### Exemplo
+
+POST https://www.vpsa.com.br/apps/api/terceiros
+
+'Content-Type'='application/json'
+
+<pre>
+{
+   "nome":"Nome do terceiro",
+   "documento":"023.168.132-00",
+   "emails":[
+      "terceiro.teste@gmail.com",
+      "terceiro.teste@hotmail.com"
+   ],
+   "rg":"42.943.412-1",
+   "dataNascimento":"12-08-1980 14:00:00",
+   "enderecos":[
+      {
+         "tipo":"AVENIDA",
+         "logradouro":"9 de Julho",
+         "numero":"900",
+         "bairro":"CENTRO",
+         "complemento":"APTO 1",
+         "cep":"12000111",
+         "codigoIBGECidade":"3554102",
+         "tipoEndereco":"ENDERECO_COBRANCA"
+      },
+      {
+         "tipo":"RUA",
+         "logradouro":"15 de Novembro",
+         "numero":"1020",
+         "bairro":"JD. MARIA",
+         "complemento":"APTO 1",
+         "cep":"12600123",
+         "codigoIBGECidade":"3554102",
+         "tipoEndereco":"ENDERECO_SEDE"
+      }
+   ],
+   "telefones":[
+      {
+         "ddi":"55",
+         "ddd":"12",
+         "numero":"12341234"
+      },
+      {
+         "ddi":"0",
+         "ddd":"31",
+         "numero":"12340000",
+         "ramal":"1234"
+      }
+   ],
+   "classes":[
+      "SOCIO_PROPRIETARIO",
+      "FUNCIONARIO"
+   ]
+}
+</pre>
