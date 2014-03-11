@@ -103,6 +103,7 @@ GET https://www.vpsa.com.br/apps/api/terceiros?classes=PRESTADOR_SERVICO,CLIENTE
          "clienteexemplo@teste.com.br"
       ],
       "rg":"91.122.534-1",
+      "dataNascimento":"12-08-1980 00:00:00",
       "enderecos":[
          {
             "tipo":"AVENIDA",
