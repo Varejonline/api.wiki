@@ -12,6 +12,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
 * **ate:** [veja o filtro de datas] (Filtro-de-Datas)
 * **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
 * **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+* **terceiro:** [veja como funciona este filtro] ([NOVO] Filtro-de-terceiro)
 
 ### Retorno
     
@@ -37,8 +38,11 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
 	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
 	* **valorTotal:** valor total do item (decimal)
 	* **valorDesconto:** valor de desconto oferecido no item (decimal)
-	* **valorIPI:** valor do IPI aplicado ao item (decimal)
+	* **valorPIS:** valor do PIS aplicado ao item (decimal)
+	* **valorICMS:** valor do ICMS aplicado ao item (decimal)
+	* **valorCOFINS:** valor do CONFINS aplicado ao item (decimal)
 	* **valorICMSST:** valor do ICMS ST aplicado ao item (decimal)
+	* **valorIPI:** valor do IPI aplicado ao item (decimal)
 	* **valorCusto:** valor apurado de quanto custou a mercadoria vendida para a empresa (decimal)
 	* **lote:** o lote de origem do item, contendo
 		* **id:** id do lote (long)
@@ -96,8 +100,11 @@ GET https://www.vpsa.com.br/apps/api/pedidos
             "quantidade":7,
             "valorTotal":28,
             "valorDesconto":0,
-            "valorIPI":1.30,
+            "valorPIS": 0,
+            "valorICMS": 0,
+            "valorCOFINS": 0,
             "valorICMSST":3.00,
+            "valorIPI":1.30,
             "valorCusto":22.56
          },
          {
