@@ -1,5 +1,13 @@
 Veja abaixo as últimas alterações da API.
 
+### 11/03/2014
+ * [GET tabelas-preco/:id/produtos](GET-tabelas-preco-produtos) : inclusão do atributo ativo para indicar se o preço está ativo ou não
+ * [GET tabelas-preco/:id/servicos](GET-tabelas-preco-servicos) : inclusão do atributo ativo para indicar se o preço está ativo ou não
+ * [GET Pedidos](GET-Pedidos) : inclusão no retorno, na parte de itens, dos valores de IPI, CONFINS e ICMS. Inclusão também do parâmetro 'terceiro', que retorna somente os pedidos relacionados a este.
+ * [GET Produtos](GET-Produtos) : possibilidade de retornar até 500 produtos.
+ * [GET Terceiros](GET-Terceiros) : inclusão da data de nascimento, quando pessoa física, no xml de retorno
+ * [POST Terceiros](POST-Terceiros) : inclusão da data de nascimento, quando pessoa física.
+ * [PUT Terceiros](PUT-Terceiros) : inclusão da data de nascimento, quando pessoa física.
 
 ### 11/02/2014
  * [GET Pedidos Compra] (GET Pedidos Compra): Adicionado novos campos, no filtro: "referenciaPedidoFornecedor, numeroPedido, usuarios e fornecedor". No retorno da api: "nomeFornecedor, idUsuario, nomeUsuario, nomeEntidade, previsaoEntrega, limiteEntrega, valorSeguro, valorFrete e valorOutros". Nos itens de retorno: "codigo e descricao".
