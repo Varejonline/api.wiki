@@ -25,6 +25,7 @@ GET https://www.vpsa.com.br/apps/api/terceiros/:id
 * **documento:** cpf ou cnpj do terceiro formatado (string)
 * **emails:** lista de emails do terceiro (string)
 * **rg:** número do RG do terceiro. Retornado apenas para terceiros Pessoa Física, se existir (string)
+* **dataNascimento:** data de nascimento do terceiro. Retornado apenas para terceiros Pessoa Fisica, no formato dd-mm-aaaa hh:mi:ss.
 * **ie:** número da Inscrição Estadual do terceiro. Retornado apenas para terceiros Pessoa Jurídica, se existir (string)
 * **enderecos:** lista de endereços do terceiro, contendo:
 
@@ -102,6 +103,7 @@ GET https://www.vpsa.com.br/apps/api/terceiros?classes=PRESTADOR_SERVICO,CLIENTE
          "clienteexemplo@teste.com.br"
       ],
       "rg":"91.122.534-1",
+      "dataNascimento":"12-08-1980 00:00:00",
       "enderecos":[
          {
             "tipo":"AVENIDA",
