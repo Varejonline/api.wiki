@@ -12,7 +12,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **fci:**  número de controle da Ficha de Conteúdo de Importação, utilizado para origens 3, 5 e 8. (string)
 * **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (string) _(obrigatório)_
 * **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string) _(obrigatório)_
-* **custoReferencial:** valor referencial de qual é o custo do produto (decimal) _(opcional)_
+* **custoReferencial:** valor referencial de qual é o custo do produto (decimal) _(obrigatório)_
 * **codigoNcm:** código ncm da mercadoria de acordo com a tabela da receita federal.(String) _(obrigatório)_
 * **idsFornecedores:** lista com os ids dos terceiros que são fornecedores do produto  (lista - long) _(opcional)_
 * **especificacao:** texto contendo uma especificação para o produto (string) _(opcional)_
