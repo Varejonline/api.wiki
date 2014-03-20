@@ -11,7 +11,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **origem:** número de 0 a 7 que representa a origem a ser sugerida aos produtos da categoria, segundo a tabela da receita federal (long) _(obrigatório)_ [veja a lista de Origens] (Origens-de-Mercadoria) 
 * **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (string) _(obrigatório)_
 * **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string) _(obrigatório)_
-* **custoReferencial:** valor referencial de qual é o custo do produto (decimal) _(opcional)_
+* **custoReferencial:** valor referencial de qual é o custo do produto (decimal) _(obrigatório)_
 * **codigoNcm:** código ncm da mercadoria de acordo com a tabela da receita federal.(String) _(obrigatório)_
 * **idsFornecedores:** lista com os ids dos terceiros que são fornecedores do produto  (lista - long) _(opcional)_
 * **urlsFotosProduto:** lista com as URLs das fotos do produto (lista - string) _(opcional)_
