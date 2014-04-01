@@ -18,7 +18,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
     
 * **id:** id do pedido (long)
 * **numero:** número do pedido de venda gerado pelo sistema (string)
-* **numeroCliente:** número do referência do pedido de venda utilizado pelo cliente (string)
+* **numeroPedidoCliente:** número do referência do pedido de venda utilizado pelo cliente (string)
 * **data:** data de emissão do pedido (string)
 * **horario:** horário de criação do pedido, no formato hh:mm:ss (string)
 * **dataAlteracao:** última data de alteração do pedido, no formato dd-mm-aaaa hh:mi:ss (string)
