@@ -3,3 +3,5 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 ### 01/04/2014
  * [[NOVO] GET devolucoes](%5BNOVO%5D-GET-devolucoes) : inclusão do atributo idPedidoOrigem nos itens devolvidos
 
+### 03/04/2014
+ * [[NOVO] GET Pedidos](%5BNOVO%5D-GET-Pedidos) : inclusão das informações numeroPedidoCliente e dados dos serviços vendidos no pedido de venda.
