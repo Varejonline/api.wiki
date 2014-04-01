@@ -83,6 +83,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos
    {
       "id":4,
       "numero":"0001-0000005",
+      "numeroPedidoCliente":"500250001",
       "data":"19-06-2012",
       "horario":"15:28:05",
       "dataAlteracao":"19-06-2012 15:28:05",
@@ -147,6 +148,29 @@ GET https://www.vpsa.com.br/apps/api/pedidos
                    "dataFabricacao":"25-03-2012"
                 }
             ]
+         }
+      ],
+      "servicos":
+      [
+         {
+            "idServico":165,
+            "unidade":"HR",     
+            "quantidade":2.5,  
+            "valorTotal":600,  
+            "valorDesconto":100,  
+            "valorPIS":39.76,  
+            "valorCOFINS":18.52,  
+            "valorISS":42.5  
+         },
+         {
+            "idServico":455,
+            "unidade":"APLIC",     
+            "quantidade":1,  
+            "valorTotal":250,  
+            "valorDesconto":0,  
+            "valorPIS":15.77,  
+            "valorCOFINS":6.58,  
+            "valorISS":42.68  
          }
       ],
       "parcelas":[
