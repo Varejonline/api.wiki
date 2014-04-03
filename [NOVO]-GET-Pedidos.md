@@ -28,6 +28,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
 * **idTerceiroCliente:** id do terceiro que foi o cliente na venda (long)
 * **planoPagamento:** plano de pagamento utilizado na venda (string)
 * **valorTotal:** valor total do pedido (decimal)
+* **valorLiquido:** valor líquido do pedido de vendas (valor do pedido - valor trocas) (decimal)
 * **valorFrete:** valor de frete do pedido (decimal)
 * **valorSeguro:** valor de seguro do pedido (decimal)
 * **valorOutros:** outros valores do pedido (decimal)
