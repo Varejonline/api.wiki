@@ -94,6 +94,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos
       "idTerceiroCliente":137,
       "planoPagamento":"A VISTA",
       "valorTotal":28,
+      "valorLiquido":28,
       "valorFrete":0,
       "valorSeguro":0,
       "valorOutros":0,
