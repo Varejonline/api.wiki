@@ -19,12 +19,13 @@ GET https://www.vpsa.com.br/apps/api/devolucoes/:id
 * **data:** data de realização da devolução (string)
 * **idEntidade:** id da entidade à qual a devolução pertence (long)
 * **idTerceiro:** id do terceiro que realizou a devolução (long)
-* **idPedidoOrigem:** id do pedido de venda do item que foi devolvido (long)
+* **idPedidoOrigem:** id do pedido de venda do item que foi devolvido (long) **(DEPRECATED)**
 * **idEntradaGerada:** id da entrada gerada pela devolução (long)
 * **itensDevolvidos:** lista de itens devolvidos, cada um contendo:
 	* **idProduto:** id do produto devolvido (long)
 	* **quantidade:** quantidade devolvida do produto (decimal)
 	* **valor:** valor devolvido do produto (decimal)
+	* **idPedidoOrigem:** id do pedido de venda do item que foi devolvido (long)
 
 ### Exemplo
 
@@ -43,7 +44,8 @@ GET https://www.vpsa.com.br/apps/api/devolucoes
          { 
             "valor":85, 
             "quantidade":1, 
-            "idProduto":55572 
+            "idProduto":55572,
+            "idPedidoOrigem":1813 
          } 
       ] 
    }, 
@@ -58,7 +60,8 @@ GET https://www.vpsa.com.br/apps/api/devolucoes
          { 
             "valor":99, 
             "quantidade":1, 
-            "idProduto":61571 
+            "idProduto":61571,
+            "idPedidoOrigem":464 
          } 
       ] 
    } 
