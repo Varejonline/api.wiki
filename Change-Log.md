@@ -1,5 +1,8 @@
 Veja abaixo as últimas alterações da API.
 
+### 01/04/2014
+ * [[NOVO] GET devolucoes](GET-devolucoes) : inclusão do atributo idPedidoOrigem nos itens devolvidos
+
 ### 11/03/2014
  * [GET tabelas-preco/:id/produtos](GET-tabelas-preco-produtos) : inclusão do atributo ativo para indicar se o preço está ativo ou não
  * [GET tabelas-preco/:id/servicos](GET-tabelas-preco-servicos) : inclusão do atributo ativo para indicar se o preço está ativo ou não
