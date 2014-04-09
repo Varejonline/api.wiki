@@ -33,8 +33,8 @@ Envie um JSON no corpo da requisição, contendo:
    * **aliquota:** alíquota do ICMSST (decimal)
  * **ipi:** dados do tributo IPI, contendo:
    * **valor:** valor do IPI (decimal)
-   * **base:** base de cálculo do IPI (decimal)
-   * **aliquota:** alíquota do IPI (decimal)
+    * **base:** base de cálculo do IPI (decimal)
+    * **aliquota:** alíquota do IPI (decimal)
 
 ### Retorno
 
