@@ -25,12 +25,12 @@ Envie um JSON no corpo da requisição, contendo:
  * **idOperacao:** id de operação do produto (long)
  * **icms:** dados do tributo ICMS, contendo:
    * **valor:** valor do ICMS (decimal)
-   * **base:** base de cálculo do ICMS (decimal)
-   * **aliquota:** alíquota do ICMS (decimal)
+    * **base:** base de cálculo do ICMS (decimal)
+    * **aliquota:** alíquota do ICMS (decimal)
  * **icmsst:** dados do tributo ICMSST, contendo:
    * **valor:** valor do ICMSST (decimal)
-   * **base:** base de cálculo do ICMSST (decimal)
-   * **aliquota:** alíquota do ICMSST (decimal)
+    * **base:** base de cálculo do ICMSST (decimal)
+    * **aliquota:** alíquota do ICMSST (decimal)
  * **ipi:** dados do tributo IPI, contendo:
    * **valor:** valor do IPI (decimal)
     * **base:** base de cálculo do IPI (decimal)
