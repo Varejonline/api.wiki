@@ -40,7 +40,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 Sucesso:
 * HTTP STATUS 201 – CREATED
-* Body: id do pedido gerado
+* Body: id do pedido de compra gerado
 
 Requisição inválida: 
 * HTTP STATUS 400 – BAD REQUEST
@@ -48,7 +48,7 @@ Requisição inválida:
 
 ### Exemplo
 
-POST https://www.vpsa.com.br/apps/api/pedidos
+POST https://www.vpsa.com.br/apps/api/pedidos-compra
 
 'Content-Type'='application/json'
 <pre>
