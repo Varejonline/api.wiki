@@ -1,7 +1,7 @@
 Veja abaixo as últimas alterações da API.
 
 ### 03/04/2014
- * [GET Pedidos](%5BNOVO%5D-GET-Pedidos) : inclusão das informações numeroPedidoCliente, valorLiquido e dados dos serviços vendidos no pedido de venda.
+ * [GET Pedidos](GET-Pedidos) : inclusão das informações numeroPedidoCliente, valorLiquido e dados dos serviços vendidos no pedido de venda.
 
 ### 01/04/2014
  * [GET devolucoes](GET-devolucoes) : inclusão do atributo idPedidoOrigem nos itens devolvidos
