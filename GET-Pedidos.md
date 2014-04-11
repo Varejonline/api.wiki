@@ -17,7 +17,8 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
 ### Retorno
     
 * **id:** id do pedido (long)
-* **numero:** número do pedido (string)
+* **numero:** número do pedido de venda gerado pelo sistema (string)
+* **numeroPedidoCliente:** número do referência do pedido de venda utilizado pelo cliente (string)
 * **data:** data de emissão do pedido (string)
 * **horario:** horário de criação do pedido, no formato hh:mm:ss (string)
 * **dataAlteracao:** última data de alteração do pedido, no formato dd-mm-aaaa hh:mi:ss (string)
@@ -27,6 +28,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
 * **idTerceiroCliente:** id do terceiro que foi o cliente na venda (long)
 * **planoPagamento:** plano de pagamento utilizado na venda (string)
 * **valorTotal:** valor total do pedido (decimal)
+* **valorLiquido:** valor líquido do pedido de vendas (valor do pedido - valor trocas) (decimal)
 * **valorFrete:** valor de frete do pedido (decimal)
 * **valorSeguro:** valor de seguro do pedido (decimal)
 * **valorOutros:** outros valores do pedido (decimal)
@@ -53,6 +55,15 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
 		* **id:** id da série (long)
 		* **numero:** número de série do produto (string)
 		* **dataFabricacao:** data de fabricação do produto (string)
+* **servicos:** lista de servicos vendidos no pedido, cada um contendo:
+	* **idServico:** id do serviço(long)
+	* **unidade:** unidade utilizada na venda (string)
+	* **quantidade:** quantidade vendida do serviço na unidade informada (decimal)
+	* **valorTotal:** valor total do serviço (decimal)
+	* **valorDesconto:** valor de desconto oferecido no serviço (decimal)
+	* **valorPIS:** valor do PIS aplicado ao serviço (decimal)
+	* **valorCOFINS:** valor do CONFINS aplicado ao serviço(decimal)
+	* **valorISS:** valor do ISS aplicado ao serviço(decimal)
 * **parcelas:** lista das parcelas do pedido, cada uma contendo:
  * **id:** id da parcela (long)
  * **dataVencimento:** data de vencimento da parcela (string)
@@ -73,6 +84,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos
    {
       "id":4,
       "numero":"0001-0000005",
+      "numeroPedidoCliente":"500250001",
       "data":"19-06-2012",
       "horario":"15:28:05",
       "dataAlteracao":"19-06-2012 15:28:05",
@@ -82,6 +94,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos
       "idTerceiroCliente":137,
       "planoPagamento":"A VISTA",
       "valorTotal":28,
+      "valorLiquido":28,
       "valorFrete":0,
       "valorSeguro":0,
       "valorOutros":0,
@@ -137,6 +150,29 @@ GET https://www.vpsa.com.br/apps/api/pedidos
                    "dataFabricacao":"25-03-2012"
                 }
             ]
+         }
+      ],
+      "servicos":
+      [
+         {
+            "idServico":165,
+            "unidade":"HR",     
+            "quantidade":2.5,  
+            "valorTotal":600,  
+            "valorDesconto":100,  
+            "valorPIS":39.76,  
+            "valorCOFINS":18.52,  
+            "valorISS":42.5  
+         },
+         {
+            "idServico":455,
+            "unidade":"APLIC",     
+            "quantidade":1,  
+            "valorTotal":250,  
+            "valorDesconto":0,  
+            "valorPIS":15.77,  
+            "valorCOFINS":6.58,  
+            "valorISS":42.68  
          }
       ],
       "parcelas":[
