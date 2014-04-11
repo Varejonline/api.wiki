@@ -6,8 +6,8 @@ GET https://www.vpsa.com.br/apps/api/niveis-categoria-produto/:id
 
 ### Parâmetros
 
-* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
-* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
+* **inicio:** [veja o filtro de paginação] (%5BNOVO%5D-Pagina%C3%A7%C3%A3o-de-resultados-(N%C3%ADveis-de-Categoria))
+* **quantidade:** [veja o filtro de paginação] (%5BNOVO%5D-Pagina%C3%A7%C3%A3o-de-resultados-(N%C3%ADveis-de-Categoria))
 * **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
 
 ### Retorno
