@@ -26,7 +26,7 @@ GET https://www.vpsa.com.br/apps/api/categorias-produto/:id
 
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/categorias-produto
+GET https://www.vpsa.com.br/apps/api/niveis-categoria-produto
 
 <pre>
 [
