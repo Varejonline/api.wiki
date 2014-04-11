@@ -2,4 +2,4 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
 
 **11/04/2014**
-# [novo]Get Níveis de Categoria (/%5BNOVO%5D-GET-N%C3%ADveis-Categoria)
+### [novo]Get Níveis de Categoria (primeiro registro da lista)
