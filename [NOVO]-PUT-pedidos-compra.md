@@ -39,8 +39,7 @@ Envie um JSON no corpo da requisição, contendo:
 ### Retorno
 
 Sucesso:
-* HTTP STATUS 201 – CREATED
-* Body: id do pedido de compra gerado
+* HTTP STATUS 200 – OK
 
 Requisição inválida: 
 * HTTP STATUS 400 – BAD REQUEST
