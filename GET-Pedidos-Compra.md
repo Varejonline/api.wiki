@@ -23,7 +23,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos-compra/:id
 * **numeroPedidoCompra:** número do pedido de compras (string)
 * **dataPedidoCompra:** data do pedido de compras (string)
 * **dataAlteracao:** última data de alteração do pedido, no formato dd-mm-aaaa hh:mi:ss (string)
-* **status:** status do pedido de compras. Pode receber os valores ABERTO, CANCELADO, ATENDIDO ou EM_ANDAMENTO(string)
+* **status:** status do pedido de compras. Pode receber os valores ABERTO, CANCELADO, ATENDIDO ou EM_ANDAMENTO, PARCIALMENTE_ATENDIDO (string)
 * **previsaoEntrega:** data de previsão de entrega do pedido, no formato dd-mm-aaaa (string)
 * **limiteEntrega:** data de limite de entrega do pedido, no formato dd-mm-aaaa (string)
 * **idEntidade:** id da entidade à qual o pedido pertence (long)
