@@ -1,6 +1,6 @@
 ### URL
 
-PUT https://www.vpsa.com.br/apps/api/tabelas-preco/:id_tabela_preco/produtos
+PUT https://www.vpsa.com.br/apps/api/tabelas-preco/:id_tabela_preco/produtos/:id_produto
 
 ### Parâmetros
 
