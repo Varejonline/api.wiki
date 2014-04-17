@@ -1,9 +1,9 @@
 Veja abaixo as últimas alterações da API.
 
 ### 11/04/2014
- * [GET Níveis de Categoria] (GET-Níveis-Categoria)
- * [POST Pedidos de Compra] (POST-Pedidos-Compra)
- * [PUT Pedidos de Compra] (PUT-Pedidos-Compra)
+ * [GET Níveis de Categoria] (GET-Níveis-Categoria) : inclusão de nova API
+ * [POST Pedidos de Compra] (POST-Pedidos-Compra) : inclusão de nova API
+ * [PUT Pedidos de Compra] (PUT-Pedidos-Compra) : inclusão de nova API
 
 ### 03/04/2014
  * [GET Pedidos](GET-Pedidos) : inclusão das informações numeroPedidoCliente, valorLiquido e dados dos serviços vendidos no pedido de venda.
