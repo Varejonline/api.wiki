@@ -16,6 +16,8 @@
  * [PUT terceiros](wiki/PUT terceiros)
 * Compras
  * [GET pedidos-compra](wiki/GET-pedidos-compra)
+ * [POST pedidos-compra](wiki/POST-pedidos-compra)
+ * [PUT pedidos-compra](wiki/PUT-pedidos-compra)
 * Financeiras
  * [GET adiantamentos-pagos](wiki/GET-adiantamentos-pagos)
  * [POST adiantamentos-pagos](wiki/POST-adiantamentos-pagos)
@@ -53,6 +55,7 @@
  * [GET entradas](wiki/GET entradas)
  * [GET grades](wiki/GET-grades)
  * [POST grades](wiki/POST-grades)
+ * [GET Niveis Categoria](wiki/GET niveis-categoria)
  * [GET pedidos](wiki/GET pedidos)
  * [POST pedidos](wiki/POST pedidos)
  * [POST pedidos/:id/cancelar](wiki/POST-pedidos-cancelar)
