@@ -1,7 +1,7 @@
 Veja abaixo as últimas alterações da API.
 
 ### 11/04/2014
- * [GET Níveis de Categoria] (GET-Níveis-Categoria) : inclusão de nova API
+ * [GET Niveis de Categoria] (GET-Niveis-Categoria) : inclusão de nova API
  * [POST Pedidos de Compra] (POST-Pedidos-Compra) : inclusão de nova API
  * [PUT Pedidos de Compra] (PUT-Pedidos-Compra) : inclusão de nova API
 
