@@ -10,6 +10,7 @@ GET https://www.vpsa.com.br/apps/api/classificacoes-fiscais/produtos
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
 * **uf:** filtro para buscar apenas classificações fiscais associadas com participantes de um estado específico (sigla)
 * **idOperacao:** filtro para buscar apenas as classificações relacionadas a um operação de entrada ou saída específica. A operação VENDA tem id 1.
+* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
 
 ### Retorno
 
