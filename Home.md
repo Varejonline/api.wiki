@@ -35,7 +35,6 @@
  * [GET previsoes](wiki/GET-previsoes)
  * [POST provisoes](wiki/POST-provisoes)
 * Fiscais
- * [GET classificacoes-fiscais-servicos](wiki/GET-classificacoes-fiscais-servicos)
  * [GET classificacoes-fiscais-produtos](wiki/GET-classificacoes-fiscais-produtos)
  * [GET conhecimentos-transporte](wiki/GET-conhecimentos-transporte)
  * [GET conhecimentos-transporte](wiki/GET-conhecimentos-transporte)
