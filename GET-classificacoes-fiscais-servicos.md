@@ -1,6 +1,6 @@
 ### URLs
 
-GET https://www.vpsa.com.br/apps/api/classificacoes-fiscais-servicos
+GET https://www.vpsa.com.br/apps/api/classificacoes-fiscais/servicos
 
 ### Parâmetros
 
