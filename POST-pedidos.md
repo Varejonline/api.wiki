@@ -5,6 +5,8 @@ POST https://www.vpsa.com.br/apps/api/pedidos
 ### Parâmetros
 
 Envie um JSON no corpo da requisição, contendo:
+
+* **numeroPedidoCliente:** número do referência do pedido de venda utilizado pelo cliente (string)
 * **data:** data de criação do pedido (string)
 * **horario:** horário de criação do pedido, no formato hh:mm:ss (string)
 * **idEntidade:** id da entidade utlizada (long)
@@ -21,6 +23,7 @@ Envie um JSON no corpo da requisição, contendo:
  * **quantidade:** quantidade do item (long)
  * **valorDesconto:** valor de desconto do item (decimal)
  * **valorUnitario:** valor unitário do item antes de ser aplicado desconto (decimal)
+
 
 ### Retorno
 
