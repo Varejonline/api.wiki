@@ -1,5 +1,9 @@
 Veja abaixo as últimas alterações da API.
 
+### 23/05/2014
+ * [GET Orcamentos] (GET-Orcamentos) : inclusão de nova API
+ * [POST Orcamentos] (POST-Orcamentos) : inclusão de nova API
+
 ### 11/04/2014
  * [GET Niveis de Categoria] (GET-Niveis-Categoria) : inclusão de nova API
  * [POST Pedidos de Compra] (POST-Pedidos-Compra) : inclusão de nova API
