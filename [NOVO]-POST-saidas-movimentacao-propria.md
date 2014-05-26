@@ -6,13 +6,14 @@ POST https://www.vpsa.com.br/apps/api/saidas/movimentacao-propria
 
 Envie um JSON no corpo da requisição, contendo:
 
-* **dataEmissao": data de emissão da saída (string)
-* **idOperacao": 
+* **dataEmissao:** data de emissão da saída (string)
+* **idOperacao:** id da operação da saída (long)
+vide https://github.com/VPSA/api/wiki/%5BNOVO%5D-Opera%C3%A7%C3%B5es-de-Sa%C3%ADda-Mov.-Pr%C3%B3pria
 * **idEntidade:** id da entidade utlizada (long)
 * **idTerceiro:** id do terceiro utlizado (long)
-* **idContaDebito": id da conta de débito utilizada na saída (long)
+* **idContaDebito:** id da conta de débito utilizada na saída (long)
 * **observacao:** observações da saída (string)
-* **produtos": lista de produtos da saída, cada uma contendo:
+* **produtos:** lista de produtos da saída, cada uma contendo:
    * **idProduto:** id do produto (long)
    * **quantidade:** quantidade do item (decimal)
    * **valor:** valor unitário do item da saída (decimal)
