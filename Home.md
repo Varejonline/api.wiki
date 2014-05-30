@@ -37,7 +37,6 @@
 * Fiscais
  * [GET classificacoes-fiscais-produtos](wiki/GET-classificacoes-fiscais-produtos)
  * [GET conhecimentos-transporte](wiki/GET-conhecimentos-transporte)
- * [GET conhecimentos-transporte](wiki/GET-conhecimentos-transporte)
  * [GET cupons-fiscais-emitidos](wiki/GET-cupons-fiscais-emitidos)
  * [GET notas-consumo](wiki/GET-notas-consumo)
  * [GET notas-mercadoria](wiki/GET-notas-mercadoria)
