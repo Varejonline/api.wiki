@@ -6,7 +6,7 @@ POST https://www.vpsa.com.br/apps/api/boletos
 
 Envie um JSON no corpo da requisição, contendo:
 * **idContaReceber:** id da conta a receber para a qual deseja-se emitir um boleto. A conta a receber tem que estar aberta (não-baixada) e não possuir um boleto já emitido para ela. (long) _(obrigatório)_
-* **idCarteiraCobranca:** id da carteira de cobrança a ser utilizada. A carteira de cobrança tem que estar habilitada no sistema se for para cobrança registrada. (string) _(obrigatório)_
+* **idCarteiraCobranca:** id da carteira de cobrança a ser utilizada. A carteira de cobrança tem que estar habilitada no sistema se for para cobrança registrada. (long) _(obrigatório)_
 
 
 ### Retorno
