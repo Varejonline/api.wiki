@@ -4,6 +4,9 @@ GET https://www.vpsa.com.br/apps/api/boletos
 
 GET https://www.vpsa.com.br/apps/api/boletos/:id
 
+GET https://www.vpsa.com.br/apps/api/boletos/:id/imprimir (retorna um PDF com o boleto impresso)
+
+
 ### Parâmetros
 
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
