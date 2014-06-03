@@ -3,6 +3,7 @@
 
 ## **Erros**
 _Erros Comuns_
+* **1:** Erro genérico.
 * **3:** Objeto nulo.
 * **42:** Objeto já existe.
 
