@@ -53,3 +53,7 @@ _Categoria_
 * **61:** Não foi possível cadastrar um novo nível.
 * **62:** Categoria pai não vinculada com um nível.
 * **63:** Categoria pai em nível inferior ao nível da categoria atual.
+
+_Boleto_
+* **100:** Conta a Receber já foi baixada.
+* **101:** Já existe boleto gerado para esta Conta a Receber.
