@@ -24,12 +24,8 @@ POST https://www.vpsa.com.br/apps/api/categorias-produto
 
 <pre>
    {
-      "nome":"CATEGORIA LIMPEZA",
-      "classificacao":"REVENDA",
-      "unidade":"CAIXA",
-      "metodoControle":"ESTOCAVEL",
-      "origem":0,
-      "ativo":true
+      "idContaReceber":4432432,
+      "idCarteiraCobranca":1
    }
 </pre>
 
