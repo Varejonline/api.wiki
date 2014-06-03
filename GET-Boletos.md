@@ -28,7 +28,7 @@ GET https://www.vpsa.com.br/apps/api/boletos/:id
 * **valor:** valor do boleto (decimal)
 * **idCarteiraCobranca:** id da carteira de cobrança utilizada para emitir o boleto (long)
 * **idContaReceber:** id do conta a receber utilizado para emitir o boleto (long)
-
+* **status:** status do boleto, podendo assumir os valores "EMITIDO", "CANCELADO" e "PAGO" (string)
 
 ### Exemplo
 
