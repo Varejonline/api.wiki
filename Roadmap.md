@@ -6,7 +6,7 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
  * [GET Boletos] (GET-Boletos) : inclusão de nova API que permite consultar os boletos gerados em uma base
  * [POST Boletos] (POST-Boletos) : inclusão de nova API que permite criar novos boletos em uma base
  * [GET Impressao Boletos] (GET-Impressao) : inclusão de nova API que permite visualizar os boletos impressos (PDF)
- * [POST Pedidos] ([Novo]GET-Pedidos) : inclusão de campo que permite vender serviços no pedido
- * [GET Orcamentos] ([Novo]GET-Orcamentos) : inclusão de campo que mostra os serviços incluídos no orçamento
- * [POST Orcamentos] ([Novo]POST-Orcamentos) : inclusão de campo que permite incluir serviços no pedido de orçamento
- * [PUT Orcamentos] ([Novo]PUT-Orcamentos) : inclusão de campo que permite incluir serviços no pedido de orçamento
+ * [POST Pedidos] ([Novo] POST-Pedidos) : inclusão de campo que permite vender serviços no pedido
+ * [GET Orcamentos] ([Novo] GET-Orcamentos) : inclusão de campo que mostra os serviços incluídos no orçamento
+ * [POST Orcamentos] ([Novo] POST-Orcamentos) : inclusão de campo que permite incluir serviços no pedido de orçamento
+ * [PUT Orcamentos] ([Novo] PUT-Orcamentos) : inclusão de campo que permite incluir serviços no pedido de orçamento
