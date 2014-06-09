@@ -23,6 +23,11 @@ Envie um JSON no corpo da requisição, contendo:
  * **quantidade:** quantidade do item (long)
  * **valorDesconto:** valor de desconto do item (decimal)
  * **valorUnitario:** valor unitário do item antes de ser aplicado desconto (decimal)
+* **servicos:** lista de serviços do pedido, contendo:
+ * **idServico:** id do serviço (long)
+ * **quantidade:** quantidade do serviço (long)
+ * **valorDesconto:** valor de desconto do serviço (decimal)
+ * **valorUnitario:** valor unitário do serviço antes de ser aplicado desconto (decimal)
 
 
 ### Retorno
@@ -65,6 +70,14 @@ POST https://www.vpsa.com.br/apps/api/pedidos
       "quantidade":3,
       "valorUnitario":34.05,
       "valorDesconto":0
+    }
+  ],
+  "servicos":[
+    {
+      "idServico":18,
+      "quantidade":10,
+      "valorUnitario":11.50,
+      "valorDesconto":0.10
     }
   ]
 }
