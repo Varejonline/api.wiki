@@ -1,5 +1,16 @@
 Veja abaixo as últimas alterações da API.
 
+
+### 05/06/2014
+ * [GET Boletos] (GET-Boletos) : inclusão de nova API que permite consultar os boletos gerados em uma base
+ * [POST Boletos] (POST-Boletos) : inclusão de nova API que permite criar novos boletos em uma base
+ * [GET Impressao Boletos] (GET-Impressao) : inclusão de nova API que permite visualizar os boletos impressos (PDF)
+ * [POST Pedidos] (POST-Pedidos) : inclusão de campo que permite vender serviços no pedido
+ * [GET Orcamentos] (GET-Orcamentos) : inclusão de campo que mostra os serviços incluídos no orçamento
+ * [POST Orcamentos] (POST-Orcamentos) : inclusão de campo que permite incluir serviços no pedido de orçamento
+ * [PUT Orcamentos] (PUT-Orcamentos) : inclusão de campo que permite incluir serviços no pedido de orçamento
+
+
 ### 23/05/2014
  * [GET Orcamentos] (GET-Orcamentos) : inclusão de nova API
  * [POST Orcamentos] (POST-Orcamentos) : inclusão de nova API
