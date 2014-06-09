@@ -1,0 +1,75 @@
+### URLs
+
+GET https://www.vpsa.com.br/apps/api/orcamentos
+
+GET https://www.vpsa.com.br/apps/api/orcamentos/:id
+
+### Parâmetros
+
+* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
+* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
+* **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
+
+### Retorno
+
+* **dataEmissao:** data de emissão do orçamento (string)
+* **dataAlteracao:** última data de alteração do orçamento (string)
+* **dataValidade:** data de validade do orçamento (string)    
+* **id:** id do pedido (long)
+* **idEntidade:** id da entidade à qual o orçamento pertence (long)
+* **idPlanoPagamento:** plano de pagamento utilizado no orçamento (string)
+* **idRepresentante:** id do representante da empresa no orçamento (long)
+* **idTerceiro:** id do terceiro que foi o cliente no orçamento (long)
+* **itens:** lista de itens do orçamento, cada um contendo:
+	* **idProduto:** id do produto (long)
+	* **quantidade:** quantidade orçada do produto (decimal)
+	* **valorUnitario:** valor unitário do produto (decimal)
+* **servicos:** lista de serviços do orçamento, cada um contendo:
+	* **idServico:** id do serviço (long)
+	* **quantidade:** quantidade orçada do serviço (decimal)
+	* **valorUnitario:** valor unitário do serviço (decimal)
+* **numeroOrcamento:**  (string)
+* **observacao:** observações incluídas no pedido (string)
+* **valorFrete:** valor de frete do orçamento (decimal)
+* **valorSeguro:** valor de seguro do orçamento (decimal)
+* **valorOutros:** outros valores do orçamento (decimal)
+* **vendaConsumidorFinal:** indicador de orçamento para cliente final (boolean)
+
+### Exemplo
+
+GET https://www.vpsa.com.br/apps/api/orcamentos
+
+<pre>
+[
+   { 
+      "dataAlteracao" : "19-05-2014",
+      "dataEmissao" : "19-05-2014",
+      "dataValidade" : "03-06-2014",
+      "id" : 192,
+      "idEntidade" : 1,
+      "idPlanoPagamento" : 1,
+      "idRepresentante" : 3,
+      "idTerceiro" : 2,
+      "itens" : [ 
+            { 
+            "idProduto" : 6,
+            "quantidade" : 8,
+            "valorUnitario" : 10
+            } 
+      ],
+      "servicos" : [ 
+            { 
+            "idServico" : 10,
+            "quantidade" : 1,
+            "valorUnitario" : 5
+            } 
+      ],
+      "numeroOrcamento" : null,
+      "observacao" : "obsobsobs",
+      "valorFrete" : 2,
+      "valorOutros" : 4,
+      "valorSeguro" : 6,
+      "vendaConsumidorFinal" : true
+   }
+]
+</pre>
