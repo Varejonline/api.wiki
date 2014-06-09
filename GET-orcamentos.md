@@ -24,6 +24,10 @@ GET https://www.vpsa.com.br/apps/api/orcamentos/:id
 	* **idProduto:** id do produto (long)
 	* **quantidade:** quantidade orçada do produto (decimal)
 	* **valorUnitario:** valor unitário do produto (decimal)
+* **servicos:** lista de serviços do orçamento, cada um contendo:
+	* **idServico:** id do serviço (long)
+	* **quantidade:** quantidade orçada do serviço (decimal)
+	* **valorUnitario:** valor unitário do serviço (decimal)
 * **numeroOrcamento:**  (string)
 * **observacao:** observações incluídas no pedido (string)
 * **valorFrete:** valor de frete do orçamento (decimal)
@@ -51,6 +55,13 @@ GET https://www.vpsa.com.br/apps/api/orcamentos
             "idProduto" : 6,
             "quantidade" : 8,
             "valorUnitario" : 10
+            } 
+      ],
+      "servicos" : [ 
+            { 
+            "idServico" : 10,
+            "quantidade" : 1,
+            "valorUnitario" : 5
             } 
       ],
       "numeroOrcamento" : null,
