@@ -14,6 +14,10 @@ Envie um JSON no corpo da requisição, contendo:
    * **idProduto:** id do produto (long)
    * **quantidade:** quantidade do item (decimal)
    * **valorUnitario:** valor unitário do item do orçamento (decimal)
+* **servicos:** lista de serviços do orçamento, contendo:
+   * **idServico:** id do serviço (long)
+   * **quantidade:** quantidade do serviço (decimal)
+   * **valorUnitario:** valor unitário do serviço do orçamento (decimal)
 * **valorFrete:** valor de frete do orçamento (decimal)
 * **valorSeguro:** valor de seguro do orçamento (decimal)
 * **valorOutros:** valor de outros do orçamento (decimal)
@@ -48,6 +52,13 @@ POST https://www.vpsa.com.br/apps/api/orcamentos
          "idProduto":6,
          "quantidade":8, 
          "valorUnitario":10
+      }
+   ],
+   "servicos":[
+      {
+         "idServico":9,
+         "quantidade":1, 
+         "valorUnitario":20
       }
    ],
    "valorFrete":2,
