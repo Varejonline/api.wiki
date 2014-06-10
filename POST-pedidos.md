@@ -6,18 +6,18 @@ POST https://www.vpsa.com.br/apps/api/pedidos
 
 Envie um JSON no corpo da requisição, contendo:
 
-* **numeroPedidoCliente:** número do referência do pedido de venda utilizado pelo cliente (string)
+* **numeroPedidoCliente:** número do referência do pedido de venda utilizado pelo cliente (string) (opcional)
 * **data:** data de criação do pedido (string)
 * **horario:** horário de criação do pedido, no formato hh:mm:ss (string)
 * **idEntidade:** id da entidade utlizada (long)
 * **idPlanoPagamento:** id do plano de pagamento utilizado (long). Utilizar a API https://github.com/VPSA/api/wiki/GET%20planos-pagamento para obter o id do Plano de Pagamentos.
 * **idRepresentante:** id to representante utilizado (long)
 * **idTerceiro:** id to terceiro utilizado (long)
-* **observacao:** observações do pedido (string)
+* **observacao:** observações do pedido (string) (opcional)
 * **valorFrete:** valor de frete do pedido (decimal)
 * **valorOutros:** valor de outros do pedido (decimal)
 * **valorSeguro:** valor de seguro do pedido (decimal)
-* **vendaConsumidorFinal:** indica se a venda é para consumidor final (boolean)
+* **vendaConsumidorFinal:** indica se a venda é para consumidor final. Se não informado, será considerado true. (boolean) (opcional)
 * **itens:** lista de itens do pedido, contendo:
  * **idProduto:** id do produto (long)
  * **quantidade:** quantidade do item (long)
