@@ -45,7 +45,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
 	* **valorCOFINS:** valor do CONFINS aplicado ao item (decimal)
 	* **valorICMSST:** valor do ICMS ST aplicado ao item (decimal)
 	* **valorIPI:** valor do IPI aplicado ao item (decimal)
-	* **valorCusto:** valor apurado de quanto custou a mercadoria vendida para a empresa (decimal)
+	* **valorCusto:** valor apurado de quanto custou a mercadoria vendida para a empresa. Este é o valor total para toda a quantidade dos itens, o valor individual pode ser obtido dividindo-se este valor pela quantidade de itens (decimal)
 	* **lote:** o lote de origem do item, contendo
 		* **id:** id do lote (long)
 		* **codigo:** código do lote (string)
