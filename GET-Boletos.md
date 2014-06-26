@@ -32,7 +32,7 @@ GET https://www.vpsa.com.br/apps/api/boletos/:id
 
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/niveis-categoria-produto
+GET https://www.vpsa.com.br/apps/api/boletos
 
 <pre>
 [
