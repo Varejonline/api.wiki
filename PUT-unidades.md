@@ -6,7 +6,7 @@ PUT https://www.vpsa.com.br/apps/api/unidades/:id_unidade
 
 Envie um JSON no corpo da requisição, contendo:
 * **nome:** nome da unidade (string) _(obrigatório)_
-* **silga:** sigla da unidade (string) _(obrigatório)_
+* **sigla:** sigla da unidade (string) _(obrigatório)_
 
 ### Retorno
 
@@ -24,7 +24,7 @@ PUT https://www.vpsa.com.br/apps/api/unidades/1
 <pre>
    {
       "nome":"UNIDADE ALTERAR",
-      "silga":"UA"
+      "sigla":"UA"
    }
 </pre>
 
