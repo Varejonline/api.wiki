@@ -122,43 +122,7 @@ POST https://www.vpsa.com.br/apps/api/produtos
             "nome":"TAMANHO",
             "valor":"P"
          }
-      ],
-      "atributos":[
-      {
-         "nome":"COLOR",
-         "valores":[
-            {
-               "codigo":"1",
-               "nome":"AZUL"
-            },
-            {
-               "codigo":"2",
-               "nome":"PRETO"
-            },
-            {
-               "codigo":"3",
-               "nome":"VERMELHO"
-            }
-         ]
-      },
-      {
-         "nome":"SIZE",
-         "valores":[
-            {
-               "codigo":"1",
-               "nome":"S"
-            },
-            {
-               "codigo":"2",
-               "nome":"M"
-            },
-            {
-               "codigo":"3",
-               "nome":"L"
-            }
-         ]
-      }
-   ]
+      ]
    }
 </pre>
 
