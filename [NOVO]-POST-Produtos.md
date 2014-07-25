@@ -117,10 +117,12 @@ POST https://www.vpsa.com.br/apps/api/produtos
          {
             "nome":"COR",
             "valor":"AZUL"
+            "codigo":"123"
          },
          {
             "nome":"TAMANHO",
             "valor":"P"
+            "codigo":"456"
          }
       ]
    }
