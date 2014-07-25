@@ -2,3 +2,4 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
 ### 28/07/2014
  * [[NOVO] GET Produtos] ([NOVO] GET Produtos) : inclusão de novo atributo valorAtributos
+ * [[NOVO] POST Produtos] ([NOVO] POST Produtos) : inclusão de novo atributo valorAtributos
