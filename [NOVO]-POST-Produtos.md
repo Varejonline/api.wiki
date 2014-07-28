@@ -116,12 +116,12 @@ POST https://www.vpsa.com.br/apps/api/produtos
       "valorAtributos":[
          {
             "nome":"COR",
-            "valor":"AZUL"
+            "valor":"AZUL",
             "codigo":"123"
          },
          {
             "nome":"TAMANHO",
-            "valor":"P"
+            "valor":"P",
             "codigo":"456"
          }
       ]
