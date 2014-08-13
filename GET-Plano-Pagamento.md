@@ -16,8 +16,7 @@ GET https://www.vpsa.com.br/apps/api/plano-pagamento/:id
 
 ### Retorno
     
-* **id:** id do pedido (long)
-
+* **id:** id do plano de pagamento (Long)
 * **descricao**: (String)
 * **acrescimo**: (BigDecimal)
 * **valorMinimo**: (BigDecimal)
@@ -31,7 +30,10 @@ GET https://www.vpsa.com.br/apps/api/plano-pagamento/:id
 * **periodo**: (String)
 * **dataAlteracao:** última data de alteração do pedido, no formato dd-mm-aaaa hh:mi:ss (string)
 * **parcelas:** lista de parcelas do plano de pagamento:
-	* **numeroParcela:** numero da parcela (long)
+	* **id:** numero da parcela (long)
+	* **porcentagem:** numero da parcela (BigDecimal )
+	* **dia:** numero da parcela (Integer)
+	* **quantidadeDias:** numero da parcela (Integer)
 
 
 ### Exemplo
