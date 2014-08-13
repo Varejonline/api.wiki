@@ -43,6 +43,33 @@ GET https://www.vpsa.com.br/apps/api/plano-pagamento
 
 <pre>
 [
-   
+   {
+        "id": 21,
+        "descricao": "TESTE 001",
+        "acrescimo": 10,
+        "valorMinimo": 10,
+        "numeroParcelas": 2,
+        "padrao": false,
+        "ativo": true,
+        "dataAlteracao": "13-08-2014 18:11:28",
+        "dataCriacao": "13-08-2014 18:11:28",
+        "sugestaoVencimento": false,
+        "tipo": "FIXO",
+        "periodo": "MENSAL",
+        "parcelas": [
+            {
+                "id": 1,
+                "porcentagem": 10,
+                "dia": 10,
+                "quantidadeDias": 10
+            },
+            {
+                "id": 2,
+                "porcentagem": 11,
+                "dia": 11,
+                "quantidadeDias": 11
+            }
+        ]
+    }
 ]
 </pre>
