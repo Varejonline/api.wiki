@@ -1,5 +1,4 @@
 ### URLs
 
-GET https://www.vpsa.com.br/apps/api/pedidos-compra
-
-GET https://www.vpsa.com.br/apps/api/pedidos-compra/:id
+GET https://www.vpsa.com.br/apps/api/plano-pagamento
+GET https://www.vpsa.com.br/apps/api/plano-pagamento/:id
