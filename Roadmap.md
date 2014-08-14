@@ -4,3 +4,6 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
  * [[NOVO] GET Produtos] ([NOVO] GET Produtos) : inclusão de novo atributo valorAtributos
  * [[NOVO] POST Produtos] ([NOVO] POST Produtos) : inclusão de novo atributo valorAtributos
  * [[NOVO] PUT Produtos] ([NOVO] PUT Produtos) : inclusão de novo atributo valorAtributos
+
+### 19/08/2014
+ * [[NOVO] POST Tabela de Preços] ([NOVO] POST Tabela de Preços) : Nova API para cadastro de tabelas de preço
