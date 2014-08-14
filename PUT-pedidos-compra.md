@@ -17,6 +17,7 @@ Envie um JSON no corpo da requisição, contendo:
  * **dataVencimento:** data de vencimento da parcela (string)
  * **valor:** valor da parcela (decimal)
 * **observacao:** observações do pedido de compra (string)
+* **tipoPlanoPagamento:**  id do plano de pagamento (long)
 * **produtos:** lista de produtos do pedido de compra, contendo:
  * **idProduto:** id do produto (long)
  * **quantidade:** quantidade de produtos (decimal)
