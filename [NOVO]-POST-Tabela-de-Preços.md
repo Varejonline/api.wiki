@@ -34,68 +34,13 @@ POST https://www.vpsa.com.br/apps/api/tabelas-preco
 
 </pre>
 
-<pre>
-   {
-      "idFornecedores": [10],
-      "descricao":"CAMISETA",
-      "especificacao":"CAMISETA",
-      "metodoControle":"ESTOCAVEL",
-      "codigoNcm": "2313.23.23",	
-      "origem":3,
-      "fci":"B01F70AF-10BF-4B1F-848C-65FF57F616FE",
-      "codigoBarras":"6465464654567",
-      "codigoInterno":"12002",
-      "codigoReferenciaBase":"40.165.41.179.0002",
-      "unidade":"UNIDADE",
-      "idCategoria":273,
-      "classificacao":"REVENDA",
-      "custoReferencial":28.20,
-      "preco":40.50,
-      "descontoMaximo":0,
-      "comissao":5.0,
-      "estoqueMaximo":100,
-      "estoqueMinimo":10,
-      "idGrade":289,
-      "idProdutoBaseGrade":26085,
-      "ativo":true,
-      "referenciaBase":[1,10,20],
-      "atributosGrade":[
-         {
-            "nome":"COR",
-            "valor":"AZUL"
-         },
-         {
-            "nome":"TAMANHO",
-            "valor":"P"
-         }
-      ],
-      "valorAtributos":[
-         {
-            "nome":"COR",
-            "valor":"AZUL",
-            "codigo":"123"
-         },
-         {
-            "nome":"TAMANHO",
-            "valor":"P",
-            "codigo":"456"
-         }
-      ]
-   }
-</pre>
-
-
 ### Exemplo de retorno:
 
 _Sucesso:_
-* HTTP STATUS 201 – CREATED
+* HTTP STATUS 200 – OK
 * Body:
 <pre>
-{
-      "idRecurso": 1,
-      "codigoMensagem": 0,
-      "mensagem": "Operação realizada com sucesso."
-}
+1
 </pre>
 
 _Requisição inválida:_
@@ -105,6 +50,6 @@ _Requisição inválida:_
 {
       "idRecurso": 0,
       "codigoMensagem": 10,
-      "mensagem": "Produto sem descrição"
+      "mensagem": "Descrição do erro"
 }
 </pre>
