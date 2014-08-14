@@ -23,7 +23,7 @@ POST https://www.vpsa.com.br/apps/api/tabelas-preco
 
 <pre>
    {
-      "nome": [55,90,102],
+      "nome": "Tabela Promocional",
       "idsEntidades":[9,5],
       "disponivel":"1",
       "idsClassificacoesClientes":[1,2],
