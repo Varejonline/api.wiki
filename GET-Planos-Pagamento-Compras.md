@@ -1,8 +1,8 @@
 ### URLs
 
-GET https://www.vpsa.com.br/apps/api/plano-pagamento
+GET https://www.vpsa.com.br/apps/api/planos-pagamento-compras
 
-GET https://www.vpsa.com.br/apps/api/plano-pagamento/:id
+GET https://www.vpsa.com.br/apps/api/planos-pagamento-compras/:id
 
 
 ### Parâmetros
@@ -38,7 +38,7 @@ BIMESTRAL, TRIMESTRAL e ANUAL(String)
 
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/plano-pagamento
+GET https://www.vpsa.com.br/apps/api/planos-pagamento-compras
 
 <pre>
 [
