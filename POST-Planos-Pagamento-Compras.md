@@ -1,6 +1,6 @@
 ### URL
 
-POST https://www.vpsa.com.br/apps/api/plano-pagamento
+POST https://www.vpsa.com.br/apps/api/planos-pagamento-compras
 
 ### Parâmetros
 
@@ -35,7 +35,7 @@ Requisição inválida:
 
 ### Exemplo
 
-POST https://www.vpsa.com.br/apps/api/plano-pagamento
+POST https://www.vpsa.com.br/apps/api/planos-pagamento-compras
 
 'Content-Type'='application/json'
 <pre>
