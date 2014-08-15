@@ -7,6 +7,6 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
 
 ### 19/08/2014
  * [[NOVO] POST Tabela de Preços] ([NOVO] POST Tabela de Preços) : Nova API para cadastro de tabelas de preço
- * [[NOVO] Plano de Pagamento] (POST-plano-pagamento) : Nova API para cadastro de Planos de Pagamentos
+ * [[NOVO] POST Plano de Pagamento] (POST-plano-pagamento) : Nova API para cadastro de Planos de Pagamentos
  * [[NOVO] PUT Plano de Pagamento] (GET-plano-pagamento) : Nova API para atualização de Planos de Pagamentos
  * [[NOVO] GET Plano de Pagamento] (PUT-plano-pagamento) : Nova API para listagem de Planos de Pagamentos
