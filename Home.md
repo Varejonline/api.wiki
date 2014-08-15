@@ -18,9 +18,9 @@
  * [GET pedidos-compra](wiki/GET-pedidos-compra)
  * [POST pedidos-compra](wiki/POST-pedidos-compra)
  * [PUT pedidos-compra](wiki/PUT-pedidos-compra)
- * [GET plano-pagamento](wiki/GET-plano-pagamento)
- * [POST plano-pagamento](wiki/POST-plano-pagamento)
- * [PUT plano-pagamento](wiki/PUT-plano-pagamento)
+ * [GET plano-pagamento](wiki/GET-planos-pagamento-compras)
+ * [POST plano-pagamento](wiki/POST-planos-pagamento-compras)
+ * [PUT plano-pagamento](wiki/PUT-planos-pagamento-compras)
 * Financeiras
  * [GET adiantamentos-pagos](wiki/GET-adiantamentos-pagos)
  * [POST adiantamentos-pagos](wiki/POST-adiantamentos-pagos)
