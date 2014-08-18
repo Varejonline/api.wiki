@@ -25,7 +25,7 @@ POST https://www.vpsa.com.br/apps/api/tabelas-preco
    {
       "nome": "Tabela Promocional",
       "idsEntidades":[9,5],
-      "disponivel":true,
+      "disponivel": true,
       "idsClassificacoesClientes":[1,2],
       "permanente": false,	
       "inicio":"01/01/2015 13:00:00",
