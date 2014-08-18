@@ -7,9 +7,9 @@ Envie um JSON no corpo da requisição, contendo:
 
 * **nome:** Nome da tabela de preço
 * **idsEntidades:** Entidades da tabela de preço
-* **disponivel:** Informa se a tabela estará disponível. Ex.: 0 para indisponível e 1 para disponível.
+* **disponivel:** Informa se a tabela estará disponível. Ex.: false para indisponível e true para disponível.
 * **idsClassificacoesClientes:** Classificações da tabela de preço
-* **permanente:** Informa se é uma tabela permanente. Ex.: 0 para não permanente e 1 para permanente.
+* **permanente:** Informa se é uma tabela permanente. Ex.: false para não permanente e true para permanente.
 * **inicio:** Início da vigência da tabela. Ex.: 01/01/2015 13:00:00
 * **fim:** Fim da vigência da tabela. Ex.: 10/06/2015 11:00:00
 
@@ -25,9 +25,9 @@ POST https://www.vpsa.com.br/apps/api/tabelas-preco
    {
       "nome": "Tabela Promocional",
       "idsEntidades":[9,5],
-      "disponivel":"1",
+      "disponivel":true,
       "idsClassificacoesClientes":[1,2],
-      "permanente": "0",	
+      "permanente": false,	
       "inicio":"01/01/2015 13:00:00",
       "fim":"10/06/2015 11:00:00"
    }
