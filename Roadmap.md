@@ -5,3 +5,4 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API. As datas defi
  * [[NOVO] POST Planos de Pagamento Compras] (POST-planos-pagamento-compras) : Nova API para cadastro de Planos de Pagamentos
  * [[NOVO] PUT Planos de Pagamento Compras] (GET-planos-pagamento-compras) : Nova API para atualização de Planos de Pagamentos
  * [[NOVO] GET Planos de Pagamento Compras] (PUT-planos-pagamento-compras) : Nova API para listagem de Planos de Pagamentos
+ * Adição do tipo do plano de pagamento no POST (wiki/POST-pedidos-compra)
