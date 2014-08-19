@@ -25,6 +25,10 @@ Envie um JSON no corpo da requisição, contendo:
 * **atributosGrade:** combinação de atributos da grade que geraram este produto. _(opcional)_
  * **nome:** nome do atributo da grade (string)
  * **valor:** valor do atributo para este produto (string)
+* **valorAtributos:** combinação de atributos da grade que geraram este produto.
+ * **nome:** nome do atributo da grade (string)
+ * **valor:** valor do atributo para este produto (string)
+ * **codigo:** código do valor do atributo (string)
 
 Caso a classificação do produto seja INDUSTRIALIZACAO_PROPRIA ou COMERCIALIZACAO_REVENDA, os campos abaixo podem ser preenchidos. 
 Caso não seja, os mesmos não devem ser preenchidos com qualquer valor diferente de zero. 
@@ -111,6 +115,18 @@ PUT https://www.vpsa.com.br/apps/api/produtos/1
          {
             "nome":"TAMANHO",
             "valor":"P"
+         }
+      ],
+      "valorAtributos":[
+         {
+            "nome":"COR",
+            "valor":"AZUL"
+            "codigo":"123"
+         },
+         {
+            "nome":"TAMANHO",
+            "valor":"P"
+            "codigo":"456"
          }
       ]
    }
