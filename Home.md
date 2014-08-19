@@ -76,7 +76,7 @@
  * [GET saidas](wiki/GET saidas)
  * [GET saldos-mercadorias](wiki/GET saldos-mercadorias)
  * [GET servicos](wiki/GET servicos)
- * [POST Tabela de Preços] (POST Tabela de Preços)
+ * [POST tabelas-preco] (wiki/POST-tabelas-preco)
  * [GET tabelas-preco](wiki/GET-tabelas-preco)
  * [GET tabelas-preco/:id/produtos](wiki/GET-tabelas-preco-produtos)
  * [PUT tabelas-preco/:id/produtos](wiki/PUT-tabelas-preco-produtos)
