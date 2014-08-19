@@ -73,6 +73,7 @@ POST https://www.vpsa.com.br/apps/api/pedidos-compra
       }
    ],
    "observacao":"Detalhe adicional",
+   "tipoPlanoPagamento": 2,
    "produtos":[
       {
          "idProduto":310,
