@@ -6,6 +6,8 @@ Por padrão, se não forem informados os parâmetros de paginação, o VPSA assu
 * **inicio:** 0 (primeiro registro da lista)
 * **quantidade:** 300 (quantidade máxima aceita)
 
+A quantidade de registros retornados pela API pode ser alterada sem aviso prévio.
+
 ## Exemplos de uso
 Busca da primeira página
 
