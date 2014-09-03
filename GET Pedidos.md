@@ -74,6 +74,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
 * **valeTrocasUtilizados:** lista de vale trocas utilizados no pagamento do pedido
  * **numeroValeTroca:** numero do vale troca utilizado (string)
  * **valorUtilizado:** valor utilizado no pagamento (decimal)
+ * **statusConferencia:** status da conferência de caixa: 'NAO_CONFERIDO', 'CONFERIDO', 'CONFIRMADO', 'PROCESSANDO', 'CONCLUIDO', 'CONFERIDO_AUTOMATICAMENTE' e 'ERRO'  (string)
  
 ### Exemplo
 
