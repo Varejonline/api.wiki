@@ -11,6 +11,7 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
 * **categoria:** id da categoria de produto [veja a API de categorias de produto] (GET-categorias-produto)
 * **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+* **produtoBase:** Retorna os produtos que utilizam esse id de produto base.
 
 ###Retorno 
 
