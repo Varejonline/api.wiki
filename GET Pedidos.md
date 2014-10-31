@@ -26,6 +26,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
 * **idEntidade:** id da entidade à qual o pedido pertence (long)
 * **idRepresentante:** id do representante da empresa na venda (long)
 * **idTerceiroCliente:** id do terceiro que foi o cliente na venda (long)
+* **statusConferencia:** status da conferência de caixa: 'NAO_CONFERIDO', 'CONFERIDO', 'CONFIRMADO', 'PROCESSANDO', 'CONCLUIDO', 'CONFERIDO_AUTOMATICAMENTE' e 'ERRO'  (string)
 * **planoPagamento:** plano de pagamento utilizado na venda (string)
 * **valorTotal:** valor total do pedido (decimal)
 * **valorLiquido:** valor líquido do pedido de vendas (valor do pedido - valor trocas) (decimal)
@@ -74,7 +75,6 @@ GET https://www.vpsa.com.br/apps/api/pedidos/:id
 * **valeTrocasUtilizados:** lista de vale trocas utilizados no pagamento do pedido
  * **numeroValeTroca:** numero do vale troca utilizado (string)
  * **valorUtilizado:** valor utilizado no pagamento (decimal)
- * **statusConferencia:** status da conferência de caixa: 'NAO_CONFERIDO', 'CONFERIDO', 'CONFIRMADO', 'PROCESSANDO', 'CONCLUIDO', 'CONFERIDO_AUTOMATICAMENTE' e 'ERRO'  (string)
  
 ### Exemplo
 
