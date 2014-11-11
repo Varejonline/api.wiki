@@ -51,6 +51,7 @@ GET https://www.vpsa.com.br/apps/api/notas-consumo
       "data":"19-06-2012",
       "idTerceiroRemetente":17,
       "idTerceiroDestinatario":151,
+      "idEntidade":1,
       "cfop":2503,
       "valorTotal":1000,
       "valorDesconto":0,
