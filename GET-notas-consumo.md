@@ -82,6 +82,7 @@ GET https://www.vpsa.com.br/apps/api/notas-consumo
       "numeroNotaConsumo":9998,
       "idTerceiroRemetente":54,
       "idTerceiroDestinatario":46,
+      "idEntidade":1,
       "cfop":2303,
       "valorTotal":5000,
       "valorDesconto":0,
