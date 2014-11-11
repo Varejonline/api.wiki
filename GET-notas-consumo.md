@@ -19,6 +19,7 @@ GET https://www.vpsa.com.br/apps/api/notas-consumo/:id
 * **serie:** número de série associado com o documento de nota de consumo. (string)
 * **numeroNotaConsumo:** número do documento de nota de consumo. (string)
 * **data:** data de emissão da conta (string)
+* **idEntidade:** id da entidade da nota (long)
 * **idTerceiroRemetente:** id do terceiro remetente da nota (long)
 * **idTerceiroDestinatario:** id do terceiro destinatário da nota (long)
 * **status:** status da nota (string). [veja os valores de status de documentos  fiscais] (Status-Documentos-Fiscais)
