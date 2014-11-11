@@ -20,6 +20,7 @@ GET https://www.vpsa.com.br/apps/api/notas-mercadoria/:id
 * **data:** data de emissão da nota (string)
 * **idTerceiroRemetente:** id do terceiro remetente ad nota (long)
 * **idTerceiroDestinatario:** id do terceiro destinatário da nota (long)
+* **idEntidade:** id da entidade da nota (long)
 * **status:** status da nota (string). [veja os valores de status de documentos  fiscais] (Status-Documentos-Fiscais)
 * **valorTotal:** valor total da nota (decimal)
 * **dataAlteracao:** data da última alteração da nota (string)
@@ -62,6 +63,7 @@ GET https://www.vpsa.com.br/apps/api/notas-mercadoria
       "data":"26-08-2012",
       "idTerceiroRemetente":46,
       "idTerceiroDestinatario":46,
+      "idEntidade":1,
       "status":"EMITIDO",
       "valorTotal":16622.20,
       "dataAlteracao":"15-10-2012",
