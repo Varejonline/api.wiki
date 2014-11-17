@@ -1,16 +1,16 @@
 ### URL
 
-POST https://www.vpsa.com.br/apps/api/provisoes-contas
+POST https://www.vpsa.com.br/apps/api/provisoes
 
 ### Parâmetros
 
 Envie um JSON no corpo da requisição, contendo:
-* **idLancamentoPadrao:** id do Lançamento Padrão (long) _(obrigatório)_
-* **idEntidade:** id da Entidade onde será feito o lançamento (long)  _(obrigatório)_
-* **idTerceiro:** id do Terceiro para o qual será feito o lançamento (long)
-* **historico:** histórico do lançamento (String)
-* **data:**  data do lançamento (String) _(obrigatório)_
-* **valor:**  valor do lançamento (decimal) _(obrigatório)_
+* **idLancamentoPadrao:** id do lançamento padrão em que esta provisão será baseada (long) _(obrigatório)_
+* **idEntidade:** id da entidade para a qual esta provisão será feita (long) _(obrigatório)_
+* **idTerceiro:** id do terceiro a quem se destina a provisão (long)
+* **data:**  data da provisão (string) _(obrigatório)_
+* **valor:**  valor da provisão (decimal) _(obrigatório)_
+* **historico:**  (string)
 
 ### Retorno
 
@@ -24,17 +24,17 @@ Requisição inválida:
 
 ### Exemplo
 
-POST https://www.vpsa.com.br/apps/api/provisoes-contas
+POST https://www.vpsa.com.br/apps/api/provisoes
 
 'Content-Type'='application/json'
 
 <pre>
 {
-   "idLancamentoPadrao":2,
+   "idLancamentoPadrao":3,
    "idEntidade":1,
-   "idTerceiro":25,
-   "historico":"Fatura lançada manualmente",
-   "data":"30/08/2014",
-   "valor":120.50
+   "idTerceiro":15,
+   "data":"21-10-2012",
+   "valor":123.40,
+   "historico":"histórico da provisão"
 }
 </pre>
