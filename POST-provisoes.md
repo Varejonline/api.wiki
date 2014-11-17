@@ -7,7 +7,7 @@ POST https://www.vpsa.com.br/apps/api/provisoes-contas
 Envie um JSON no corpo da requisição, contendo:
 * **idLancamentoPadrao:** id do Lançamento Padrão (long) _(obrigatório)_
 * **idEntidade:** id da Entidade onde será feito o lançamento (long)  _(obrigatório)_
-* **idTerceiro:** id do Terceiro para o qual será feito o lançamento (long)  _(obrigatório)_
+* **idTerceiro:** id do Terceiro para o qual será feito o lançamento (long)
 * **historico:** histórico do lançamento (String)
 * **data:**  data do lançamento (String) _(obrigatório)_
 * **valor:**  valor do lançamento (decimal) _(obrigatório)_
