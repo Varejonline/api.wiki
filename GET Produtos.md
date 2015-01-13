@@ -12,6 +12,10 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **categoria:** id da categoria de produto [veja a API de categorias de produto] (GET-categorias-produto)
 * **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
 * **produtoBase:** Retorna os produtos que utilizam esse id de produto base.
+* **descricao:** Retorna os produtos contém essa String na descrição.
+* **codigoBarras:** Retorna o produto que utiliza esse Código de Barras.
+* **codigoInterno:** Retorna o produto que utiliza esse Código Interno.
+* **codigoSistema:** Retorna o produto que utiliza esse Código de Sistema.
 
 ###Retorno 
 
