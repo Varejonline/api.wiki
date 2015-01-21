@@ -60,8 +60,6 @@
  * [PUT categorias-servico](wiki/PUT categorias-servico)
  * [GET devolucoes](wiki/GET devolucoes)
  * [GET entradas](wiki/GET entradas)
- * [GET grades](wiki/GET-grades)
- * [POST grades](wiki/POST-grades)
  * [GET Niveis Categoria](wiki/GET niveis-categoria)
  * [GET Orcamentos](wiki/GET Orcamentos)
  * [POST Orcamentos](wiki/POST Orcamentos)
