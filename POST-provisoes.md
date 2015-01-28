@@ -1,6 +1,6 @@
 ### URL
 
-POST https://www.vpsa.com.br/apps/api/provisoes
+POST https://www.vpsa.com.br/apps/api/provisoes-contas
 
 ### Parâmetros
 
