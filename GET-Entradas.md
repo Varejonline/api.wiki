@@ -9,6 +9,7 @@ GET https://www.vpsa.com.br/apps/api/entradas/:id
 * **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
 * **desde:** [veja o filtro de datas] (Filtro-de-Datas)
 * **ate:** [veja o filtro de datas] (Filtro-de-Datas)
+* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
 
 ### Retorno
     
