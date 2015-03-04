@@ -20,11 +20,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **codigoInterno:** código interno do produto na empresa (string) _(opcional)_
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal) _(opcional)_
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal) _(opcional)_
-* **idGrade:** id da grade que deseja ser aplicao ao produto (long) _(opcional)_
 * **idProdutoBaseGrade:** id do produto que está sendo usado como base para criação deste produto através da grade (long) _(opcional)_
-* **atributosGrade:** combinação de atributos da grade que geraram este produto. _(opcional)_
- * **nome:** nome do atributo da grade (string)
- * **valor:** valor do atributo para este produto (string)
 * **valorAtributos:** combinação de atributos da grade que geraram este produto.
  * **nome:** nome do atributo da grade (string)
  * **valor:** valor do atributo para este produto (string)
@@ -103,20 +99,9 @@ PUT https://www.vpsa.com.br/apps/api/produtos/1
       "comissao":5.0,
       "estoqueMaximo":100,
       "estoqueMinimo":10,
-      "idGrade":289,
       "idProdutoBaseGrade":26085,
       "ativo":true,
       "referenciaBase":[1,10,20],
-      "atributosGrade":[
-         {
-            "nome":"COR",
-            "valor":"AZUL"
-         },
-         {
-            "nome":"TAMANHO",
-            "valor":"P"
-         }
-      ],
       "valorAtributos":[
          {
             "nome":"COR",
