@@ -50,7 +50,6 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal)
 * **quantidadeEmEstoque:** soma da quantidade atual em estoque do produto para as entidades informadas (decimal). _**Este campo está depreciado e será removido em breve. Para consultar o saldo de produtos, utilize a API [GET Saldos Mercadorias](GET-saldos-mercadorias).**_
 * **valorTotalEmEstoque:** soma do valor total dos produtos em estoque para as entidades informadas (decimal)
-* **idGrade:** id da grade a partir da qual este produto foi criado (long)
 * **idProdutoBaseGrade:** id do produto que foi usado como base para criação deste produto através da grade (long)
 * **atributosGrade:** combinação de atributos da grade que geraram este produto.
  * **nome:** nome do atributo da grade (string)
@@ -132,19 +131,8 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "estoqueMinimo":10,
       "quantidadeEmEstoque":125,
       "valorTotalEmEstoque":3125,
-      "idGrade":289,
       "idProdutoBaseGrade":26085,
       "referenciaBase":[1,10,20],
-      "atributosGrade":[
-         {
-            "nome":"COR",
-            "valor":"AZUL"
-         },
-         {
-            "nome":"TAMANHO",
-            "valor":"P"
-         }
-      ],
       "valorAtributos":[
          {
             "nome":"COR",
