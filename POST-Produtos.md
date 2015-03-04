@@ -95,7 +95,6 @@ POST https://www.vpsa.com.br/apps/api/produtos
       "comissao":5.0,
       "estoqueMaximo":100,
       "estoqueMinimo":10,
-      "idGrade":289,
       "idProdutoBaseGrade":26085,
       "ativo":true,
       "referenciaBase":[1,10,20],
