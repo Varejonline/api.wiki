@@ -21,7 +21,6 @@ Envie um JSON no corpo da requisição, contendo:
 * **codigoReferenciaBase:** código referencia base do produto na empresa utilizado quando configuração de sku for manual (string) _(opcional)_
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal) _(opcional)_
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal) _(opcional)_
-* **idGrade:** id da grade que deseja ser aplicao ao produto (long) _(opcional)_
 * **idProdutoBaseGrade:** id do produto que está sendo usado como base para criação deste produto através da grade (long) _(opcional)_
 * **atributosGrade:** combinação de atributos da grade que geraram este produto. _(opcional)_
  * **nome:** nome do atributo da grade (string)
@@ -103,16 +102,6 @@ POST https://www.vpsa.com.br/apps/api/produtos
       "idProdutoBaseGrade":26085,
       "ativo":true,
       "referenciaBase":[1,10,20],
-      "atributosGrade":[
-         {
-            "nome":"COR",
-            "valor":"AZUL"
-         },
-         {
-            "nome":"TAMANHO",
-            "valor":"P"
-         }
-      ],
       "valorAtributos":[
          {
             "nome":"COR",
