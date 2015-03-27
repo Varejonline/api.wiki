@@ -14,6 +14,8 @@
  * [GET terceiros](wiki/GET terceiros)
  * [POST terceiros](wiki/POST terceiros)
  * [PUT terceiros](wiki/PUT terceiros)
+* Comercial
+ * [GET comissao](wiki/GET-comissao)
 * Compras
  * [GET pedidos-compra](wiki/GET-pedidos-compra)
  * [POST pedidos-compra](wiki/POST-pedidos-compra)
