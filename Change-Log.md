@@ -2,6 +2,7 @@ Veja abaixo as últimas alterações da API.
 
 ### 27/03/2015
  * [GET Comissões] (GET-comissao) : inclusão de nova API que permite consultar apurações de comissão do tipo: por vendedores.
+ * [GET Representante] (GET-representantes) : inclusão de campo que define o perfil do representante.
 
 ### 05/06/2014
  * [GET Boletos] (GET-Boletos) : inclusão de nova API que permite consultar os boletos gerados em uma base
