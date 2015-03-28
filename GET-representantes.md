@@ -17,6 +17,7 @@ GET https://www.vpsa.com.br/apps/api/representantes/:id
 * **nome:** nome do representante (string)
 * **dataAlteracao:** última data de alteração do representante, no formato dd-mm-aaaa hh:mi:ss (string)
 * **ativo:** indica se o representante está ativo sim ou não (booleano)
+* **perfilVendedor:** define o perfil do vendedor, representando seu nível de acesso.
 
 
 ### Exemplo
@@ -30,13 +31,15 @@ GET https://www.vpsa.com.br/apps/api/representantes
       "ativo":true,
       "entidades":[2, 3],
       "nome":"Primeiro Representate da Silva",
-      "dataAlteracao":"20-01-2013 11:44:45"
+      "dataAlteracao":"20-01-2013 11:44:45",
+      "perfilVendedor":"GERENTE"
    },
    {
       "id":2,
       "ativo":true,
       "entidades":[5, 6, 8, 10],
       "nome":"Segundo Representante da Silva",
-      "dataAlteracao":"20-01-2013 18:36:22"
+      "dataAlteracao":"20-01-2013 18:36:22",
+      "perfilVendedor":"CAIXA"
    }
 ]</pre>
