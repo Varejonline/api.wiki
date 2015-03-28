@@ -17,7 +17,7 @@ GET https://www.vpsa.com.br/apps/api/representantes/:id
 * **nome:** nome do representante (string)
 * **dataAlteracao:** última data de alteração do representante, no formato dd-mm-aaaa hh:mi:ss (string)
 * **ativo:** indica se o representante está ativo sim ou não (booleano)
-* **perfilVendedor:** define o perfil do vendedor, representando seu nível de acesso.
+* **perfilVendedor:** define o perfil do vendedor, representando seu nível de acesso. Tipos: VENDEDOR, GERENTE, CAIXA (String)
 
 
 ### Exemplo
