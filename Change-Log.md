@@ -1,5 +1,7 @@
 Veja abaixo as últimas alterações da API.
 
+### 31/03/2015
+ * [GET Representante] (GET-representantes) : Inclusão do id do terceiro vinculado ao usuário associado ao representante.
 ### 27/03/2015
  * [GET Comissões] (GET-comissao) : inclusão de nova API que permite consultar apurações de comissão do tipo: por vendedores.
  * [GET Representante] (GET-representantes) : inclusão de campo que define o perfil do representante.
