@@ -10,8 +10,8 @@ GET https://www.vpsa.com.br/apps/api/adiantamentos-recebidos/:id
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
 * **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
 * **terceiro:** parâmetro de filtragem de adiantamentos por terceiro (long)
-* **desde:** Data de início considerado na filtragem dos adiantamentos, [veja o filtro de datas] (Filtro-de-Datas) [Opcional]
-* **ate:** Data de fim considerado na filtragem dos adiantamentos, [veja o filtro de datas] (Filtro-de-Datas) [Opcional]
+* **desde:** Data de início considerado na filtragem dos adiantamentos, [veja o filtro de datas] (Filtro-de-Datas) 
+* **ate:** Data de fim considerado na filtragem dos adiantamentos, [veja o filtro de datas] (Filtro-de-Datas) 
 * **tipo:** Tipo do adiantamento recebido buscado (1 - Cliente, 2 - Fornecedor, 3 - Funcionário, 4 - Sócio) (int)
 
 ### Retorno
