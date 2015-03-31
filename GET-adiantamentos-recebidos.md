@@ -10,6 +10,9 @@ GET https://www.vpsa.com.br/apps/api/adiantamentos-recebidos/:id
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
 * **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
 * **terceiro:** parâmetro de filtragem de adiantamentos por terceiro (long)
+* **desde:** Data de início considerado na filtragem dos adiantamentos, [veja o filtro de datas] (Filtro-de-Datas) [Opcional]
+* **ate:** Data de fim considerado na filtragem dos adiantamentos, [veja o filtro de datas] (Filtro-de-Datas) [Opcional]
+* **tipo:** Tipo do adiantamento recebido buscado [1 - Cliente, 2 - Fornecedor, 3 - Funcionário, 4 - Sócio] (int)
 
 ### Retorno
 
@@ -20,6 +23,8 @@ GET https://www.vpsa.com.br/apps/api/adiantamentos-recebidos/:id
 * **excluido:** chave para verificar se o adiantamento foi excluído (boolean)
 * **valorTotal:** valor total (valor de criação) do adiantamento (decimal)
 * **valorDisponivel:** valor disponível (diferença entre o valor total e o já utilizado) do adiantamento (decimal)
+* **tipo:** Tipo do adiantamento recebido [1 - Cliente, 2 - Fornecedor, 3 - Funcionário, 4 - Sócio] (int)
+* ** dataAdiantamento:** data em que o adiantamento foi gerado, no formato dd-mm-aaaa (string).
 
 ### Exemplo
 
@@ -34,7 +39,9 @@ GET https://www.vpsa.com.br/apps/api/adiantamentos-recebidos
       "disponivel":true,
       "excluido":false,
       "valorTotal":947.5,
-      "valorDisponivel":510
+      "valorDisponivel":510,
+      "dataAdiantamento":"26-02-2015",
+      "tipo":3
    },
    {
       "id":12,
@@ -43,7 +50,9 @@ GET https://www.vpsa.com.br/apps/api/adiantamentos-recebidos
       "disponivel":false,
       "excluido":true,
       "valorTotal":437.5,
-      "valorDisponivel":0
+      "valorDisponivel":0,
+      "dataAdiantamento":"26-02-2015",
+      "tipo":3
    }
 ]
 </pre>
