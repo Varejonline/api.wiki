@@ -12,7 +12,8 @@ GET https://www.vpsa.com.br/apps/api/adiantamentos-pagos/:id
 * **terceiro:** parâmetro de filtragem de adiantamentos por terceiro (long)
 * **desde:** Data de início considerado na filtragem dos adiantamentos, [veja o filtro de datas] (Filtro-de-Datas) [Opcional]
 * **ate:** Data de fim considerado na filtragem dos adiantamentos, [veja o filtro de datas] (Filtro-de-Datas) [Opcional]
-* **tipo:** Tipo do adiantamento pago buscado [1 - Cliente, 2 - Fornecedor, 3 - Funcionário, 4 - Sócio] (int)
+* **tipo:** Tipo do adiantamento pago buscado (1 - Cliente, 2 - Fornecedor, 3 - Funcionário, 4 - Sócio) (int)
+
 ### Retorno
 
 * **id:** id do adiantamento (long)
@@ -22,7 +23,7 @@ GET https://www.vpsa.com.br/apps/api/adiantamentos-pagos/:id
 * **excluido:** chave para verificar se o adiantamento foi excluído (boolean)
 * **valorTotal:** valor total (valor de criação) do adiantamento (decimal)
 * **valorDisponivel:** valor disponível (diferença entre o valor total e o já utilizado) do adiantamento (decimal)
-* **tipo:** Tipo do adiantamento pago [1 - Cliente, 2 - Fornecedor, 3 - Funcionário, 4 - Sócio] (int)
+* **tipo:** Tipo do adiantamento pago (1 - Cliente, 2 - Fornecedor, 3 - Funcionário, 4 - Sócio) (int)
 * **dataAdiantamento:** data em que o adiantamento foi gerado, no formato dd-mm-aaaa (string).
 
 ### Exemplo
