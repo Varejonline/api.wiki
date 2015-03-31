@@ -2,6 +2,8 @@ Veja abaixo as últimas alterações da API.
 
 ### 31/03/2015
  * [GET Representante] (GET-representantes) : Inclusão do id do terceiro vinculado ao usuário associado ao representante.
+ * [GET adiantamentos recebidos] (GET adiantamentos recebidos) : Inclusão de filtros de consulta por data e tipo. inclusão do retorno da data de geração e tipo.
+ * [GET adiantamentos pagos] (GET adiantamentos pagos) : Inclusão de filtros de consulta por data e tipo. inclusão do retorno da data de geração e tipo.
 
 ### 27/03/2015
  * [GET Comissões] (GET-comissao) : inclusão de nova API que permite consultar apurações de comissão do tipo: por vendedores.
