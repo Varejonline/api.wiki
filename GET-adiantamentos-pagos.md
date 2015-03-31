@@ -23,7 +23,7 @@ GET https://www.vpsa.com.br/apps/api/adiantamentos-pagos/:id
 * **valorTotal:** valor total (valor de criação) do adiantamento (decimal)
 * **valorDisponivel:** valor disponível (diferença entre o valor total e o já utilizado) do adiantamento (decimal)
 * **tipo:** Tipo do adiantamento pago [1 - Cliente, 2 - Fornecedor, 3 - Funcionário, 4 - Sócio] (int)
-* ** dataAdiantamento:** data em que o adiantamento foi gerado, no formato dd-mm-aaaa (string).
+* **dataAdiantamento:** data em que o adiantamento foi gerado, no formato dd-mm-aaaa (string).
 
 ### Exemplo
 
