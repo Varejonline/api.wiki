@@ -99,7 +99,17 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "estoqueMinimo":100,
       "quantidadeEmEstoque":27,
       "valorTotalEmEstoque":33168,
-      "referenciaBase":[1,10,20] 
+      "referenciaBase":[1,10,20],
+      "listPrecoCusto":[
+         {
+            "entidade":1,
+            "precoCusto":29.85
+         },
+         {
+            "entidade":2,
+            "precoCusto":32.02
+         }
+      ] 
    },
    {
       "id":242,
@@ -144,7 +154,17 @@ GET https://www.vpsa.com.br/apps/api/produtos
             "valor":"P",
             "codigo":"456"
          }
-      ]
+      ],
+      "listPrecoCusto":[
+         {
+            "entidade":1,
+            "precoCusto":31.85
+         },
+         {
+            "entidade":2,
+            "precoCusto":22.02
+         }
+      ] 
    }
 ]
 </pre>
