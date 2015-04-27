@@ -82,14 +82,14 @@ GET https://www.vpsa.com.br/apps/api/entradas?entidades=1
 			     "codigo":"2012547855447",
 			     "unidade":"Unidade",
 			     "quantidade":5.00,
-"valorTotal":10.00,
-"valorTotalIcms":1.70,
-"valorTotalIpi":0.00,
-                             "valorTotalOutrosCustos":0.00,
-                             "valorTotalCofins":0.00,
-                             "valorTotalPis":0.00,
-                             "valorTotalIcmsSt":0.00,
-                             "valorTotalDesconto":0.00
+			     "valorTotal":10.00,
+			     "valorTotalIcms":1.70,
+			     "valorTotalIpi":0.00,
+			     "valorTotalOutrosCustos":0.00,
+			     "valorTotalCofins":0.00,
+			     "valorTotalPis":0.00,
+			     "valorTotalIcmsSt":0.00,
+			     "valorTotalDesconto":0.00
 			}],
       "itensIndisponiveis":[{
 			     "idProduto":8,
@@ -97,14 +97,14 @@ GET https://www.vpsa.com.br/apps/api/entradas?entidades=1
 			     "codigo":"2012547859",
 			     "unidade":"Unidade",
 			     "quantidade":3.00,
-                             "valorTotal":10.00,
-                             "valorTotalIcms":1.70,
-                             "valorTotalIpi":0.00,
-                             "valorTotalOutrosCustos":0.00,
-                             "valorTotalCofins":0.00,
-                             "valorTotalPis":0.00,
-                             "valorTotalIcmsSt":0.00,
-                             "valorTotalDesconto":0.00
+			     "valorTotal":10.00,
+			     "valorTotalIcms":1.70,
+			     "valorTotalIpi":0.00,
+			     "valorTotalOutrosCustos":0.00,
+			     "valorTotalCofins":0.00,
+			     "valorTotalPis":0.00,
+			     "valorTotalIcmsSt":0.00,
+			     "valorTotalDesconto":0.00
 			}],
       "itensNaoEstocaveis":[{
 			     "idProduto":6,
@@ -112,14 +112,14 @@ GET https://www.vpsa.com.br/apps/api/entradas?entidades=1
 			     "codigo":"201254785333",
 			     "unidade":"Unidade",
 			     "quantidade":4.00,
-                             "valorTotal":10.00,
-                             "valorTotalIcms":1.70,
-                             "valorTotalIpi":0.00,
-                             "valorTotalOutrosCustos":0.00,
-                             "valorTotalCofins":0.00,
-                             "valorTotalPis":0.00,
-                             "valorTotalIcmsSt":0.00,
-                             "valorTotalDesconto":0.00
+			     "valorTotal":10.00,
+			     "valorTotalIcms":1.70,
+			     "valorTotalIpi":0.00,
+			     "valorTotalOutrosCustos":0.00,
+			     "valorTotalCofins":0.00,
+			     "valorTotalPis":0.00,
+			     "valorTotalIcmsSt":0.00,
+			     "valorTotalDesconto":0.00
 			}],
 
 
@@ -138,14 +138,14 @@ GET https://www.vpsa.com.br/apps/api/entradas?entidades=1
 			     "codigo":"2012547855447",
 			     "unidade":"Unidade",
 			     "quantidade":5.00,
-                             "valorTotal":10.00,
-                             "valorTotalIcms":1.70,
-                             "valorTotalIpi":0.00,
-                             "valorTotalOutrosCustos":0.00,
-                             "valorTotalCofins":0.00,
-                             "valorTotalPis":0.00,
-                             "valorTotalIcmsSt":0.00,
-                             "valorTotalDesconto":0.00
+			     "valorTotal":10.00,
+			     "valorTotalIcms":1.70,
+			     "valorTotalIpi":0.00,
+			     "valorTotalOutrosCustos":0.00,
+			     "valorTotalCofins":0.00,
+			     "valorTotalPis":0.00,
+			     "valorTotalIcmsSt":0.00,
+			     "valorTotalDesconto":0.00
 			}],
       "itensIndisponiveis":[{
 			     "idProduto":8,
@@ -153,14 +153,14 @@ GET https://www.vpsa.com.br/apps/api/entradas?entidades=1
 			     "codigo":"2012547859",
 			     "unidade":"Unidade",
 			     "quantidade":3.00,
-                             "valorTotal":10.00,
-                             "valorTotalIcms":1.70,
-                             "valorTotalIpi":0.00,
-                             "valorTotalOutrosCustos":0.00,
-                             "valorTotalCofins":0.00,
-                             "valorTotalPis":0.00,
-                             "valorTotalIcmsSt":0.00,
-                             "valorTotalDesconto":0.00
+			     "valorTotal":10.00,
+			     "valorTotalIcms":1.70,
+			     "valorTotalIpi":0.00,
+			     "valorTotalOutrosCustos":0.00,
+			     "valorTotalCofins":0.00,
+			     "valorTotalPis":0.00,
+			     "valorTotalIcmsSt":0.00,
+			     "valorTotalDesconto":0.00
 			}],
       "itensNaoEstocaveis":[{
 			     "idProduto":6,
@@ -168,15 +168,15 @@ GET https://www.vpsa.com.br/apps/api/entradas?entidades=1
 			     "codigo":"201254785333",
 			     "unidade":"Unidade",
 			     "quantidade":4.00,
-                             "valorTotal":10.00,
-                             "valorTotalIcms":1.70,
-                             "valorTotalIpi":0.00,
-                             "valorTotalOutrosCustos":0.00,
-                             "valorTotalCofins":0.00,
-                             "valorTotalPis":0.00,
-                             "valorTotalIcmsSt":0.00,
-                             "valorTotalDesconto":0.00
-			}],
+			     "valorTotal":10.00,
+			     "valorTotalIcms":1.70,
+			     "valorTotalIpi":0.00,
+			     "valorTotalOutrosCustos":0.00,
+			     "valorTotalCofins":0.00,
+			     "valorTotalPis":0.00,
+			     "valorTotalIcmsSt":0.00,
+			     "valorTotalDesconto":0.00
+			}]
 
 
    }
