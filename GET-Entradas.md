@@ -120,9 +120,7 @@ GET https://www.vpsa.com.br/apps/api/entradas?entidades=1
 			     "valorTotalPis":0.00,
 			     "valorTotalIcmsSt":0.00,
 			     "valorTotalDesconto":0.00
-			}],
-
-
+			}]
    },   
    {
       "id":3,
@@ -177,8 +175,6 @@ GET https://www.vpsa.com.br/apps/api/entradas?entidades=1
 			     "valorTotalIcmsSt":0.00,
 			     "valorTotalDesconto":0.00
 			}]
-
-
    }
 ]
 </pre>
