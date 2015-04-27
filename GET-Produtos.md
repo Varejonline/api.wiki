@@ -41,7 +41,10 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **codigoNcm:** código do NCM( Nomenclature Comum Mercosul) que identifica a natureza do produto (string)
 * **metodoControle:** método de controle de estoque do produto, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (string)
 * **permiteVenda:** indica se o produto pode ser vendido através da API de pedidos. Esta regra está relacionada à classificação do produto (boolean)
-* **custoReferencial:** valor referencial de custo do produto (decimal)
+* **custoReferencial:** valor referencial de custo do produto (decimal) _**Este campo está depreciado e será removido em breve.
+* **listPrecoCusto:** Lista de preço de Custo por Entidade.
+ * **entidade:** id da entidade (long)
+ * **precoCusto:** custo do produto para a entidade (decimal)
 * **preco:** preço padrão do produto (decimal)
 * **descontoMaximo:** porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal)
 * **comissao:** comissão percentual recebida pelo representante na venda do produto (decimal)
