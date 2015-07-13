@@ -15,7 +15,7 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **descricao:** Retorna os produtos contém essa String na descrição.
 * **codigoBarras:** Retorna o produto que utiliza esse Código de Barras.
 * **codigoInterno:** Retorna o produto que utiliza esse Código Interno.
-* **codigoSistema:** Retorna o produto que utiliza esse Código de Sistema.
+* **codigoSistema:** Retorna o produto que utiliza esse Código de Sistema (codigoReferenciaBase do GET de Produtos)
 
 ###Retorno 
 
