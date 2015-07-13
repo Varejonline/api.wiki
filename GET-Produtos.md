@@ -41,7 +41,6 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **codigoNcm:** código do NCM( Nomenclature Comum Mercosul) que identifica a natureza do produto (string)
 * **metodoControle:** método de controle de estoque do produto, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (string)
 * **permiteVenda:** indica se o produto pode ser vendido através da API de pedidos. Esta regra está relacionada à classificação do produto (boolean)
-* **custoReferencial:** valor referencial de custo do produto (decimal). _**Este campo está depreciado e será removido em breve.**_
 * **listPrecoCusto:** Lista de preço de Custo por Entidade.
  * **entidade:** id da entidade (long)
  * **precoCusto:** custo do produto para a entidade (decimal)
@@ -51,9 +50,6 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **margemLucro:** margem percentual de lucro obtida na venda do produto (decimal)
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal)
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal)
-* **quantidadeEmEstoque:** soma da quantidade atual em estoque do produto para as entidades informadas (decimal). _**Este campo está depreciado e será removido em breve. Para consultar o saldo de produtos, utilize a API [GET Saldos Mercadorias](GET-saldos-mercadorias).**_
-* **valorTotalEmEstoque:** soma do valor total dos produtos em estoque para as entidades informadas (decimal)
-_**Este campo está depreciado e será removido em breve. Para consultar o valor em estoque, utilize a API [GET Saldos Mercadorias](GET-saldos-mercadorias) e o custo referencial do produto.**_
 * **valorAtributos:** combinação de atributos da grade que geraram este produto.
  * **nome:** nome do atributo da grade (string)
  * **valor:** valor do atributo para este produto (string)
