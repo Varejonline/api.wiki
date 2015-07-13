@@ -53,12 +53,13 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal)
 * **quantidadeEmEstoque:** soma da quantidade atual em estoque do produto para as entidades informadas (decimal). _**Este campo está depreciado e será removido em breve. Para consultar o saldo de produtos, utilize a API [GET Saldos Mercadorias](GET-saldos-mercadorias).**_
 * **valorTotalEmEstoque:** soma do valor total dos produtos em estoque para as entidades informadas (decimal)
-* **idProdutoBaseGrade:** id do produto que foi usado como base para criação deste produto através da grade (long)
+_**Este campo está depreciado e será removido em breve. Para consultar o valor em estoque, utilize a API [GET Saldos Mercadorias](GET-saldos-mercadorias) e o custo referencial do produto.**_
 * **valorAtributos:** combinação de atributos da grade que geraram este produto.
  * **nome:** nome do atributo da grade (string)
  * **valor:** valor do atributo para este produto (string)
  * **codigo:** código do valor do atributo (string)
 * **referenciaBase:** lista de ids de categorias que compõem a referência base do produto (long)
+* **idProdutoBaseGrade:** id do produto que foi usado como base para criação deste produto através da grade (long)
 
 > *A quantidadeEmEstoque e o valorTotalEmEstoque variam de acordo com as entidades informadas como parâmetro.
 
