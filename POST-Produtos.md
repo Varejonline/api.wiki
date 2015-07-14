@@ -2,7 +2,7 @@
 
 POST https://www.vpsa.com.br/apps/api/produtos
 
-_API Synchronized: Garante consistência na integracão concorrente de grades de produtos._
+_**API Synchronized**: Garante consistência na integracão concorrente de grades de produtos._
 
 ### Parâmetros
 Envie um JSON no corpo da requisição, contendo:
