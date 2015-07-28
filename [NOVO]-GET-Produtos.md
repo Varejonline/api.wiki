@@ -12,6 +12,10 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **categoria:** id da categoria de produto [veja a API de categorias de produto] (GET-categorias-produto)
 * **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
 * **produtoBase:** Retorna os produtos que utilizam esse id de produto base.
+* **descricao:** Retorna os produtos contém essa String na descrição.
+* **codigoBarras:** Retorna o produto que utiliza esse Código de Barras.
+* **codigoInterno:** Retorna o produto que utiliza esse Código Interno.
+* **codigoSistema:** Retorna o produto que utiliza esse Código de Sistema (codigoReferenciaBase do GET de Produtos)
 
 ###Retorno 
 
@@ -37,25 +41,21 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **codigoNcm:** código do NCM( Nomenclature Comum Mercosul) que identifica a natureza do produto (string)
 * **metodoControle:** método de controle de estoque do produto, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (string)
 * **permiteVenda:** indica se o produto pode ser vendido através da API de pedidos. Esta regra está relacionada à classificação do produto (boolean)
-* **custoReferencial:** valor referencial de custo do produto (decimal)
+* **listPrecoCusto:** Lista de preço de Custo por Entidade.
+ * **entidade:** id da entidade (long)
+ * **precoCusto:** custo do produto para a entidade (decimal)
 * **preco:** preço padrão do produto (decimal)
 * **descontoMaximo:** porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal)
 * **comissao:** comissão percentual recebida pelo representante na venda do produto (decimal)
 * **margemLucro:** margem percentual de lucro obtida na venda do produto (decimal)
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal)
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal)
-* **quantidadeEmEstoque:** soma da quantidade atual em estoque do produto para as entidades informadas (decimal). _**Este campo está depreciado e será removido em breve. Para consultar o saldo de produtos, utilize a API [GET Saldos Mercadorias](GET-saldos-mercadorias).**_
-* **valorTotalEmEstoque:** soma do valor total dos produtos em estoque para as entidades informadas (decimal)
-* **idGrade:** id da grade a partir da qual este produto foi criado (long)
-* **idProdutoBaseGrade:** id do produto que foi usado como base para criação deste produto através da grade (long)
-* **atributosGrade:** combinação de atributos da grade que geraram este produto.
- * **nome:** nome do atributo da grade (string)
- * **valor:** valor do atributo para este produto (string)
 * **valorAtributos:** combinação de atributos da grade que geraram este produto.
  * **nome:** nome do atributo da grade (string)
  * **valor:** valor do atributo para este produto (string)
  * **codigo:** código do valor do atributo (string)
 * **referenciaBase:** lista de ids de categorias que compõem a referência base do produto (long)
+* **idProdutoBaseGrade:** id do produto que foi usado como base para criação deste produto através da grade (long)
 
 > *A quantidadeEmEstoque e o valorTotalEmEstoque variam de acordo com as entidades informadas como parâmetro.
 
@@ -87,16 +87,23 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "metodoControle":"ESTOCAVEL",
       "codigoNCM":"9999.99.99",
       "permiteVenda":false,
-      "custoReferencial":30,
       "preco":65,
       "descontoMaximo":10.0,
       "comissao":0,
       "margemLucro":30.0,
       "estoqueMaximo":700,
       "estoqueMinimo":100,
-      "quantidadeEmEstoque":27,
-      "valorTotalEmEstoque":33168,
-      "referenciaBase":[1,10,20] 
+      "referenciaBase":[1,10,20],
+      "listPrecoCusto":[
+         {
+            "entidade":1,
+            "precoCusto":29.85
+         },
+         {
+            "entidade":2,
+            "precoCusto":32.02
+         }
+      ] 
    },
    {
       "id":242,
@@ -119,28 +126,14 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "metodoControle":"ESTOCAVEL",
       "codigoNCM":"9999.99.99",
       "permiteVenda":true,
-      "custoReferencial":28.20,
       "preco":40.50,
       "descontoMaximo":0,
       "comissao":5.0,
       "margemLucro":60.0,
       "estoqueMaximo":100,
       "estoqueMinimo":10,
-      "quantidadeEmEstoque":125,
-      "valorTotalEmEstoque":3125,
-      "idGrade":289,
       "idProdutoBaseGrade":26085,
       "referenciaBase":[1,10,20],
-      "atributosGrade":[
-         {
-            "nome":"COR",
-            "valor":"AZUL"
-         },
-         {
-            "nome":"TAMANHO",
-            "valor":"P"
-         }
-      ],
       "valorAtributos":[
          {
             "nome":"COR",
@@ -152,7 +145,17 @@ GET https://www.vpsa.com.br/apps/api/produtos
             "valor":"P",
             "codigo":"456"
          }
-      ]
+      ],
+      "listPrecoCusto":[
+         {
+            "entidade":1,
+            "precoCusto":31.85
+         },
+         {
+            "entidade":2,
+            "precoCusto":22.02
+         }
+      ] 
    }
 ]
 </pre>
