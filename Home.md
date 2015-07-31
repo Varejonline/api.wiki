@@ -1,4 +1,4 @@
-# Documentação da API de Integração VPSA
+# API de Integração VPSA
 
 ### Integrando com o VPSA
 
