@@ -4,7 +4,7 @@ Introdução
 
 * [Integrando com o VPSA](wiki/Cadastro-e-Autenticação)
 
-API
+Endpoints de Integração
 * Administrativas
  * [GET dados-login](wiki/GET-dados-login)
  * [GET empresas](wiki/GET empresas)
