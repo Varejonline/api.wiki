@@ -48,11 +48,27 @@ Retorna um JSON com as informações do webhook buscado:
 * **types:** Operações que serão notificadas (POST, PUT, DELETE) (Array String).
 * **url:** Endereço completo que será notificado ao ser disparada a operação no evento configurados no Webhook (String).
 
+**Exemplo de Retorno:**
+
+<pre>
+{
+   "url":"http://seudominio.com.br/notification/event/produto",
+   "event":"PRODUTOS",
+   "uuid":"183661dc-376f-4aef-afeb-d41633c64f2d",
+   "types":[
+      "POST",
+      "PUT"
+   ]
+}
+</pre>
+
 ***
 
 ### POST 
 
 URL: https://www.vpsa.com.br/apps/api/webhook
+
+Content-Type = application/json
 
 Utilizado para cadastrar um novo webhook em uma base VPSA
 
@@ -67,11 +83,26 @@ Retorna um JSON com informações sobre o resultado da operação realizada, con
  * **codigoMensagem:** Código de identificação da operação realizada. [veja a lista de Códigos] (Retorno-API)
  * **mensagem:** Mensagem da operação realizada
 
+**Exemplo de Envio:**
+
+<pre>
+{
+   "url":"http://seudominio.com.br/notification/event/produto",
+   "event":"PRODUTOS",
+   "types":[
+      "POST",
+      "PUT"
+   ]
+}
+</pre>
+
 ***
 
 ### PUT
 
-URL: https://www.vpsa.com.br/apps/api/webhook
+URL: https://www.vpsa.com.br/apps/api/webhook/:id
+
+Content-Type = application/json
 
 Utilizado para editar um webhook em uma base VPSA
 
@@ -86,6 +117,21 @@ Retorna um JSON com informações sobre o resultado da operação realizada, con
  * **idRecurso:** uuid do webhook atualizado. Este uuid será atualizado na manutenção do Webhook, gerando um novo código (String).
  * **codigoMensagem:** Código de identificação da operação realizada. [veja a lista de Códigos] (Retorno-API)
  * **mensagem:** Mensagem da operação realizada
+
+**Exemplo de Envio:**
+
+<pre>
+{
+   "url":"http://seudominio.com.br/notification/event/produto",
+   "event":"PRODUTOS",
+   "uuid":"5b19c9ee-1e9f-4033-899b-676a9239f241",
+   "types":[
+      "POST",
+      "PUT"
+   ]
+}
+</pre>
+
 
 ***
 
