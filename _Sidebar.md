@@ -2,7 +2,7 @@
 
 Introdução
 
-* [Integrando com o VPSA](wiki/Cadastro-e-Autenticação)
+* [Integrando com o VPSA](wiki/Cadastro)
 
 Endpoints de Integração
 * Administrativo
