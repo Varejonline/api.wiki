@@ -102,6 +102,13 @@ Utilizado para remover um webhook em uma base VPSA e assim, deixar de ser notifi
 
 ## Como ocorre a notificação?
 
-Ao serem disparadas ocorrências sobre os objetos associados aos eventos configurados, será enviado um JSON à URL configurada com os dados do objeto e o tipo da ocorrência, bem como o uuid do webhook associado ao comunicado. 
+Ao serem disparadas ocorrências sobre os objetos associados aos eventos configurados, será enviado um JSON no corpo de uma requisição POST à URL configurada. Este JSON possui os dados do objeto e o tipo da ocorrência, bem como o uuid do webhook associado ao comunicado. 
 
 **Lembre-se:** Com o uuid é possível saber de qual base VPSA é o evento, pois no momento do seu cadastro e atualização, um token de acesso de uma base específica foi utilizado, e um webhook tem escopo de uma base. Portando, caso queira receber notificações de certo evento de todas as bases dos clientes que utilizam seu aplicativo, cadastre um webhook para cada base VPSA, utilizando o respectivo token de acesso.
+
+**Estrutura da Notificação**
+
+* **object:** URL da API VPSA do objeto modificado.
+* **webhookEvent:** Evento disparado.
+* **eventType:** Tipo do gatilho disparado. Define se foi uma criação, atualização ou remoção do objeto.
+* **contractId:** UUID do cadastro do webhook para o evento disparado.
