@@ -1,1 +1,1 @@
-VPSA - Soluções Inteligentes
+VPSA
