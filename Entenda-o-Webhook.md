@@ -1,0 +1,106 @@
+# O que é?
+Webhook é o mecanismo que permite que sejam construídos aplicativos integrados ao ERP VPSA que se subscrevam em certos **eventos** do sistema. Quando esses eventos forem disparados, seja por interação manual ou automática, nós enviamos um **HTTP/HTTPS POST** para a url configurada no webhook do evento.
+
+O webhook pode ser utilizado para que sejam recebidas notificações de alteração, criação e remoção de objetos que possuam API na VPSA. Inicialmente, será disponibilizado o evento de ocorrências sobre produtos. Muito em breve, novos eventos serão disponibilizados.
+
+# Eventos
+Para subscrever seu aplicativo em algum evento, uma nova API de manutenção de webhooks foi criada. Nela, é possível criar, alterar e remover webhooks. Cada webhook tem como escopo a base VPSA do token de acesso utilizado em sua configuração. Ou seja, ao se subscrever em um webhook com determinado token de acesso, obtido via oauth, o aplicativo será notificado sobre as modificações realizadas na base VPSA do usuário associado ao token.
+
+## Como subscrever?
+Deve ser utilizado o mesmo procedimento para consumo de qualquer _endpoint_ da API VPSA. Para manutenção dos webhooks, foram disponibilizados quatro endpoints (GET, POST, PUT e DELETE) no endereço: https://www.vpsa.com.br/apps/api/webhook
+
+**Eventos Disponíveis:**
+
+<table>
+<tr>
+<td>Event</td>
+<td>Tipos de notificações permitidas</td>
+</tr>
+<tr>
+<td>PRODUTOS</td>
+<td>POST, PUT</td>
+</tr>
+</table>
+
+**Tipos de Notificação:**
+
+Ao cadastrar ou alterar um webhook, o atributo types deve ser um array de string com as seguintes opções:
+
+* POST - Notifica a criação de novos objetos do evento associado
+* PUT - Notifica a atualização de objetos do evento associado 
+* DELETE - Notifica a remoção de objetos do evento associado
+
+***
+
+### GET 
+
+URL: https://www.vpsa.com.br/apps/api/webhook/{uuid}
+
+Utilizado para obter um webhook previamente cadastrado.
+
+**Parâmetros:**
+* **uuid:** Identificador do webhook buscado (String - Path Param).
+
+**Retorno:**
+Retorna um JSON com as informações do webhook buscado:
+* **uuid:** Define o id de negócio do hook (String).
+* **event:** Evento associado ao Webhook (String).
+* **types:** Operações que serão notificadas (POST, PUT, DELETE) (Array String).
+* **url:** Endereço completo que será notificado ao ser disparada a operação no evento configurados no Webhook (String).
+
+***
+
+### POST 
+
+URL: https://www.vpsa.com.br/apps/api/webhook
+
+Utilizado para cadastrar um novo webhook em uma base VPSA
+
+**Parâmetros - JSON Body:**
+* **event:** Evento associado ao Webhook (String).
+* **types:** Operações que serão notificadas (POST, PUT, DELETE) (Array String).
+* **url:** Endereço completo que será notificado ao ser disparada a operação no evento configurados no Webhook (String).
+
+**Retorno:**
+Retorna um JSON com informações sobre o resultado da operação realizada, contendo:
+ * **idRecurso:** Identificador do webhook gerado (String). Cada notificação enviada para o webhook carregará esse identificador. Dessa forma, você saberá porque está sendo notificado e de qual base é a notificação, uma vez que o token utilizado está amarrado a base.
+ * **codigoMensagem:** Código de identificação da operação realizada. [veja a lista de Códigos] (Retorno-API)
+ * **mensagem:** Mensagem da operação realizada
+
+***
+
+### PUT
+
+URL: https://www.vpsa.com.br/apps/api/webhook
+
+Utilizado para editar um webhook em uma base VPSA
+
+**Parâmetros - JSON Body:**
+* **uuid:** Identificador do webhook (String).
+* **event:** Evento associado ao Webhook (String).
+* **types:** Operações que serão notificadas (POST, PUT, DELETE) (Array String).
+* **url:** Endereço completo que será notificado ao ser disparada a operação no evento configurados no Webhook (String).
+
+**Retorno:**
+Retorna um JSON com informações sobre o resultado da operação realizada, contendo:
+ * **idRecurso:** uuid do webhook atualizado. Este uuid será atualizado na manutenção do Webhook, gerando um novo código (String).
+ * **codigoMensagem:** Código de identificação da operação realizada. [veja a lista de Códigos] (Retorno-API)
+ * **mensagem:** Mensagem da operação realizada
+
+***
+
+### DELETE 
+
+URL: https://www.vpsa.com.br/apps/api/webhook/{uuid}
+
+Utilizado para remover um webhook em uma base VPSA e assim, deixar de ser notificado sobre ocorrências nos objetos associados ao evento. 
+
+**Parâmetros:**
+* **uuid:** Identificador do webhook (String - Path Param).
+
+***
+
+## Como ocorre a notificação?
+
+Ao serem disparadas ocorrências sobre os objetos associados aos eventos configurados, será enviado um JSON à URL configurada com os dados do objeto e o tipo da ocorrência, bem como o uuid do webhook associado ao comunicado. 
+**Lembre-se:** Com o uuid é possível saber de qual base VPSA é o evento, pois no momento do seu cadastro e atualização, um token de acesso de uma base específica foi utilizado, e um webhook tem escopo de uma base. Portando, caso queira receber notificações de certo evento de todas as bases dos clientes que utilizam seu aplicativo, cadastre um webhook para cada base VPSA, utilizando o respectivo token de acesso.
