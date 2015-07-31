@@ -1,6 +1,8 @@
 [Home](wiki/)
 
-Mecanismos
+Introdução
+
+* [Integrando com o VPSA](wiki/Cadastro-e-Autenticação)
 
 API
 * Administrativas
