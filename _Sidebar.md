@@ -5,7 +5,7 @@ Introdução
 * [Integrando com o VPSA](wiki/Cadastro-e-Autenticação)
 
 Endpoints de Integração
-* Administrativas
+* Administrativo
  * [GET dados-login](wiki/GET-dados-login)
  * [GET empresas](wiki/GET empresas)
  * [GET entidades](wiki/GET entidades)
@@ -21,7 +21,7 @@ Endpoints de Integração
  * [GET plano-pagamento](wiki/GET-planos-pagamento-compras)
  * [POST plano-pagamento](wiki/POST-planos-pagamento-compras)
  * [PUT plano-pagamento](wiki/PUT-planos-pagamento-compras)
-* Financeiras
+* Financeiro
  * [GET adiantamentos-pagos](wiki/GET-adiantamentos-pagos)
  * [POST adiantamentos-pagos](wiki/POST-adiantamentos-pagos)
  * [GET adiantamentos-recebidos](wiki/GET-adiantamentos-recebidos)
@@ -40,7 +40,7 @@ Endpoints de Integração
  * [GET planos-gerenciais/:id/demonstrativo-financeiro](wiki/GET demonstrativo-financeiro)
  * [GET previsoes](wiki/GET-previsoes)
  * [POST provisoes](wiki/POST-provisoes)
-* Fiscais
+* Fiscal
  * [GET classificacoes-fiscais-produtos](wiki/GET-classificacoes-fiscais-produtos)
  * [GET conhecimentos-transporte](wiki/GET-conhecimentos-transporte)
  * [GET cupons-fiscais-emitidos](wiki/GET-cupons-fiscais-emitidos)
@@ -48,7 +48,7 @@ Endpoints de Integração
  * [GET notas-mercadoria](wiki/GET-notas-mercadoria)
  * [GET notas-servico](wiki/GET-notas-servico)
  * [GET reducoes-z](wiki/GET-reducoes-z)
-* Operacionais
+* Operacional
  * [GET balancos-estoque](wiki/GET balancos-estoque)
  * [POST balancos-estoque](wiki/POST balancos-estoque)
  * [GET classificacoes-clientes](wiki/GET classificacoes-clientes)
@@ -83,12 +83,12 @@ Endpoints de Integração
  * [GET unidades](wiki/GET-unidades)
  * [POST unidades](wiki/POST-unidades)
  * [PUT unidades](wiki/PUT-unidades)
-* Filtros
+* Filtros Padrões
  * [Paginação] (wiki/Paginação de resultados)
  * [Datas] (wiki/Filtro-de-Datas)
  * [Entidades] (wiki/Filtro-de-Entidades)
 
-### Atualizações
+Atualizações
 
 * [Change Log] (wiki/Change Log)
 * [Roadmap] (wiki/Roadmap)
