@@ -83,3 +83,8 @@ API
  * [Paginação] (wiki/Paginação de resultados)
  * [Datas] (wiki/Filtro-de-Datas)
  * [Entidades] (wiki/Filtro-de-Entidades)
+
+### Atualizações
+
+* [Change Log] (wiki/Change Log)
+* [Roadmap] (wiki/Roadmap)
