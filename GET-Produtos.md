@@ -23,7 +23,6 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **ativo:** indica se o produto está ativo ou não (boolean)
 * **dataAlteracao:** última data de alteração do produto, no formato dd-mm-aaaa hh:mi:ss (string)
 * **dataCriacao:** data em que o produto foi criado no sistema, no formato dd-mm-aaaa hh:mi:ss (string)
-* **idsFornecedores:** lista com os ids dos terceiros que são fornecedores do produto. _Este campo será descontinuado em breve. Utilize o campo cnpjFornecedores._
 * **cnpjFornecedores:** Lista com o CNPJ dos fornecedores associados ao produto (String[]).
 * **idFabricante:** lista com os id dos terceiros que fabrica o produto, se existir (long)
 * **descricao:** descrição do produto, contendo nome e sigla da unidade (string)
@@ -32,26 +31,24 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **codigoBarras:** código de barras do produto (string)
 * **codigoInterno:** código interno do produto na empresa (string)
 * **codigoSistema:** código do sistema gerado para o produto (string)
-* **codigoReferenciaBase:** código do sistema gerado automaticamente para o produto (string)
-* **codigoSKU:** código SKU do produto(string)
 * **unidade:** sigla da unidade de venda do produto (string)
 * **categoria:** descrição da categoria à qual o produto pertence, contendo id e nome da categoria (string)
-* **classificacao:** classificacao do produto, que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
+* **classificacao:** Classificação do produto, que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
 * **origem:** número de 0 a 8 que representa a origem do produto segundo a receita federal (long) [veja a lista de Origens] (Origens-de-Mercadoria)
 * **fci:**  número de controle da Ficha de Conteúdo de Importação. (string)
 * **codigoNcm:** código do NCM( Nomenclature Comum Mercosul) que identifica a natureza do produto (string)
 * **metodoControle:** método de controle de estoque do produto, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (string)
 * **permiteVenda:** indica se o produto pode ser vendido através da API de pedidos. Esta regra está relacionada à classificação do produto (boolean)
 * **listPrecoCusto:** Lista de preço de Custo por Entidade.
- * **entidade:** id da entidade (long)
- * **precoCusto:** custo do produto para a entidade (decimal)
-* **preco:** preço padrão do produto (decimal)
-* **descontoMaximo:** porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal)
-* **comissao:** comissão percentual recebida pelo representante na venda do produto (decimal)
-* **margemLucro:** margem percentual de lucro obtida na venda do produto (decimal)
-* **estoqueMaximo:** quantidade máxima de estoque produto (decimal)
-* **estoqueMinimo:** quantidade mínima de estoque do produto (decimal)
-* **valorAtributos:** combinação de atributos da grade que geraram este produto.
+ * **entidade:** Id da Entidade (long)
+ * **precoCusto:** Custo do produto na Entidade (decimal)
+* **preco:** Preço do Produto na tabela Padrão (decimal)
+* **descontoMaximo:** Porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal)
+* **comissao:** Comissão percentual recebida pelo representante na venda do produto (decimal)
+* **margemLucro:** Margem percentual de lucro obtida na venda do produto (decimal)
+* **estoqueMaximo:** Quantidade máxima de estoque produto (decimal)
+* **estoqueMinimo:** Quantidade mínima de estoque do produto (decimal)
+* **valorAtributos:** Valor dos atributos de grade configurados no SKU (Somente para itens de grade).
  * **nome:** nome do atributo da grade (string)
  * **valor:** valor do atributo para este produto (string)
  * **codigo:** código do valor do atributo (string)
@@ -59,7 +56,6 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto.
  * **nome:** Nome da Categoria
  * **nivel:** **Nome** do Nível onde está localizada a categoria.
-* **idProdutoBaseGrade:** id do produto que foi usado como base para criação deste produto através da grade (long) - _Este campo será descontinuado em breve. Utilize o campo: mercadoriaBase.id_
 * **mercadoriaBase:** Dados do produto pai do SKU listado.
  * **id:** id do produto pai.
  * **codigoSistema:** Código do sistema para o produto pai.
@@ -84,7 +80,6 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "codigoBarras":"6445662344598",
       "codigoInterno":"12322",
       "codigoSistema":"01.0000",
-      "codigoReferenciaBase":"40.165.41.177.0002",
       "unidade":"UN",
       "categoria":"273 - ALIMENTOS",
       "classificacao":"CONSUMO",
@@ -133,8 +128,6 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "codigoBarras":"6465464654567",
       "codigoInterno":"12002",
       "codigoSistema":"02.0000",
-      "codigoReferenciaBase":"40.165.41.179.0002",
-      "codigoSKU":"40.165.41.179.6.0002",
       "unidade":"UN",
       "categoria":"273 - VESTUARIO",
       "classificacao":"REVENDA",
