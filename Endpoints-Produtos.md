@@ -4,7 +4,7 @@ No ERP VPSA, a estrutura mercadológica de um produto é definida pelo arranjo d
 
 Durante uma implantação, são configurados os níveis de categorias presentes na empresa. Na manipulação dos produtos, para cada um desses níveis, uma categoria será associada ao produto. Dessa forma, ao final da configuração, um produto deve possuir uma categoria em cada nível do sistema, definindo assim, seu arranjo. As categorias dos diferentes níveis associadas ao produto, devem estar relacionadas entre si. Dessa forma, a estrutura mercadológica do negócio será mantida.
 
-**Exemplo 1 : Departamento A comercializa as marcas A e B**
+**Exemplo 1 :** Departamento A comercializa as marcas A e B
 
 * **Nível:** DEPARTAMENTO
  * **Categoria:** Departamento A
@@ -20,7 +20,7 @@ Durante uma implantação, são configurados os níveis de categorias presentes 
  * **Nível:** DEPARTAMENTO, **Categoria:** Departamento A
  * **Nível:** MARCA, **Categoria:** Marca B
 
-**Exemplo 2 : Departamento B comercializa as marcas A, C e D**
+**Exemplo 2 :** Departamento B comercializa as marcas A, C e D
 
 * **Nível:** DEPARTAMENTO
  * **Categoria:** Departamento B
