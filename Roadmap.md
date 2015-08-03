@@ -6,6 +6,7 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API.
  * idProdutoBaseGrade: Foi incluído o atributo mercadoriaBase com o campo id, codigoSistema e nome do produto base.
  * codigoReferenciaBase: O valor deste atributo passou a ser informado no campo codigoSistema.
  * codigoSKU: O valor deste atributo passou a ser informado no campo codigoSistema.
+ * referenciaBase: Os ids das categorias passarão a ser informados pelo novo atributo categorias.
 
 **Nova API de Notificação:** 
 
