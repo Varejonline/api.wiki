@@ -52,7 +52,6 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
  * **nome:** nome do atributo da grade (string)
  * **valor:** valor do atributo para este produto (string)
  * **codigo:** código do valor do atributo (string)
-* **referenciaBase:** lista de ids de categorias que definem a estrutura mercadológica do produto. (long[])
 * **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto.
  * **id:** Id da Categoria
  * **nome:** Nome da Categoria
@@ -95,13 +94,14 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "margemLucro":30.0,
       "estoqueMaximo":700,
       "estoqueMinimo":100,
-      "referenciaBase":[1,10],
       "categorias": [
          {
+             "id":"1",
              "nome":"Natural",
              "nivel":"DEPARTAMENTO",
          },
          {
+             "id":"10",
              "nome":"Graos",
              "nivel":"SETOR",
          },
@@ -148,13 +148,14 @@ GET https://www.vpsa.com.br/apps/api/produtos
           "codigoSistema":"02",
           "nome":"CAMISETA POLO"
       },
-      "referenciaBase":[5,35],
       "categorias": [
          {
+             "id":"5",
              "nome":"Vestuario",
              "nivel":"DEPARTAMENTO",
          },
          {
+             "id":"35",
              "nome":"Esporte Fino",
              "nivel":"SETOR",
          },
