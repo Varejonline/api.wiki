@@ -54,6 +54,7 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
  * **codigo:** código do valor do atributo (string)
 * **referenciaBase:** lista de ids de categorias que definem a estrutura mercadológica do produto. (long[])
 * **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto.
+ * **id:** Id da Categoria
  * **nome:** Nome da Categoria
  * **nivel:** **Nome** do Nível onde está localizada a categoria.
 * **mercadoriaBase:** Dados do produto pai do SKU listado.
