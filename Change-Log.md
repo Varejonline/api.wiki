@@ -1,5 +1,9 @@
 Veja abaixo as últimas alterações da API.
 
+### 04/08/2015
+ * [GET terceiros](/VPSA/api/wiki/GET terceiros) : Inclusão do atributo codigoIBGECidade.
+ * [ENDPOINTS Produtos](/VPSA/api/wiki/Endpoints-Produtos) : Nova documentação do produtos. Inclusão de novos atributos: mercadoriaBase, cnpjFornecedores e categorias.
+
 ### 31/03/2015
  * [GET Representante] (GET-representantes) : Inclusão do id do terceiro vinculado ao usuário associado ao representante.
  * [GET adiantamentos recebidos] (GET adiantamentos recebidos) : Inclusão de filtros de consulta por data e tipo. Inclusão do retorno da data de geração e tipo.
