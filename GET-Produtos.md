@@ -23,7 +23,8 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **ativo:** indica se o produto está ativo ou não (boolean)
 * **dataAlteracao:** última data de alteração do produto, no formato dd-mm-aaaa hh:mi:ss (string)
 * **dataCriacao:** data em que o produto foi criado no sistema, no formato dd-mm-aaaa hh:mi:ss (string)
-* **idsFornecedores:** lista com os ids dos terceiros que são fornecedores do produto.
+* **idsFornecedores:** lista com os ids dos terceiros que são fornecedores do produto. _Este campo será descontinuado em breve. Utilize o campo cnpjFornecedores._
+* **cnpjFornecedores:** Lista com o CNPJ dos fornecedores associados ao produto (String[]).
 * **idFabricante:** lista com os id dos terceiros que fabrica o produto, se existir (long)
 * **descricao:** descrição do produto, contendo nome e sigla da unidade (string)
 * **especificacao:** especificação do produto (string)
@@ -75,7 +76,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "ativo": false,
       "dataAlteracao":"27-01-2013 15:28:05",
       "dataCriacao":"21-01-2013 15:28:05",
-      "idsFornecedores":[1],
+      "cnpjFornecedores":["25.348.796/0001-07"],
       "idFabricante":155,
       "descricao":"GRANOLA 20G",
       "especificacao":"GRANOLA 20G SACHE",
@@ -125,7 +126,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "ativo": true,
       "dataAlteracao":"22-01-2013 17:21:05",
       "dataCriacao":"21-01-2013 15:28:05",
-      "idsFornecedores":[12,55,60],
+      "cnpjFornecedores":["25.348.796/0001-07", "90.837.241/0001-82"],
       "descricao":"CAMISETA AZUL P",
       "especificacao":"CAMISETA POLO AZUL P",
       "peso":45.00,
