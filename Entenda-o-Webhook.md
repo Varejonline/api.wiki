@@ -1,7 +1,7 @@
 # O que é?
 Webhook é o mecanismo que permite que sejam construídos aplicativos integrados ao ERP VPSA que se subscrevam em certos **eventos** do sistema. Quando esses eventos forem disparados, seja por interação manual ou automática, nós enviamos um **HTTP/HTTPS POST** para a url configurada no webhook do evento.
 
-O webhook pode ser utilizado para que sejam recebidas notificações de alteração, criação e remoção de objetos que possuam API na VPSA. Inicialmente, será disponibilizado o evento de ocorrências sobre produtos. Muito em breve, novos eventos serão disponibilizados.
+O webhook pode ser utilizado para que sejam recebidas notificações de alteração, criação e remoção de objetos que possuam API na VPSA.
 
 # Eventos
 Para subscrever seu aplicativo em algum evento, uma nova API de manutenção de webhooks foi criada. Nela, é possível criar, alterar e remover webhooks. Cada webhook tem como escopo a base VPSA do token de acesso utilizado em sua configuração. Ou seja, ao se subscrever em um webhook com determinado token de acesso, obtido via oauth, o aplicativo será notificado sobre as modificações realizadas na base VPSA do usuário associado ao token.
@@ -18,6 +18,10 @@ Deve ser utilizado o mesmo procedimento para consumo de qualquer _endpoint_ da A
 </tr>
 <tr>
 <td>PRODUTOS</td>
+<td>POST, PUT</td>
+</tr>
+<tr>
+<td>TERCEIROS</td>
 <td>POST, PUT</td>
 </tr>
 </table>
