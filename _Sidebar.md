@@ -68,7 +68,7 @@ Endpoints de Integração
  * [POST pedidos](/VPSA/api/wiki/POST pedidos)
  * [POST pedidos/:id/cancelar](/VPSA/api/wiki/POST-pedidos-cancelar)
  * [GET planos-pagamento](/VPSA/api/wiki/GET planos-pagamento)
- * [Produtos](/VPSA/api/wiki/Endpoints-Produtos)
+ * [ENDPOINTS Produtos](/VPSA/api/wiki/Endpoints-Produtos)
  * [GET representantes](/VPSA/api/wiki/GET representantes)
  * [GET saidas](/VPSA/api/wiki/GET saidas)
  * [GET saldos-mercadorias](/VPSA/api/wiki/GET saldos-mercadorias)
