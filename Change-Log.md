@@ -6,6 +6,7 @@ Veja abaixo as últimas alterações da API.
   1. Nova documentação do produtos. 
   1. Inclusão de novos atributos: mercadoriaBase, cnpjFornecedores e categorias.
   1. Novas regras de atualização e cadastro (Vide Documentação).
+ * [GET unidades](/VPSA/api/wiki/GET-unidades): Novo filtro por sigla.
 
 ### 31/03/2015
  * [GET Representante] (GET-representantes) : Inclusão do id do terceiro vinculado ao usuário associado ao representante.
