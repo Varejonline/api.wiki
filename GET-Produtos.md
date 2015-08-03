@@ -30,7 +30,7 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **peso:** peso do produto (decimal)
 * **codigoBarras:** código de barras do produto (string)
 * **codigoInterno:** código interno do produto na empresa (string)
-* **codigoSistema:** código do sistema gerado automaticamente para o produto (string)
+* **codigoSistema:** código do sistema gerado para o produto (string)
 * **codigoReferenciaBase:** código do sistema gerado automaticamente para o produto (string)
 * **codigoSKU:** código SKU do produto(string)
 * **unidade:** sigla da unidade de venda do produto (string)
@@ -54,10 +54,15 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
  * **nome:** nome do atributo da grade (string)
  * **valor:** valor do atributo para este produto (string)
  * **codigo:** código do valor do atributo (string)
-* **referenciaBase:** lista de ids de categorias que compõem a referência base do produto (long)
-* **idProdutoBaseGrade:** id do produto que foi usado como base para criação deste produto através da grade (long)
-
-> *A quantidadeEmEstoque e o valorTotalEmEstoque variam de acordo com as entidades informadas como parâmetro.
+* **referenciaBase:** lista de ids de categorias que definem a estrutura mercadológica do produto. (long[])
+* **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto.
+ * **nome:** Nome da Categoria
+ * **nivel:** **Nome** do Nível onde está localizada a categoria.
+* **idProdutoBaseGrade:** id do produto que foi usado como base para criação deste produto através da grade (long) - _Este campo será descontinuado em breve. Utilize o campo: mercadoriaBase.id_
+* **mercadoriaBase:** Dados do produto pai do SKU listado.
+ * **id:** id do produto pai.
+ * **codigoSistema:** Código do sistema para o produto pai.
+ * **nome:** Nome do produto pai.
 
 ### Exemplo
 
@@ -93,7 +98,17 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "margemLucro":30.0,
       "estoqueMaximo":700,
       "estoqueMinimo":100,
-      "referenciaBase":[1,10,20],
+      "referenciaBase":[1,10],
+      "categorias": [
+         {
+             "nome":"Natural",
+             "nivel":"DEPARTAMENTO",
+         },
+         {
+             "nome":"Graos",
+             "nivel":"SETOR",
+         },
+      ],
       "listPrecoCusto":[
          {
             "entidade":1,
@@ -132,8 +147,23 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "margemLucro":60.0,
       "estoqueMaximo":100,
       "estoqueMinimo":10,
-      "idProdutoBaseGrade":26085,
-      "referenciaBase":[1,10,20],
+      "idProdutoBaseGrade":239,
+      "mercadoriaBase": {
+          "id":239,
+          "codigoSistema":"02",
+          "nome":"CAMISETA POLO"
+      },
+      "referenciaBase":[5,35],
+      "categorias": [
+         {
+             "nome":"Vestuario",
+             "nivel":"DEPARTAMENTO",
+         },
+         {
+             "nome":"Esporte Fino",
+             "nivel":"SETOR",
+         },
+      ],
       "valorAtributos":[
          {
             "nome":"COR",
