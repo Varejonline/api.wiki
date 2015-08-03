@@ -39,6 +39,7 @@ GET https://www.vpsa.com.br/apps/api/terceiros/:id
  * **siglaEstado:** UF do endereço (string)
  * **pais:** país do endereço (string)
  * **tipoEndereco:** tipo de endereço (string). Exemplos: ENREDECO_CORRESPONDENCIA. [Veja a lista completa] (Tipos-de-Endereço)
+ * **codigoIBGECidade:** Código da cidade conforme tabela IBGE (String).
 
 * **telefones:** lista de telefones do terceiro, contendo:
 
@@ -78,7 +79,8 @@ GET https://www.vpsa.com.br/apps/api/terceiros?classes=PRESTADOR_SERVICO,CLIENTE
             "cidade":"São José dos Campos",
             "siglaEstado":"SP",
             "pais":"Brasil",
-            "tipoEndereco":"ENREDECO_CORRESPONDENCIA"
+            "tipoEndereco":"ENREDECO_CORRESPONDENCIA",
+            "codigoIBGECidade":"3554102"
          }
       ],
       "telefones":[
@@ -115,7 +117,8 @@ GET https://www.vpsa.com.br/apps/api/terceiros?classes=PRESTADOR_SERVICO,CLIENTE
             "cidade":"São José dos Campos",
             "siglaEstado":"SP",
             "pais":"Brasil",
-            "tipoEndereco":"ENREDECO_CORRESPONDENCIA"
+            "tipoEndereco":"ENREDECO_CORRESPONDENCIA",
+            "codigoIBGECidade":"3554102"
          }
       ],
       "telefones":[
