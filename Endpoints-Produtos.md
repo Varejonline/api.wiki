@@ -69,7 +69,7 @@ Para manutenção de produtos, são disponibilizados três endpoints: GET, POST 
 
 ## [POST produtos](/VPSA/api/wiki/POST produtos)
 **Particularidades:** 
-* Se estiver sendo realizado o POST de um SKU que faz parte de uma grade, deve ser informado o produto base da grade. Caso ele ainda não exista na base VPSA, pode ser informado somente o nome e seu código de sistema, nos campos próprios, conforme documentação do endpoint. Com isso o produtos base será gerado automaticamente durante a criação do item da grade. Caso já exista um produto com o nome informado no produto base, ele será utilizado como base para a criação do item da grade.
+* Se estiver sendo realizado o POST de um SKU que faz parte de uma grade, deve ser informado o produto base da grade. Caso ele ainda não exista na base VPSA, pode ser informado somente o nome e seu código de sistema, nos campos próprios, conforme documentação do endpoint. Com isso o produto base será gerado automaticamente durante a criação do item da grade. Caso já exista um produto com o nome informado no produto base, ele será utilizado como base para a criação do item da grade.
 
 ## [GET produtos](/VPSA/api/wiki/GET produtos)
 
