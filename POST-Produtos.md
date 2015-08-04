@@ -136,7 +136,7 @@ POST https://www.vpsa.com.br/apps/api/produtos
           "id":239,
           "codigoSistema":"0002",
           "nome":"CAMISETA POLO"
-      }
+      },
       "valorAtributos":[
          {
             "nome":"COR",
