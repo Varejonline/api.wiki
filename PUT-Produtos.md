@@ -104,6 +104,8 @@ Atualização de um produto simples ou base de grade. No caso de um produto base
 
 Atualização de um item de grade. Somente serão atualizados os campos: codigoBarras, codigoInterno, ativo, preco, codigoSistema, custoReferencial, listPrecoCusto e urlsFotosProduto. Os demais serão utilizado apenas para validação.
 
+PUT https://www.vpsa.com.br/apps/api/produtos/2
+
 <pre>
    {
       "cnpjFornecedores":["25.348.796/0001-07", "90.837.241/0001-82"],
