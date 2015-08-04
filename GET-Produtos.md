@@ -102,7 +102,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
              "id":"10",
              "nome":"Graos",
              "nivel":"SETOR",
-         },
+         }
       ],
       "listPrecoCusto":[
          {
@@ -154,7 +154,7 @@ GET https://www.vpsa.com.br/apps/api/produtos
              "id":"35",
              "nome":"Esporte Fino",
              "nivel":"SETOR",
-         },
+         }
       ],
       "valorAtributos":[
          {
