@@ -32,7 +32,6 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
 * **codigoInterno:** código interno do produto na empresa (string)
 * **codigoSistema:** código do sistema gerado para o produto (string)
 * **unidade:** sigla da unidade de venda do produto (string)
-* **categoria:** descrição da categoria à qual o produto pertence, contendo id e nome da categoria (string)
 * **classificacao:** Classificação do produto, que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
 * **origem:** número de 0 a 8 que representa a origem do produto segundo a receita federal (long) [veja a lista de Origens] (Origens-de-Mercadoria)
 * **fci:**  número de controle da Ficha de Conteúdo de Importação. (string)
@@ -53,13 +52,13 @@ GET https://www.vpsa.com.br/apps/api/produtos/:id
  * **valor:** valor do atributo para este produto (string)
  * **codigo:** código do valor do atributo (string)
 * **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto.
- * **id:** Id da Categoria
- * **nome:** Nome da Categoria
- * **nivel:** **Nome** do Nível onde está localizada a categoria.
+ * **id:** Id da Categoria (long)
+ * **nome:** Nome da Categoria (string)
+ * **nivel:** **Nome** do Nível onde está localizada a categoria (string)
 * **mercadoriaBase:** Dados do produto pai do SKU listado.
- * **id:** id do produto pai.
- * **codigoSistema:** Código do sistema para o produto pai.
- * **nome:** Nome do produto pai.
+ * **id:** id do produto pai (long)
+ * **codigoSistema:** Código do sistema para o produto pai (string)
+ * **nome:** Nome do produto pai (string)
 
 ### Exemplo
 
@@ -79,9 +78,8 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "peso":65.00,
       "codigoBarras":"6445662344598",
       "codigoInterno":"12322",
-      "codigoSistema":"01.0000",
+      "codigoSistema":"0001",
       "unidade":"UN",
-      "categoria":"273 - ALIMENTOS",
       "classificacao":"CONSUMO",
       "origem":3,
       "fci":"B01F70AF-10BF-4B1F-848C-65FF57F616FE",
@@ -128,9 +126,8 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "peso":45.00,
       "codigoBarras":"6465464654567",
       "codigoInterno":"12002",
-      "codigoSistema":"02.0000",
+      "codigoSistema":"0002.0001",
       "unidade":"UN",
-      "categoria":"273 - VESTUARIO",
       "classificacao":"REVENDA",
       "origem":0,
       "metodoControle":"ESTOCAVEL",
@@ -142,10 +139,9 @@ GET https://www.vpsa.com.br/apps/api/produtos
       "margemLucro":60.0,
       "estoqueMaximo":100,
       "estoqueMinimo":10,
-      "idProdutoBaseGrade":239,
       "mercadoriaBase": {
           "id":239,
-          "codigoSistema":"02",
+          "codigoSistema":"0002",
           "nome":"CAMISETA POLO"
       },
       "categorias": [
