@@ -96,7 +96,7 @@ Criação de um produto simples ou base de grade:
          {
              "nome":"Graos",
              "nivel":"SETOR",
-         },
+         }
       ]
    }
 
@@ -159,7 +159,7 @@ Criação de um item de grade. Nesse caso, caso exista no sistema um produto bas
          {
              "nome":"Esporte Fino",
              "nivel":"SETOR",
-         },
+         }
       ],
       "ativo":true
    }
