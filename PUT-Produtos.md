@@ -6,25 +6,34 @@ PUT https://www.vpsa.com.br/apps/api/produtos/:id_produto
 Envie um JSON no corpo da requisição, contendo:
 
 * **descricao:** descrição do produto (string) _(obrigatório)_
-* **idCategoria:** id da categoria à qual o produto pertence (long) _(obrigatório)_
 * **classificacao:** classificação que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string) _(obrigatório)_
 * **origem:** número de 0 a 7 que representa a origem a ser sugerida aos produtos da categoria, segundo a tabela da receita federal (long) _(obrigatório)_ [veja a lista de Origens] (Origens-de-Mercadoria) 
 * **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (string) _(obrigatório)_
 * **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string) _(obrigatório)_
 * **custoReferencial:** valor referencial de qual é o custo do produto (decimal) _(obrigatório)_
+* **listPrecoCusto:** Lista de preço de Custo por Entidade
+ * **entidade:** Id da Entidade (long) _(obrigatório)_
+ * **precoCusto:** Custo do produto na Entidade (decimal) _(obrigatório)_
 * **codigoNcm:** código ncm da mercadoria de acordo com a tabela da receita federal.(String) _(obrigatório)_
-* **idsFornecedores:** lista com os ids dos terceiros que são fornecedores do produto  (lista - long) _(opcional)_
+* **cnpjFornecedores:** lista com o CNPJ dos terceiros que são fornecedores do produto  (lista - String) _(opcional)_ - O fornecedor deve estar previamente cadastrado no sistema.
 * **urlsFotosProduto:** lista com as URLs das fotos do produto (lista - string) _(opcional)_
 * **especificacao:** texto contendo uma especificação para o produto (string) _(opcional)_
 * **codigoBarras:** código de barras do produto (string) _(opcional)_
 * **codigoInterno:** código interno do produto na empresa (string) _(opcional)_
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal) _(opcional)_
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal) _(opcional)_
-* **idProdutoBaseGrade:** id do produto que está sendo usado como base para criação deste produto através da grade (long) _(opcional)_
-* **valorAtributos:** combinação de atributos da grade que geraram este produto.
- * **nome:** nome do atributo da grade (string)
- * **valor:** valor do atributo para este produto (string)
- * **codigo:** código do valor do atributo (string)
+* **mercadoriaBase:** Dados do produto pai do SKU que será atualizado. Obrigatório para itens de grade.
+ * **id:** id do produto pai (Long) _(opcional)_
+ * **codigoSistema:** Código do sistema para o produto pai (string) _(obrigatório)_
+ * **nome:** Nome do produto pai (string) _(obrigatório)_
+* **valorAtributos:** combinação de atributos da grade que geraram este produto. Obrigatório para itens de grade.
+ * **nome:** nome do atributo da grade (string) _(obrigatório)_
+ * **valor:** valor do atributo para este produto (string) _(obrigatório)_
+ * **codigo:** código do valor do atributo (string) _(opcional)_
+* **ativo:** indica se o produto está ativo ou não (boolean) (caso não informado assume valor "true")
+* **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto. Deve ser informada uma categoria para cada nível de categoria cadastrado [nível de categoria cadastrado](/VPSA/api/wiki/GET niveis-categoria).
+ * **nome:** Nome da Categoria (string) _(obrigatório)_
+ * **nivel:** **Nome** do Nível onde está localizada a categoria (string) _(obrigatório)_
 
 Caso a classificação do produto seja INDUSTRIALIZACAO_PROPRIA ou COMERCIALIZACAO_REVENDA, os campos abaixo podem ser preenchidos. 
 Caso não seja, os mesmos não devem ser preenchidos com qualquer valor diferente de zero. 
@@ -32,9 +41,6 @@ Caso não seja, os mesmos não devem ser preenchidos com qualquer valor diferent
 * **descontoMaximo:** porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal) _(opcional)_
 * **comissao:** comissão percentual recebida pelo representante na venda do produto (decimal) OPCIONAL
 * **preco:** preço padrão do produto (decimal) OPCIONAL
-* **ativo:** indica se o produto está ativo ou não (boolean) (caso não informado assume valor "true")
-* **referenciaBase:** lista de ids de categorias que compõem a referência base do produto, deve ser preenchido utilizando categorias relacionadas de níveis diferentes (long) _(opcional)_
-
 
 ### Retorno
 
@@ -48,9 +54,10 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 
 PUT https://www.vpsa.com.br/apps/api/produtos/1
 
+Atualização de um produto simples ou base de grade. No caso de um produto base de grade, os campos padrões serão replicados aos itens da grade (Todos exceto: codigoBarras, codigoInterno, ativo, preco, codigoSistema, custoReferencial, listPrecoCusto e urlsFotosProduto).
 <pre>
    {
-      "idFornecedores": [55,90,102],
+      "cnpjFornecedores":["25.348.796/0001-07"],
       "urlsFotosProduto":[
             "http://foto1.jpg",
             "http://foto2.jpg",
@@ -62,56 +69,100 @@ PUT https://www.vpsa.com.br/apps/api/produtos/1
       "origem":0,
       "codigoBarras":"6445662344598",
       "codigoInterno":"12322",
+      "codigoSistema":"0001",
       "unidade":"UNIDADE",
-      "idCategoria":273,
       "classificacao":"CONSUMO",
       "custoReferencial":30,
+      "listPrecoCusto":[
+         {
+            "entidade":1,
+            "precoCusto":29.85
+         },
+         {
+            "entidade":2,
+            "precoCusto":32.02
+         }
+      ],
       "preco":65,
       "descontoMaximo":10.0,
       "comissao":0,
       "estoqueMaximo":700,
       "estoqueMinimo":100,
       "ativo":true,
-      "referenciaBase":[1,10,20]
+      "categorias": [
+         {
+             "nome":"Natural",
+             "nivel":"DEPARTAMENTO",
+         },
+         {
+             "nome":"Graos",
+             "nivel":"SETOR",
+         }
+      ]
    }
 </pre>
 
+Atualização de um item de grade. Somente serão atualizados os campos: codigoBarras, codigoInterno, ativo, preco, codigoSistema, custoReferencial, listPrecoCusto e urlsFotosProduto. Os demais serão utilizado apenas para validação.
+
 <pre>
    {
-      "idFornecedores": [10],
+      "cnpjFornecedores":["25.348.796/0001-07", "90.837.241/0001-82"],
       "urlsFotosProduto":[
             "http://foto1.jpg",
             "http://foto2.jpg",
             "http://foto3.jpg"],
-      "descricao":"CAMISETA",
+      "descricao":"CAMISETA POLO AZUL P",
       "especificacao":"CAMISETA",
       "metodoControle":"ESTOCAVEL",
       "codigoNcm": "2313.23.23",	
       "origem":0,
       "codigoBarras":"6465464654567",
       "codigoInterno":"12002",
+      "codigoSistema":"0002.0001",
       "unidade":"UNIDADE",
-      "idCategoria":273,
       "classificacao":"REVENDA",
       "custoReferencial":28.20,
+      "listPrecoCusto":[
+         {
+            "entidade":1,
+            "precoCusto":31.85
+         },
+         {
+            "entidade":2,
+            "precoCusto":22.02
+         }
+      ],
       "preco":40.50,
       "descontoMaximo":0,
       "comissao":5.0,
       "estoqueMaximo":100,
       "estoqueMinimo":10,
-      "idProdutoBaseGrade":26085,
       "ativo":true,
-      "referenciaBase":[1,10,20],
+      "mercadoriaBase": {
+          "id":239,
+          "codigoSistema":"0002",
+          "nome":"CAMISETA POLO"
+      },
       "valorAtributos":[
          {
             "nome":"COR",
-            "valor":"AZUL"
+            "valor":"AZUL",
             "codigo":"123"
          },
          {
             "nome":"TAMANHO",
-            "valor":"P"
+            "valor":"P",
             "codigo":"456"
+         }
+      ],
+      "categorias": [
+         {
+             "nome":"Vestuario",
+             "nivel":"DEPARTAMENTO",
+         },
+         {
+             "nome":"Esporte Fino",
+             "nivel":"SETOR",
          }
       ]
    }
