@@ -14,9 +14,9 @@ Envie um JSON no corpo da requisição, contendo:
 * **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (string) _(obrigatório)_
 * **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string) _(obrigatório)_
 * **custoReferencial:** valor referencial de qual é o custo do produto (decimal) _(obrigatório)_
-* **listPrecoCusto:** Lista de preço de Custo por Entidade.
- * **entidade:** Id da Entidade (long)
- * **precoCusto:** Custo do produto na Entidade (decimal)
+* **listPrecoCusto:** Lista de preço de Custo por Entidade
+ * **entidade:** Id da Entidade (long) _(obrigatório)_
+ * **precoCusto:** Custo do produto na Entidade (decimal) _(obrigatório)_
 * **codigoNcm:** código ncm da mercadoria de acordo com a tabela da receita federal.(String) _(obrigatório)_
 * **cnpjFornecedores:** lista com o CNPJ dos terceiros que são fornecedores do produto  (lista - String) _(opcional)_ - O fornecedor deve estar previamente cadastrado no sistema.
 * **especificacao:** texto contendo uma especificação para o produto (string) _(opcional)_
@@ -25,18 +25,18 @@ Envie um JSON no corpo da requisição, contendo:
 * **codigoSistema:** Deve ser informado quando a empresa utiliza geração de código manual (string) _(opcional)_
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal) _(opcional)_
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal) _(opcional)_
-* **mercadoriaBase:** Dados do produto pai do SKU listado.
- * **id:** id do produto pai.
- * **codigoSistema:** Código do sistema para o produto pai.
- * **nome:** Nome do produto pai.
-* **valorAtributos:** combinação de atributos da grade que geraram este produto.
- * **nome:** nome do atributo da grade (string)
- * **valor:** valor do atributo para este produto (string)
- * **codigo:** código do valor do atributo (string)
+* **mercadoriaBase:** Dados do produto pai do SKU que será criado. Obrigatório para itens de grade.
+ * **id:** id do produto pai (Long) _(opcional)_
+ * **codigoSistema:** Código do sistema para o produto pai (string) _(obrigatório)_
+ * **nome:** Nome do produto pai (string) _(obrigatório)_
+* **valorAtributos:** combinação de atributos da grade que geraram este produto. Obrigatório para itens de grade.
+ * **nome:** nome do atributo da grade (string) _(obrigatório)_
+ * **valor:** valor do atributo para este produto (string) _(obrigatório)_
+ * **codigo:** código do valor do atributo (string) _(opcional)_
 * **ativo:** indica se o produto está ativo ou não (boolean) (caso não informado assume valor "true")
-* **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto.
- * **nome:** Nome da Categoria
- * **nivel:** **Nome** do Nível onde está localizada a categoria.
+* **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto. Deve ser informada uma categoria para cada nível de categoria cadastrado [nível de categoria cadastrado](/VPSA/api/wiki/GET niveis-categoria).
+ * **nome:** Nome da Categoria (string) _(obrigatório)_
+ * **nivel:** **Nome** do Nível onde está localizada a categoria (string) _(obrigatório)_
 
 Caso a classificação do produto seja INDUSTRIALIZACAO_PROPRIA ou COMERCIALIZACAO_REVENDA, os campos abaixo podem ser preenchidos. 
 Caso não seja, os mesmos não devem ser preenchidos com qualquer valor diferente de zero. 
@@ -55,6 +55,8 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 ### Exemplo
 
 POST https://www.vpsa.com.br/apps/api/produtos
+
+Criação de um produto simples ou base de grade:
 
 <pre>
    {
@@ -88,12 +90,10 @@ POST https://www.vpsa.com.br/apps/api/produtos
       "ativo":true,
       "categorias": [
          {
-             "id":"1",
              "nome":"Natural",
              "nivel":"DEPARTAMENTO",
          },
          {
-             "id":"10",
              "nome":"Graos",
              "nivel":"SETOR",
          },
@@ -101,6 +101,8 @@ POST https://www.vpsa.com.br/apps/api/produtos
    }
 
 </pre>
+
+Criação de um item de grade. Nesse caso, caso exista no sistema um produto base (mercadoriaBase) com o nome e codigoSistema informados, será utilizado para a geração do SKU, caso contrário, será criado um produto base com os dados do SKU e este será vinculado ao produto base, formando uma grade com 1 item de grade. Nas demais requisições da grade, o produto base gerado será reutilizado.
 
 <pre>
    {
@@ -148,6 +150,16 @@ POST https://www.vpsa.com.br/apps/api/produtos
             "valor":"P",
             "codigo":"456"
          }
+      ],
+      "categorias": [
+         {
+             "nome":"Vestuario",
+             "nivel":"DEPARTAMENTO",
+         },
+         {
+             "nome":"Esporte Fino",
+             "nivel":"SETOR",
+         },
       ],
       "ativo":true
    }
