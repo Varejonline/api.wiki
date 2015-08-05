@@ -24,6 +24,10 @@ Deve ser utilizado o mesmo procedimento para consumo de qualquer _endpoint_ da A
 <td>TERCEIROS</td>
 <td>POST, PUT</td>
 </tr>
+<tr>
+<td>TABELAPRECOPRODUTO</td>
+<td>POST, PUT</td>
+</tr>
 </table>
 
 **Tipos de Notificação:**
