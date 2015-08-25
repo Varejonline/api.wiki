@@ -15,7 +15,7 @@ GET https://www.vpsa.com.br/apps/api/orcamentos/:id
 * **dataEmissao:** data de emissão do orçamento (string)
 * **dataAlteracao:** última data de alteração do orçamento (string)
 * **dataValidade:** data de validade do orçamento (string)    
-* **id:** id do pedido (long)
+* **id:** id do orçamento (long)
 * **idEntidade:** id da entidade à qual o orçamento pertence (long)
 * **idPlanoPagamento:** plano de pagamento utilizado no orçamento (string)
 * **idRepresentante:** id do representante da empresa no orçamento (long)
