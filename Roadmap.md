@@ -8,6 +8,13 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API.
  * codigoSKU: O valor deste atributo passou a ser informado no campo codigoSistema.
  * referenciaBase: Foi substituído pelo novo campo categorias.
 
+* [GET Contas Receber](/VPSA/api/wiki/GET Contas receber) **(Prazo para adequação: 02/11/2015)**
+ * outros: Será substituído pelos campos renegociacao, saldoDevedor, baixaContabil e adiantamentoRecebido.
+
+* [GET Contas Pagar](/VPSA/api/wiki/GET Contas pagar) **(Prazo para adequação: 02/11/2015)**
+ * outros: Será substituído pelos campos renegociacao, saldoDevedor, baixaContabil e adiantamentoRecebido.
+
+
 **Nova API de Notificação:** 
 
 Gere notificações aos usuários do ERP VPSA sobre eventos externos ao ERP. Por exemplo: Notifique mudanças realizadas em seu aplicativo por algum fluxo de negócio realizado, que gerou algum resultado para o usuário notificado.
