@@ -103,7 +103,10 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
                 "banco": "001"
               }
           ],
-          "outros":0
+          "renegociacao":0,
+          "saldoDevedor":0,
+          "baixaContabil":0,
+          "adiantamentoRecebido":0
       ]
       "contaContabilCredito":"22601 - CONTAS A PAGAR DIVERSAS",
       "classificacoesContabeis":[
@@ -176,7 +179,10 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
                 "nsu": "teste"
             }
         ],
-        "outros": 0
+          "renegociacao":0,
+          "saldoDevedor":0,
+          "baixaContabil":0,
+          "adiantamentoRecebido":0
     }
   }
 ]
