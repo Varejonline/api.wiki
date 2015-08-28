@@ -75,7 +75,10 @@ GET https://www.vpsa.com.br/apps/api/contas-pagar
           "dinheiro":834.72,
           "cheque":0,
           "cartao":5000.00,
-          "outros":0
+          "renegociacao":0,
+          "saldoDevedor":0,
+          "baixaContabil":0,
+          "adiantamentoRecebido":0
       ]
       "contaContabilCredito":"22601 - CONTAS A PAGAR DIVERSAS",
       "classificacoesContabeis":[
