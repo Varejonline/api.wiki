@@ -52,7 +52,7 @@ GET https://www.vpsa.com.br/apps/api/contas-receber/:id
      * **nsu:** NSU do pagamento com cartão (string)
      * **numParcelas:** número de parcelas utilizada na transação do cartão com a operadora (long)
  * **renegociacao:** valor baixado com renegociação(decimal) 
- * **saldoDevedor:** valor de saldoDevedor(decimal) 
+ * **saldoDevedor:** valor de saldo devedor(decimal) 
  * **baixaContabil:** valor baixado como baixa contábil(decimal) 
  * **adiantamentoRecebido:** valor baixado com adiantamentos(decimal)
 * **contaContabilCredito:** conta contabil que indica o pagamento da conta no passivo da empresa
