@@ -1,9 +1,9 @@
 Veja abaixo as últimas alterações da API.
-<!--
+
 ### 31/08/2015
  * [GET Contas Receber](/VPSA/api/wiki/GET Contas receber) : Inclusão de novos atributos: renegociacao, saldoDevedor, baixaContabil e adiantamentoRecebido.
  * [GET Contas Pagar](/VPSA/api/wiki/GET Contas pagar) : Inclusão de novos atributos: renegociacao, saldoDevedor, baixaContabil e adiantamentoRecebido.
--->
+
 ### 04/08/2015
  * [GET terceiros](/VPSA/api/wiki/GET terceiros) : Inclusão do atributo codigoIBGECidade.
  * [ENDPOINTS Produtos](/VPSA/api/wiki/Endpoints-Produtos)  
