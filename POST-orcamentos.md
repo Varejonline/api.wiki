@@ -6,7 +6,7 @@ POST https://www.vpsa.com.br/apps/api/orcamentos
 
 Envie um JSON no corpo da requisição, contendo:
 
-* **validade:** dias de validade para o vencimento do orçamento (long) - Obrigatório
+* **validade:** dias de validade para o vencimento do orçamento (long - Obrigatório)
 * **idEntidade:** id da entidade utlizada (long)
 * **idTerceiro:** id do terceiro utlizado (long)
 * **idRepresentante:** id do represetante utilizado (long)
