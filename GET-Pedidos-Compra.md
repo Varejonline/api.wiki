@@ -29,6 +29,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos-compra/:id
 * **idEntidade:** id da entidade à qual o pedido pertence (long)
 * **nomeEntidade:** nome da entidade do pedido de compra (string)
 * **idFornecedor:** id do terceiro fornecedor do pedido de compra (long)
+* **cnpjFornecedor:** documento do terceiro fornecedor do pedido de compra (string)
 * **nomeFornecedor:** nome do terceiro fornecedor do pedido de compra (string)
 * **idUsuario:** id do usuário do pedido de compra (long)
 * **nomeUsuario:** nome do usuário do pedido de compra (string)
@@ -38,9 +39,11 @@ GET https://www.vpsa.com.br/apps/api/pedidos-compra/:id
 * **valorOutros:** valor do outros do pedido de compra(decimal)
 * **valorTotal:** valor total do pedido de compra(decimal)
 * **itens:** lista de itens do pedido, cada um contendo:
+        * **produto:**
+                * **id:** id do produto
+                * **codigoSistema:** código de sistema do produto.
+                * **descricao:** descrição do produto.
 	* **codigo:** código do produto levando em consideração a lógica de precedência (string)
-	* **idProduto:** id do produto (long)
-	* **descricao:** descrição do produto (string)
 	* **quantidade:** quantidade total do produto solicitada no pedido de compras, na unidade informada (decimal)
 	* **unidade:** unidade do produto comprado (decimal)
 	* **valorUnitario:** valor unitário do item (decimal)
@@ -75,6 +78,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos
       "idEntidade":3,
       "nomeEntidade":"Loja do Centro",
       "idFornecedor":144,
+      "cnpjFornecedor" : "16.885.121/0001-06",
       "nomeFornecedor":"XPTO LTDA",
       "idUsuario":10,
       "nomeUsuario":"João da Silva",
@@ -86,8 +90,11 @@ GET https://www.vpsa.com.br/apps/api/pedidos
       "itens":[
          {
             "codigo":"4457.5417",
-            "idProduto":245,
-            "descricao":"Notebook Ultra Preto 2GB HD 500GB 14'",
+            "produto": {
+                "id" : 245,
+                "descricao" : "Notebook Ultra Preto 2GB HD 500GB 14'",
+                "codigoSistema" : "0001.0001" 
+            },
             "quantidade":20,
             "unidade":"UN",
             "valorUnitario":1000.00,
