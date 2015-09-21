@@ -9,6 +9,7 @@ GET https://www.vpsa.com.br/apps/api/orcamentos/:id
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
 * **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
+* **numeroPedidoCliente:** Número do pedido que originou o orçamento (Pedido de compra em software terceiro gerando orçamento de venda no ERP VPSA)
 
 ### Retorno
 
@@ -19,7 +20,8 @@ GET https://www.vpsa.com.br/apps/api/orcamentos/:id
 * **idEntidade:** id da entidade à qual o orçamento pertence (long)
 * **idPlanoPagamento:** plano de pagamento utilizado no orçamento (string)
 * **idRepresentante:** id do representante da empresa no orçamento (long)
-* **idTerceiro:** id do terceiro que foi o cliente no orçamento (long)
+* **idTerceiro:** id do cliente associado ao orçamento (long)
+* **documentoTerceiro:** documento do cliente associado ao orçamento (string)
 * **itens:** lista de itens do orçamento, cada um contendo:
 	* **idProduto:** id do produto (long)
 	* **quantidade:** quantidade orçada do produto (decimal)
@@ -29,6 +31,7 @@ GET https://www.vpsa.com.br/apps/api/orcamentos/:id
 	* **quantidade:** quantidade orçada do serviço (decimal)
 	* **valorUnitario:** valor unitário do serviço (decimal)
 * **numeroOrcamento:**  (string)
+* **numeroPedidoCliente:** Número do pedido que originou o orçamento (string)
 * **observacao:** observações incluídas no pedido (string)
 * **valorFrete:** valor de frete do orçamento (decimal)
 * **valorSeguro:** valor de seguro do orçamento (decimal)
@@ -50,6 +53,7 @@ GET https://www.vpsa.com.br/apps/api/orcamentos
       "idPlanoPagamento" : 1,
       "idRepresentante" : 3,
       "idTerceiro" : 2,
+      "documentoTerceiro" : "88.559.252/0001-04",
       "itens" : [ 
             { 
             "idProduto" : 6,
@@ -65,6 +69,7 @@ GET https://www.vpsa.com.br/apps/api/orcamentos
             } 
       ],
       "numeroOrcamento" : null,
+      "numeroPedidoCliente" : "111-12",
       "observacao" : "obsobsobs",
       "valorFrete" : 2,
       "valorOutros" : 4,
