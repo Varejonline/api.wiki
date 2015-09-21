@@ -24,8 +24,8 @@ GET https://www.vpsa.com.br/apps/api/orcamentos/:id
 * **documentoTerceiro:** documento do cliente associado ao orçamento (string)
 * **itens:** lista de itens do orçamento, cada um contendo:
 	* **produto:**
-            * **id:** id do produto
-            * **codigoSistema:** código de sistema do produto.
+                * **id:** id do produto
+                * **codigoSistema:** código de sistema do produto.
 	* **quantidade:** quantidade orçada do produto (decimal)
 	* **valorUnitario:** valor unitário do produto (decimal)
 * **servicos:** lista de serviços do orçamento, cada um contendo:
