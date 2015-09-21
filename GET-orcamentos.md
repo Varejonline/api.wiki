@@ -23,7 +23,9 @@ GET https://www.vpsa.com.br/apps/api/orcamentos/:id
 * **idTerceiro:** id do cliente associado ao orçamento (long)
 * **documentoTerceiro:** documento do cliente associado ao orçamento (string)
 * **itens:** lista de itens do orçamento, cada um contendo:
-	* **idProduto:** id do produto (long)
+	* **produto:**
+            * **id:** id do produto
+            * **codigoSistema:** código de sistema do produto.
 	* **quantidade:** quantidade orçada do produto (decimal)
 	* **valorUnitario:** valor unitário do produto (decimal)
 * **servicos:** lista de serviços do orçamento, cada um contendo:
@@ -56,7 +58,10 @@ GET https://www.vpsa.com.br/apps/api/orcamentos
       "documentoTerceiro" : "88.559.252/0001-04",
       "itens" : [ 
             { 
-            "idProduto" : 6,
+            "produto": {
+                 "id" : 245,
+                 "codigoSistema" : "0001.0001" 
+            },
             "quantidade" : 8,
             "valorUnitario" : 10
             } 
