@@ -6,6 +6,7 @@ PUT https://www.vpsa.com.br/apps/api/orcamentos
 
 Envie um JSON no corpo da requisição, contendo:
 
+* **id:** id do orçamento (long obrigatório) 
 * **validade:** dias de validade para o vencimento do orçamento (long obrigatório)
 * **idEntidade:** id da entidade utilizada (long obrigatório)
 * **idTerceiro:** id do terceiro utilizado (long obrigatório)
