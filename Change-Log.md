@@ -1,4 +1,27 @@
 Veja abaixo as últimas alteração da API:
 
-# [GET planos pagamento](/VPSA/api/wiki/GET%20planos%20pagamento)
-* **documentoTerceiro:** Novo Filtro de busca de plano de pagamento por CNPJ de cliente. 
+# 21/09/2015
+
+## [GET planos pagamento](/VPSA/api/wiki/GET%20planos%20pagamento)
+* **documentoTerceiro:** Novo filtro de busca de plano de pagamento por CNPJ de cliente. 
+
+## [GET orcamentos](/VPSA/api/wiki/GET%20orcamentos)
+* **numeroPedidoCliente:** Novo filtro de busca por número do pedido que originou o orçamento (Pedido de compra em software terceiro gerando orçamento de venda no ERP VPSA)
+* **numeroPedidoCliente:** Novo atributo com o número do pedido que originou o orçamento (string)
+* **documentoTerceiro:** Novo atributo com o documento do cliente associado ao orçamento (string)
+
+## [POST orcamentos](/VPSA/api/wiki/POST%20orcamentos)
+* **numeroPedidoCliente:** Novo atributo com o número do pedido que originou o orçamento (string)
+
+## [PUT orcamentos](/VPSA/api/wiki/PUT%20orcamentos)
+* **numeroPedidoCliente:** Novo atributo com o número do pedido que originou o orçamento (string)
+
+## [GET Pedidos Compra](/VPSA/api/wiki/GET-pedidos-compra)
+* **cnpjFornecedor:** documento do terceiro fornecedor do pedido de compra (string)
+* **produto:** Novo atributo agrupando os dados do produto na relação de itens do pedido.
+
+## [POST Pedidos Compra](/VPSA/api/wiki/POST-pedidos-compra)
+* **produto:** Novo atributo agrupando os dados do produto na relação de itens do pedido.
+
+## [PUT Pedidos Compra](/VPSA/api/wiki/PUT-pedidos-compra)
+* **produto:** Novo atributo agrupando os dados do produto na relação de itens do pedido.
