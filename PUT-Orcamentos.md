@@ -12,7 +12,9 @@ Envie um JSON no corpo da requisição, contendo:
 * **idTerceiro:** id do terceiro utilizado (long obrigatório)
 * **idRepresentante:** id do representante utilizado (long obrigatório)
 * **itens:** lista de itens do orçamento, contendo:
-   * **idProduto:** id do produto (long obrigatório se existir itens)
+   * **produto:** (obrigatório se existir itens)
+       * **id:** id do produto
+       * **codigoSistema:** código de sistema do produto.
    * **quantidade:** quantidade do item (decimal obrigatório se existir itens)
    * **valorUnitario:** valor unitário do item do orçamento (decimal obrigatório se existir itens)
 * **servicos:** lista de serviços do orçamento, contendo:
@@ -51,7 +53,10 @@ PUT https://www.vpsa.com.br/apps/api/orcamentos
    "idRepresentante":3,
    "itens":[
       {
-         "idProduto":6,
+         "produto": {
+             "id" : 245,
+             "codigoSistema" : "0001.0001" 
+         },
          "quantidade":8, 
          "valorUnitario":10
       }
