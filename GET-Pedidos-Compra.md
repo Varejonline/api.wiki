@@ -39,12 +39,12 @@ GET https://www.vpsa.com.br/apps/api/pedidos-compra/:id
 * **valorOutros:** valor do outros do pedido de compra(decimal)
 * **valorTotal:** valor total do pedido de compra(decimal)
 * **itens:** lista de itens do pedido, cada um contendo:
-        * **produto:**
-                * **id:** id do produto
-                * **codigoSistema:** código de sistema do produto.
-                * **descricao:** descrição do produto.
-	* **codigo:** código do produto levando em consideração a lógica de precedência (string)
-	* **quantidade:** quantidade total do produto solicitada no pedido de compras, na unidade informada (decimal)
+ * **produto:**
+     * **id:** id do produto
+     * **codigoSistema:** código de sistema do produto.
+     * **descricao:** descrição do produto.
+ * **codigo:** código do produto levando em consideração a lógica de precedência (string)
+ * **quantidade:** quantidade total do produto solicitada no pedido de compras, na unidade informada (decimal)
 	* **unidade:** unidade do produto comprado (decimal)
 	* **valorUnitario:** valor unitário do item (decimal)
 	* **valorDesconto:** valor de desconto oferecido no item (decimal)
