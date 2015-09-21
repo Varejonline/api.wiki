@@ -1,22 +1,73 @@
-Veja abaixo as últimas alterações da API.
+### URL
 
-### 31/08/2015
- * [GET Contas Receber](/VPSA/api/wiki/GET Contas receber) : Inclusão de novos atributos: renegociacao, saldoDevedor, baixaContabil e adiantamentoRecebido.
- * [GET Contas Pagar](/VPSA/api/wiki/GET Contas pagar) : Inclusão de novos atributos: renegociacao, saldoDevedor, baixaContabil e adiantamentoRecebido.
+PUT https://www.vpsa.com.br/apps/api/orcamentos
 
-### 04/08/2015
- * [GET terceiros](/VPSA/api/wiki/GET terceiros) : Inclusão do atributo codigoIBGECidade.
- * [ENDPOINTS Produtos](/VPSA/api/wiki/Endpoints-Produtos)  
-  1. Nova documentação do produtos. 
-  1. Inclusão de novos atributos: mercadoriaBase, cnpjFornecedores e categorias.
-  1. Novas regras de atualização e cadastro (Vide Documentação).
- * [GET unidades](/VPSA/api/wiki/GET-unidades): Novo filtro por sigla.
+### Parâmetros
 
-### 31/03/2015
- * [GET Representante] (GET-representantes) : Inclusão do id do terceiro vinculado ao usuário associado ao representante.
- * [GET adiantamentos recebidos] (GET adiantamentos recebidos) : Inclusão de filtros de consulta por data e tipo. Inclusão do retorno da data de geração e tipo.
- * [GET adiantamentos pagos] (GET adiantamentos pagos) : Inclusão de filtros de consulta por data e tipo. Inclusão do retorno da data de geração e tipo.
+Envie um JSON no corpo da requisição, contendo:
 
-### 27/03/2015
- * [GET Comissões] (GET-comissao) : inclusão de nova API que permite consultar apurações de comissão do tipo: por vendedores.
- * [GET Representante] (GET-representantes) : inclusão de campo que define o perfil do representante.
+* **validade:** dias de validade para o vencimento do orçamento (long obrigatório)
+* **idEntidade:** id da entidade utilizada (long obrigatório)
+* **idTerceiro:** id do terceiro utilizado (long obrigatório)
+* **idRepresentante:** id do representante utilizado (long obrigatório)
+* **itens:** lista de itens do orçamento, contendo:
+   * **idProduto:** id do produto (long obrigatório se existir itens)
+   * **quantidade:** quantidade do item (decimal obrigatório se existir itens)
+   * **valorUnitario:** valor unitário do item do orçamento (decimal obrigatório se existir itens)
+* **servicos:** lista de serviços do orçamento, contendo:
+   * **idServico:** id do serviço (long obrigatório se existir serviços)
+   * **quantidade:** quantidade do serviço (decimal obrigatório se existir serviços)
+   * **valorUnitario:** valor unitário do serviço do orçamento (decimal obrigatório se existir serviços)
+* **valorFrete:** valor de frete do orçamento (decimal opcional)
+* **valorSeguro:** valor de seguro do orçamento (decimal opcional)
+* **valorOutros:** valor de outros do orçamento (decimal opcional)
+* **numeroPedidoCliente:** Número do pedido que originou o orçamento (string opcional)
+* **idPlanoPagamento:** id do plano de pagamento utilizado (long obrigatório).
+   Utilizar a API https://github.com/VPSA/api/wiki/GET%20planos-pagamento para obter o id do Plano de Pagamentos.
+* **observacao:** observações do orçamento (string opcional)
+* **vendaConsumidorFinal:** indica se o orçamento é para consumidor final (boolean obrigatório)
+
+### Retorno
+
+Sucesso:
+* HTTP STATUS 200 – OK
+* Body: id do orçamento atualizado
+
+Requisição inválida: 
+* HTTP STATUS 400 – BAD REQUEST
+* Body: mensagem de erro
+
+### Exemplo
+
+PUT https://www.vpsa.com.br/apps/api/orcamentos
+
+'Content-Type'='application/json'
+<pre>
+{
+   "validade":15,
+   "idEntidade":1,
+   "idTerceiro":2,
+   "idRepresentante":3,
+   "itens":[
+      {
+         "idProduto":6,
+         "quantidade":8, 
+         "valorUnitario":10
+      }
+   ],
+   "servicos":[
+      {
+         "idServico":9,
+         "quantidade":1, 
+         "valorUnitario":20
+      }
+   ],
+   "valorFrete":2,
+   "valorSeguro":6,
+   "valorOutros":4,
+   "numeroPedidoCliente" : "111-12",
+   "idPlanoPagamento":1,
+   "observacao":"Ref. 007",
+   "vendaConsumidorFinal":true
+}
+</pre>
