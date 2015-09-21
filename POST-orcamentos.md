@@ -6,25 +6,26 @@ POST https://www.vpsa.com.br/apps/api/orcamentos
 
 Envie um JSON no corpo da requisição, contendo:
 
-* **validade:** dias de validade para o vencimento do orçamento (long)
-* **idEntidade:** id da entidade utlizada (long)
-* **idTerceiro:** id do terceiro utlizado (long)
-* **idRepresentante:** id do represetante utilizado (long)
+* **validade:** dias de validade para o vencimento do orçamento (long obrigatório)
+* **idEntidade:** id da entidade utilizada (long obrigatório)
+* **idTerceiro:** id do terceiro utilizado (long obrigatório)
+* **idRepresentante:** id do representante utilizado (long obrigatório)
 * **itens:** lista de itens do orçamento, contendo:
-   * **idProduto:** id do produto (long)
-   * **quantidade:** quantidade do item (decimal)
-   * **valorUnitario:** valor unitário do item do orçamento (decimal)
+   * **idProduto:** id do produto (long obrigatório se existir itens)
+   * **quantidade:** quantidade do item (decimal obrigatório se existir itens)
+   * **valorUnitario:** valor unitário do item do orçamento (decimal obrigatório se existir itens)
 * **servicos:** lista de serviços do orçamento, contendo:
-   * **idServico:** id do serviço (long)
-   * **quantidade:** quantidade do serviço (decimal)
-   * **valorUnitario:** valor unitário do serviço do orçamento (decimal)
-* **valorFrete:** valor de frete do orçamento (decimal)
-* **valorSeguro:** valor de seguro do orçamento (decimal)
-* **valorOutros:** valor de outros do orçamento (decimal)
-* **idPlanoPagamento:** id do plano de pagamento utilizado (long).
+   * **idServico:** id do serviço (long obrigatório se existir serviços)
+   * **quantidade:** quantidade do serviço (decimal obrigatório se existir serviços)
+   * **valorUnitario:** valor unitário do serviço do orçamento (decimal obrigatório se existir serviços)
+* **valorFrete:** valor de frete do orçamento (decimal opcional)
+* **valorSeguro:** valor de seguro do orçamento (decimal opcional)
+* **valorOutros:** valor de outros do orçamento (decimal opcional)
+* **numeroPedidoCliente:** Número do pedido que originou o orçamento (string opcional)
+* **idPlanoPagamento:** id do plano de pagamento utilizado (long obrigatório).
    Utilizar a API https://github.com/VPSA/api/wiki/GET%20planos-pagamento para obter o id do Plano de Pagamentos.
-* **observacao:** observações do orçamento (string)
-* **vendaConsumidorFinal:** indica se o orçamento é para consumidor final (boolean)
+* **observacao:** observações do orçamento (string opcional)
+* **vendaConsumidorFinal:** indica se o orçamento é para consumidor final (boolean obrigatório)
 
 ### Retorno
 
@@ -64,6 +65,7 @@ POST https://www.vpsa.com.br/apps/api/orcamentos
    "valorFrete":2,
    "valorSeguro":6,
    "valorOutros":4,
+   "numeroPedidoCliente" : "111-12",
    "idPlanoPagamento":1,
    "observacao":"Ref. 007",
    "vendaConsumidorFinal":true
