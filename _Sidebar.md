@@ -63,6 +63,7 @@ Endpoints de Integração
  * [GET entradas](/VPSA/api/wiki/GET entradas)
  * [GET Niveis Categoria](/VPSA/api/wiki/GET niveis-categoria)
  * [GET Orcamentos](/VPSA/api/wiki/GET Orcamentos)
+ * [PUT Orcamentos](/VPSA/api/wiki/PUT Orcamentos)
  * [POST Orcamentos](/VPSA/api/wiki/POST Orcamentos)
  * [GET pedidos](/VPSA/api/wiki/GET pedidos)
  * [POST pedidos](/VPSA/api/wiki/POST pedidos)
