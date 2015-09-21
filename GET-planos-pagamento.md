@@ -9,6 +9,7 @@ GET https://www.vpsa.com.br/apps/api/planos-pagamento/:id
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
 * **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+* **documentoTerceiro:** Busca o plano de pagamento associado ao cliente do CNPJ informado. 
 
 
 ### Retorno 
