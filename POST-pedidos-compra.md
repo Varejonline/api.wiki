@@ -19,23 +19,12 @@ Envie um JSON no corpo da requisição, contendo:
 * **observacao:** observações do pedido de compra (string)
 * **tipoPlanoPagamento:**  id do plano de pagamento (long)
 * **produtos:** lista de produtos do pedido de compra, contendo:
- * **idProduto:** id do produto (long)
+ * **produto:**
+  * **id:** id do produto
+  * **codigoSistema:** código de sistema do produto.
  * **quantidade:** quantidade de produtos (decimal)
  * **valorDesconto:** valor de desconto no produto (decimal)
  * **valorUnitario:** valor unitário do produto (decimal)
- * **idOperacao:** id de operação do produto (long)
- * **icms:** dados do tributo ICMS, contendo:
-   * **valor:** valor do ICMS (decimal)
-    * **base:** base de cálculo do ICMS (decimal)
-    * **aliquota:** alíquota do ICMS (decimal)
- * **icmsst:** dados do tributo ICMSST, contendo:
-   * **valor:** valor do ICMSST (decimal)
-    * **base:** base de cálculo do ICMSST (decimal)
-    * **aliquota:** alíquota do ICMSST (decimal)
- * **ipi:** dados do tributo IPI, contendo:
-   * **valor:** valor do IPI (decimal)
-    * **base:** base de cálculo do IPI (decimal)
-    * **aliquota:** alíquota do IPI (decimal)
 
 ### Retorno
 
@@ -76,26 +65,13 @@ POST https://www.vpsa.com.br/apps/api/pedidos-compra
    "tipoPlanoPagamento": 2,
    "produtos":[
       {
-         "idProduto":310,
+         "produto": {
+             "id" : 245,
+             "codigoSistema" : "0001.0001" 
+         },
          "quantidade":10,
          "valorDesconto":1,
-         "valorUnitario":5,
-         "idOperacao":2,
-         "icms":{
-            "valor":1,
-            "base":1,
-            "aliquota":1
-         },
-         "icmsst":{
-            "valor":1,
-            "base":1,
-            "aliquota":1
-         },
-         "ipi":{
-            "valor":1,
-            "base":1,
-            "aliquota":1
-         }
+         "valorUnitario":5
       }
    ]
 }
