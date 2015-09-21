@@ -20,8 +20,8 @@ Envie um JSON no corpo da requisição, contendo:
 * **tipoPlanoPagamento:**  id do plano de pagamento (long)
 * **produtos:** lista de produtos do pedido de compra, contendo:
  * **produto:**
-  * **id:** id do produto
-  * **codigoSistema:** código de sistema do produto.
+      * **id:** id do produto
+      * **codigoSistema:** código de sistema do produto.
  * **quantidade:** quantidade de produtos (decimal)
  * **valorDesconto:** valor de desconto no produto (decimal)
  * **valorUnitario:** valor unitário do produto (decimal)
