@@ -32,7 +32,9 @@ _Produto_
 * **31:** Existem Categorias com múltiplos pais, utilize a referencia base.
 * **38:** Código referência base ou código SKU inválido.
 * **39:** Não é permitido alterar o código referência base ou código SKU.
-* **40:** Tipo de geração de código atual não permite a inserção do código referência base ou código SKU manualmente.
+* **40:** Tipo de geração de código atual não permite a inserção do código referência base ou código SKU 
+manualmente.
+* **41:** Não foram informadas categorias para todos os níveis cadastrados no sistema.
 
 _Grade_
 * **32:** Grade sem id.
