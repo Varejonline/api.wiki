@@ -1,6 +1,6 @@
 Alguns serviços da API retornam recursos que estão relacionados a entidades específicas.
 
-<incluir explicação do conceito "entidade" no vpsa>
+<incluir explicação do conceito "entidade" no Varejonline>
 
 Por exemplo, o recurso Produto retorna a "quantidadeEmEstoque" e o "valorTotalEmEstoque" relativos às entidades informadas como parâmetro da requisição. Este é um exemplo de serviço onde o filtro de entidades influencia o conteúdo dos recursos informados.
 
@@ -14,9 +14,9 @@ Por padrão, se não for informado o parâmetro, o Varejonline assumirá que se 
 
 ### Exemplos de uso
 
-GET https://www.vpsa.com.br/api/produtos/?entidades=1,3,6
+GET https://integrador.varejonline.com.br/apps/api/produtos/?entidades=1,3,6
 >Essa busca retornará os produtos com "quantidadeEmEstoque" e "valorTotalEmEstoque" relativos às entidades com ids 1, 3 e 6.
 
-GET https://www.vpsa.com.br/api/pedidos/?entidades=3,4,5
+GET https://integrador.varejonline.com.br/apps/api/pedidos/?entidades=3,4,5
 >Essa busca trará os pedidos das entidades 3, 4 e 5 apenas.
 
