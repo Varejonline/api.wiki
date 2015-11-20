@@ -2,7 +2,7 @@ Para acessar as APIs do Varejonline, o aplicativo deve solicitar a permissão do
 
 ## Cadastro do aplicativo
 
-Para acessar os dados no Varejonline, o desenvolvedor deve criar uma conta no [DevCenter](https://www.vpsa.com.br/store/devcenter/aplicativos) e cadastrar seu aplicativo. Este cadastro gerará duas informações:
+Para acessar os dados no Varejonline, o desenvolvedor deve criar uma conta no [DevCenter](https://erp.varejonline.com.br/store/devcenter/aplicativos) e cadastrar seu aplicativo. Este cadastro gerará duas informações:
 
 * **client_id:** o ID do aplicativo no Varejonline
 * **client_secret:** a chave do aplicativo para acesso à API. Esta chave deve ser mantida em segredo.
