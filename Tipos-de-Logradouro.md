@@ -1,4 +1,4 @@
-Lista dos tipos de logradouro aceitos e retornados pelo VPSA:
+Lista dos tipos de logradouro aceitos e retornados pelo Varejonline:
 
 OUTROS,
 

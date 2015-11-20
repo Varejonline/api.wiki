@@ -1,4 +1,4 @@
-# API de Integração VPSA
+# API de Integração Varejonline
 
-![dfsdf](https://github.com/VPSA/api/blob/master/images/howto.png)
+![dfsdf](https://github.com/Varejonline/api/blob/master/images/howto.png)
 

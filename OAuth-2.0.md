@@ -1,10 +1,10 @@
-Para acessar as APIs do VPSA, o aplicativo deve solicitar a permissão do seu usuário. Este processo é feito através do protoloco OAuth. Quando o aplicativo desejar acessar os serviços da API do VPSA, ele deve iniciar o fluxo abaixo para obter um token de acesso. Este token fornecerá ao aplicativo permissões para acessar os dados da empresa do seu usuário.
+Para acessar as APIs do Varejonline, o aplicativo deve solicitar a permissão do seu usuário. Este processo é feito através do protoloco OAuth. Quando o aplicativo desejar acessar os serviços da API do Varejonline, ele deve iniciar o fluxo abaixo para obter um token de acesso. Este token fornecerá ao aplicativo permissões para acessar os dados da empresa do seu usuário.
 
 ## Cadastro do aplicativo
 
-Para acessar os dados no VPSA, o desenvolvedor deve criar uma conta no [DevCenter](https://www.vpsa.com.br/store/devcenter/aplicativos) e cadastrar seu aplicativo. Este cadastro gerará duas informações:
+Para acessar os dados no Varejonline, o desenvolvedor deve criar uma conta no [DevCenter](https://www.vpsa.com.br/store/devcenter/aplicativos) e cadastrar seu aplicativo. Este cadastro gerará duas informações:
 
-* **client_id:** o ID do aplicativo no VPSA
+* **client_id:** o ID do aplicativo no Varejonline
 * **client_secret:** a chave do aplicativo para acesso à API. Esta chave deve ser mantida em segredo.
 
 Ambas as informações serão necessárias para realizar o fluxo de autorização.
@@ -26,9 +26,9 @@ Onde:
 * **client_id:** o client_id gerado no cadastro do aplicativo
 * **redirect_uri:** URL do aplicativo para onde o usuário deve ser redirecionado de volta. Exemplo: http://www.meuapp.com.br/oauth/callback
 
-Quando o usuário é redirecionado, o VPSA solicita o seu login e pergunta se ele permite que o aplicativo acesse seus dados. Se o usuário aceitar, o VPSA o redireciona para a redirect_uri informada.
+Quando o usuário é redirecionado, o Varejonline solicita o seu login e pergunta se ele permite que o aplicativo acesse seus dados. Se o usuário aceitar, o Varejonline o redireciona para a redirect_uri informada.
 
-Ao redirecionar, o VPSA envia na requisição o seguinte parâmetro:
+Ao redirecionar, o Varejonline envia na requisição o seguinte parâmetro:
 
 * **code:** authorization code gerado.
 
@@ -39,7 +39,7 @@ http://www.meuapp.com.br/oauth/callback?code=<b>AUTHORIZATION_CODE</b>
 
 ### Obtendo o token
 
-Ao receber a requisição na redirect_uri o aplicativo deve guardar o authorization_code recebido e realizar a seguinte chamada para obter o token, direto do seu servidor para o servidor da VPSA:
+Ao receber a requisição na redirect_uri o aplicativo deve guardar o authorization_code recebido e realizar a seguinte chamada para obter o token, direto do seu servidor para o servidor da Varejonline:
 
 <pre>
 POST https://www.vpsa.com.br/apps/oauth/token
@@ -48,7 +48,7 @@ POST https://www.vpsa.com.br/apps/oauth/token
 Passando no corpo da requisição os seguintes parâmetros:
 
 * **grant_type:** usar o texto "authorization_code".
-* **client_id:** O ID do aplicativo no VPSA, obtido no cadastro.
+* **client_id:** O ID do aplicativo no Varejonline, obtido no cadastro.
 * **client_secret:** A chave do aplicativo para acesso à API, obtida no cadastro.
 * **redirect_uri:** a mesma redirect_uri utilizada na obtenção do authorization code.
 * **code**: o authorization_code obtido no passo anterior.
@@ -84,7 +84,7 @@ A resposta desta requisição trará um JSON, contendo os seguintes parâmetros:
 * **access_token:** o token gerado.
 * **expires_in:** segundos de duração do token.
 * **refresh_token:** token utilizado para gerar um novo token com nova data de expiração.
-* **cnpj_empresa:** o CNPJ da empresa, cliente da VPSA, na qual o usuário logou.
+* **cnpj_empresa:** o CNPJ da empresa, cliente da Varejonline, na qual o usuário logou.
 * **id_terceiro:** o id do usuário logado. Para obter mais dados do usuário é possível consultar a API de terceiros com este ID.
 * **nome_terceiro:** o nome do usuário logado.
 
@@ -103,7 +103,7 @@ Exemplo:
 
 ### Usando o token
 
-Com o token, o aplicativo pode realizar as chamadas à API do VPSA.
+Com o token, o aplicativo pode realizar as chamadas à API do Varejonline.
 
 O token pode ser enviado no body da requisição, em um JSON. Exemplo:
 
@@ -121,4 +121,4 @@ GET: https://www.vpsa.com.br/apps/api/terceiros?token=4285007069f6e024ff10bece2c
 
 ## Exemplos de implementação
 
-* Rails: [rails-oauth-client](https://github.com/VPSA/rails-oauth-client)
+* Rails: [rails-oauth-client](https://github.com/Varejonline/rails-oauth-client)

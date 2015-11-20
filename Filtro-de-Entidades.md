@@ -10,7 +10,7 @@ Para informar as entidades desejadas em uma requisição, basta informar um par�
 
 * **entidades:** lista de ids de entidades desejadas, separados por vírgula.
 
-Por padrão, se não for informado o parâmetro, o VPSA assumirá que se deseja obter os recursos relativos a todas as entidades às quais o usuário logado tem permissão de acesso.
+Por padrão, se não for informado o parâmetro, o Varejonline assumirá que se deseja obter os recursos relativos a todas as entidades às quais o usuário logado tem permissão de acesso.
 
 ### Exemplos de uso
 

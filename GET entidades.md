@@ -26,21 +26,21 @@ GET https://www.vpsa.com.br/apps/api/entidades?inicio=0&quantidade=3
 [
   {
       "id": 1,
-      "nome": "VPSA LTDA",
+      "nome": "Varejonline LTDA",
       "modalidadeTributacao":"SIMPLES_NACIONAL",
       "ativa": true,
       "idEmpresa":1
   },
   {
       "id": 2,
-      "nome": "VPSA (LUCRO ARBITRADO)",
+      "nome": "Varejonline (LUCRO ARBITRADO)",
       "modalidadeTributacao":"LUCRO_ARBITRADO",
       "ativa": false,
       "idEmpresa":1
   },
   {
       "id": 3,
-      "nome": "VPSA (LUCRO PRESUMIDO)",
+      "nome": "Varejonline (LUCRO PRESUMIDO)",
       "modalidadeTributacao":"LUCRO_PRESUMIDO",
       "ativa": true,
       "idEmpresa":8

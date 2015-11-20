@@ -1,4 +1,4 @@
-Balanço de estoque é o aferimento da quantidade em estoque físico real com a quantidade demonstrada no inventário do VPSA.
+Balanço de estoque é o aferimento da quantidade em estoque físico real com a quantidade demonstrada no inventário do Varejonline.
 
 ### URLs
 

@@ -25,7 +25,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **valorOutros:** valor de outros do orçamento (decimal opcional)
 * **numeroPedidoCliente:** Número do pedido que originou o orçamento (string opcional)
 * **idPlanoPagamento:** id do plano de pagamento utilizado (long obrigatório).
-   Utilizar a API https://github.com/VPSA/api/wiki/GET%20planos-pagamento para obter o id do Plano de Pagamentos.
+   Utilizar a API https://github.com/Varejonline/api/wiki/GET%20planos-pagamento para obter o id do Plano de Pagamentos.
 * **observacao:** observações do orçamento (string opcional)
 * **vendaConsumidorFinal:** indica se o orçamento é para consumidor final (boolean obrigatório)
 

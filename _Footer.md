@@ -1,1 +1,1 @@
-VPSA - API de Integração (Documentação Técnica)
+Varejonline - API de Integração (Documentação Técnica)

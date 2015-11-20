@@ -32,7 +32,7 @@ GET https://www.vpsa.com.br/apps/api/empresas?inicio=0&quantidade=3
   },
   {
       "id": 2,
-      "nome": "VPSA LTDA",
+      "nome": "Varejonline LTDA",
       "documento":"19.100.999/0001-12",
       "ativa": false,
       "idTerceiro": 121

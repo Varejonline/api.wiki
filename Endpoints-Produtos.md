@@ -1,6 +1,6 @@
-# Estrutura Mercadológica no ERP VPSA
+# Estrutura Mercadológica no ERP Varejonline
 
-No ERP VPSA, a estrutura mercadológica de um produto é definida pelo arranjo das categorias associadas ao produto. 
+No ERP Varejonline, a estrutura mercadológica de um produto é definida pelo arranjo das categorias associadas ao produto. 
 
 Durante uma implantação, são configurados os níveis de categorias presentes na empresa. Na manipulação dos produtos, para cada um desses níveis, uma categoria será associada ao produto. Dessa forma, ao final da configuração, um produto deve possuir uma categoria em cada nível do sistema, definindo assim, seu arranjo. As categorias dos diferentes níveis associadas ao produto, devem estar relacionadas entre si. Dessa forma, a estrutura mercadológica do negócio será mantida.
 
@@ -35,7 +35,7 @@ Durante uma implantação, são configurados os níveis de categorias presentes 
 
 # SKU vs Produto Base
 
-O ERP VPSA trabalha com dois tipos de produtos: SKU e Produto BASE. Um SKU existe sem um produto base, isso o define como um produto simples, que não faz parte de uma grade, porém um produto base não existe sem pelo menos um SKU. Entenda:
+O ERP Varejonline trabalha com dois tipos de produtos: SKU e Produto BASE. Um SKU existe sem um produto base, isso o define como um produto simples, que não faz parte de uma grade, porém um produto base não existe sem pelo menos um SKU. Entenda:
 
 Um produto base é o produto utilizado como parâmetro para a criação de itens de grade. Quando é gerada uma grade no sistema (Exemplo: Um tênis específico com diferentes tamanhos, ou uma camisa com diferentes cores), é cadastrado um produto base, o qual contém a estrutura mercadológica da grade, a unidade de medida da grade, seus fornecedores, classificação, entre outros. Em seguida, são configurados os atributos da grade e seus valores, os quais darão origem aos SKUs. Veja o passo a passo completo para criação de uma grade no sistema:
 
@@ -67,12 +67,12 @@ A utilização dos endpoints POST e PUT de produtos, deve ser realizada conforme
 
 Para manutenção de produtos, são disponibilizados três endpoints: GET, POST e PUT de produtos. Cada endpoint possui particularidades e funções específicas:
 
-## [POST produtos](/VPSA/api/wiki/POST produtos)
+## [POST produtos](/Varejonline/api/wiki/POST produtos)
 **Particularidades:** 
-* Se estiver sendo realizado o POST de um SKU que faz parte de uma grade, deve ser informado o produto base da grade. Caso ele ainda não exista na base VPSA, pode ser informado somente o nome e seu código de sistema, nos campos próprios, conforme documentação do endpoint. Com isso o produto base será gerado automaticamente durante a criação do item da grade. Caso já exista um produto com o nome informado no produto base, ele será utilizado como base para a criação do item da grade.
+* Se estiver sendo realizado o POST de um SKU que faz parte de uma grade, deve ser informado o produto base da grade. Caso ele ainda não exista na base Varejonline, pode ser informado somente o nome e seu código de sistema, nos campos próprios, conforme documentação do endpoint. Com isso o produto base será gerado automaticamente durante a criação do item da grade. Caso já exista um produto com o nome informado no produto base, ele será utilizado como base para a criação do item da grade.
 
-## [GET produtos](/VPSA/api/wiki/GET produtos)
+## [GET produtos](/Varejonline/api/wiki/GET produtos)
 
-## [PUT produtos](/VPSA/api/wiki/PUT produtos)
+## [PUT produtos](/Varejonline/api/wiki/PUT produtos)
 **Particularidades:** 
 * Se estiver sendo realizado o PUT de um SKU que faz parte de uma grade, somente os campos específicos daquele SKU serão atualizados. Para atualizar os campos padrões de toda a grade, deve ser atualizado o produto base.

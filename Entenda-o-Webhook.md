@@ -1,13 +1,13 @@
 # O que é?
-Webhook é o mecanismo que permite que sejam construídos aplicativos integrados ao ERP VPSA que se subscrevam em certos **eventos** do sistema. Quando esses eventos forem disparados, seja por interação manual ou automática, nós enviamos um **HTTP/HTTPS POST** para a url configurada no webhook do evento.
+Webhook é o mecanismo que permite que sejam construídos aplicativos integrados ao ERP Varejonline que se subscrevam em certos **eventos** do sistema. Quando esses eventos forem disparados, seja por interação manual ou automática, nós enviamos um **HTTP/HTTPS POST** para a url configurada no webhook do evento.
 
-O webhook pode ser utilizado para que sejam recebidas notificações de alteração, criação e remoção de objetos que possuam API na VPSA.
+O webhook pode ser utilizado para que sejam recebidas notificações de alteração, criação e remoção de objetos que possuam API na Varejonline.
 
 # Eventos
-Para subscrever seu aplicativo em algum evento, uma nova API de manutenção de webhooks foi criada. Nela, é possível criar, alterar e remover webhooks. Cada webhook tem como escopo a base VPSA do token de acesso utilizado em sua configuração. Ou seja, ao se subscrever em um webhook com determinado token de acesso, obtido via oauth, o aplicativo será notificado sobre as modificações realizadas na base VPSA do usuário associado ao token.
+Para subscrever seu aplicativo em algum evento, uma nova API de manutenção de webhooks foi criada. Nela, é possível criar, alterar e remover webhooks. Cada webhook tem como escopo a base Varejonline do token de acesso utilizado em sua configuração. Ou seja, ao se subscrever em um webhook com determinado token de acesso, obtido via oauth, o aplicativo será notificado sobre as modificações realizadas na base Varejonline do usuário associado ao token.
 
 ## Como subscrever?
-Deve ser utilizado o mesmo procedimento para consumo de qualquer _endpoint_ da API VPSA. Para manutenção dos webhooks, foram disponibilizados quatro endpoints (GET, POST, PUT e DELETE) no endereço: https://www.vpsa.com.br/apps/api/webhook
+Deve ser utilizado o mesmo procedimento para consumo de qualquer _endpoint_ da API Varejonline. Para manutenção dos webhooks, foram disponibilizados quatro endpoints (GET, POST, PUT e DELETE) no endereço: https://www.vpsa.com.br/apps/api/webhook
 
 **Eventos Disponíveis:**
 
@@ -86,7 +86,7 @@ URL: https://www.vpsa.com.br/apps/api/webhook
 
 Content-Type = application/json
 
-Utilizado para cadastrar um novo webhook em uma base VPSA
+Utilizado para cadastrar um novo webhook em uma base Varejonline
 
 **Parâmetros - JSON Body:**
 * **event:** Evento associado ao Webhook (String).
@@ -120,7 +120,7 @@ URL: https://www.vpsa.com.br/apps/api/webhook/:id
 
 Content-Type = application/json
 
-Utilizado para editar um webhook em uma base VPSA
+Utilizado para editar um webhook em uma base Varejonline
 
 **Parâmetros - JSON Body:**
 * **uuid:** Identificador do webhook (GUID String).
@@ -155,7 +155,7 @@ Retorna um JSON com informações sobre o resultado da operação realizada, con
 
 URL: https://www.vpsa.com.br/apps/api/webhook/:id
 
-Utilizado para remover um webhook em uma base VPSA e assim, deixar de ser notificado sobre ocorrências nos objetos associados ao evento. 
+Utilizado para remover um webhook em uma base Varejonline e assim, deixar de ser notificado sobre ocorrências nos objetos associados ao evento. 
 
 **Parâmetros:**
 * **id:** Identificador do webhook (GUID String - Path Param).
@@ -166,11 +166,11 @@ Utilizado para remover um webhook em uma base VPSA e assim, deixar de ser notifi
 
 Ao serem disparadas ocorrências sobre os objetos associados aos eventos configurados, será enviado um JSON no corpo de uma requisição POST à URL configurada. Este JSON possui os dados do objeto e o tipo da ocorrência, bem como o uuid do webhook associado ao comunicado. 
 
-**Lembre-se:** Com o uuid é possível saber de qual base VPSA é o evento, pois no momento do seu cadastro e atualização, um token de acesso de uma base específica foi utilizado, e um webhook tem escopo de uma base. Portando, caso queira receber notificações de certo evento de todas as bases dos clientes que utilizam seu aplicativo, cadastre um webhook para cada base VPSA, utilizando o respectivo token de acesso.
+**Lembre-se:** Com o uuid é possível saber de qual base Varejonline é o evento, pois no momento do seu cadastro e atualização, um token de acesso de uma base específica foi utilizado, e um webhook tem escopo de uma base. Portando, caso queira receber notificações de certo evento de todas as bases dos clientes que utilizam seu aplicativo, cadastre um webhook para cada base Varejonline, utilizando o respectivo token de acesso.
 
 **Estrutura da Notificação**
 
-* **object:** URL da API VPSA do objeto modificado.
+* **object:** URL da API Varejonline do objeto modificado.
 * **webhookEvent:** Evento disparado.
 * **eventType:** Tipo do gatilho disparado. Define se foi uma criação, atualização ou remoção do objeto.
 * **contractId:** UUID do cadastro do webhook para o evento disparado.

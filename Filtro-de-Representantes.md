@@ -4,7 +4,7 @@ Para informar os representantes desejados em uma requisição, basta informar um
 
 * **representantes:** lista de ids dos representantes desejados, separados por vírgula.
 
-Por padrão, se não for informado o parâmetro, o VPSA assumirá que se deseja obter os recursos relacionados à todos os representantes da base VPSA.
+Por padrão, se não for informado o parâmetro, o Varejonline assumirá que se deseja obter os recursos relacionados à todos os representantes da base Varejonline.
 
 ### Exemplos de uso
 

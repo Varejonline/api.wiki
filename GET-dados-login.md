@@ -1,4 +1,4 @@
-Esta API traz informações sobre o usuário logado e sobre a empresa, cliente da VPSA, na qual ele logou.
+Esta API traz informações sobre o usuário logado e sobre a empresa, cliente da Varejonline, na qual ele logou.
 
 ### URL
 

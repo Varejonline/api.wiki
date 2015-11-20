@@ -2,7 +2,7 @@ Todos os serviços que retornam listas são paginados. Esta função é controla
 * **inicio:** posição do primeiro registro desejado. A posição 0 representa o primeiro registro existente.
 * **quantidade:** número máximo de registros que se deseja receber. O valor máximo deste parâmetro é 300.
 
-Por padrão, se não forem informados os parâmetros de paginação, o VPSA assumirá os seguintes valores:
+Por padrão, se não forem informados os parâmetros de paginação, o Varejonline assumirá os seguintes valores:
 * **inicio:** 0 (primeiro registro da lista)
 * **quantidade:** 300 (quantidade máxima aceita)
 
@@ -31,4 +31,4 @@ Busca sem informar parâmetros
 
 GET https://www.vpsa.com.br/apps/api/produtos
 
->Como não foram informados os parâmetros de paginação, o VPSA assumirá os valores padrão: inicio = 0 e quantidade = 300.
+>Como não foram informados os parâmetros de paginação, o Varejonline assumirá os valores padrão: inicio = 0 e quantidade = 300.
