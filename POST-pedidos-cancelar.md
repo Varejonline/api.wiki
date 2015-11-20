@@ -1,6 +1,6 @@
 ### URL
 
-POST https://www.vpsa.com.br/apps/api/pedidos/:id/cancelar
+POST https://integrador.varejonline.com.br/apps/api/pedidos/:id/cancelar
 
 ### Retorno
 
@@ -14,4 +14,4 @@ Requisição inválida:
 
 ### Exemplo
 
-POST https://www.vpsa.com.br/apps/api/pedidos/398/cancelar
+POST https://integrador.varejonline.com.br/apps/api/pedidos/398/cancelar

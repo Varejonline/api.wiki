@@ -9,24 +9,24 @@ Por padrão, se não forem informados os parâmetros de paginação, o Varejonli
 ## Exemplos de uso
 Busca da primeira página
 
-GET https://www.vpsa.com.br/apps/api/niveis-categoria-produto/?inicio=0&quantidade=10
+GET https://integrador.varejonline.com.br/apps/api/niveis-categoria-produto/?inicio=0&quantidade=10
 
 >Essa busca trará os 10 primeiros níveis de categoria, ordenados da categoria pai para a categoria filha.
 
 Busca da segunda página
 
-GET https://www.vpsa.com.br/apps/api/niveis-categoria-produto/?inicio=10&quantidade=10
+GET https://integrador.varejonline.com.br/apps/api/niveis-categoria-produto/?inicio=10&quantidade=10
 
 >Essa busca trará 10 níveis de categoria, pulando os 10 primeiros.
 
 Busca da última página
 
-GET https://www.vpsa.com.br/apps/api/niveis-categoria-produto/?inicio=20&quantidade=10
+GET https://integrador.varejonline.com.br/apps/api/niveis-categoria-produto/?inicio=20&quantidade=10
 
 >Supondo que existam apenas 28 níveis de categoria, essa busca trará 8 níveis, pulando os 20 primeiros.
 
 Busca sem informar parâmetros
 
-GET https://www.vpsa.com.br/apps/api/niveis-categoria-produto
+GET https://integrador.varejonline.com.br/apps/api/niveis-categoria-produto
 
 >Como não foram informados os parâmetros de paginação, o Varejonline assumirá os valores padrão: inicio = 0 e quantidade = 100.

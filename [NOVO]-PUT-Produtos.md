@@ -1,6 +1,6 @@
 ### URLs
 
-PUT https://www.vpsa.com.br/apps/api/produtos/:id_produto
+PUT https://integrador.varejonline.com.br/apps/api/produtos/:id_produto
 
 ### Parâmetros
 Envie um JSON no corpo da requisição, contendo:
@@ -50,7 +50,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 
 ### Exemplo
 
-PUT https://www.vpsa.com.br/apps/api/produtos/1
+PUT https://integrador.varejonline.com.br/apps/api/produtos/1
 
 <pre>
    {

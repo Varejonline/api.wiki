@@ -1,6 +1,6 @@
 ### URL
 
-POST https://www.vpsa.com.br/apps/api/categorias-produto
+POST https://integrador.varejonline.com.br/apps/api/categorias-produto
 
 ### Parâmetros
 
@@ -22,7 +22,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 
 ### Exemplo
 
-POST https://www.vpsa.com.br/apps/api/categorias-produto
+POST https://integrador.varejonline.com.br/apps/api/categorias-produto
 
 'Content-Type'='application/json'
 

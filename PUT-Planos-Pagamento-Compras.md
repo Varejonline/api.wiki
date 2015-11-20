@@ -1,6 +1,6 @@
 ### URL
 
-PUT https://www.vpsa.com.br/apps/api/planos-pagamento-compras/:id
+PUT https://integrador.varejonline.com.br/apps/api/planos-pagamento-compras/:id
 
 ### Parâmetros
 
@@ -34,7 +34,7 @@ Requisição inválida:
 
 ### Exemplo
 
-PUT https://www.vpsa.com.br/apps/api/planos-pagamento-compras/1
+PUT https://integrador.varejonline.com.br/apps/api/planos-pagamento-compras/1
 
 'Content-Type'='application/json'
 <pre>

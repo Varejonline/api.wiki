@@ -2,7 +2,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 
 ### URL
 
-PUT https://www.vpsa.com.br/apps/api/terceiros/:id_terceiro
+PUT https://integrador.varejonline.com.br/apps/api/terceiros/:id_terceiro
 
 ### Parâmetros
 Envie um JSON no corpo da requisição, contendo:
@@ -40,7 +40,7 @@ Requisição inválida:
 
 ### Exemplo
 
-PUT https://www.vpsa.com.br/apps/api/terceiros/:id_terceiro
+PUT https://integrador.varejonline.com.br/apps/api/terceiros/:id_terceiro
 
 'Content-Type'='application/json'
 

@@ -2,9 +2,9 @@ Lista todos os cupons fiscais emitidos pela empresa.
 
 ### URLs
 
-GET https://www.vpsa.com.br/apps/api/cupons-fiscais-emitidos
+GET https://integrador.varejonline.com.br/apps/api/cupons-fiscais-emitidos
 
-GET https://www.vpsa.com.br/apps/api/cupons-fiscais-emitidos/:id
+GET https://integrador.varejonline.com.br/apps/api/cupons-fiscais-emitidos/:id
 
 ### Parâmetros
 
@@ -48,7 +48,7 @@ Estrutura comum para tributos:
 
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/cupons-fiscais-emitidos
+GET https://integrador.varejonline.com.br/apps/api/cupons-fiscais-emitidos
 
 <pre>
 [

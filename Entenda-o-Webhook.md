@@ -7,7 +7,7 @@ O webhook pode ser utilizado para que sejam recebidas notificações de alteraç
 Para subscrever seu aplicativo em algum evento, uma nova API de manutenção de webhooks foi criada. Nela, é possível criar, alterar e remover webhooks. Cada webhook tem como escopo a base Varejonline do token de acesso utilizado em sua configuração. Ou seja, ao se subscrever em um webhook com determinado token de acesso, obtido via oauth, o aplicativo será notificado sobre as modificações realizadas na base Varejonline do usuário associado ao token.
 
 ## Como subscrever?
-Deve ser utilizado o mesmo procedimento para consumo de qualquer _endpoint_ da API Varejonline. Para manutenção dos webhooks, foram disponibilizados quatro endpoints (GET, POST, PUT e DELETE) no endereço: https://www.vpsa.com.br/apps/api/webhook
+Deve ser utilizado o mesmo procedimento para consumo de qualquer _endpoint_ da API Varejonline. Para manutenção dos webhooks, foram disponibilizados quatro endpoints (GET, POST, PUT e DELETE) no endereço: https://integrador.varejonline.com.br/apps/api/webhook
 
 **Eventos Disponíveis:**
 
@@ -50,7 +50,7 @@ Ao cadastrar ou alterar um webhook, o atributo types deve ser um array de string
 
 ### GET 
 
-URL: https://www.vpsa.com.br/apps/api/webhook/:id
+URL: https://integrador.varejonline.com.br/apps/api/webhook/:id
 
 Utilizado para obter um webhook previamente cadastrado.
 
@@ -82,7 +82,7 @@ Retorna um JSON com as informações do webhook buscado:
 
 ### POST 
 
-URL: https://www.vpsa.com.br/apps/api/webhook
+URL: https://integrador.varejonline.com.br/apps/api/webhook
 
 Content-Type = application/json
 
@@ -116,7 +116,7 @@ Retorna um JSON com informações sobre o resultado da operação realizada, con
 
 ### PUT
 
-URL: https://www.vpsa.com.br/apps/api/webhook/:id
+URL: https://integrador.varejonline.com.br/apps/api/webhook/:id
 
 Content-Type = application/json
 
@@ -153,7 +153,7 @@ Retorna um JSON com informações sobre o resultado da operação realizada, con
 
 ### DELETE 
 
-URL: https://www.vpsa.com.br/apps/api/webhook/:id
+URL: https://integrador.varejonline.com.br/apps/api/webhook/:id
 
 Utilizado para remover um webhook em uma base Varejonline e assim, deixar de ser notificado sobre ocorrências nos objetos associados ao evento. 
 

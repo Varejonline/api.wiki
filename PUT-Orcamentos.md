@@ -1,6 +1,6 @@
 ### URL
 
-PUT https://www.vpsa.com.br/apps/api/orcamentos
+PUT https://integrador.varejonline.com.br/apps/api/orcamentos
 
 ### Parâmetros
 
@@ -42,7 +42,7 @@ Requisição inválida:
 
 ### Exemplo
 
-PUT https://www.vpsa.com.br/apps/api/orcamentos
+PUT https://integrador.varejonline.com.br/apps/api/orcamentos
 
 'Content-Type'='application/json'
 <pre>

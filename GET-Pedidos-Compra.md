@@ -1,8 +1,8 @@
 ### URLs
 
-GET https://www.vpsa.com.br/apps/api/pedidos-compra
+GET https://integrador.varejonline.com.br/apps/api/pedidos-compra
 
-GET https://www.vpsa.com.br/apps/api/pedidos-compra/:id
+GET https://integrador.varejonline.com.br/apps/api/pedidos-compra/:id
 
 ### Parâmetros
 
@@ -63,7 +63,7 @@ GET https://www.vpsa.com.br/apps/api/pedidos-compra/:id
 
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/pedidos
+GET https://integrador.varejonline.com.br/apps/api/pedidos
 
 <pre>
 [

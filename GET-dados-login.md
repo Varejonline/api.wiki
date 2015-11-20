@@ -2,7 +2,7 @@ Esta API traz informações sobre o usuário logado e sobre a empresa, cliente d
 
 ### URL
 
-GET https://www.vpsa.com.br/apps/api/dados-login
+GET https://integrador.varejonline.com.br/apps/api/dados-login
 
 ### Retorno
 
@@ -19,7 +19,7 @@ GET https://www.vpsa.com.br/apps/api/dados-login
 
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/dados-login
+GET https://integrador.varejonline.com.br/apps/api/dados-login
 
 <pre>
 {

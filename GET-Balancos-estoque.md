@@ -2,7 +2,7 @@ Balanço de estoque é o aferimento da quantidade em estoque físico real com a 
 
 ### URLs
 
-GET https://www.vpsa.com.br/apps/api/balancos-estoque
+GET https://integrador.varejonline.com.br/apps/api/balancos-estoque
 
 ### Parâmetros
 
@@ -24,7 +24,7 @@ GET https://www.vpsa.com.br/apps/api/balancos-estoque
 
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/balancos-estoque?entidade=1
+GET https://integrador.varejonline.com.br/apps/api/balancos-estoque?entidade=1
 
 <pre>
 [

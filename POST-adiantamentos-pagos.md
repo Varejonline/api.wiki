@@ -1,6 +1,6 @@
 ### URL
 
-POST https://www.vpsa.com.br/apps/api/adiantamentos-pagos
+POST https://integrador.varejonline.com.br/apps/api/adiantamentos-pagos
 
 ### Parâmetros
 
@@ -22,7 +22,7 @@ Requisição inválida:
 
 ### Exemplo
 
-POST https://www.vpsa.com.br/apps/api/adiantamentos-pagos
+POST https://integrador.varejonline.com.br/apps/api/adiantamentos-pagos
 
 'Content-Type'='application/json'
 

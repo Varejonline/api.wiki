@@ -1,6 +1,6 @@
 ### URLs
 
-PUT https://www.vpsa.com.br/apps/api/produtos/:id_produto
+PUT https://integrador.varejonline.com.br/apps/api/produtos/:id_produto
 
 ### Parâmetros
 Envie um JSON no corpo da requisição, contendo:
@@ -52,7 +52,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 
 ### Exemplo
 
-PUT https://www.vpsa.com.br/apps/api/produtos/1
+PUT https://integrador.varejonline.com.br/apps/api/produtos/1
 
 Atualização de um produto simples ou base de grade. No caso de um produto base de grade, os campos padrões serão replicados aos itens da grade (Todos exceto: codigoBarras, codigoInterno, ativo, preco, codigoSistema, custoReferencial, listPrecoCusto e urlsFotosProduto).
 <pre>
@@ -104,7 +104,7 @@ Atualização de um produto simples ou base de grade. No caso de um produto base
 
 Atualização de um item de grade. Somente serão atualizados os campos: codigoBarras, codigoInterno, ativo, preco, codigoSistema, custoReferencial, listPrecoCusto e urlsFotosProduto. Os demais serão utilizado apenas para validação.
 
-PUT https://www.vpsa.com.br/apps/api/produtos/2
+PUT https://integrador.varejonline.com.br/apps/api/produtos/2
 
 <pre>
    {

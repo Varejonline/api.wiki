@@ -1,6 +1,6 @@
 ### URLs
 
-POST https://www.vpsa.com.br/apps/api/produtos
+POST https://integrador.varejonline.com.br/apps/api/produtos
 
 ### Parâmetros
 Envie um JSON no corpo da requisição, contendo:
@@ -51,7 +51,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 
 ### Exemplo
 
-POST https://www.vpsa.com.br/apps/api/produtos
+POST https://integrador.varejonline.com.br/apps/api/produtos
 
 <pre>
    {

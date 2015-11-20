@@ -2,9 +2,9 @@ Negociações de Cartão são qualquer negociação feita com a operadora de car
 
 ### URLs
 
-GET https://www.vpsa.com.br/apps/api/negociacoes-cartao
+GET https://integrador.varejonline.com.br/apps/api/negociacoes-cartao
 
-GET https://www.vpsa.com.br/apps/api/negociacoes-cartao/:id
+GET https://integrador.varejonline.com.br/apps/api/negociacoes-cartao/:id
 
 ### Parâmetros
 
@@ -37,7 +37,7 @@ GET https://www.vpsa.com.br/apps/api/negociacoes-cartao/:id
 
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/negociacoes-cartao?tipoCartao=DEBITO
+GET https://integrador.varejonline.com.br/apps/api/negociacoes-cartao?tipoCartao=DEBITO
 
 <pre>
 [

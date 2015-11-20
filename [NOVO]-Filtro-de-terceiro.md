@@ -6,13 +6,13 @@ Por padrão, se não forem informado este parâmetro, o Varejonline trará os re
 ## Exemplos de uso
 Busca da primeira página
 
-GET https://www.vpsa.com.br/apps/api/pedidos/?terceiro=1
+GET https://integrador.varejonline.com.br/apps/api/pedidos/?terceiro=1
 
 >Essa busca trará os resultados somente dos pedidos deste terceiro.
 
 
 Busca sem informar parâmetros
 
-GET https://www.vpsa.com.br/apps/api/pedidos
+GET https://integrador.varejonline.com.br/apps/api/pedidos
 
 >Como não foi informado o terceiro, o Varejonline trará os pedidos de todos os terceiros.

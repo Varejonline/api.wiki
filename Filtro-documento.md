@@ -4,4 +4,4 @@ Para informar o número do documento na busca de terceiros:
 
 ###Exemplos de uso
 
-GET [https://www.vpsa.com.br/apps/api/terceiros?documento=64.033.248/0001-31](https://www.vpsa.com.br/apps/api/terceiros?documento=64.033.248/0001-31)
+GET [https://integrador.varejonline.com.br/apps/api/terceiros?documento=64.033.248/0001-31](https://integrador.varejonline.com.br/apps/api/terceiros?documento=64.033.248/0001-31)

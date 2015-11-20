@@ -1,6 +1,6 @@
 ### URL
 
-POST https://www.vpsa.com.br/apps/api/saidas/movimentacao-propria
+POST https://integrador.varejonline.com.br/apps/api/saidas/movimentacao-propria
 
 ### Parâmetros
 
@@ -29,7 +29,7 @@ Requisição inválida:
 
 ### Exemplo
 
-POST https://www.vpsa.com.br/apps/api/saidas/movimentacao-propria
+POST https://integrador.varejonline.com.br/apps/api/saidas/movimentacao-propria
 
 'Content-Type'='application/json'
 <pre>

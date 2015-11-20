@@ -1,6 +1,6 @@
 ### URL
 
-PUT https://www.vpsa.com.br/apps/api/categorias-produto/:id_categoria_produto
+PUT https://integrador.varejonline.com.br/apps/api/categorias-produto/:id_categoria_produto
 
 ### Parâmetros
 
@@ -22,7 +22,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 
 ### Exemplo
 
-PUT https://www.vpsa.com.br/apps/api/categorias-produto/1
+PUT https://integrador.varejonline.com.br/apps/api/categorias-produto/1
 
 'Content-Type'='application/json'
 

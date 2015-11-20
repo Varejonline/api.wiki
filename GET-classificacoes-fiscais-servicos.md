@@ -1,6 +1,6 @@
 ### URLs
 
-GET https://www.vpsa.com.br/apps/api/classificacoes-fiscais/servicos
+GET https://integrador.varejonline.com.br/apps/api/classificacoes-fiscais/servicos
 
 ### Parâmetros
 
@@ -30,7 +30,7 @@ Estrutura comum para os tributos das classificações fiscais:
 
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/classificacoes-fiscais-servicos
+GET https://integrador.varejonline.com.br/apps/api/classificacoes-fiscais-servicos
 
 <pre>
 [

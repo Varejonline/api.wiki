@@ -1,6 +1,6 @@
 ### URL
 
-POST https://www.vpsa.com.br/apps/api/pedidos
+POST https://integrador.varejonline.com.br/apps/api/pedidos
 
 ### Parâmetros
 
@@ -42,7 +42,7 @@ Requisição inválida:
 
 ### Exemplo
 
-POST https://www.vpsa.com.br/apps/api/pedidos
+POST https://integrador.varejonline.com.br/apps/api/pedidos
 
 'Content-Type'='application/json'
 <pre>

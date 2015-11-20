@@ -1,6 +1,6 @@
 ### URL
 
-GET https://www.vpsa.com.br/apps/api/planos-gerenciais/:id/demonstrativo-contabil
+GET https://integrador.varejonline.com.br/apps/api/planos-gerenciais/:id/demonstrativo-contabil
 
 ### Parâmetros
 
@@ -17,7 +17,7 @@ GET https://www.vpsa.com.br/apps/api/planos-gerenciais/:id/demonstrativo-contabi
 
 ### Exemplo
 
-GET https://www.vpsa.com.br/apps/api/planos-gerenciais/1/demonstrativo-contabil
+GET https://integrador.varejonline.com.br/apps/api/planos-gerenciais/1/demonstrativo-contabil
 
 <pre>
 [
