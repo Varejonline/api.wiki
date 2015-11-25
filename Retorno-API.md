@@ -36,12 +36,6 @@ _Produto_
 manualmente.
 * **41:** Não foram informadas categorias para todos os níveis cadastrados no sistema.
 
-_Grade_
-* **32:** Grade sem id.
-* **33:** Grade sem nome.
-* **34:** Grade sem atributos.
-* **35:** Grade com atributo inexistente.
-
 _Categoria_
 * **51:** Categoria sem nome.
 * **52:** Categoria com unidade inválida.
