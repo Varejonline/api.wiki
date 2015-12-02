@@ -72,7 +72,8 @@ POST https://integrador.varejonline.com.br/apps/api/pedidos-compra
          },
          "quantidade":10,
          "valorDesconto":1,
-         "valorUnitario":5
+         "valorUnitario":5,
+         "idOperacao":20
       }
    ]
 }
