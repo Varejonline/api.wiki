@@ -25,6 +25,7 @@ Envie um JSON no corpo da requisição, contendo:
  * **quantidade:** quantidade de produtos (decimal)
  * **valorDesconto:** valor de desconto no produto (decimal)
  * **valorUnitario:** valor unitário do produto (decimal)
+ * **idOperacao:** valor que indica o id operação de compra do produto, conforme a lista a seguir (long) [veja a lista de operações] (Operações de Compra)
 
 ### Retorno
 
@@ -71,6 +72,7 @@ PUT https://integrador.varejonline.com.br/apps/api/pedidos-compra/1
          "quantidade":10,
          "valorDesconto":1,
          "valorUnitario":5,
+         "idOperacao":20
       }
    ]
 }
