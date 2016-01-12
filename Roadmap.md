@@ -2,7 +2,7 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API.
 
 **Descontinuação de atributos:**
 
-* [GET Categorias Produto](/Varejonline/api/wiki/GET%20categorias-produto) **(Prazo para adequação: 18/01/2015)**
+* [GET Categorias Produto](/Varejonline/api/wiki/GET%20categorias-produto) **(Prazo para adequação: 20/01/2015)**
  * categoriaPai: O atributo será removido
 
 * [GET Orcamentos](/Varejonline/api/wiki/GET Orcamentos) **(Prazo para adequação: 01/12/2015)**
