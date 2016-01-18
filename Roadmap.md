@@ -2,6 +2,9 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API.
 
 **Descontinuação de atributos:**
 
+* [GET Pedidos Compra](/Varejonline/api/wiki/GET Pedidos Compra) **(Prazo para adequação: 20/01/2016)**
+ * operacao: Será substituído pelo campo idOperacao.
+
 * [GET Categorias Produto](/Varejonline/api/wiki/GET%20categorias-produto) **(Prazo para adequação: 20/01/2015)**
  * categoriaPai: O atributo será removido
 
@@ -36,3 +39,4 @@ Acompanhe este Roadmap e prepare-se para as atualizações da API.
 
 * [GET Contas Pagar](/Varejonline/api/wiki/GET Contas pagar) **(Prazo para adequação: 02/11/2015)**
  * outros: Será substituído pelos campos renegociacao, saldoDevedor, baixaContabil e adiantamentoRecebido.
+
