@@ -54,7 +54,7 @@ GET https://integrador.varejonline.com.br/apps/api/pedidos-compra/:id
  * **valorICMSST:** valor do ICMS ST aplicado ao item (decimal)
  * **valorPis:** valor do PIS aplicado ao item (decimal)
  * **valorCofins:** valor do cofins aplicado ao item (decimal)
- * **operacao:** valor que indica o id operação de compra do produto, conforme a lista a seguir (long) [veja a lista de operações] (Operações de Compra)
+ * **idOperacao:** valor que indica o id operação de compra do produto, conforme a lista a seguir (long) [veja a lista de operações] (Operações de Compra)
  * **quantidadeRecebida:** quantidade que já foi recebida deste produto no pedido de compras (decimal)
 * **parcelas:** lista de parcelas do pagamento do pedido de compras:
  * **numeroParcela:** numero da parcel (long)
@@ -105,7 +105,7 @@ GET https://integrador.varejonline.com.br/apps/api/pedidos
             "valorICMSST":0.00,
             "valorPis":800.00,
             "valorCofins":1200.00,
-            "operacao":1,
+            "idOperacao":1,
             "quantidadeRecebida":20
          }
       ],
