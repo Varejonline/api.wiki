@@ -19,7 +19,7 @@ Envie um JSON no corpo da requisição, contendo:
  * **numero:** número do endereço (string)
  * **bairro:** bairro do endereço (string)
  * **complemento:** complemento do endereço (string)
- * **cep:** CEP do endereço (string)
+ * **cep:** CEP do endereço sem máscara (string)
  * **codigoIBGECidade:** código do IBGE da cidade (string)
  * **tipoEndereco:** tipo de endereço (string). Exemplos: ENREDECO_CORRESPONDENCIA. [Veja a lista completa] (Tipos-de-Endereço)
 * **telefones:** lista de telefones do terceiro, contendo:
