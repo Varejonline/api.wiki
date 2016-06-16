@@ -6,6 +6,7 @@ _Erros Comuns_
 * **1:** Erro genérico.
 * **3:** Objeto nulo.
 * **42:** Objeto já existe.
+* **43:** Objeto bloqueado para edição.
 
 
 _Produto_
