@@ -39,6 +39,7 @@ GET https://integrador.varejonline.com.br/apps/api/cupons-fiscais-emitidos/:id
  * **pis:** dados do PIS aplicado ao item (segue a estrutura comum abaixo)
  * **icmssn:** dados do ICMSSN aplicado ao item (segue a estrutura comum abaixo)
  * **icmsst:** dados do ICMSST aplicado ao item (segue a estrutura comum abaixo)
+* **nomeTerminal:** nome do terminal
 
 Estrutura comum para tributos:
    * **base:** valor da base de cálculo do tributo (decimal)
