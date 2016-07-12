@@ -2,9 +2,7 @@ Alguns serviços da API retornam recursos que estão relacionados a entidades es
 
 <incluir explicação do conceito "entidade" no Varejonline>
 
-Por exemplo, o recurso Produto retorna a "quantidadeEmEstoque" e o "valorTotalEmEstoque" relativos às entidades informadas como parâmetro da requisição. Este é um exemplo de serviço onde o filtro de entidades influencia o conteúdo dos recursos informados.
-
-Um outro exemplo é o recurso Pedido, neste existe o campo idEntidade no objeto de retorno, portanto são retornados apenas os pedidos das entidades informadas como parâmetro da requisição. Neste caso, o filtro de entidades está influenciando quais recursos são retornados e não o conteúdo destes.
+Um exemplo é o recurso Pedido, neste existe o campo idEntidade no objeto de retorno, portanto são retornados apenas os pedidos das entidades informadas como parâmetro da requisição. Neste caso, o filtro de entidades está influenciando quais recursos são retornados e não o conteúdo destes.
 
 Para informar as entidades desejadas em uma requisição, basta informar um parâmetro:
 
