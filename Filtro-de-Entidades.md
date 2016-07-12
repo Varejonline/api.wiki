@@ -12,9 +12,6 @@ Por padrão, se não for informado o parâmetro, o Varejonline assumirá que se 
 
 ### Exemplos de uso
 
-GET https://integrador.varejonline.com.br/apps/api/produtos/?entidades=1,3,6
->Essa busca retornará os produtos com "quantidadeEmEstoque" e "valorTotalEmEstoque" relativos às entidades com ids 1, 3 e 6.
-
 GET https://integrador.varejonline.com.br/apps/api/pedidos/?entidades=3,4,5
 >Essa busca trará os pedidos das entidades 3, 4 e 5 apenas.
 
