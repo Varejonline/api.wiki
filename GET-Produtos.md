@@ -59,6 +59,7 @@ GET https://integrador.varejonline.com.br/apps/api/produtos/:id
  * **id:** id do produto pai (long)
  * **codigoSistema:** Código do sistema para o produto pai (string)
  * **nome:** Nome do produto pai (string)
+* **urlsFotosProduto:** Lista com os endereços (https) das imagens associadas a mercadoria (Array String)
 
 ### Exemplo
 
@@ -113,7 +114,11 @@ GET https://integrador.varejonline.com.br/apps/api/produtos
             "entidade":2,
             "precoCusto":32.02
          }
-      ] 
+      ],
+      "urlsFotosProduto":[
+         "https://uploader-vpsa-store.s3.amazonaws.com/df9b08f3-d441-44af-8684-a37813f18ee0.png",
+         "https://uploader-vpsa-store.s3.amazonaws.com/b5afee84-ba5f-44d1-be4f-48856d7a65a7.png"
+      ]
    },
    {
       "id":242,
@@ -177,7 +182,11 @@ GET https://integrador.varejonline.com.br/apps/api/produtos
             "entidade":2,
             "precoCusto":22.02
          }
-      ] 
+      ],
+      "urlsFotosProduto":[
+         "https://uploader-vpsa-store.s3.amazonaws.com/df9b08f3-d441-44af-8684-a37813f18ee0.png",
+         "https://uploader-vpsa-store.s3.amazonaws.com/b5afee84-ba5f-44d1-be4f-48856d7a65a7.png"
+      ]
    }
 ]
 </pre>
