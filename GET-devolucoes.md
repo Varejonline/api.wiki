@@ -11,8 +11,8 @@ GET https://integrador.varejonline.com.br/apps/api/devolucoes/:id
 * **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
 * **desde:** [veja o filtro de datas] (Filtro-de-Datas)
 * **ate:** [veja o filtro de datas] (Filtro-de-Datas)
-* **produto:** id do produto devolvido (long)
 * **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+* **produto:** id do produto devolvido (long)
 
 ### Retorno
 
