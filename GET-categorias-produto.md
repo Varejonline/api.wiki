@@ -14,7 +14,7 @@ GET https://integrador.varejonline.com.br/apps/api/categorias-produto/:id
 
 * **id:** id da categoria de produto (long)
 * **ativo:** indica se a categoria de produto está ativa ou não (boolean)
-* **dataAlteracao:** última data de alteração da categoria de produto, no formato dd-mm-aaaa hh:mi:ss (string)
+* **dataAlteracao:** última data de alteração da categoria de produto, no formato dd-mm-aaaa hh:mm:ss (string)
 * **nome:** nome da categoria de produto (string)
 * **origem:** número de 0 a 7 que representa a origem do produto segundo a receita federal (long) [veja a lista de Origens] (Origens)
 * **unidade:** sigla da unidade de venda sugerida aos produtos associados com a categoria (string)
