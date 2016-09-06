@@ -16,7 +16,7 @@ GET https://integrador.varejonline.com.br/apps/api/entradas/:id
 * **id:** identificador da entrada (long)
 * **idEntidade:** identificador da entidade onde ocorreu a entrada (long)
 * **tipoEntrada:** identificador do tipo da entrada: TRANSFERENCIA, PRODUTO_COMPOSTO, COMPRA, DEVOLUCAO_VENDA, SALDO_INICIAL, ENTRADA_PRODUTOS, AJUSTE_ESTOQUE, ENTRADA_DIVERSA(string)
-* **data:** data em que a entrada foi efetuada, no formato dd-mm-aaaa(string)
+* **data:** data em que a entrada foi efetuada (string dd-mm-aaaa hh:mm:ss)
 * **numeroDocumento:** número do documento associado com a entrada (string)
 * **valorTotal:** valor total da entrada(decimal)
 * **itensDisponiveis:** lista de itens disponíveis da entrada, cada um contendo:
@@ -71,7 +71,7 @@ GET https://integrador.varejonline.com.br/apps/api/entradas?entidades=1
    {
       "id":1,
       "tipoEntrada": "COMPRA",
-      "data":”01-01-2013”,
+      "data":”01-01-2013 23:59:59”,
       "idTerceiro":1,
       "nomeTerceiro":”DIVERSOS”,
       "nomeDocumento":”Nota Fiscal”,
@@ -124,7 +124,7 @@ GET https://integrador.varejonline.com.br/apps/api/entradas?entidades=1
    },   
    {
       "id":3,
-      "data":”15-12-2012”,
+      "data":”15-12-2012 23:59:59”,
       "idTerceiro":1,
       "tipoEntrada": "TRANSFERENCIA",
       "nomeTerceiro":”DIVERSOS”,
