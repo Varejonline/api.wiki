@@ -12,11 +12,12 @@ GET https://integrador.varejonline.com.br/apps/api/devolucoes/:id
 * **desde:** [veja o filtro de datas] (Filtro-de-Datas)
 * **ate:** [veja o filtro de datas] (Filtro-de-Datas)
 * **produto:** id do produto devolvido (long)
+* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
 
 ### Retorno
 
 * **id:** id da devolução (long)
-* **data:** data de realização da devolução (string)
+* **data:** data de realização da devolução (string dd-mm-aaaa hh:mm:ss)
 * **idEntidade:** id da entidade à qual a devolução pertence (long)
 * **idTerceiro:** id do terceiro que realizou a devolução (long)
 * **idPedidoOrigem:** id do pedido de venda do item que foi devolvido (long) **(DEPRECATED)**
@@ -35,7 +36,7 @@ GET https://integrador.varejonline.com.br/apps/api/devolucoes
 [ 
    { 
       "id":1, 
-      "data":"14-05-2013", 
+      "data":"14-05-2013 23:59:59", 
       "idEntidade":10, 
       "idTerceiro":1, 
       "idPedidoOrigem":1813, 
@@ -51,7 +52,7 @@ GET https://integrador.varejonline.com.br/apps/api/devolucoes
    }, 
    { 
       "id":2, 
-      "data":"15-05-2013", 
+      "data":"14-05-2013 23:59:59", 
       "idEntidade":8, 
       "idTerceiro":1, 
       "idPedidoOrigem":464, 
