@@ -25,6 +25,7 @@ GET https://integrador.varejonline.com.br/apps/api/terceiros/:id
 * **documento:** cpf ou cnpj do terceiro formatado (string)
 * **emails:** lista de emails do terceiro (string)
 * **rg:** número do RG do terceiro. Retornado apenas para terceiros Pessoa Física, se existir (string)
+* **tipoPessoa:** Define se a Pessoa é Física (PF), Jurídica (PJ), Física Estrangeiro (PF_ESTRANGEIRO) ou Jurídica Estrangeiro (PJ_ESTRANGEIRO)
 * **dataNascimento:** data de nascimento do terceiro. Retornado apenas para terceiros Pessoa Fisica, no formato dd-mm-aaaa hh:mi:ss.
 * **ie:** número da Inscrição Estadual do terceiro. Retornado apenas para terceiros Pessoa Jurídica, se existir (string)
 * **enderecos:** lista de endereços do terceiro, contendo:
@@ -63,6 +64,7 @@ GET https://integrador.varejonline.com.br/apps/api/terceiros?classes=PRESTADOR_S
       "nome":"Empresa Exemplo",
       "nomeFantasia":"Nome Fantasia da Empresa"
       "documento":"12.123.123/0001-12",
+      "tipoPessoa":"PJ",
       "emails":[
          "contato@empresaexemplo.com.br",
          "comercial@empresaexemplo.com.br"
@@ -100,6 +102,7 @@ GET https://integrador.varejonline.com.br/apps/api/terceiros?classes=PRESTADOR_S
       "ativo":true,
       "nome":"Cliente Exemplo",
       "documento":"123.123.123-12",
+      "tipoPessoa":"PF",
       "emails":[
          "cliente@exemplo.com.br",
          "clienteexemplo@teste.com.br"
