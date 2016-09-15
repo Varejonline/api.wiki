@@ -11,7 +11,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (string) _(obrigatório)_
 * **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string) _(obrigatório)_
 * **custoReferencial:** valor referencial de qual é o custo do produto (decimal) _(obrigatório)_
-* **listPrecoCusto:** Lista de preço de Custo por Entidade
+* **listCustoReferencial:** Lista de preço de Custo por Entidade
  * **entidade:** Id da Entidade (long) _(obrigatório)_
  * **precoCusto:** Custo do produto na Entidade (decimal) _(obrigatório)_
 * **codigoNcm:** código ncm da mercadoria de acordo com a tabela da receita federal.(String) _(obrigatório)_
@@ -54,7 +54,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 
 PUT https://integrador.varejonline.com.br/apps/api/produtos/1
 
-Atualização de um produto simples ou base de grade. No caso de um produto base de grade, os campos padrões serão replicados aos itens da grade (Todos exceto: codigoBarras, codigoInterno, ativo, preco, codigoSistema, custoReferencial, listPrecoCusto e urlsFotosProduto).
+Atualização de um produto simples ou base de grade. No caso de um produto base de grade, os campos padrões serão replicados aos itens da grade (Todos exceto: codigoBarras, codigoInterno, ativo, preco, codigoSistema, custoReferencial, listCustoReferencial e urlsFotosProduto).
 <pre>
    {
       "cnpjFornecedores":["25.348.796/0001-07"],
@@ -73,7 +73,7 @@ Atualização de um produto simples ou base de grade. No caso de um produto base
       "unidade":"UNIDADE",
       "classificacao":"CONSUMO",
       "custoReferencial":30,
-      "listPrecoCusto":[
+      "listCustoReferencial":[
          {
             "entidade":1,
             "precoCusto":29.85
@@ -102,7 +102,7 @@ Atualização de um produto simples ou base de grade. No caso de um produto base
    }
 </pre>
 
-Atualização de um item de grade. Somente serão atualizados os campos: codigoBarras, codigoInterno, ativo, preco, codigoSistema, custoReferencial, listPrecoCusto e urlsFotosProduto. Os demais serão utilizado apenas para validação.
+Atualização de um item de grade. Somente serão atualizados os campos: codigoBarras, codigoInterno, ativo, preco, codigoSistema, custoReferencial, listCustoReferencial e urlsFotosProduto. Os demais serão utilizado apenas para validação.
 
 PUT https://integrador.varejonline.com.br/apps/api/produtos/2
 
@@ -124,7 +124,7 @@ PUT https://integrador.varejonline.com.br/apps/api/produtos/2
       "unidade":"UNIDADE",
       "classificacao":"REVENDA",
       "custoReferencial":28.20,
-      "listPrecoCusto":[
+      "listCustoReferencial":[
          {
             "entidade":1,
             "precoCusto":31.85
