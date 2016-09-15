@@ -14,7 +14,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (string) _(obrigatório)_
 * **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string) _(obrigatório)_
 * **custoReferencial:** valor referencial de qual é o custo do produto (decimal) _(obrigatório)_
-* **listPrecoCusto:** Lista de preço de Custo por Entidade
+* **listCustoReferencial:** Lista de preço de Custo por Entidade
  * **entidade:** Id da Entidade (long) _(obrigatório)_
  * **precoCusto:** Custo do produto na Entidade (decimal) _(obrigatório)_
 * **codigoNcm:** código ncm da mercadoria de acordo com a tabela da receita federal.(String) _(obrigatório)_
@@ -72,7 +72,7 @@ Criação de um produto simples ou base de grade:
       "unidade":"UNIDADE",
       "classificacao":"CONSUMO",
       "custoReferencial":30,
-      "listPrecoCusto":[
+      "listCustoReferencial":[
          {
             "entidade":1,
             "precoCusto":29.85
@@ -119,7 +119,7 @@ Criação de um item de grade. Nesse caso, caso exista no sistema um produto bas
       "unidade":"UNIDADE",
       "classificacao":"REVENDA",
       "custoReferencial":28.20,
-      "listPrecoCusto":[
+      "listCustoReferencial":[
          {
             "entidade":1,
             "precoCusto":31.85
