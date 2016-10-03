@@ -1,5 +1,10 @@
 Veja abaixo as últimas alteração da API:
 
+# 03/10/2016
+
+## [GET devoluções](/Varejonline/api/wiki/GET-devolucoes)
+* **tipoDevolucao:** Novo atributo que define se a devolução foi realizada no PDV (OFFLINE) ou no ERP (ONLINE)
+
 # 21/09/2015
 
 ## [GET planos pagamento](/Varejonline/api/wiki/GET%20planos%20pagamento)
