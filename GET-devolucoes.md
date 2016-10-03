@@ -16,12 +16,14 @@ GET https://integrador.varejonline.com.br/apps/api/devolucoes/:id
 
 ### Retorno
 
-* **id:** id da devolução (long)
+* **id:** id da devolução (long) 
+`Obs: São duas sequências de id (uma para devoluções ONLINE e outra para devoluções OFFLINE - vide atributo tipoDevolucao)`
 * **data:** data de realização da devolução (string dd-mm-aaaa hh:mm:ss)
 * **idEntidade:** id da entidade à qual a devolução pertence (long)
 * **idTerceiro:** id do terceiro que realizou a devolução (long)
 * **idPedidoOrigem:** id do pedido de venda do item que foi devolvido (long) **(DEPRECATED)**
 * **idEntradaGerada:** id da entrada gerada pela devolução (long)
+* **tipoDevolucao:** Define se a devolução foi ONLINE (realizada no ERP) ou OFFLINE (realizada no PDV)
 * **itensDevolvidos:** lista de itens devolvidos, cada um contendo:
 	* **idProduto:** id do produto devolvido (long)
 	* **quantidade:** quantidade devolvida do produto (decimal)
@@ -41,6 +43,7 @@ GET https://integrador.varejonline.com.br/apps/api/devolucoes
       "idTerceiro":1, 
       "idPedidoOrigem":1813, 
       "idEntradaGerada":114, 
+      "tipoDevolucao": "ONLINE",
       "itensDevolvidos":[ 
          { 
             "valor":85, 
@@ -57,6 +60,7 @@ GET https://integrador.varejonline.com.br/apps/api/devolucoes
       "idTerceiro":1, 
       "idPedidoOrigem":464, 
       "idEntradaGerada":128, 
+      "tipoDevolucao": "OFFLINE",
       "itensDevolvidos":[ 
          { 
             "valor":99, 
