@@ -6,6 +6,9 @@ Veja abaixo as últimas alteração da API:
 * Inclusão de novos atributos para exibição dos impostos da saída.
 * Controle de id para itens de venda (utilizado para vínculo com itens devolvidos no endpoint de devolução de venda)
 
+## [GET devolucoes](/Varejonline/api/wiki/GET devolucoes)
+* Inclusão do id do item devolvido na saída de origem.
+
 # 03/10/2016
 
 ## [GET devoluções](/Varejonline/api/wiki/GET-devolucoes)
