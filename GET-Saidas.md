@@ -14,60 +14,117 @@ GET https://integrador.varejonline.com.br/apps/api/saidas/:id
 ### Retorno
     
 * **id:** identificador da entrada (long)
-* **dataAlteracao:** data em que a entrada foi efetuada, no formato dd-mm-aaaa hh:mi:ss(string)
-* **cancelado:** indicador se a saida esta cancelada sim ou não(booleano)
+* **dataAlteracao:** data em que a entrada foi efetuada, no formato dd-mm-aaaa hh:mi:ss (string)
+* **cancelado:** indicador se a saida esta cancelada sim ou não (booleano)
 * **idEntidade:** identificador da entidade onde ocorreu a entrada (long)
 * **idTerceiro:** id do terceiro associado com o documento de saída (long)
-* **tipoSaida:** identificador do tipo da saida.
-* **data:** data em que a saida foi efetuada, no formato dd-mm-aaaa hh:mi:ss(string)
-* **dataEmissao:** data de emissão do documento de saídano formato dd-mm-aaaa hh:mi:ss(string)
-* **numeroDocumento:** número do documento associado com a saida(string)
+* **tipoSaida:** identificador do tipo da saída (string)
+* **data:** data em que a saida foi efetuada, no formato dd-mm-aaaa hh:mi:ss (string)
+* **dataEmissao:** data de emissão do documento de saídano formato dd-mm-aaaa hh:mi:ss (string)
+* **numeroDocumento:** número do documento associado à saída (string)
 * **valorTotal:** valor total da saida(decimal)
+* **idPedido:** id do pedido de venda associado à saída (long)
 * **mercadorias:** lista de itens disponíveis da saida, cada um contendo:
+        * **id:** id único do item vendido (long)
 	* **idProduto:** id do produto (long)
 	* **unidade:** unidade utilizada na venda (string)
 	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
 	* **valorTotal:** valor total do item (decimal)
-* **servicos:** lista de serviços prestados com a saida, cada um contendo:
-	* **idServico:** id do produto (long)
+        * **valorCusto:** custo da mercadoria vendida (decimal)
+        * **idRepresentante:** vendedor associado ao item vendido (long)
+        * **valorTotalDesconto:** valor total do desconto do item (decimal)
+        * **valorTotalPis:** valor pis (decimal)
+        * **valorTotalCofins:** valor cofins (decimal)
+        * **valorTotalFrete:** valor do frete rateado no item (decimal)
+        * **valorTotalSeguro:** valor do seguro rateado no item (decimal)
+        * **valorTotalOutros:** valor outros rateado no item (decimal)
+        * **valorTotalAcrescimo:** valor total do acréscimo no item (decimal)
+        * **valorTotalIcmsSt:** valor icms st (decimal)
+        * **valorTotalIcms:** valor icms (decimal)
+        * **valorTotalIpi:** valor ipi (decimal)
+        * **operacao:** Operação do movimento (long)
+          * **descricao:** descrição da operação (string)
+          * **idOperacao:** id da operação (long)
+* **servicos:** lista de serviços prestados na saída, cada um contendo:
+        * **id:** id único do serviço vendido (long)
+	* **idServico:** id do serviço (long)
 	* **unidade:** unidade utilizada na venda (string)
-	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
+	* **quantidade:** quantidade vendida do serviço na unidade informada (decimal)
 	* **valorTotal:** valor total do item (decimal)
+        * **idRepresentante:** vendedor associado ao serviço vendido (long)
+        * **valorTotalDesconto:** valor total do desconto do serviço (decimal)
+        * **valorTotalPis:** valor pis (decimal)
+        * **valorTotalCofins:** valor cofins (decimal)
+        * **valorTotalIss:** valor iss (decimal)
+        * **valorTotalRetencao:** valor total em retenções (decimal)
+        * **valorTotalAcrescimo:** valor total do acréscimo no item (decimal)
+        * **operacao:** Operação do movimento (long)
+          * **descricao:** descrição da operação (string)
+          * **idOperacao:** id da operação (long)
+
 ### Exemplo
 
 GET https://integrador.varejonline.com.br/apps/api/saidas?entidades=1
 
 <pre>
 [
-   {
-      "id":1,
-      "dataAlteracao":"01-01-2013",
-      "cancelado":false,
-      "tipoSaida": "VENDA_PRODUTOS",
-      "dataSaida":"01-01-2013 00:00:00",
-      "dataEmissao":"01-01-2013 00:00:00",
-      "idTerceiro":105
-      "idEntidade":2,
-      "numeroDocumento":”124578”,
-      "valorTotal":500.00,
-      "mercadorias":
-       [
-         {
-			     "idProduto":7,
-			     "unidade":"UN",
-			     "quantidade":1.00,
-                 "valorTotal":250.00
-         }
-       ],
-      "servicos":
-       [
-         {
-			     "idServico":8,
-			     "unidade":"MES",
-			     "quantidade":3.00,
-                 "valorTotal":250.00
-         }
-       ]
-   }
+    {
+        "id": 1,
+        "dataAlteracao": "01-01-2013",
+        "cancelado": false,
+        "tipoSaida": "VENDA_PRODUTOS",
+        "dataSaida": "01-01-2013 00:00:00",
+        "dataEmissao": "01-01-2013 00:00:00",
+        "idTerceiro": 105,
+        "idEntidade": 2,
+        "numeroDocumento": "124578",
+        "valorTotal": 500,
+        "idPedido": 38,
+        "mercadorias": [
+            {
+                "id": 215,
+                "valorTotal": 15.8,
+                "quantidade": 1,
+                "idProduto": 10808,
+                "valorCusto": 8.14,
+                "unidade": "UN",
+                "idRepresentante": 9,
+                "valorTotalDesconto": 0,
+                "valorTotalPis": 0,
+                "valorTotalCofins": 0,
+                "valorTotalFrete": 0,
+                "valorTotalSeguro": 0,
+                "valorTotalOutros": 0,
+                "valorTotalAcrescimo": 0,
+                "operacao": {
+                    "descricao": "Venda no módulo offline",
+                    "idOperacao": 2
+                },
+                "valorTotalIcmsSt": 0,
+                "valorTotalIcms": 2.84,
+                "valorTotalIpi": 0
+            }
+        ],
+        "servicos": [
+            {
+                "id": 32,
+                "valorTotal": 120,
+                "idServico": 64,
+                "quantidade": 1,
+                "unidade": "SV",
+                "idRepresentante": 8,
+                "valorTotalDesconto": 0,
+                "valorTotalPis": 1.98,
+                "valorTotalCofins": 9.12,
+                "valorTotalIss": 2.4,
+                "valorTotalAcrescimo": 0,
+                "operacao": {
+                    "descricao": "Prestação de serviço ISSQN",
+                    "idOperacao": 27
+                },
+                "valorTotalRetencao": 0
+            }
+        ]
+    }
 ]
 </pre>
