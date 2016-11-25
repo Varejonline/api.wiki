@@ -93,7 +93,7 @@ GET https://integrador.varejonline.com.br/apps/api/pedidos
             "produto": {
                 "id" : 245,
                 "descricao" : "Notebook Ultra Preto 2GB HD 500GB 14'",
-                "codigoSistema" : "0001.0001" 
+                "codigoSistema" : "4457.5417" 
             },
             "quantidade":20,
             "unidade":"UN",
