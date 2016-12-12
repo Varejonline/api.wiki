@@ -71,6 +71,7 @@ Endpoints de Integração
  * [GET planos-pagamento](/Varejonline/api/wiki/GET planos-pagamento)
  * [ENDPOINTS Produtos](/Varejonline/api/wiki/Endpoints-Produtos)
  * [GET representantes](/Varejonline/api/wiki/GET representantes)
+ * [GET atendimentos](/Varejonline/api/wiki/GET-Atendimentos)
  * [GET saidas](/Varejonline/api/wiki/GET saidas)
  * [GET saldos-mercadorias](/Varejonline/api/wiki/GET saldos-mercadorias)
  * [GET servicos](/Varejonline/api/wiki/GET servicos)
