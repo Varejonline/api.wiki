@@ -5,6 +5,9 @@ Veja abaixo as últimas alteração da API:
 ## [GET atendimentos](/Varejonline/api/wiki/GET atendimentos)
 * Criação do endpoint
 
+## [Coleta de Alterações](/Varejonline/api/wiki/Filtro-de-Data-Alteração)
+* Nova página explicando a utilização do filtro alteradoApos
+
 # 25/11/2016
 
 ## [GET saídas](/Varejonline/api/wiki/GET saidas)
