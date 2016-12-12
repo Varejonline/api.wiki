@@ -1,5 +1,10 @@
 Veja abaixo as últimas alteração da API:
 
+# 13/12/2016
+
+## [GET atendimentos](/Varejonline/api/wiki/GET atendimentos)
+* Criação do endpoint
+
 # 25/11/2016
 
 ## [GET saídas](/Varejonline/api/wiki/GET saidas)
