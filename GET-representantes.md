@@ -1,3 +1,7 @@
+### Definição
+
+Vendedores cadastrados no Varejonline.
+
 ### URLs
 
 GET https://integrador.varejonline.com.br/apps/api/representantes
