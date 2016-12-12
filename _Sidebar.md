@@ -6,23 +6,31 @@ Introdução
 * [Webhook](/Varejonline/api/wiki/Entenda-o-Webhook)
 
 Endpoints de Integração
-* Administrativo
+
+Administrativo
+
  * [GET dados-login](/Varejonline/api/wiki/GET-dados-login)
  * [GET empresas](/Varejonline/api/wiki/GET empresas)
  * [GET entidades](/Varejonline/api/wiki/GET entidades)
  * [GET terceiros](/Varejonline/api/wiki/GET terceiros)
  * [POST terceiros](/Varejonline/api/wiki/POST terceiros)
  * [PUT terceiros](/Varejonline/api/wiki/PUT terceiros)
-* Comercial
+
+Comercial
+
  * [GET comissao](/Varejonline/api/wiki/GET-comissao)
-* Compras
+
+Compras
+
  * [GET pedidos-compra](/Varejonline/api/wiki/GET-pedidos-compra)
  * [POST pedidos-compra](/Varejonline/api/wiki/POST-pedidos-compra)
  * [PUT pedidos-compra](/Varejonline/api/wiki/PUT-pedidos-compra)
  * [GET plano-pagamento](/Varejonline/api/wiki/GET-planos-pagamento-compras)
  * [POST plano-pagamento](/Varejonline/api/wiki/POST-planos-pagamento-compras)
  * [PUT plano-pagamento](/Varejonline/api/wiki/PUT-planos-pagamento-compras)
-* Financeiro
+
+Financeiro
+
  * [GET adiantamentos-pagos](/Varejonline/api/wiki/GET-adiantamentos-pagos)
  * [POST adiantamentos-pagos](/Varejonline/api/wiki/POST-adiantamentos-pagos)
  * [GET adiantamentos-recebidos](/Varejonline/api/wiki/GET-adiantamentos-recebidos)
@@ -41,7 +49,9 @@ Endpoints de Integração
  * [GET planos-gerenciais/:id/demonstrativo-financeiro](/Varejonline/api/wiki/GET demonstrativo-financeiro)
  * [GET previsoes](/Varejonline/api/wiki/GET-previsoes)
  * [POST provisoes](/Varejonline/api/wiki/POST-provisoes)
-* Fiscal
+
+Fiscal
+
  * [GET classificacoes-fiscais-produtos](/Varejonline/api/wiki/GET-classificacoes-fiscais-produtos)
  * [GET conhecimentos-transporte](/Varejonline/api/wiki/GET-conhecimentos-transporte)
  * [GET cupons-fiscais-emitidos](/Varejonline/api/wiki/GET-cupons-fiscais-emitidos)
@@ -49,7 +59,9 @@ Endpoints de Integração
  * [GET notas-mercadoria](/Varejonline/api/wiki/GET-notas-mercadoria)
  * [GET notas-servico](/Varejonline/api/wiki/GET-notas-servico)
  * [GET reducoes-z](/Varejonline/api/wiki/GET-reducoes-z)
-* Operacional
+
+Operacional
+
  * [GET balancos-estoque](/Varejonline/api/wiki/GET balancos-estoque)
  * [POST balancos-estoque](/Varejonline/api/wiki/POST balancos-estoque)
  * [GET classificacoes-clientes](/Varejonline/api/wiki/GET classificacoes-clientes)
@@ -84,7 +96,9 @@ Endpoints de Integração
  * [GET unidades](/Varejonline/api/wiki/GET-unidades)
  * [POST unidades](/Varejonline/api/wiki/POST-unidades)
  * [PUT unidades](/Varejonline/api/wiki/PUT-unidades)
-* Filtros Padrões
+
+Filtros Padrões
+
  * [Paginação] (/Varejonline/api/wiki/Paginação de resultados)
  * [Datas] (/Varejonline/api/wiki/Filtro-de-Datas)
  * [Entidades] (/Varejonline/api/wiki/Filtro-de-Entidades)
