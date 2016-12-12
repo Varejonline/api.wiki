@@ -99,6 +99,7 @@ Operacional
 
 Filtros Padrões
 
+ * [Coleta de Alterações](/Varejonline/api/wiki/Filtro-de-Data-Alteração)
  * [Paginação] (/Varejonline/api/wiki/Paginação de resultados)
  * [Datas] (/Varejonline/api/wiki/Filtro-de-Datas)
  * [Entidades] (/Varejonline/api/wiki/Filtro-de-Entidades)
