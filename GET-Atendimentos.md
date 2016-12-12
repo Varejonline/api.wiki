@@ -15,11 +15,13 @@ GET https://integrador.varejonline.com.br/apps/api/representantes/atendimentos/:
 * **inicio:** [veja o filtro de paginação] (Paginação de resultados)
 * **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
 * **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+* **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
 
 ### Retorno
 
 * **id:** id único do registro de atendimentos (long)
 * **representanteId:** id do [vendedor](/Varejonline/api/wiki/GET-representantes) associado aos atendimentos (long)
+* **entidadeId:** id da [entidade](/Varejonline/api/wiki/GET entidades) associada aos atendimentos (long)
 * **dataAtendimento:** Data do movimento contabilizado no formato dd-mm-aaaa (string)
 * **quantidadeAtendimento:** Quantidade de atendimentos realizados pelo vendedor na data do registro (long)
 
@@ -32,6 +34,7 @@ GET https://integrador.varejonline.com.br/apps/api/representantes/atendimentos
    {
       "id":1,
       "representanteId":1,
+      "entidadeId":1,
       "dataAtendimento":"20-01-2013 11:44:45",
       "quantidadeAtendimento":10
    }
