@@ -15,7 +15,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **valorAcrescimo:** Valor do acréscimo gerado na negociação (decimal) _(obrigatório)_
 * **valorDesconto:** Valor do desconto gerado na negociação (decimal) _(obrigatório)_
 * **valorLiquido:** Valor da soma das novas parcelas (decimal) _(obrigatório)_
-* **tipoDocumento:** tipo do documento de controle (long) _(obrigatório)_
+* **tipoDocumento:** [Tipos de documento] (/Varejonline/api/wiki/Tipos-de-Documentos-Financeiros) de controle (long) _(obrigatório)_ 
 
 ### Retorno
 
