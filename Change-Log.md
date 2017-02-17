@@ -1,5 +1,10 @@
 Veja abaixo as últimas alteração da API:
 
+# 20/02/2017
+
+## [POST renegociacao-receber](/Varejonline/api/wiki/Renegociação-Contas-Receber)
+* Renegociação de Parcelas a Receber
+
 # 13/12/2016
 
 ## [GET atendimentos](/Varejonline/api/wiki/GET atendimentos)
