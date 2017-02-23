@@ -24,7 +24,7 @@ Requisição inválida:
 
 ### Exemplo
 
-POST https://integrador.varejonline.com.br/apps/api/provisoes
+POST https://integrador.varejonline.com.br/apps/api/provisoes-contas
 
 'Content-Type'='application/json'
 
