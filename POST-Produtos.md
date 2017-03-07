@@ -25,7 +25,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **codigoSistema:** Deve ser informado quando a empresa utiliza geração de código manual (string) _(opcional)_
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal) _(opcional)_
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal) _(opcional)_
-* **mercadoriaBase:** Dados do produto pai do SKU que será criado. Obrigatório para itens de grade.
+* **produtoBase:** Dados do produto pai do SKU que será criado. Obrigatório para itens de grade.
  * **id:** id do produto pai (Long) _(opcional)_
  * **codigoSistema:** Código do sistema para o produto pai (string) _(obrigatório)_
  * **nome:** Nome do produto pai (string) _(obrigatório)_
@@ -134,7 +134,7 @@ Criação de um item de grade. Nesse caso, caso exista no sistema um produto bas
       "comissao":5.0,
       "estoqueMaximo":100,
       "estoqueMinimo":10,
-      "mercadoriaBase": {
+      "produtoBase": {
           "id":239,
           "codigoSistema":"0002",
           "nome":"CAMISETA POLO"
