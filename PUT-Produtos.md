@@ -22,7 +22,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **codigoInterno:** código interno do produto na empresa (string) _(opcional)_
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal) _(opcional)_
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal) _(opcional)_
-* **mercadoriaBase:** Dados do produto pai do SKU que será atualizado. Obrigatório para itens de grade.
+* **produtoBase:** Dados do produto pai do SKU que será atualizado. Obrigatório para itens de grade.
  * **id:** id do produto pai (Long) _(opcional)_
  * **codigoSistema:** Código do sistema para o produto pai (string) _(obrigatório)_
  * **nome:** Nome do produto pai (string) _(obrigatório)_
@@ -140,7 +140,7 @@ PUT https://integrador.varejonline.com.br/apps/api/produtos/2
       "estoqueMaximo":100,
       "estoqueMinimo":10,
       "ativo":true,
-      "mercadoriaBase": {
+      "produtoBase": {
           "id":239,
           "codigoSistema":"0002",
           "nome":"CAMISETA POLO"
