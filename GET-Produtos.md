@@ -55,7 +55,7 @@ GET https://integrador.varejonline.com.br/apps/api/produtos/:id
  * **id:** Id da Categoria (long)
  * **nome:** Nome da Categoria (string)
  * **nivel:** **Nome** do Nível onde está localizada a categoria (string)
-* **mercadoriaBase:** Dados do produto pai do SKU listado.
+* **produtoBase:** Dados do produto pai do SKU listado.
  * **id:** id do produto pai (long)
  * **codigoSistema:** Código do sistema para o produto pai (string)
  * **nome:** Nome do produto pai (string)
@@ -144,7 +144,7 @@ GET https://integrador.varejonline.com.br/apps/api/produtos
       "margemLucro":60.0,
       "estoqueMaximo":100,
       "estoqueMinimo":10,
-      "mercadoriaBase": {
+      "produtoBase": {
           "id":239,
           "codigoSistema":"0002",
           "nome":"CAMISETA POLO"
