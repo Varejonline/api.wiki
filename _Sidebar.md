@@ -93,7 +93,7 @@ Operacional
  * [PUT tabelas-preco/:id/produtos](/Varejonline/api/wiki/PUT-tabelas-preco-produtos)
  * [GET tabelas-preco/:id/servicos](/Varejonline/api/wiki/GET-tabelas-preco-servicos)
  * [PUT tabelas-preco/:id/servicos](/Varejonline/api/wiki/PUT-tabelas-preco-servicos)
- * [POST tabelas-preco] (/Varejonline/api/wiki/POST-tabelas-preco)
+ * [POST Tabela Preco](https://github.com/Varejonline/api/wiki/POST-tabelas-preco)
  * [GET unidades](/Varejonline/api/wiki/GET-unidades)
  * [POST unidades](/Varejonline/api/wiki/POST-unidades)
  * [PUT unidades](/Varejonline/api/wiki/PUT-unidades)
@@ -101,11 +101,11 @@ Operacional
 Filtros Padrões
 
  * [Coleta de Alterações](/Varejonline/api/wiki/Filtro-de-Data-Alteração)
- * [Paginação] (/Varejonline/api/wiki/Paginação-de-resultados)
- * [Datas] (/Varejonline/api/wiki/Filtro-de-Datas)
- * [Entidades] (/Varejonline/api/wiki/Filtro-de-Entidades)
+ * [Paginação de Resultados](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+ * [Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
+ * [Entidades](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
 
 Atualizações
 
-* [Change Log] (/Varejonline/api/wiki/Change-Log)
-* [Roadmap] (/Varejonline/api/wiki/Roadmap)
+* [Change Log](https://github.com/Varejonline/api/wiki/Change-Log)
+* [Roadmap](https://github.com/Varejonline/api/wiki/Roadmap)
