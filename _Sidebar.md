@@ -93,7 +93,7 @@ Operacional
  * [PUT tabelas-preco/:id/produtos](/Varejonline/api/wiki/PUT-tabelas-preco-produtos)
  * [GET tabelas-preco/:id/servicos](/Varejonline/api/wiki/GET-tabelas-preco-servicos)
  * [PUT tabelas-preco/:id/servicos](/Varejonline/api/wiki/PUT-tabelas-preco-servicos)
- * [POST tabelas-preco] (/Varejonline/api/wiki/POST-Tabelas-Preço)
+ * [POST tabelas-preco] (/Varejonline/api/wiki/POST-tabelas-preco)
  * [GET unidades](/Varejonline/api/wiki/GET-unidades)
  * [POST unidades](/Varejonline/api/wiki/POST-unidades)
  * [PUT unidades](/Varejonline/api/wiki/PUT-unidades)
