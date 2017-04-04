@@ -21,7 +21,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 Sucesso:
 * HTTP STATUS 201 – CREATED
-* Body: id da baixa das parcelas renegociadas
+* Body: id da provisão gerada
 
 Requisição inválida: 
 * HTTP STATUS 400 – BAD REQUEST
