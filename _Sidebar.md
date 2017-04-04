@@ -110,6 +110,7 @@ Filtros Padrões
  * [Paginação de Resultados](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
  * [Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
  * [Entidades](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
+ * [Filtro de CPF ou CNPJ](https://github.com/Varejonline/api/wiki/Filtro-documento)
 
 Atualizações
 
