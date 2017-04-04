@@ -63,6 +63,10 @@ Fiscal
  * [GET notas-servico](/Varejonline/api/wiki/GET-notas-servico)
  * [GET reducoes-z](/Varejonline/api/wiki/GET-reducoes-z)
 
+Contábil
+
+ * [GET lancamentos-contabeis](https://github.com/Varejonline/api/wiki/GET-Lançamentos-Contábeis)
+
 Operacional
 
  * [GET balancos-estoque](/Varejonline/api/wiki/GET-balancos-estoque)
