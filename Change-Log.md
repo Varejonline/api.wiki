@@ -1,28 +1,20 @@
 Veja abaixo as últimas alteração da API:
 
-# 20/02/2017
+# 04/04/2017
 
-## [POST renegociacao-receber](/Varejonline/api/wiki/Renegociação-Contas-Receber)
-* Renegociação de Parcelas a Receber
+## [DELETE Provisão](https://github.com/Varejonline/api/wiki/DELETE-Provisão)
+* Novo endpoint de exclusão de provisões a receber e pagar.
 
-# 13/12/2016
+## [POST renegociacao-pagar](https://github.com/Varejonline/api/wiki/Renegociação-Contas-Pagar)
+* Novo endpoint para geração de renegociação de contas a pagar.
 
-## [GET atendimentos](/Varejonline/api/wiki/GET atendimentos)
-* Criação do endpoint
+## [POST provisoes](/Varejonline/api/wiki/POST-provisoes)
+* Possibilidade de informar as parcelas customizadas.
 
-## [Coleta de Alterações](/Varejonline/api/wiki/Filtro-de-Data-Alteração)
-* Nova página explicando a utilização do filtro alteradoApos
+## [GET contas-pagar](/Varejonline/api/wiki/GET-contas-pagar)
+* Possibilidade de filtrar parcelas pelo id da provisão
+* incluído o id da provisão no retorno do endpoint
 
-# 25/11/2016
-
-## [GET saídas](/Varejonline/api/wiki/GET saidas)
-* Inclusão de novos atributos para exibição dos impostos da saída.
-* Controle de id para itens de venda (utilizado para vínculo com itens devolvidos no endpoint de devolução de venda)
-
-## [GET devolucoes](/Varejonline/api/wiki/GET devolucoes)
-* Inclusão do id do item devolvido na saída de origem.
-
-# 03/10/2016
-
-## [GET devoluções](/Varejonline/api/wiki/GET-devolucoes)
-* **tipoDevolucao:** Novo atributo que define se a devolução foi realizada no PDV (OFFLINE) ou no ERP (ONLINE)
+## [GET contas-receber](/Varejonline/api/wiki/GET-contas-receber)
+* Possibilidade de filtrar parcelas pelo id da provisão
+* incluído o id da provisão no retorno do endpoint
