@@ -14,6 +14,7 @@ GET https://integrador.varejonline.com.br/apps/api/contas-pagar/:id
 * **ate:** dataVencimento final, [veja o filtro de datas] (Filtro-de-Datas)
 * **filtrarDataPor:** especifica qual data será analizada pelos parâmetros desde e até. Este parâmetro é opcional, e pode receber os valores "dataVencimento", "dataEmissao" ou "dataBaixa". Se não for especificado o parâmetro com nenhum desses valores, por padrão o filtro desde a até será aplicado à data de vencimento da conta a pagar.
 * **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+* **idProvisao:** id da Provisão associada às parcelas buscadas.
 
 
 ### Retorno
