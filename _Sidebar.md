@@ -50,6 +50,7 @@ Financeiro
  * [GET previsoes](/Varejonline/api/wiki/GET-previsoes)
  * [POST provisoes](/Varejonline/api/wiki/POST-provisoes)
  * [POST renegociacao-receber](/Varejonline/api/wiki/Renegociação-Contas-Receber)
+ * [POST renegociacao-pagar](https://github.com/Varejonline/api/wiki/Renegociação-Contas-Pagar)
 
 Fiscal
 
