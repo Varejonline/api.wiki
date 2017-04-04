@@ -1,3 +1,8 @@
+Endpoint para geração de provisões e parcelas a pagar ou receber.
+
+A definição do tipo de provisão (pagar ou receber) é estabelecida pela configuração do lançamento padrão utilizado.
+Caso seja informado um terceiro para a provisão, o terceiro do lançamento padrão será desconsiderado. Da mesma forma, caso sejam informadas parcelas para a provisão, será desconsiderada a configuração presente no lançamento padrão.
+
 ### URL
 
 POST https://integrador.varejonline.com.br/apps/api/provisoes-contas
@@ -8,9 +13,14 @@ Envie um JSON no corpo da requisição, contendo:
 * **idLancamentoPadrao:** id do lançamento padrão em que esta provisão será baseada (long) _(obrigatório)_
 * **idEntidade:** id da entidade para a qual esta provisão será feita (long) _(obrigatório)_
 * **idTerceiro:** id do terceiro a quem se destina a provisão (long)
-* **data:**  data da provisão (string) _(obrigatório)_
+* **data:**  data da provisão 'dd-mm-aaaa' (string) _(obrigatório)_
 * **valor:**  valor da provisão (decimal) _(obrigatório)_
-* **historico:**  (string)
+* **historico:** Histórico de controle para os lançamentos contábeis (string)
+* **parcelas:** definição das parcelas da provisão (Quando definido, não é usada a configuração do lançamento padrão)
+     * **numero:** Número da parcela (long) _(obrigatório)_
+     * **valor:** Valor da parcela (decimal) _(obrigatório)_
+     * **dataVencimento:** Data de vencimento da parcela 'dd-mm-aaaa' (string) _(obrigatório)_
+
 
 ### Retorno
 
@@ -30,11 +40,23 @@ POST https://integrador.varejonline.com.br/apps/api/provisoes-contas
 
 <pre>
 {
-   "idLancamentoPadrao":3,
-   "idEntidade":1,
-   "idTerceiro":15,
-   "data":"21-10-2012",
-   "valor":123.40,
-   "historico":"histórico da provisão"
+    "data": "03-04-2017",
+    "idLancamentoPadrao": 1009,
+    "valor" : 20.0,
+    "idEntidade" : 1,
+    "idTerceiro" : 1,
+    "historico" : "Criacao de Provisao a Pagar com parcelas definidas",
+    "parcelas" : [
+        {
+            "numero" : 1,
+            "valor" : 10.00,
+            "dataVencimento" : "03/05/2017"
+        },
+        {
+            "numero" : 2,
+            "valor" : 10.00,
+            "dataVencimento" : "03/06/2017"
+        }
+    ]
 }
 </pre>
