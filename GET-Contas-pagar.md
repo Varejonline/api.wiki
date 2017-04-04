@@ -22,6 +22,7 @@ GET https://integrador.varejonline.com.br/apps/api/contas-pagar/:id
 * **id:** id da conta (long)
 * **dataAlteracao:** última data de alteração do conta a pagar, no formato dd-mm-aaaa hh:mi:ss (string)
 * **idEntidade:** id da entidade que será paga (long)
+* **idProvisao:** id da provisão associadas as parcelas
 * **idTerceiro:** id do terceiro a quem a conta será paga (long)
 * **valor:** valor da conta (decimal)
 * **dataVencimento:** data de vencimento da conta (string)
@@ -58,6 +59,7 @@ GET https://integrador.varejonline.com.br/apps/api/contas-pagar
       "id":331,
       "dataAlteração":"19-06-2012 15:28:05",
       "idEntidade":2,
+      "idProvisao": 33769,
       "idTerceiro":12,
       "valor":5734.72,
       "dataVencimento":"06-07-2012",
@@ -93,6 +95,7 @@ GET https://integrador.varejonline.com.br/apps/api/contas-pagar
       "id":332,
       "dataAlteração":"24-02-2013 08:44:11",
       "idEntidade":2,
+      "idProvisao": 33769,
       "idTerceiro":12,
       "valor":100.0,
       "dataVencimento":"06-08-2012",
