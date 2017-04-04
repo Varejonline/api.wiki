@@ -104,13 +104,20 @@ Operacional
  * [POST unidades](/Varejonline/api/wiki/POST-unidades)
  * [PUT unidades](/Varejonline/api/wiki/PUT-unidades)
 
-Filtros Padrões
+Dicas Gerais
 
  * [Coleta de Alterações](/Varejonline/api/wiki/Filtro-de-Data-Alteração)
  * [Paginação de Resultados](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
- * [Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
- * [Entidades](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
+
+Filtros Padrões
+
+ * [Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
+ * [Filtro de Entidades](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
  * [Filtro de CPF ou CNPJ](https://github.com/Varejonline/api/wiki/Filtro-documento)
+
+Tabelas Padrões
+
+ * [Tipos de Documentos](https://github.com/Varejonline/api/wiki/Tipos-de-Documentos-Financeiros)
 
 Atualizações
 
