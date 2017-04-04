@@ -49,6 +49,7 @@ Financeiro
  * [GET planos-gerenciais/:id/demonstrativo-financeiro](/Varejonline/api/wiki/GET-demonstrativo-financeiro)
  * [GET previsoes](/Varejonline/api/wiki/GET-previsoes)
  * [POST provisoes](/Varejonline/api/wiki/POST-provisoes)
+ * [DELETE Provisão](https://github.com/Varejonline/api/wiki/DELETE-Provisão)
  * [POST renegociacao-receber](/Varejonline/api/wiki/Renegociação-Contas-Receber)
  * [POST renegociacao-pagar](https://github.com/Varejonline/api/wiki/Renegociação-Contas-Pagar)
 
