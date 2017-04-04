@@ -26,7 +26,7 @@ GET https://integrador.varejonline.com.br/apps/api/lancamento-contabil
     * **classificador:** classificador completo da conta (string)
     * **acesso:** número de acesso da conta contábil (string)
     * **natureza:** natureza da conta contábil (string "CREDITO" ou "DEBITO")
-* **tipoDocumento:** Tipo de documento que gerou a operação contábil (string)
+* **tipoDocumento:** [Tipo do Documento](https://github.com/Varejonline/api/wiki/Tipos-de-Documentos-Financeiros) que gerou a operação contábil (string)
 
 ### Exemplo
 
