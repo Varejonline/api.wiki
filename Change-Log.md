@@ -1,6 +1,6 @@
 Veja abaixo as últimas alteração da API:
 
-#05/04/2017
+# 05/04/2017
 
 ## [GET lancamentos-contabeis](https://github.com/Varejonline/api/wiki/GET-Lançamentos-Contábeis)
 * Novo endpoint de coleta de lançamentos contábeis.
