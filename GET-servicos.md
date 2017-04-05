@@ -6,10 +6,10 @@ GET https://integrador.varejonline.com.br/apps/api/servicos/:id
 
 ### Parâmetros
 
-* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
-* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
+* **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **categoria:** id da categoria de serviço [veja a API de categorias de serviço] ([NOVO] GET categorias servico)
-* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+* **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 
 ### Retorno 
 
