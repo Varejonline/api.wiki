@@ -1,11 +1,11 @@
 [Home](/Varejonline/api/wiki/)
 
-Introdução
+### Introdução
 
 * [Integrando com o Varejonline](/Varejonline/api/wiki/Cadastro)
 * [Webhook](/Varejonline/api/wiki/Entenda-o-Webhook)
 
-Endpoints de Integração
+### Endpoints de Integração
 
 Administrativo
 
@@ -104,12 +104,12 @@ Operacional
  * [POST unidades](/Varejonline/api/wiki/POST-unidades)
  * [PUT unidades](/Varejonline/api/wiki/PUT-unidades)
 
-Dicas Gerais
+### Dicas Gerais
 
  * [Coleta de Alterações](/Varejonline/api/wiki/Filtro-de-Data-Alteração)
  * [Paginação de Resultados](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 
-Filtros Padrões
+### Filtros Padrões
 
  * [Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
  * [Filtro de Entidades](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
@@ -117,11 +117,11 @@ Filtros Padrões
  * [Filtro de Representantes](https://github.com/Varejonline/api/wiki/Filtro-de-Representantes)
  * [Filtro de Terceiro](https://github.com/Varejonline/api/wiki/Filtro-de-Terceiro)
 
-Tabelas Padrões
+### Tabelas Padrões
 
  * [Tipos de Documentos](https://github.com/Varejonline/api/wiki/Tipos-de-Documentos-Financeiros)
 
-Atualizações
+### Atualizações
 
 * [Change Log](https://github.com/Varejonline/api/wiki/Change-Log)
 * [Roadmap](https://github.com/Varejonline/api/wiki/Roadmap)
