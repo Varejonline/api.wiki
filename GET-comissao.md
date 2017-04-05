@@ -6,10 +6,10 @@ GET https://integrador.varejonline.com.br/apps/api/comissao
 
 ### Parâmetros
 
-* **desde:** Data de início considerado na filtragem das vendas associadas à apuração, [veja o filtro de datas] (Filtro-de-Datas) [Obrigatório]
-* **ate:** Data de fim considerado na filtragem das vendas associadas à apuração, [veja o filtro de datas] (Filtro-de-Datas) [Obrigatório]
-* **representantes:** Lista de representantes que realizaram as vendas associadas à apuração [veja como funciona este filtro] (Filtro-de-Representantes)
-* **entidades:** Lista de entidades onde foram realizadas as vendas associadas à apuração [veja como funciona este filtro] (Filtro-de-Entidades)
+* **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas) (Obrigatório)
+* **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas) (Obrigatório)
+* **representantes:** [Lista de Representantes](https://github.com/Varejonline/api/wiki/Filtro-de-Representantes) que realizaram as vendas associadas à apuração 
+* **entidades:** [Lista de Entidades](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades) onde foram realizadas as vendas associadas à apuração 
 
 ### Retorno
 
