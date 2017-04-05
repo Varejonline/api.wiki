@@ -6,10 +6,12 @@ GET https://integrador.varejonline.com.br/apps/api/saidas/:id
 
 ### Parâmetros
 
-* **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
-* **desde:** [veja o filtro de datas] (Filtro-de-Datas)
-* **ate:** [veja o filtro de datas] (Filtro-de-Datas)
-* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+* **entidades:** [Veja como Funciona este Filtro](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
+* **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
+* **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
+* **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 
 ### Retorno
     
