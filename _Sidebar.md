@@ -114,6 +114,7 @@ Filtros Padrões
  * [Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
  * [Filtro de Entidades](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
  * [Filtro de CPF ou CNPJ](https://github.com/Varejonline/api/wiki/Filtro-documento)
+ * [Filtro de Representantes](https://github.com/Varejonline/api/wiki/Filtro-de-Representantes)
 
 Tabelas Padrões
 
