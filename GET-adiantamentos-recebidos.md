@@ -6,12 +6,12 @@ GET https://integrador.varejonline.com.br/apps/api/adiantamentos-recebidos/:id
 
 ### Parâmetros
 
-* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
-* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
-* **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
+* **entidades:** [Veja como Funciona este Filtro](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
+* **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
+* **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 * **terceiro:** parâmetro de filtragem de adiantamentos por terceiro (long)
-* **desde:** Data de início considerado na filtragem dos adiantamentos, [veja o filtro de datas] (Filtro-de-Datas) 
-* **ate:** Data de fim considerado na filtragem dos adiantamentos, [veja o filtro de datas] (Filtro-de-Datas) 
 * **tipo:** Tipo do adiantamento recebido buscado (1 - Cliente, 2 - Fornecedor, 3 - Funcionário, 4 - Sócio) (int)
 
 ### Retorno
