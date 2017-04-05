@@ -7,9 +7,9 @@ GET https://integrador.varejonline.com.br/apps/api/boletos/:id
 
 ### Parâmetros
 
-* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
-* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
-* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+* **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 * **idCarteiraCobranca:** id da carteira de cobrança utilizada para emitir o boleto
 * **idContaReceber:** id do conta a receber para o qual o boleto foi emitido
 
