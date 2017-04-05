@@ -17,7 +17,7 @@ GET https://integrador.varejonline.com.br/apps/api/produtos/:id
 * **codigoInterno:** Retorna o produto que utiliza esse Código Interno.
 * **codigoSistema:** Retorna o produto que utiliza esse Código Sistema.
 
-###Retorno 
+### Retorno 
 
 * **id:** id do produto (long)
 * **ativo:** indica se o produto está ativo ou não (boolean)
