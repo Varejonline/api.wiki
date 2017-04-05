@@ -9,7 +9,7 @@ Para informar o período desejado, basta incluir na requisição o seguintes par
 
 Serão retornados registros que foram criados ou alterados com uma data (e horário) maior ou igual à informada.
 
-##Exemplos de uso
+## Exemplos de uso
 
 GET [https://integrador.varejonline.com.br/apps/api/produtos?alteradoApos=01/12/2016 12:00:00](https://integrador.varejonline.com.br/apps/api/produtos?alteradoApos=01/12/2016 12:00:00)
 
