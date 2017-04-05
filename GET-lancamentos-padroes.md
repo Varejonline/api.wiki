@@ -7,10 +7,9 @@ GET https://integrador.varejonline.com.br/apps/api/lancamentos-padroes/:id
 ### Parâmetros
 
 * **tipo:** tipo de provisão desejada (string). Veja os tipos possíveis na descrição do retorno abaixo.
-* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
-* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
-* **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
-
+* **entidades:** [Veja como Funciona este Filtro](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
+* **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 ### Retorno
 
 * **id:** id do lançamento padrão (long)
