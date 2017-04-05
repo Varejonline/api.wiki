@@ -7,10 +7,10 @@ GET https://integrador.varejonline.com.br/apps/api/saldos-mercadorias
 ### Parâmetros
 
 * **produtos:** lista de ids dos produtos cujos saldos se deseja obter, separados por vírgula
-* **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
-* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
-* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
-* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+* **entidades:** [Veja como Funciona este Filtro](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
+* **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 * **data:** data de referência para o saldo. Se não for informada, será retornado o saldo na data atual.
 
 ### Retorno
