@@ -6,11 +6,11 @@ GET https://integrador.varejonline.com.br/apps/api/produtos/:id
 
 ### Parâmetros
 
-* **inicio:** [veja o filtro de paginação] ([NOVO] Paginação de resultados)
-* **quantidade:** [veja o filtro de paginação] ([NOVO] Paginação de resultados)
-* **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
-* **categoria:** id da categoria de produto [veja a API de categorias de produto] (GET-categorias-produto)
-* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+* **entidades:** [Veja como Funciona este Filtro](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
+* **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
+* **categoria:** id da [categoria do produto](https://github.com/Varejonline/api/wiki/GET-categorias-produto)
 * **produtoBase:** Retorna os produtos que utilizam esse id de produto base.
 * **descricao:** Retorna os produtos contém essa String na descrição.
 * **codigoBarras:** Retorna o produto que utiliza esse Código de Barras.
