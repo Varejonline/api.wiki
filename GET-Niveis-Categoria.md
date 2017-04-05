@@ -6,9 +6,9 @@ GET https://integrador.varejonline.com.br/apps/api/niveis-categoria-produto/:id
 
 ### Parâmetros
 
-* **inicio:** [veja o filtro de paginação] (%5BNOVO%5D-Pagina%C3%A7%C3%A3o-de-resultados-(N%C3%ADveis-de-Categoria))
-* **quantidade:** [veja o filtro de paginação] (%5BNOVO%5D-Pagina%C3%A7%C3%A3o-de-resultados-(N%C3%ADveis-de-Categoria))
-* **alteradoApos:** [veja como funciona este filtro] (%5BNOVO%5D-Filtro-de-Data-Alteração)
+* **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 
 ### Retorno
 
