@@ -6,9 +6,9 @@ GET https://integrador.varejonline.com.br/apps/api/planos-pagamento/:id
 
 ### Parâmetros
 
-* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
-* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
-* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+* **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 * **documentoTerceiro:** Busca o plano de pagamento associado ao cliente do CNPJ informado. 
 
 
