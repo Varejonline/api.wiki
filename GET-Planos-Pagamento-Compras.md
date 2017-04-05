@@ -7,11 +7,11 @@ GET https://integrador.varejonline.com.br/apps/api/planos-pagamento-compras/:id
 
 ### Parâmetros
 
-* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
-* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
-* **desde:** [veja o filtro de datas] (Filtro-de-Datas)
-* **ate:** [veja o filtro de datas] (Filtro-de-Datas)
-* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+* **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
+* **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
+* **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 * **descricao:** descricao do Plano de Pagamento
 
 
