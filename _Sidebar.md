@@ -31,10 +31,10 @@ Compras
 
 Financeiro
 
- * [GET adiantamentos-pagos](/Varejonline/api/wiki/GET-adiantamentos-pagos)
- * [POST adiantamentos-pagos](/Varejonline/api/wiki/POST-adiantamentos-pagos)
- * [GET adiantamentos-recebidos](/Varejonline/api/wiki/GET-adiantamentos-recebidos)
- * [POST adiantamentos-recebidos](/Varejonline/api/wiki/POST-adiantamentos-recebidos)
+ * [GET adiantamento-pagos](/Varejonline/api/wiki/GET-adiantamentos-pagos)
+ * [POST adiantamento-pagos](/Varejonline/api/wiki/POST-adiantamentos-pagos)
+ * [GET adiantamento-receb.](/Varejonline/api/wiki/GET-adiantamentos-recebidos)
+ * [POST adiantamento-receb.](/Varejonline/api/wiki/POST-adiantamentos-recebidos)
  * [POST baixas](/Varejonline/api/wiki/POST-baixas)
  * [GET boletos](/Varejonline/api/wiki/GET-boletos)
  * [POST boletos](/Varejonline/api/wiki/POST-boletos)
