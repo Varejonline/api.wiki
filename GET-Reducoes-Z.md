@@ -6,13 +6,13 @@ GET https://integrador.varejonline.com.br/apps/api/reducoes-z/:id
 
 ### Parâmetros
 
-* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
-* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
-* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
-* **desde:** dataVencimento inicial, [veja o filtro de datas] (Filtro-de-Datas)
-* **ate:** dataVencimento final, [veja o filtro de datas] (Filtro-de-Datas)
+* **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
+* **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
+* **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 
-###Retorno 
+### Retorno 
 
 Sucesso:
 * **id:** id da redução z(long)
