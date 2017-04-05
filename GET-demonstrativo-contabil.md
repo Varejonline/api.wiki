@@ -5,8 +5,8 @@ GET https://integrador.varejonline.com.br/apps/api/planos-gerenciais/:id/demonst
 ### Parâmetros
 
 * **id:** id do plano gerencial do qual se deseja obter o demonstrativo (long)
-* **desde:** data inicial para cálculo do saldo contábil, [veja o filtro de datas] (Filtro-de-Datas)
-* **ate:** data final para cálculo do saldo contábil, [veja o filtro de datas] (Filtro-de-Datas)
+* **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
+* **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 * **terceiro:** terceiro a ser considerado no cálculo do valor contábil (long)
 
 ### Retorno
