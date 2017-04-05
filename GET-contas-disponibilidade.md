@@ -4,9 +4,9 @@ GET https://integrador.varejonline.com.br/apps/api/contas-disponibilidade
 
 ### Parâmetros
 
-* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
-* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
-* **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
+* **entidades:** [Veja como Funciona este Filtro](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
+* **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **data:** Situação da conta na data especificada (String). Data no formato dd-mm-aaaa.
 
 ### Retorno
