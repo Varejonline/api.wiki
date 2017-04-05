@@ -55,7 +55,7 @@ Financeiro
 
 Fiscal
 
- * [GET classificacoes-fiscais-produtos](/Varejonline/api/wiki/GET-classificacoes-fiscais-produtos)
+ * [GET classificao-produtos](/Varejonline/api/wiki/GET-classificacoes-fiscais-produtos)
  * [GET conhecimentos-transporte](/Varejonline/api/wiki/GET-conhecimentos-transporte)
  * [GET cupons-fiscais-emitidos](/Varejonline/api/wiki/GET-cupons-fiscais-emitidos)
  * [GET notas-consumo](/Varejonline/api/wiki/GET-notas-consumo)
