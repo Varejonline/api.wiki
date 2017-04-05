@@ -6,13 +6,13 @@ GET https://integrador.varejonline.com.br/apps/api/pedidos/:id
 
 ### Parâmetros
 
-* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
-* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
-* **desde:** [veja o filtro de datas] (Filtro-de-Datas)
-* **ate:** [veja o filtro de datas] (Filtro-de-Datas)
-* **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
-* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
-* **terceiro:** [veja como funciona este filtro] ([NOVO] Filtro-de-terceiro)
+* **entidades:** [Veja como Funciona este Filtro](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
+* **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
+* **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
+* **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
+* **terceiro:** [Veja o filtro de Terceiro](https://github.com/Varejonline/api/wiki/Filtro-de-Terceiro)
 
 ### Retorno
     
