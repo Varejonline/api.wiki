@@ -4,9 +4,9 @@ GET https://integrador.varejonline.com.br/apps/api/previsoes
 
 ### Parâmetros
 
-* **desde:** OBRIGATÓRIO [veja o filtro de datas] (Filtro-de-Datas)
-* **ate:** OBRIGATÓRIO [veja o filtro de datas] (Filtro-de-Datas)
-* **entidades:** [veja como funciona este filtro] (Filtro-de-Entidades)
+* **entidades:** [Veja como Funciona este Filtro](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
+* **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
+* **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 
 ### Retorno
 
