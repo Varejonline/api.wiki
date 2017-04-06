@@ -29,7 +29,7 @@ Envie um JSON no corpo da requisição, contendo:
  * **ramal:** Número do ramal (string)
 * **classes:** lista de classes às quais o terceiro pertence (string). As classes existentes são: CLIENTE, COOPERADO, ACIONISTA, FORNECEDOR, FUNCIONARIO, OUTROS, PRESTADOR_SERVICO, SOCIO_PROPRIETARIO e TECNICO.
 
-###Retorno
+### Retorno
 Sucesso:
 * HTTP STATUS 201 – CREATED
 * Body: id do terceiro gerado
