@@ -25,11 +25,16 @@ GET https://integrador.varejonline.com.br/apps/api/devolucoes/:id
 * **idEntradaGerada:** id da entrada gerada pela devolução (long)
 * **tipoDevolucao:** Define se a devolução foi ONLINE (realizada no ERP) ou OFFLINE (realizada no PDV)
 * **itensDevolvidos:** lista de itens devolvidos, cada um contendo:
-	* **idProduto:** id do produto devolvido (long)
-	* **quantidade:** quantidade devolvida do produto (decimal)
-	* **valor:** valor devolvido do produto (decimal)
-	* **idPedidoOrigem:** id do pedido de venda do item que foi devolvido (long)
-	* **idSaidaMercadoria:** id do item vendido (Id do item na [saida](/Varejonline/api/wiki/GET saidas))
+    * **produto:** dados do produto devolvido (objeto complexo)
+        * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+        * **descricao:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+        * **codigoSistema:** Código Sistema da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+        * **codigoInterno:** Código Interno da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+        * **codigoBarras:** Código de Barras da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+    * **quantidade:** quantidade devolvida do produto (decimal)
+    * **valor:** valor devolvido do produto (decimal)
+    * **idPedidoOrigem:** id do pedido de venda do item que foi devolvido (long)
+    * **idSaidaMercadoria:** id do item vendido (Id do item na [saida](/Varejonline/api/wiki/GET saidas))
 
 ### Exemplo
 
@@ -47,9 +52,15 @@ GET https://integrador.varejonline.com.br/apps/api/devolucoes
       "tipoDevolucao": "ONLINE",
       "itensDevolvidos":[ 
          { 
+           "produto": {
+               "id":9342,
+               "descricao":"BLUSA MALHA PRETA GG",
+               "codigoSistema":"0001.0001",
+               "codigoInterno":"",
+               "codigoBarras":""
+            },
             "valor":85, 
             "quantidade":1, 
-            "idProduto":55572,
             "idSaidaMercadoria": 678,
             "idPedidoOrigem":1813 
          } 
@@ -65,9 +76,15 @@ GET https://integrador.varejonline.com.br/apps/api/devolucoes
       "tipoDevolucao": "OFFLINE",
       "itensDevolvidos":[ 
          { 
+            "produto": {
+               "id":9342,
+               "descricao":"BLUSA MALHA PRETA GG",
+               "codigoSistema":"0001.0001",
+               "codigoInterno":"",
+               "codigoBarras":""
+            },
             "valor":99, 
             "quantidade":1, 
-            "idProduto":61571,
             "idSaidaMercadoria": 679,
             "idPedidoOrigem":464 
          } 
