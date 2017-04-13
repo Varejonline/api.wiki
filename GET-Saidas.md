@@ -27,7 +27,7 @@ GET https://integrador.varejonline.com.br/apps/api/saidas/:id
 * **valorTotal:** valor total da saida(decimal)
 * **idPedido:** id do pedido de venda associado à saída (long)
 * **mercadorias:** lista de itens disponíveis da saida, cada um contendo:
-        * **id:** id único do item vendido (long)
+	* **id:** id único do item vendido (long)
 	* **idProduto:** id do produto (long)
 	* **unidade:** unidade utilizada na venda (string)
 	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
@@ -48,7 +48,7 @@ GET https://integrador.varejonline.com.br/apps/api/saidas/:id
 	    * **descricao:** descrição da operação (string)
 	    * **idOperacao:** id da operação (long)
 * **servicos:** lista de serviços prestados na saída, cada um contendo:
-        * **id:** id único do serviço vendido (long)
+	* **id:** id único do serviço vendido (long)
 	* **idServico:** id do serviço (long)
 	* **unidade:** unidade utilizada na venda (string)
 	* **quantidade:** quantidade vendida do serviço na unidade informada (decimal)
