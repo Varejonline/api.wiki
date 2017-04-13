@@ -34,7 +34,7 @@ GET https://integrador.varejonline.com.br/apps/api/devolucoes/:id
     * **quantidade:** quantidade devolvida do produto (decimal)
     * **valor:** valor devolvido do produto (decimal)
     * **idPedidoOrigem:** id do pedido de venda do item que foi devolvido (long)
-    * **idSaidaMercadoria:** id do item vendido (Id do item na [saida](/Varejonline/api/wiki/GET saidas))
+    * **idSaidaMercadoria:** id do item vendido (Id do item na [saída](https://github.com/Varejonline/api/wiki/GET-Saidas))
 
 ### Exemplo
 
