@@ -12,7 +12,6 @@ GET https://integrador.varejonline.com.br/apps/api/adiantamentos-pagos/:id
 * **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 * **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 * **terceiro:** parâmetro de filtragem de adiantamentos por terceiro (long)
-* **tipo:** Tipo do adiantamento pago buscado (1 - Cliente, 2 - Fornecedor, 3 - Funcionário, 4 - Sócio) (int)
 
 ### Retorno
 
