@@ -1,4 +1,4 @@
-###Origens
+### Origens
 
 * **0:** Nacional, exceto as indicadas nos códigos 3 a 5.
 * **1:** Estrangeira - Importação direta, exceto a indicada no código 6.
