@@ -120,6 +120,7 @@ Operacional
 ### Tabelas Padrões
 
  * [Tipos de Documentos](https://github.com/Varejonline/api/wiki/Tipos-de-Documentos-Financeiros)
+ * [Origens de Mercadorias](https://github.com/Varejonline/api/wiki/Origens-de-Mercadoria)
 
 ### Atualizações
 
