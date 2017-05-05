@@ -7,7 +7,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 * **descricao:** descrição do produto (string) _(obrigatório)_
 * **classificacao:** classificação que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string) _(obrigatório)_
-* **origem:** número de 0 a 7 que representa a origem a ser sugerida aos produtos da categoria, segundo a tabela da receita federal (long) _(obrigatório)_ [veja a lista de Origens] (Origens-de-Mercadoria) 
+* **origem:** número de 0 a 7 que representa a[origem](https://github.com/Varejonline/api/wiki/Origens-de-Mercadoria) a ser sugerida aos produtos da categoria, segundo a tabela da receita federal (long) _(obrigatório)_ 
 * **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (string) _(obrigatório)_
 * **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string) _(obrigatório)_
 * **custoReferencial:** valor referencial de qual é o custo do produto (decimal) _(obrigatório)_
