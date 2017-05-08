@@ -1,5 +1,10 @@
 Veja abaixo as últimas alteração da API:
 
+# 08/05/2017
+
+## [GET Terceiros](https://github.com/Varejonline/api/wiki/GET-Terceiros)
+* Inclusão do atributo que indica o id da entidade onde ocorreu o cadastro do terceiro
+
 # 05/04/2017
 
 ## [GET lancamentos-contabeis](https://github.com/Varejonline/api/wiki/GET-Lançamentos-Contábeis)
