@@ -40,23 +40,23 @@ GET https://integrador.varejonline.com.br/apps/api/contas-receber/:id
 * **valorBaixado:** valor pago ao terceiro, caso a conta esteja baixada (decimal)
 * **dataBaixa:** data em que foi dada a baixa da conta (string)
 * **composicaoValorBaixado:** mostra como o pagamento foi dividido entre cartão, cheque, dinheiro ou outras formas de pagamento
- * **dinheiro:** valor pago em dinheiro (decimal)
- * **cheque:** detalhes do pagamento em cheque
+  * **dinheiro:** valor pago em dinheiro (decimal)
+  * **cheque:** detalhes do pagamento em cheque
      * **valor:** valor pago com cheque (decimal)
      * **dataVencimento:** data de compensação do cheque, no formato 'dd-mm-aaaa' (string)
      * **numeroCheque:** número do cheque (string)
      * **agencia:** número da agência (string)
      * **conta:** número da conta (string)
      * **banco:** número do banco (string)
- * **cartoes:** detalhes do pagamento em cartão
+  * **cartoes:** detalhes do pagamento em cartão
      * **valor:** valor pago com cartão (decimal)
      * **idNegociacao:** id da negociação do cartã (long)
      * **nsu:** NSU do pagamento com cartão (string)
      * **numParcelas:** número de parcelas utilizada na transação do cartão com a operadora (long)
- * **renegociacao:** valor baixado com renegociação(decimal) 
- * **saldoDevedor:** valor de saldo devedor(decimal) 
- * **baixaContabil:** valor baixado como baixa contábil(decimal) 
- * **adiantamentoRecebido:** valor baixado com adiantamentos(decimal)
+  * **renegociacao:** valor baixado com renegociação(decimal) 
+  * **saldoDevedor:** valor de saldo devedor(decimal) 
+  * **baixaContabil:** valor baixado como baixa contábil(decimal) 
+  * **adiantamentoRecebido:** valor baixado com adiantamentos(decimal)
 * **contaContabilCredito:** conta contabil que indica o pagamento da conta no passivo da empresa
 * **classificacoesContabeis:** classificações contábeis que indicam como a conta a pagar está distribuida nas despesas ou custos da empresa.
  * **contaContabil:** conta contabil onde foi lançado a despesa/custo(string)
