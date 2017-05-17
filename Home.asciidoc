@@ -4,7 +4,7 @@
 
 Veja como é simples consumir nossos endpoints de integração.
 
-![dfsdf](https://github.com/Varejonline/api/blob/master/images/howto.png)
+image::https://github.com/Varejonline/api/blob/master/images/howto.png[Visão da Solução]
 
 ### Por onde começar? 
 Leia os https://github.com/Varejonline/api/wiki/Cadastro[Tópicos de Inicialização]
