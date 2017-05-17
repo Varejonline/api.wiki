@@ -10,4 +10,4 @@ image::https://github.com/Varejonline/api/blob/master/images/howto.png[Visão da
 Acesse os https://github.com/Varejonline/api/wiki/Cadastro[Tópicos de Inicialização] e entenda os conceitos do OAuth e da Store Varejonline.
 
 ### Sugestões Varejonline
-Confira no menu "Dicas Gerais", os princípios de paginação de resultados e coleta de dados alterados.
+Confira no menu "Dicas Gerais", os princípios de https://github.com/Varejonline/api/wiki/Paginação-de-resultados[Paginação de Resultados] e https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração[Coleta de Dados Alterados].
