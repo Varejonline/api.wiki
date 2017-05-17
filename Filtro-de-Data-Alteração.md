@@ -11,7 +11,7 @@ Serão retornados registros que foram criados ou alterados com uma data (e horá
 
 ## Exemplos de uso
 
-GET [https://integrador.varejonline.com.br/apps/api/produtos?alteradoApos=01/12/2016 12:00:00](https://integrador.varejonline.com.br/apps/api/produtos?alteradoApos=01/12/2016 12:00:00)
+GET https://integrador.varejonline.com.br/apps/api/produtos?alteradoApos=01/12/2016%2012:00:00
 
 >A consulta retornará apenas os produtos criados ou modificados a partir do meio dia de 01/12/2016, no horário de Brasília.
 
