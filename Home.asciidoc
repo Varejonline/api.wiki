@@ -7,4 +7,4 @@ Veja como é simples consumir nossos endpoints de integração.
 image::https://github.com/Varejonline/api/blob/master/images/howto.png[Visão da Solução]
 
 ### Por onde começar? 
-Leia os https://github.com/Varejonline/api/wiki/Cadastro[Tópicos de Inicialização]
+Acesso os https://github.com/Varejonline/api/wiki/Cadastro[Tópicos de Inicialização] e entenda os conceitos do OAuth e da Store Varejonline.
