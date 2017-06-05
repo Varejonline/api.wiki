@@ -40,13 +40,16 @@ GET https://integrador.varejonline.com.br/apps/api/notas-mercadoria/:id
  * **ipi:** dados do IPI aplicado ao item (segue a estrutura comum abaixo)
  * **icmssn:** dados do ICMSSN aplicado ao item (segue a estrutura comum abaixo)
  * **icmsst:** dados do ICMSST aplicado ao item (segue a estrutura comum abaixo)
-
+ * **entradas:** lista com os [ids das entradas](https://github.com/Varejonline/api/wiki/GET-entradas) associadas à nota emitida.
+ * **saidas:** lista com os [ids das saídas](https://github.com/Varejonline/api/wiki/GET-saidas) associadas à nota emitida.
 
 Estrutura comum para tributos:
    * **base:** valor da base de cálculo do tributo (decimal)
    * **aliquota:** valor da alíquota aplicada (decimal)
    * **valor:** valor do tributo (decimal)
    * **cst:** código de situação tributária (string)
+
+Observações: A nota sempre estará associada a (uma ou mais entradas) OU (uma ou mais saídas).
 
 ### Exemplo
 
@@ -67,6 +70,7 @@ GET https://integrador.varejonline.com.br/apps/api/notas-mercadoria
       "status":"EMITIDO",
       "valorTotal":16622.20,
       "dataAlteracao":"15-10-2012",
+      "entradas": [1]
       "itens":[
          {
             "idProduto":1,
