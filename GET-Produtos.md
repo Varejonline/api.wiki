@@ -39,8 +39,8 @@ GET https://integrador.varejonline.com.br/apps/api/produtos/:id
 * **metodoControle:** método de controle de estoque do produto, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (string)
 * **permiteVenda:** indica se o produto pode ser vendido através da API de pedidos. Esta regra está relacionada à classificação do produto (boolean)
 * **listPrecoCusto:** Lista de preço de Custo por Entidade.
- * **entidade:** Id da Entidade (long)
- * **precoCusto:** Custo do produto na Entidade (decimal)
+  * **entidade:** Id da Entidade (long)
+  * **precoCusto:** Custo do produto na Entidade (decimal)
 * **preco:** Preço do Produto na tabela Padrão (decimal)
 * **descontoMaximo:** Porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal)
 * **comissao:** Comissão percentual recebida pelo representante na venda do produto (decimal)
@@ -48,17 +48,17 @@ GET https://integrador.varejonline.com.br/apps/api/produtos/:id
 * **estoqueMaximo:** Quantidade máxima de estoque produto (decimal)
 * **estoqueMinimo:** Quantidade mínima de estoque do produto (decimal)
 * **valorAtributos:** Valor dos atributos de grade configurados no SKU (Somente para itens de grade).
- * **nome:** nome do atributo da grade (string)
- * **valor:** valor do atributo para este produto (string)
- * **codigo:** código do valor do atributo (string)
+  * **nome:** nome do atributo da grade (string)
+  * **valor:** valor do atributo para este produto (string)
+  * **codigo:** código do valor do atributo (string)
 * **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto.
- * **id:** Id da Categoria (long)
- * **nome:** Nome da Categoria (string)
- * **nivel:** **Nome** do Nível onde está localizada a categoria (string)
+  * **id:** Id da Categoria (long)
+  * **nome:** Nome da Categoria (string)
+  * **nivel:** **Nome** do Nível onde está localizada a categoria (string)
 * **produtoBase:** Dados do produto pai do SKU listado.
- * **id:** id do produto pai (long)
- * **codigoSistema:** Código do sistema para o produto pai (string)
- * **nome:** Nome do produto pai (string)
+  * **id:** id do produto pai (long)
+  * **codigoSistema:** Código do sistema para o produto pai (string)
+  * **nome:** Nome do produto pai (string)
 * **urlsFotosProduto:** Lista com os endereços (https) das imagens associadas a mercadoria (Array String)
 
 ### Exemplo
