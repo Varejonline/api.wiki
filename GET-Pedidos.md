@@ -73,8 +73,8 @@ GET https://integrador.varejonline.com.br/apps/api/pedidos/:id
  * **idNotaFiscal:** id da nota fiscal (long)
  * **tipoNotaFiscal:** tipo da nota fiscal (string)
 * **valeTrocasUtilizados:** lista de vale trocas utilizados no pagamento do pedido
- * **numeroValeTroca:** numero do vale troca utilizado (string)
- * **valorUtilizado:** valor utilizado no pagamento (decimal)
+  * **numeroValeTroca:** numero do vale troca utilizado (string)
+  * **valorUtilizado:** valor utilizado no pagamento (decimal)
  
 ### Exemplo
 
