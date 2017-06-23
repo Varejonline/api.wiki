@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
+# 23/06/2017
+## [GET Produtos](https://github.com/Varejonline/api/wiki/GET-Produtos)
+* Inclusão do filtro somenteAtivos para filtrar somente produto ativos no retorno da endpoint
+
 # 08/05/2017
 
 ## [GET Terceiros](https://github.com/Varejonline/api/wiki/GET-Terceiros)
