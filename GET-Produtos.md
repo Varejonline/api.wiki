@@ -16,6 +16,7 @@ GET https://integrador.varejonline.com.br/apps/api/produtos/:id
 * **codigoBarras:** Retorna o produto que utiliza esse Código de Barras.
 * **codigoInterno:** Retorna o produto que utiliza esse Código Interno.
 * **codigoSistema:** Retorna o produto que utiliza esse Código Sistema.
+* **somenteAtivos:** Filtra somente produtos ativos (true) ou todos (false)
 
 ### Retorno 
 
