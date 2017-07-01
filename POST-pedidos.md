@@ -19,15 +19,15 @@ Envie um JSON no corpo da requisição, contendo:
 * **valorSeguro:** valor de seguro do pedido (decimal)
 * **vendaConsumidorFinal:** indica se a venda é para consumidor final. Se não informado, será considerado true. (boolean) (opcional)
 * **itens:** lista de itens do pedido, contendo:
- * **idProduto:** id do produto (long)
- * **quantidade:** quantidade do item (long)
- * **valorDesconto:** valor de desconto do item (decimal)
- * **valorUnitario:** valor unitário do item antes de ser aplicado desconto (decimal)
+  * **idProduto:** id do produto (long)
+  * **quantidade:** quantidade do item (long)
+  * **valorDesconto:** valor de desconto do item (decimal)
+  * **valorUnitario:** valor unitário do item antes de ser aplicado desconto (decimal)
 * **servicos:** lista de serviços do pedido, contendo:
- * **idServico:** id do serviço (long)
- * **quantidade:** quantidade do serviço (long)
- * **valorDesconto:** valor de desconto do serviço (decimal)
- * **valorUnitario:** valor unitário do serviço antes de ser aplicado desconto (decimal)
+  * **idServico:** id do serviço (long)
+  * **quantidade:** quantidade do serviço (long)
+  * **valorDesconto:** valor de desconto do serviço (decimal)
+  * **valorUnitario:** valor unitário do serviço antes de ser aplicado desconto (decimal)
 
 
 ### Retorno
