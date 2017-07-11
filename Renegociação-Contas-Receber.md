@@ -16,6 +16,10 @@ Envie um JSON no corpo da requisição, contendo:
 * **valorDesconto:** Valor do desconto gerado na negociação (decimal) _(obrigatório)_
 * **valorLiquido:** Valor da soma das novas parcelas (decimal) _(obrigatório)_
 * **tipoDocumento:** [Tipos de documento] (/Varejonline/api/wiki/Tipos-de-Documentos-Financeiros) de controle (long) _(obrigatório)_ 
+* **diasCarenciaMulta:** Dias de carência para início da contabilização da multa (int) _(opcional)_
+* **diasCarenciaJuros:** Dias de carência para início da contabilização dos juros (int) _(opcional)_
+* **multa:** Percentual de multa aplicado por atraso no pagamento (decimal) _(opcional)_
+* **juros:** Percentual de juros mensal aplicado por atraso no pagamento (decimal) _(opcional)_
 
 ### Retorno
 
