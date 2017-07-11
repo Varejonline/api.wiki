@@ -1,5 +1,18 @@
 Veja abaixo as últimas alteração da API:
 
+# 11/07/2017
+## [POST Renegociação Pagar](https://github.com/Varejonline/api/wiki/Renegociação-Contas-Pagar)
+* Inclusão do controle de juros e multa durante uma renegociação.
+
+## [POST Renegociação Receber](https://github.com/Varejonline/api/wiki/Renegociação-Contas-Receber)
+* Inclusão do controle de juros e multa durante uma renegociação.
+
+## [Get Contas Receber](https://github.com/Varejonline/api/wiki/GET-Contas-receber)
+* Pesquisa de Parcelas por documento do terceiro associado
+
+## [Get Contas Pagar](https://github.com/Varejonline/api/wiki/GET-Contas-pagar)
+* Pesquisa de Parcelas por documento do terceiro associado
+
 # 23/06/2017
 ## [GET Produtos](https://github.com/Varejonline/api/wiki/GET-Produtos)
 * Inclusão do filtro somenteAtivos para filtrar somente produto ativos no retorno da endpoint
