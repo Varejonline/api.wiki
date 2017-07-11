@@ -56,6 +56,10 @@ POST https://integrador.varejonline.com.br/apps/api/provisoes-contas/contas-rece
     "valorAcrescimo" : 0.00,
     "valorDesconto" : 8.89,
     "valorLiquido" : 20.00,
-    "tipoDocumento" : 25
+    "tipoDocumento" : 25,
+    "diasCarenciaMulta" : 2,
+    "diasCarenciaJuros" : 2,
+    "juros" : 4.00,
+    "multa" : 2.00
 }
 </pre>
