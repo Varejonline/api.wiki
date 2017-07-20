@@ -16,13 +16,13 @@ GET https://integrador.varejonline.com.br/apps/api/representantes/:id
 
 ### Retorno
 
-* **id:** id do representante (long)
-* **entidades:** ids das entidades do representante (array)
-* **nome:** nome do representante (string)
-* **dataAlteracao:** última data de alteração do representante, no formato dd-mm-aaaa hh:mi:ss (string)
-* **ativo:** indica se o representante está ativo sim ou não (booleano)
+* **id:** id do vendedor (long)
+* **entidades:** ids das [entidades](https://github.com/Varejonline/api/wiki/GET-entidades) do vendedor (array)
+* **nome:** nome do vendedor (string)
+* **dataAlteracao:** última data de alteração do vendedor, no formato dd-mm-aaaa hh:mi:ss (string)
+* **ativo:** indica se o vendedor está ativo sim ou não (booleano)
 * **perfilVendedor:** define o perfil do vendedor, representando seu nível de acesso. Tipos: VENDEDOR, GERENTE, CAIXA (String)
-* **terceiroId:** id do terceiro vinculado ao usuário associado ao vendedor.
+* **terceiroId:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) vinculado ao usuário associado ao vendedor.
 
 ### Exemplo
 
@@ -43,7 +43,7 @@ GET https://integrador.varejonline.com.br/apps/api/representantes
       "id":2,
       "ativo":true,
       "entidades":[5, 6, 8, 10],
-      "nome":"Segundo Representante da Silva",
+      "nome":"Segundo da Silva",
       "dataAlteracao":"20-01-2013 18:36:22",
       "perfilVendedor":"CAIXA",
       "terceiroId":102

@@ -24,7 +24,7 @@ GET https://integrador.varejonline.com.br/apps/api/pedidos/:id
 * **dataAlteracao:** última data de alteração do pedido, no formato dd-mm-aaaa hh:mi:ss (string)
 * **cancelado:** informa se o pedido está cancelado (boolean)
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o pedido pertence (long)
-* **idRepresentante:** id do [representante](https://github.com/Varejonline/api/wiki/GET-representantes) da empresa na venda (long)
+* **idRepresentante:** id do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) da empresa na venda (long)
 * **idTerceiroCliente:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) que foi o cliente na venda (long)
 * **statusConferencia:** status da conferência de caixa: 'NAO_CONFERIDO', 'CONFERIDO', 'CONFIRMADO', 'PROCESSANDO', 'CONCLUIDO', 'CONFERIDO_AUTOMATICAMENTE' e 'ERRO'  (string)
 * **planoPagamento:** [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento) utilizado na venda (string)

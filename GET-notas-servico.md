@@ -16,9 +16,9 @@ GET https://integrador.varejonline.com.br/apps/api/notas-servico/:id
 * **modelo:** modelo da nota (string). Até o momento, existe apenas o modelo: SERVICO.
 * **numeroNotafiscal:** número do documento da nota de serviço (long). 
 * **data:** data de emissão da nota (string)
-* **idTerceiroRemetente:** id do terceiro remetente da nota (long)
-* **idTerceiroDestinatario:** id do terceiro destinatário da nota (long)
-* **idEntidade:** id da entidade da nota (long)
+* **idTerceiroRemetente:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente da nota (long)
+* **idTerceiroDestinatario:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) destinatário da nota (long)
+* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) da nota (long)
 * **status:** status da nota (string). [veja os valores de status de documentos  fiscais] (Status-Documentos-Fiscais)
 * **valorTotal:** valor total da nota (decimal)
 * **itens:** lista de itens da nota

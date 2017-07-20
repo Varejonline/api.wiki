@@ -12,7 +12,7 @@ GET https://integrador.varejonline.com.br/apps/api/contas-disponibilidade
 ### Retorno
 
 * **codigo:** código identificador da conta (string)
-* **idEntidade:** id da entidade à qual a conta pertence (Long)
+* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual a conta pertence (Long)
 * **nome:** nome da conta (string)
 * **valor:** valor disponível na conta (decimal)
 * **tipo:** tipo da conta (string). Os tipos existentes são CAIXA, BANCO e APLIC FINANCEIRA

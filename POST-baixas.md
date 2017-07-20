@@ -12,7 +12,7 @@ Envie um JSON no corpo da requisição, contendo:
  * **dinheiro:** forma de pagamento em dinheiro 
 		* **valor:** valor da baixa em dinheiro (decimal)
  * **cheques:** forma de pagamento em cheques
-		* **idTerceiroTitular:** terceiro titular do cheque (long) 
+		* **idTerceiroTitular:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) titular do cheque (long) 
 		* **agencia:** agencia relacionado ao cheque  (string)
 		* **nroBanco:** numero do banco relacionado ao cheque  (string)
 		* **numeroCheque:** numero do cheque  (long)

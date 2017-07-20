@@ -15,8 +15,8 @@ GET https://integrador.varejonline.com.br/apps/api/saldos-mercadorias
 
 ### Retorno
 
-* **idEntidade:** id da entidade à qual o saldo se refere (long)
-* **idProduto:** id do produto ao qual o saldo se refere (long)
+* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o saldo se refere (long)
+* **idProduto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) ao qual o saldo se refere (long)
 * **quantidade:** quantidade em estoque do produto (decimal)
 * **dataAlteracao:** última data de alteração do saldo, no formato dd-mm-aaaa hh:mi:ss 
 * **data:** data de referência do saldo, no formato dd-mm-aaaa 

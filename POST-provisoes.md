@@ -1,7 +1,7 @@
 Endpoint para geração de provisões e parcelas a pagar ou receber.
 
 A definição do tipo de provisão (pagar ou receber) é estabelecida pela configuração do lançamento padrão utilizado.
-Caso seja informado um terceiro para a provisão, o terceiro do lançamento padrão será desconsiderado. Da mesma forma, caso sejam informadas parcelas para a provisão, será desconsiderada a configuração presente no lançamento padrão.
+Caso seja informado um [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) para a provisão, o [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) do lançamento padrão será desconsiderado. Da mesma forma, caso sejam informadas parcelas para a provisão, será desconsiderada a configuração presente no lançamento padrão.
 
 ### URL
 
@@ -11,8 +11,8 @@ POST https://integrador.varejonline.com.br/apps/api/provisoes-contas
 
 Envie um JSON no corpo da requisição, contendo:
 * **idLancamentoPadrao:** id do lançamento padrão em que esta provisão será baseada (long) _(obrigatório)_
-* **idEntidade:** id da entidade para a qual esta provisão será feita (long) _(obrigatório)_
-* **idTerceiro:** id do terceiro a quem se destina a provisão (long)
+* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) para a qual esta provisão será feita (long) _(obrigatório)_
+* **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) a quem se destina a provisão (long)
 * **data:**  data da provisão 'dd-mm-aaaa' (string) _(obrigatório)_
 * **valor:**  valor da provisão (decimal) _(obrigatório)_
 * **historico:** Histórico de controle para os lançamentos contábeis (string)

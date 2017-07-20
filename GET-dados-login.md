@@ -11,8 +11,8 @@ GET https://integrador.varejonline.com.br/apps/api/dados-login
  * **login:** login do usuário (string)
  * **nome:** nome do usuário (string)
  * **admin:** indica se o usuário é o adminstrador da empresa (boolean)
- * **idTerceiro:** id do terceiro relacionado ao usuário (long)
- * **idRepresentante:** id do representante, informado apenas se o usuário logado for um representante (long)
+ * **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) relacionado ao usuário (long)
+ * **idRepresentante:** id do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes), informado apenas se o usuário logado for um [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) (long)
 * **empresa:** 
  * **cnpj:** CNPJ da empresa em que o usuário logou (string)
  * **nomeFantasia:** nome fantasia da empresa em que o usuário logou (string)

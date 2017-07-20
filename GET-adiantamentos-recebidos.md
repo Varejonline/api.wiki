@@ -11,13 +11,13 @@ GET https://integrador.varejonline.com.br/apps/api/adiantamentos-recebidos/:id
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 * **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
-* **terceiro:** parâmetro de filtragem de adiantamentos por terceiro (long)
+* **terceiro:** parâmetro de filtragem de adiantamentos por [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
 
 ### Retorno
 
 * **id:** id do adiantamento (long)
-* **idEntidade:** id da entidade do adiantamento (long)
-* **idTerceiro:** id do terceiro do adiantamento (long)
+* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) do adiantamento (long)
+* **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) do adiantamento (long)
 * **disponivel:** chave para verificar se o adiantamento pode ser utilizado (boolean)
 * **excluido:** chave para verificar se o adiantamento foi excluído (boolean)
 * **valorTotal:** valor total (valor de criação) do adiantamento (decimal)

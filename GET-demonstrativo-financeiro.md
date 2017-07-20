@@ -7,7 +7,7 @@ GET https://integrador.varejonline.com.br/apps/api/planos-gerenciais/:id/demonst
 * **id:** id do plano gerencial do qual se deseja obter o demonstrativo (long)
 * **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 * **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
-* **terceiro:** terceiro a ser considerado no cálculo do valor financeiro (long)
+* **terceiro:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) a ser considerado no cálculo do valor financeiro (long)
 
 ### Retorno
 

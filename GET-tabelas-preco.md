@@ -15,7 +15,7 @@ GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/:id
 
 * **id:** id da tabela de preços (long). A tabela de ID "1" é sempre a tabela padrão do sistema.
 * **nome:** nome da tabela de preços (String)
-* **idsEntidades:** ids das entidades para as quais a tabela de preços é válida (array)
+* **idsEntidades:** ids das [entidades](https://github.com/Varejonline/api/wiki/GET-entidades) para as quais a tabela de preços é válida (array)
 * **idsClassificacoesClientes:** ids das classificações de cliente para as quais a tabela de preços é válida (array)
 * **disponivel:** indica se a tabela de preços está disponível para uso no momento da consulta. As tabelas de preços podem ter uma vigência configurável, podendo estar disponíveis apenas entre datas específicas ou durante um período específico do dia (boolean)
 

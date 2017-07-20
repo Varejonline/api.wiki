@@ -15,10 +15,10 @@ Envie um JSON no corpo da requisição, contendo:
 * **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string) _(obrigatório)_
 * **custoReferencial:** valor referencial de qual é o custo do produto (decimal) _(obrigatório)_
 * **listCustoReferencial:** Lista de preço de Custo por Entidade
- * **entidade:** Id da Entidade (long) _(obrigatório)_
- * **precoCusto:** Custo do produto na Entidade (decimal) _(obrigatório)_
+ * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long) _(obrigatório)_
+ * **precoCusto:** Custo do produto na [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (decimal) _(obrigatório)_
 * **codigoNcm:** código ncm da mercadoria de acordo com a tabela da receita federal.(String) _(obrigatório)_
-* **cnpjFornecedores:** lista com o CNPJ dos terceiros que são fornecedores do produto  (lista - String) _(opcional)_ - O fornecedor deve estar previamente cadastrado no sistema.
+* **cnpjFornecedores:** lista com o CNPJ dos [terceiros](https://github.com/Varejonline/api/wiki/GET-terceiros) que são fornecedores do produto  (lista - String) _(opcional)_ - O fornecedor deve estar previamente cadastrado no sistema.
 * **especificacao:** texto contendo uma especificação para o produto (string) _(opcional)_
 * **codigoBarras:** código de barras do produto (string) _(opcional)_
 * **codigoInterno:** código interno do produto na empresa (string) _(opcional)_
@@ -42,7 +42,7 @@ Caso a classificação do produto seja INDUSTRIALIZACAO_PROPRIA ou COMERCIALIZAC
 Caso não seja, os mesmos não devem ser preenchidos com qualquer valor diferente de zero. 
 
 * **descontoMaximo:** porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal) _(opcional)_
-* **comissao:** comissão percentual recebida pelo representante na venda do produto (decimal) OPCIONAL
+* **comissao:** comissão percentual recebida pelo [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) na venda do produto (decimal) OPCIONAL
 * **preco:** preço padrão do produto (decimal) OPCIONAL
 
 ### Retorno

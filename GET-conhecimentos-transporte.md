@@ -21,8 +21,8 @@ GET https://integrador.varejonline.com.br/apps/api/conhecimentos-transporte/:id
 * **notaMercadoriaOriginaria:** id da nota de mercadoria originária do documento de conhecimento de transporte, que pode ser consultada no GET Notas Mercadoria
 * **modalidadeFrete:** Modalidade de frete utilizado para o conhecimento de transporte que representa o responsável pelo transporte. (string) Os valores disponíveis são SEM_FRETE, POR_DESTINATARIO, POR_EMITENTE, POR_TERCEIRO.
 * **data:** data de emissão do conhecimento de transporte (string)
-* **idTerceiroRemetente:** id do terceiro remetente (long)
-* **idTerceiroDestinatario:** id do terceiro destinatário (long)
+* **idTerceiroRemetente:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente (long)
+* **idTerceiroDestinatario:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) destinatário (long)
 * **status:** status do conhecimento de transporte (string). [veja os valores de status de documentos  fiscais] (Status-Documentos-Fiscais)
 * **cfop:** código CFOP da operação (integer)
 * **valorTotal:** valor total do conhecimento de transporte (decimal)

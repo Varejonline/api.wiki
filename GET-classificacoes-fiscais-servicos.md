@@ -13,7 +13,7 @@ GET https://integrador.varejonline.com.br/apps/api/classificacoes-fiscais/servic
 
 ### Retorno
 
-* **idEntidade:** id da Entidade para qual se aplica a classificação fiscal (long)
+* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) para qual se aplica a classificação fiscal (long)
 * **uf:** sigla do estado do participante (remetente ou destinatário) onde se aplica a carga tributária retornada na clasisficação fiscal (string)
 * **idServico:** id do serviço para qual se aplica a classificação fiscal (long)
 * **cfop:** código CFOP da operação (integer)

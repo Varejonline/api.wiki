@@ -23,8 +23,8 @@ GET https://integrador.varejonline.com.br/apps/api/negociacoes-cartao/:id
 * **operadora:** nome da operadora de cartão associado a negociação de cartão (string)
 * **bandeira:** nome da bandeira do cartão associado a negociação de cartão (string) [veja os tipos de bandeira disponíveis] (Bandeiras-de-Cartao)
 * **tipoCartao:** tipo do cartão cadastrado na negociação de cartão (string). Os valores disponíveis são: CREDITO, DEBITO, OUTROS.
-* **idTerceiro:** id do terceiro da negociação do cartão (long)
-* **entidades:** ids das entidades da negociação do cartão (array)
+* **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) da negociação do cartão (long)
+* **entidades:** ids das [entidades](https://github.com/Varejonline/api/wiki/GET-entidades) da negociação do cartão (array)
 * **vigencias:** lista as vigências cadastrados na negociação do cartão
  * **dataVigencia:** data de vigência da negociação do cartão, no formato dd-mm-aaaa hh:mi:ss 
  * **tarifaOperacao:** valor tarifa operacional da vigência (decimal)

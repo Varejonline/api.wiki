@@ -15,15 +15,15 @@ GET https://integrador.varejonline.com.br/apps/api/contas-receber/:id
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 * **filtroData:** especifica qual data será analizada pelos parâmetros desde e até. Este parâmetro é opcional, e pode receber os valores "dataVencimento", "dataEmissao" ou "dataBaixa". Se não for especificado o parâmetro com nenhum desses valores, por padrão o filtro desde a até será aplicado à data de vencimento da conta a receber.
 * **idProvisao:** id da provisão associada às parcelas buscadas.
-* **documentoTerceiro:** Filtra apenas parcelas associadas ao terceiro do CPF ou CNPJ informado.
+* **documentoTerceiro:** Filtra apenas parcelas associadas ao [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) do CPF ou CNPJ informado.
 
 ### Retorno
 
 * **id:** id da conta (long)
 * **dataAlteração:** última data de alteração do conta a pagar, no formato dd-mm-aaaa hh:mi:ss (string)
-* **idEntidade:** id da entidade que será paga (long)
+* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) que será paga (long)
 * **idProvisao:** id da provisão associadas as parcelas
-* **idTerceiro:** id do terceiro a quem a conta será paga (long)
+* **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) a quem a conta será paga (long)
 * **valor:** valor da conta (decimal)
 * **dataVencimento:** data de vencimento da conta (string)
 * **dataEmissao:** data de emissão da conta a receber (string)
@@ -38,7 +38,7 @@ GET https://integrador.varejonline.com.br/apps/api/contas-receber/:id
 * **numeroDocumento:** número de documento da conta (string)
 * **tipoDocumento:** tipo de documento da conta (string)
 * **baixada:** indica se já foi dada a baixa da conta (boolean)
-* **valorBaixado:** valor pago ao terceiro, caso a conta esteja baixada (decimal)
+* **valorBaixado:** valor pago ao [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros), caso a conta esteja baixada (decimal)
 * **dataBaixa:** data em que foi dada a baixa da conta (string)
 * **composicaoValorBaixado:** mostra como o pagamento foi dividido entre cartão, cheque, dinheiro ou outras formas de pagamento
   * **dinheiro:** valor pago em dinheiro (decimal)

@@ -16,7 +16,7 @@ GET https://integrador.varejonline.com.br/apps/api/unidades/:id
 * **nome:** nome da unidade (string)
 * **sigla:** sigla da unidade (string)
 * **ativo:** indica se a unidade está ativa ou não (boolean)
-* **dataAlteracao:** última data de alteração do representante, no formato dd-mm-aaaa hh:mi:ss (string)
+* **dataAlteracao:** última data de alteração da unidade, no formato dd-mm-aaaa hh:mi:ss (string)
 
 ### Exemplo
 

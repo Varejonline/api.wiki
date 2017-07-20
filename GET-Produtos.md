@@ -39,12 +39,12 @@ GET https://integrador.varejonline.com.br/apps/api/produtos/:id
 * **codigoNcm:** código do NCM( Nomenclature Comum Mercosul) que identifica a natureza do produto (string)
 * **metodoControle:** método de controle de estoque do produto, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (string)
 * **permiteVenda:** indica se o produto pode ser vendido através da API de pedidos. Esta regra está relacionada à classificação do produto (boolean)
-* **listPrecoCusto:** Lista de preço de Custo por Entidade.
-  * **entidade:** Id da Entidade (long)
-  * **precoCusto:** Custo do produto na Entidade (decimal)
+* **listPrecoCusto:** Lista de preço de Custo por [entidade](https://github.com/Varejonline/api/wiki/GET-entidades).
+  * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long)
+  * **precoCusto:** Custo do produto na [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (decimal)
 * **preco:** Preço do Produto na tabela Padrão (decimal)
 * **descontoMaximo:** Porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal)
-* **comissao:** Comissão percentual recebida pelo representante na venda do produto (decimal)
+* **comissao:** Comissão percentual recebida pelo [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) na venda do produto (decimal)
 * **margemLucro:** Margem percentual de lucro obtida na venda do produto (decimal)
 * **estoqueMaximo:** Quantidade máxima de estoque produto (decimal)
 * **estoqueMinimo:** Quantidade mínima de estoque do produto (decimal)

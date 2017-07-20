@@ -20,7 +20,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **tipoPlanoPagamento:**  id do plano de pagamento (long)
 * **produtos:** lista de produtos do pedido de compra, contendo:
  * **produto:**
-      * **id:** id do produto
+      * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
       * **codigoSistema:** código de sistema do produto.
  * **quantidade:** quantidade de produtos (decimal)
  * **valorDesconto:** valor de desconto no produto (decimal)

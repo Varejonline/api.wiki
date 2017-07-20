@@ -8,7 +8,7 @@ POST https://integrador.varejonline.com.br/apps/api/balancos-estoque
 
 * **id:** identificador do balanço de estoque (long)
 * **contagens:** lista de produtos relacionados ao balanço de estoque, contendo:
-	* **idProduto:** id do produto (long)
+	* **idProduto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
 	* **quantidade:** quantidade da contagem de mercadorias realizadas (decimal)
 
 ### Retorno

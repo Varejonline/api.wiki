@@ -16,7 +16,7 @@ Sucesso:
 * **id:** id da configuração de venda(long)
 * **inicio:** indica, caso exista, o início do período de vigência da configuração de venda no formato dd-mm-aaaa hh:mi:ss
 * **fim:** indica, caso exista, o fim do período de vigência da configuração de venda no formato dd-mm-aaaa hh:mi:ss
-* **entidades:** ids das entidades para as quais a configuração de venda é válida (array)
+* **entidades:** ids das [entidades](https://github.com/Varejonline/api/wiki/GET-entidades) para as quais a configuração de venda é válida (array)
 * **classificacoesClientes:** ids das classificações de cliente para as quais a configuração de venda é válida (array)
 * **planosPagamento:** ids dos planos de pagamento para os quais a configuração de venda é válida (array)
 * **permanente:** indica se a configuração de venda é permanentemente válida, ou então se só é válida para um determinado período(boolean)

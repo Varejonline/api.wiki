@@ -20,8 +20,8 @@ GET https://integrador.varejonline.com.br/apps/api/lancamentos-padroes/:id
 * **diaVencimento:** dia do mês em que cada parcela irá vencer (integer)
 * **contasDebito:** lista de contas debitadas pelas provisões (string)
 * **contasCredito:** lista de contas creditadas pelas provisões (string)
-* **idsEntidades:** lista de ids das entidades às quais o lançamento padrão pertence (long)
-* **idTerceiro:** id do terceiro a quem se destina a provisão (long)
+* **idsEntidades:** lista de ids das [entidades](https://github.com/Varejonline/api/wiki/GET-entidades) às quais o lançamento padrão pertence (long)
+* **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) a quem se destina a provisão (long)
 
 ### Exemplo
 

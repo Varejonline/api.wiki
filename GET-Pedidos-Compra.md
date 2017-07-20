@@ -26,11 +26,11 @@ GET https://integrador.varejonline.com.br/apps/api/pedidos-compra/:id
 * **status:** status do pedido de compras. Pode receber os valores ABERTO, CANCELADO, ATENDIDO ou EM_ANDAMENTO, PARCIALMENTE_ATENDIDO (string)
 * **previsaoEntrega:** data de previsão de entrega do pedido, no formato dd-mm-aaaa (string)
 * **limiteEntrega:** data de limite de entrega do pedido, no formato dd-mm-aaaa (string)
-* **idEntidade:** id da entidade à qual o pedido pertence (long)
-* **nomeEntidade:** nome da entidade do pedido de compra (string)
-* **idFornecedor:** id do terceiro fornecedor do pedido de compra (long)
-* **cnpjFornecedor:** documento do terceiro fornecedor do pedido de compra (string)
-* **nomeFornecedor:** nome do terceiro fornecedor do pedido de compra (string)
+* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o pedido pertence (long)
+* **nomeEntidade:** nome da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) do pedido de compra (string)
+* **idFornecedor:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) fornecedor do pedido de compra (long)
+* **cnpjFornecedor:** documento do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) fornecedor do pedido de compra (string)
+* **nomeFornecedor:** nome do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) fornecedor do pedido de compra (string)
 * **idUsuario:** id do usuário do pedido de compra (long)
 * **nomeUsuario:** nome do usuário do pedido de compra (string)
 * **observacao:** observações incluídas no pedido de compra (string)
@@ -40,7 +40,7 @@ GET https://integrador.varejonline.com.br/apps/api/pedidos-compra/:id
 * **valorTotal:** valor total do pedido de compra(decimal)
 * **itens:** lista de itens do pedido, cada um contendo:
  * **produto:**
-     * **id:** id do produto
+     * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
      * **codigoSistema:** código de sistema do produto.
      * **descricao:** descrição do produto.
  * **codigo:** código do produto levando em consideração a lógica de precedência (string)

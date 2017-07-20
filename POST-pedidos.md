@@ -9,10 +9,10 @@ Envie um JSON no corpo da requisição, contendo:
 * **numeroPedidoCliente:** número do referência do pedido de venda utilizado pelo cliente (string) (opcional)
 * **data:** data de criação do pedido (string)
 * **horario:** horário de criação do pedido, no formato hh:mm:ss (string)
-* **idEntidade:** id da entidade utlizada (long)
+* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utlizada (long)
 * **idPlanoPagamento:** id do plano de pagamento utilizado (long). Utilizar a API https://github.com/Varejonline/api/wiki/GET%20planos-pagamento para obter o id do Plano de Pagamentos.
-* **idRepresentante:** id to representante utilizado (long)
-* **idTerceiro:** id to terceiro utilizado (long)
+* **idRepresentante:** id to [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) utilizado (long)
+* **idTerceiro:** id to [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (long)
 * **observacao:** observações do pedido (string) (opcional)
 * **valorFrete:** valor de frete do pedido (decimal)
 * **valorOutros:** valor de outros do pedido (decimal)

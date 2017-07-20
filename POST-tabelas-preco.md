@@ -6,7 +6,7 @@ POST https://integrador.varejonline.com.br/apps/api/tabelas-preco
 Envie um JSON no corpo da requisição, contendo:
 
 * **nome:** Nome da tabela de preço
-* **idsEntidades:** Entidades da tabela de preço
+* **idsEntidades:** [Entidade](https://github.com/Varejonline/api/wiki/GET-entidades) da tabela de preço
 * **disponivel:** Informa se a tabela estará disponível. Ex.: false para indisponível e true para disponível.
 * **idsClassificacoesClientes:** Classificações da tabela de preço
 * **permanente:** Informa se é uma tabela permanente. Ex.: false para não permanente e true para permanente.

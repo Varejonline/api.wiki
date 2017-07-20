@@ -6,15 +6,15 @@ GET https://integrador.varejonline.com.br/apps/api/balancos-estoque
 
 ### Parâmetros
 
-* **entidade:** id da entidade da qual se deseja obter os balanços de estoque.
+* **entidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) da qual se deseja obter os balanços de estoque.
 
 ### Retorno
 
 * **id:** identificador do balanço de estoque (long)
-* **idEntidade:** identificador da entidade na qual o balanço de estoque se refere (long)
+* **idEntidade:** identificador da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) na qual o balanço de estoque se refere (long)
 * **descricao:** descricao do balanço de estoque (string)
 * **contagens:** lista de produtos relacionados ao balanço de estoque, contendo:
-	* **idProduto:** id do produto (long)
+	* **idProduto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
 	* **quantidade:** quantidade da contagem de mercadorias realizadas (decimal)
 	* **codigoEAN:** informação de codigo EAN da mercadoria (string)
 	* **descricao:** nome da mercadoria (string)

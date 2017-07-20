@@ -6,7 +6,7 @@ POST https://integrador.varejonline.com.br/apps/api/adiantamentos-recebidos
 
 Envie um JSON no corpo da requisição, contendo:
 * **data:** data de criação do adiantamento (string) _(obrigatório)_
-* **idTerceiro:** id do terceiro do adiantamento (long) _(obrigatório)_
+* **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) do adiantamento (long) _(obrigatório)_
 * **codigoContaDisponibilidade:** código da disponibilidade do adiantamento (string) _(obrigatório)_
 * **valor:** valor do adiantamento (decimal) _(obrigatório)_
 

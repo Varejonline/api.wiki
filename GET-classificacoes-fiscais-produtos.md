@@ -14,9 +14,9 @@ GET https://integrador.varejonline.com.br/apps/api/classificacoes-fiscais-produt
 
 ### Retorno
 
-* **idEntidade:** id da Entidade para qual se aplica a classificação fiscal (long)
+* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) para qual se aplica a classificação fiscal (long)
 * **uf:** sigla do estado do participante (remetente ou destinatário) onde se aplica a carga tributária retornada na clasisficação fiscal (string)
-* **idProduto:** id do produto para qual se aplica a classificação fiscal (long)
+* **idProduto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) para qual se aplica a classificação fiscal (long)
 * **cfop:** código CFOP da operação (integer)
 * **idOperacao:** id da operação de entrada ou saída para qual se aplica a carga tributária retornada na classificação fiscal (long)
 * **pis:** dados do PIS aplicado ao item (segue a estrutura comum abaixo)
@@ -25,9 +25,9 @@ GET https://integrador.varejonline.com.br/apps/api/classificacoes-fiscais-produt
 * **icmssn:**  dados do ICMSSN aplicado ao item - pode opcionalmente existir somente se a classificação for de uma mercadoria (segue a estrutura comum abaixo)
 * **icmsst:** dados do ICMSST - pode opcionalmente existir somente se a classificação for de uma mercadoria 
  * **cst:** código de situação tributária  (string)
- * **base:** base de cálculo a ser aplicada na classificação fiscal do produto (decimal)
- * **aliquota:** alíquota a ser aplicada na classificação fiscal do produto (decimal)
- * **iva:** indica o índica de IVA do produto (decimal)
+ * **base:** base de cálculo a ser aplicada na classificação fiscal do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (decimal)
+ * **aliquota:** alíquota a ser aplicada na classificação fiscal do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (decimal)
+ * **iva:** indica o índica de IVA do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (decimal)
  * **pauta:**  indica se há valor de pauta de ICMSST ou não (boolean)
 
 Estrutura comum para os tributos das classificações fiscais:

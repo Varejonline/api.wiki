@@ -16,7 +16,7 @@ GET https://integrador.varejonline.com.br/apps/api/entradas/:id
 ### Retorno
     
 * **id:** identificador da entrada (long)
-* **idEntidade:** identificador da entidade onde ocorreu a entrada (long)
+* **idEntidade:** identificador da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) onde ocorreu a entrada (long)
 * **tipoEntrada:** identificador do tipo da entrada: TRANSFERENCIA, PRODUTO_COMPOSTO, COMPRA, DEVOLUCAO_VENDA, SALDO_INICIAL, ENTRADA_PRODUTOS, AJUSTE_ESTOQUE, ENTRADA_DIVERSA(string)
 * **data:** data em que a entrada foi efetuada (string dd-mm-aaaa hh:mm:ss)
 * **numeroDocumento:** número do documento associado com a entrada (string)

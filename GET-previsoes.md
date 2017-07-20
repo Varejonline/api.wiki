@@ -10,8 +10,8 @@ GET https://integrador.varejonline.com.br/apps/api/previsoes
 
 ### Retorno
 
-* **idTerceiro:** id do relacionado à previsão (long)
-* **idEntidade:** id da entidade à qual a previsão pertence (long)
+* **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) relacionado à previsão (long)
+* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual a previsão pertence (long)
 * **valor:** valor da previsão (decimal)
 * **data:** data da previsão (string)
 * **tipoDocumento:** tipo de documento da previsão (string)

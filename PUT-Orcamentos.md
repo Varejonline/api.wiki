@@ -8,12 +8,12 @@ Envie um JSON no corpo da requisição, contendo:
 
 * **id:** id do orçamento (long obrigatório) 
 * **validade:** dias de validade para o vencimento do orçamento (long obrigatório)
-* **idEntidade:** id da entidade utilizada (long obrigatório)
-* **idTerceiro:** id do terceiro utilizado (long obrigatório)
-* **idRepresentante:** id do representante utilizado (long obrigatório)
+* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long obrigatório)
+* **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (long obrigatório)
+* **idRepresentante:** id do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) utilizado (long obrigatório)
 * **itens:** lista de itens do orçamento, contendo:
    * **produto:** (obrigatório se existir itens)
-       * **id:** id do produto
+       * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
        * **codigoSistema:** código de sistema do produto.
    * **quantidade:** quantidade do item (decimal obrigatório se existir itens)
    * **valorUnitario:** valor unitário do item do orçamento (decimal obrigatório se existir itens)

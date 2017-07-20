@@ -12,7 +12,7 @@ GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/:id_tabela_prec
 
 ### Retorno
 
-* **idProduto:** id do produto (long)
+* **idProduto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
 * **preco:** preço do produto na tabela de preços (decimal)
 * **ativo:** indica se o preço do produto está ativo (boolean)
 * **dataAlteracao:** última data de alteração da tabela de preço, no formato dd-mm-aaaa hh:mi:ss (string)

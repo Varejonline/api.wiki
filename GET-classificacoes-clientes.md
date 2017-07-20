@@ -13,7 +13,7 @@ GET https://integrador.varejonline.com.br/apps/api/classificacoes-clientes/:id
 
 * **id:** id da classificação (long)
 * **nome:** nome da classificação (String)
-* **idsTerceiros:** ids dos terceiros inclusos na classificação (array) [Vide API de Terceiros]
+* **idsTerceiros:** ids dos [terceiros](https://github.com/Varejonline/api/wiki/GET-terceiros) inclusos na classificação (array) [Vide API de Terceiros]
 
 ### Exemplo
 

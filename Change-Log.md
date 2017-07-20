@@ -8,10 +8,10 @@ Veja abaixo as últimas alteração da API:
 * Inclusão do controle de juros e multa durante uma renegociação.
 
 ## [Get Contas Receber](https://github.com/Varejonline/api/wiki/GET-Contas-receber)
-* Pesquisa de Parcelas por documento do terceiro associado
+* Pesquisa de Parcelas por documento do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) associado
 
 ## [Get Contas Pagar](https://github.com/Varejonline/api/wiki/GET-Contas-pagar)
-* Pesquisa de Parcelas por documento do terceiro associado
+* Pesquisa de Parcelas por documento do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) associado
 
 # 23/06/2017
 ## [GET Produtos](https://github.com/Varejonline/api/wiki/GET-Produtos)
