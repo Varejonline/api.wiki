@@ -35,7 +35,7 @@ GET https://integrador.varejonline.com.br/apps/api/pedidos/:id
 * **valorOutros:** outros valores do pedido (decimal)
 * **observacao:** observações incluídas no pedido (string)
 * **itens:** lista de itens do pedido, cada um contendo:
-	* **idProduto:** id do[produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
+	* **idProduto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
 	* **descricao:** descrição do produto (string)
 	* **unidade:** unidade utilizada na venda (string)
 	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
@@ -57,7 +57,7 @@ GET https://integrador.varejonline.com.br/apps/api/pedidos/:id
 		* **numero:** número de série do produto (string)
 		* **dataFabricacao:** data de fabricação do produto (string)
 * **servicos:** lista de servicos vendidos no pedido, cada um contendo:
-	* **idServico:** id do[serviço](https://github.com/Varejonline/api/wiki/GET-servicos)(long)
+	* **idServico:** id do [serviço](https://github.com/Varejonline/api/wiki/GET-servicos)(long)
 	* **unidade:** unidade utilizada na venda (string)
 	* **quantidade:** quantidade vendida do serviço na unidade informada (decimal)
 	* **valorTotal:** valor total do serviço (decimal)
