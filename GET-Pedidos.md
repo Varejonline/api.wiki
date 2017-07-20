@@ -70,7 +70,7 @@ GET https://integrador.varejonline.com.br/apps/api/pedidos/:id
   * **dataVencimento:** data de vencimento da parcela (string)
   * **valor:** valor total da parcela (decimal)
 * **notasFiscais:**  lista de notas fiscais do pedido, cada uma contendo:
-  * **idNotaFiscal:** id da nota fiscal (long)
+  * **idNotaFiscal:** id da [nota fiscal](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria) (long)
   * **tipoNotaFiscal:** tipo da nota fiscal (string)
 * **valeTrocasUtilizados:** lista de vale trocas utilizados no pagamento do pedido
   * **numeroValeTroca:** numero do vale troca utilizado (string)
