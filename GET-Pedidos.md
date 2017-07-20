@@ -66,7 +66,7 @@ GET https://integrador.varejonline.com.br/apps/api/pedidos/:id
 	* **valorCOFINS:** valor do CONFINS aplicado ao serviço(decimal)
 	* **valorISS:** valor do ISS aplicado ao serviço(decimal)
 * **parcelas:** lista das parcelas do pedido, cada uma contendo:
-  * **id:** id da parcela (long)
+  * **id:** id da [parcela](https://github.com/Varejonline/api/wiki/GET-contas-receber) (long)
   * **dataVencimento:** data de vencimento da parcela (string)
   * **valor:** valor total da parcela (decimal)
 * **notasFiscais:**  lista de notas fiscais do pedido, cada uma contendo:
