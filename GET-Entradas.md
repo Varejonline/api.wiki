@@ -21,7 +21,7 @@ GET https://integrador.varejonline.com.br/apps/api/entradas/:id
 * **data:** data em que a entrada foi efetuada (string dd-mm-aaaa hh:mm:ss)
 * **numeroDocumento:** número do documento associado com a entrada (string)
 * **valorTotal:** valor total da entrada(decimal)
-* **idProvisao:** id da [provisão](https://github.com/Varejonline/api/wiki/GET-contas-pagar) a pagar associada a entrada.
+* **idProvisao:** id da [provisão](https://github.com/Varejonline/api/wiki/GET-contas-pagar) a pagar associada a entrada (long)
 * **itensDisponiveis:** lista de itens disponíveis da entrada, cada um contendo:
     * **produto:** dados do produto devolvido (objeto complexo)
         * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
