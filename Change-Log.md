@@ -1,5 +1,13 @@
 Veja abaixo as últimas alteração da API:
 
+# 25/07/2017
+## [GET Entradas](https://github.com/Varejonline/api/wiki/GET-Entradas)
+* Inclusão da Provisão a pagar associada a entrada.
+
+## [GET Saídas](https://github.com/Varejonline/api/wiki/GET-saidas)
+* Inclusão da Provisão a receber associada a entrada.
+* Inclusão dos dados da mercadoria associada ao item
+
 # 11/07/2017
 ## [POST Renegociação Pagar](https://github.com/Varejonline/api/wiki/Renegociação-Contas-Pagar)
 * Inclusão do controle de juros e multa durante uma renegociação.
