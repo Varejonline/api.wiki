@@ -26,7 +26,7 @@ GET https://integrador.varejonline.com.br/apps/api/saidas/:id
 * **numeroDocumento:** número do documento associado à saída (string)
 * **valorTotal:** valor total da saida(decimal)
 * **idPedido:** id do pedido de venda associado à saída (long)
-* **idProvisao:** id da [provisão](https://github.com/Varejonline/api/wiki/GET-contas-receber) a receber associada a saída.
+* **idProvisao:** id da [provisão](https://github.com/Varejonline/api/wiki/GET-contas-receber) a receber associada a saída (long)
 * **mercadorias:** lista de itens disponíveis da saida, cada um contendo:
 	* **id:** id único do item vendido (long)
 	* **idProduto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
