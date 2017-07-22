@@ -21,6 +21,7 @@ GET https://integrador.varejonline.com.br/apps/api/entradas/:id
 * **data:** data em que a entrada foi efetuada (string dd-mm-aaaa hh:mm:ss)
 * **numeroDocumento:** número do documento associado com a entrada (string)
 * **valorTotal:** valor total da entrada(decimal)
+* **idProvisao:** id da [provisão](https://github.com/Varejonline/api/wiki/GET-contas-pagar) a pagar associada a entrada.
 * **itensDisponiveis:** lista de itens disponíveis da entrada, cada um contendo:
     * **produto:** dados do produto devolvido (objeto complexo)
         * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
@@ -87,6 +88,7 @@ GET https://integrador.varejonline.com.br/apps/api/entradas?entidades=1
       "nomeTerceiro":”DIVERSOS”,
       "nomeDocumento":”Nota Fiscal”,
       "numeroDocumento":”124578”,
+      "idProvisao":13547,
       "itensDisponiveis":[{
             "produto": {
                 "id":9342,
@@ -153,6 +155,7 @@ GET https://integrador.varejonline.com.br/apps/api/entradas?entidades=1
       "nomeTerceiro":”DIVERSOS”,
       "nomeDocumento":”Nota Fiscal”,
       "numeroDocumento":”456789”,
+      "idProvisao":13548,
       "itensDisponiveis":[{
             "produto": {
                 "id":9342,
