@@ -29,12 +29,12 @@ GET https://integrador.varejonline.com.br/apps/api/saidas/:id
 * **idProvisao:** id da [provisão](https://github.com/Varejonline/api/wiki/GET-contas-receber) a receber associada a saída (long)
 * **mercadorias:** lista de itens disponíveis da saida, cada um contendo:
 	* **id:** id único do item vendido (long)
-        * **produto:** dados do produto devolvido (objeto complexo)
-            * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
-            * **descricao:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
-            * **codigoSistema:** Código Sistema da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
-            * **codigoInterno:** Código Interno da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
-            * **codigoBarras:** Código de Barras da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+	* **produto:** dados do produto devolvido (objeto complexo)
+		* **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+		* **descricao:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+		* **codigoSistema:** Código Sistema da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+		* **codigoInterno:** Código Interno da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+		* **codigoBarras:** Código de Barras da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
 	* **unidade:** unidade utilizada na venda (string)
 	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
 	* **valorTotal:** valor total do item (decimal)
@@ -92,8 +92,6 @@ GET https://integrador.varejonline.com.br/apps/api/saidas?entidades=1
         "mercadorias": [
             {
                 "id": 215,
-                "valorTotal": 15.8,
-                "quantidade": 1,
                 "produto": {
                     "id":9342,
                     "descricao":"BLUSA MALHA PRETA GG",
@@ -101,6 +99,8 @@ GET https://integrador.varejonline.com.br/apps/api/saidas?entidades=1
                     "codigoInterno":"",
                     "codigoBarras":""
                 },
+                "valorTotal": 15.8,
+                "quantidade": 1,
                 "valorCusto": 8.14,
                 "unidade": "UN",
                 "idRepresentante": 9,
@@ -123,8 +123,8 @@ GET https://integrador.varejonline.com.br/apps/api/saidas?entidades=1
         "servicos": [
             {
                 "id": 32,
-                "valorTotal": 120,
                 "idServico": 64,
+                "valorTotal": 120,
                 "quantidade": 1,
                 "unidade": "SV",
                 "idRepresentante": 8,
