@@ -1,6 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
-# 25/07/2017
+# 26/07/2017
+## [GET Saldos Mercadorias](https://github.com/Varejonline/api/wiki/GET-saldos-mercadorias)
+* Inclusão dos dados da mercadoria associada ao item
+
 ## [GET Entradas](https://github.com/Varejonline/api/wiki/GET-Entradas)
 * Inclusão da Provisão a pagar associada a entrada.
 
