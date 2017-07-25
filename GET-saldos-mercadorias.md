@@ -16,7 +16,12 @@ GET https://integrador.varejonline.com.br/apps/api/saldos-mercadorias
 ### Retorno
 
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o saldo se refere (long)
-* **idProduto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) ao qual o saldo se refere (long)
+* **produto:** dados do produto devolvido (objeto complexo)
+    * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+    * **descricao:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+    * **codigoSistema:** Código Sistema da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+    * **codigoInterno:** Código Interno da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+    * **codigoBarras:** Código de Barras da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
 * **quantidade:** quantidade em estoque do produto (decimal)
 * **dataAlteracao:** última data de alteração do saldo, no formato dd-mm-aaaa hh:mi:ss 
 * **data:** data de referência do saldo, no formato dd-mm-aaaa 
@@ -29,16 +34,28 @@ GET https://integrador.varejonline.com.br/apps/api/saldos-mercadorias?produtos=1
 [
    {
       "idEntidade":1,
-      "idProduto":11,
       "quantidade":500,
       "dataAlteracao": "12/12/2012 23:30:00",
+      "produto": {
+            "id":9342,
+            "descricao":"BLUSA MALHA PRETA GG",
+            "codigoSistema":"0001.0001",
+            "codigoInterno":"",
+            "codigoBarras":""
+      },
       "data": "12/12/2012"
    },
    {
       "idEntidade":2,
-      "idProduto":4,
       "quantidade":0,
       "dataAlteracao": "12/12/2012 23:30:00",
+      "produto": {
+            "id":9343,
+            "descricao":"BLUSA MALHA PRETA P",
+            "codigoSistema":"0001.0002",
+            "codigoInterno":"",
+            "codigoBarras":""
+      },
       "data": "12/12/2012"
    }
 ]
