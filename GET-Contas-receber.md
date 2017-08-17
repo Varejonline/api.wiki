@@ -62,6 +62,15 @@ GET https://integrador.varejonline.com.br/apps/api/contas-receber/:id
 * **classificacoesContabeis:** classificações contábeis que indicam como a conta a pagar está distribuida nas despesas ou custos da empresa.
  * **contaContabil:** conta contabil onde foi lançado a despesa/custo(string)
  * **porcentagemApropriada:** porcentagem da conta a pagar a ser apropriado na conta contábil(string)
+* **juros:** porcentagem dos juros que será calculado com base nos dias de atraso do pagamento da parcela
+* **multa:** porcentagem da multa que será calculada com base nos dias de atraso do pagamento da parcela
+* **diasCarenciaJuros:** quantidade de dias de tolerância para aplicar os juros
+* **diasCarenciaMulta:** quantidade de dias de tolerância para aplicar a multa
+* **carenciaCalculo:** define se deve somar os dias de carência com os dias de atraso dos juros
+* **aliqDescontoDiario:** porcentagem de desconto que será calculado com base nos dias adiantados no pagamento da parcela
+* **descontoMaxParcela:** porcentagem máxima de desconto permitido para a parcela
+* **idRenegociacao:** id da parcela de renegociação, caso esta seja uma parcela renegociada
+* **idContaContabilDebito:** id da conta débito
 ### Exemplo
 
 GET https://integrador.varejonline.com.br/apps/api/contas-pagar
@@ -86,7 +95,7 @@ GET https://integrador.varejonline.com.br/apps/api/contas-pagar
       "tipoDocumento":"BOLETO",
       "baixada":true,
       "valorBaixado":5834.72,
-      "dataBaixa":"05-07-2012"
+      "dataBaixa":"05-07-2012",
       "composicaoValorBaixado":[
           "dinheiro":5000.00,
           "cheque": [
@@ -118,7 +127,16 @@ GET https://integrador.varejonline.com.br/apps/api/contas-pagar
             "contaContabil":"11215 - CAIXA DESPESAS DIARIAS"",
             "porcentagemApropriada":100.0
          }
-      ]
+      ],
+      "juros": 0.0,
+      "multa": 0.0,
+      "diasCarenciaJuros": 0,
+      "diasCarenciaMulta": 0,
+      "carenciaCalculo": false,
+      "idRenegociacao": 0,
+      "idContaContabilDebito": 19,
+      "descontoMaxParcela": 0.0,
+      "aliqDescontoDiario": 0.0
    },
    {
       "id":332,
@@ -144,6 +162,15 @@ GET https://integrador.varejonline.com.br/apps/api/contas-pagar
             "porcentagemApropriada":100.0
          }
       ]
+      "juros": 0.0,
+      "multa": 0.0,
+      "diasCarenciaJuros": 0,
+      "diasCarenciaMulta": 0,
+      "carenciaCalculo": false,
+      "idRenegociacao": 0,
+      "idContaContabilDebito": 19,
+      "descontoMaxParcela": 0.0,
+      "aliqDescontoDiario": 0.0
    },
    {
       "id": 6
@@ -160,6 +187,15 @@ GET https://integrador.varejonline.com.br/apps/api/contas-pagar
             "contaContabil": "14201 - MERCADORIAS"
           }
       ],
+      "juros": 0.0,
+      "multa": 0.0,
+      "diasCarenciaJuros": 0,
+      "diasCarenciaMulta": 0,
+      "carenciaCalculo": false,
+      "idRenegociacao": 0,
+      "idContaContabilDebito": 19,
+      "descontoMaxParcela": 0.0,
+      "aliqDescontoDiario": 0.0
       "idOperacaoFinanceira": 0,
       "valorTotalParcelas": 2577,
       "valorTotalRetencoes": 0,
