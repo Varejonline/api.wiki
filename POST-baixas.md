@@ -9,24 +9,24 @@ Envie um JSON no corpo da requisição, contendo:
 * **codigoContaDisponibilidade:** código da conta disponibilidade na qual será efetuada a baixa (string)  _(obrigatório)_. Veja a API [GET Contas Disponibilidade] (GET Contas Disponibilidade)
 * **data:**  data da baixa (string) _(obrigatório)_
 * **formaPagamento:** indica como o pagamento será dividido entre cartão, cheque, dinheiro ou adiantamento
- * **dinheiro:** forma de pagamento em dinheiro 
-		* **valor:** valor da baixa em dinheiro (decimal)
- * **cheques:** forma de pagamento em cheques
-		* **idTerceiroTitular:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) titular do cheque (long) 
-		* **agencia:** agencia relacionado ao cheque  (string)
-		* **nroBanco:** numero do banco relacionado ao cheque  (string)
-		* **numeroCheque:** numero do cheque  (long)
-		* **codigoCheque:** codigo do cheque  (string)
-		* **contaCorrente:** numero de conta corrente relacionado ao cheque  (string)
-		* **dataVencimento:** data de vencimento do cheque  (string)
-		* **valor:** valor do cheque (decimal)
- * **cartoes:** forma de pagamento em cartões
-		* **idNegociacao:** id da negociação do cartão a ser utilizado na baixa (long). Veja a API [GET Negociacoes Cartao] (GET Negociacoes Cartao)
-		* **numeroParcelas:** numero de parcelas da negociação de cartão (inteiro)
-		* **valor:** valor a ser baixado em cartão (decimal)
- * **adiantamentos:** forma de pagamento em adiantamentos. Veja a API [GET Adiantamentos Pagos] (GET Adiantamentos Pagos) / [GET Adiantamentos Recebidos] (GET Adiantamentos Recebidos)
-		* **idAdiantamento:** id do adiantamento a ser utilizado na baixa (long)
-		* **valor:** valor pago em adiantamento (decimal)
+    * **dinheiro:** forma de pagamento em dinheiro 
+        * **valor:** valor da baixa em dinheiro (decimal)
+    * **cheques:** forma de pagamento em cheques
+        * **idTerceiroTitular:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) titular do cheque (long) 
+        * **agencia:** agencia relacionado ao cheque  (string)
+        * **nroBanco:** numero do banco relacionado ao cheque  (string)
+        * **numeroCheque:** numero do cheque  (long)
+        * **codigoCheque:** codigo do cheque  (string)
+        * **contaCorrente:** numero de conta corrente relacionado ao cheque  (string)
+        * **dataVencimento:** data de vencimento do cheque  (string)
+        * **valor:** valor do cheque (decimal)
+    * **cartoes:** forma de pagamento em cartões
+        * **idNegociacao:** id da negociação do cartão a ser utilizado na baixa (long).
+        * **numeroParcelas:** numero de parcelas da negociação de cartão (inteiro)
+        * **valor:** valor a ser baixado em cartão (decimal)
+    * **adiantamentos:** forma de pagamento em adiantamentos.
+        * **idAdiantamento:** id do adiantamento a ser utilizado na baixa (long)
+        * **valor:** valor pago em adiantamento (decimal)
 
 ### Retorno
 
