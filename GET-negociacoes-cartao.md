@@ -30,6 +30,7 @@ GET https://integrador.varejonline.com.br/apps/api/negociacoes-cartao/:id
     * **tarifaOperacao:** valor tarifa operacional da vigência (decimal)
     * **prazoRecebimento:** prazo de recebimento da vigência (string), recebendo os valores "FIXO" ou "VARIAVEL"
     * **tipoPrazoRecebimento:** tipo do prazo de recebimento da vigência (string)
+    * **codeContaBancaria:** [conta disponibilidade](https://github.com/Varejonline/api/wiki/GET-contas-disponibilidade) onde ocorre o depósito da operadora
     * **listaTaxas:** lista as taxas da negociação do cartão referentes ao número de parcelas
         * **taxa:** taxa da negociação do cartão para determinado número de parcelas (decimal)
         * **numeroMinimoParcelas:** número mínimo de parcelas da negociação do cartão para esta taxa (long)
@@ -55,6 +56,7 @@ GET https://integrador.varejonline.com.br/apps/api/negociacoes-cartao?tipoCartao
             "tarifaOperacao":0,
             "prazoRecebimento":2,
             "tipoPrazoRecebimento":"VARIAVEL",
+            "codeContaBancaria": "935-2",
             "listaTaxas":[
                {
                   "taxa":1.8,
@@ -81,6 +83,7 @@ GET https://integrador.varejonline.com.br/apps/api/negociacoes-cartao?tipoCartao
             "tarifaOperacao":1.5,
             "prazoRecebimento":10,
             "tipoPrazoRecebimento":"FIXO",
+            "codeContaBancaria": "935-2",
             "listaTaxas":[
                {
                   "taxa":2.5,
