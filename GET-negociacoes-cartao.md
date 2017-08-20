@@ -8,11 +8,11 @@ GET https://integrador.varejonline.com.br/apps/api/negociacoes-cartao/:id
 
 ### Parâmetros
 
-* **inicio:** [veja o filtro de paginação] (Paginação de resultados)
-* **quantidade:** [veja o filtro de paginação] (Paginação de resultados)
+* **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **tipoCartao:** tipo de cartão desejado, podendo assumir valores entre CREDITO,DEBITO ou OUTROS.
-* **bandeiraCartao:** tipo de bandeira desejado [veja os tipos de bandeira disponíveis] (Bandeiras-de-Cartao)
-* **alteradoApos:** [veja como funciona este filtro] (Filtro-de-Data-Alteracao)
+* **bandeiraCartao:** [bandeira](https://github.com/Varejonline/api/wiki/Bandeiras-de-Cartao) desejada.
+* **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 
 ### Retorno
 
