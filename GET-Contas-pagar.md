@@ -48,8 +48,8 @@ GET https://integrador.varejonline.com.br/apps/api/contas-pagar/:id
  * **adiantamentoRecebido:** valor baixado com adiantamentos(decimal)
 * **contaContabilCredito:** conta contabil que indica o pagamento da conta no passivo da empresa
 * **classificacoesContabeis:** classificações contábeis que indicam como a conta a pagar está distribuida nas despesas ou custos da empresa.
- * **contaContabil:** conta contabil onde foi lançado a despesa/custo(string)
- * **porcentagemApropriada:** porcentagem da conta a pagar a ser apropriado na conta contábil(string)
+   * **contaContabil:** conta contabil onde foi lançado a despesa/custo(string)
+   * **porcentagemApropriada:** porcentagem da conta a pagar a ser apropriado na conta contábil(string)
 ### Exemplo
 
 GET https://integrador.varejonline.com.br/apps/api/contas-pagar
