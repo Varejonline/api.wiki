@@ -40,7 +40,7 @@ GET https://integrador.varejonline.com.br/apps/api/terceiros/:id
  * **cidade:** cidade do endereço (string)
  * **siglaEstado:** UF do endereço (string)
  * **pais:** país do endereço (string)
- * **tipoEndereco:** tipo de endereço (string). Exemplos: ENREDECO_CORRESPONDENCIA. [Veja a lista completa] (Tipos-de-Endereço)
+ * **tipoEndereco:** tipo de endereço (string). Exemplos: ENDERECO_CORRESPONDENCIA. [Veja a lista completa] (Tipos-de-Endereço)
  * **codigoIBGECidade:** Código da cidade conforme tabela IBGE (String).
 
 * **telefones:** lista de telefones do terceiro, contendo:
@@ -83,7 +83,7 @@ GET https://integrador.varejonline.com.br/apps/api/terceiros?classes=PRESTADOR_S
             "cidade":"São José dos Campos",
             "siglaEstado":"SP",
             "pais":"Brasil",
-            "tipoEndereco":"ENREDECO_CORRESPONDENCIA",
+            "tipoEndereco":"ENDERECO_CORRESPONDENCIA",
             "codigoIBGECidade":"3554102"
          }
       ],
@@ -123,7 +123,7 @@ GET https://integrador.varejonline.com.br/apps/api/terceiros?classes=PRESTADOR_S
             "cidade":"São José dos Campos",
             "siglaEstado":"SP",
             "pais":"Brasil",
-            "tipoEndereco":"ENREDECO_CORRESPONDENCIA",
+            "tipoEndereco":"ENDERECO_CORRESPONDENCIA",
             "codigoIBGECidade":"3554102"
          }
       ],
