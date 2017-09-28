@@ -20,7 +20,7 @@ Envie um JSON no corpo da requisição, contendo:
  * **bairro:** bairro do endereco (string)
  * **cep:** CEP do endereco sem máscara (string)
  * **codigoIBGECidade:** código do IBGE da cidade (string)
- * **tipoEndereco:** tipo de endereço (string). Exemplos: ENREDECO_CORRESPONDENCIA. [Veja a lista completa] (Tipos-de-Endereço)
+ * **tipoEndereco:** tipo de endereço (string). Exemplos: ENDERECO_CORRESPONDENCIA. [Veja a lista completa] (Tipos-de-Endereço)
 * **telefones:** lista de telefones do terceiro, contendo:
  * **ddd:** Código do DDD (string)
  * **ddi:** Código do DDI (string)
@@ -61,7 +61,7 @@ PUT https://integrador.varejonline.com.br/apps/api/terceiros/:id_terceiro
          "bairro":"CENTRO",
          "cep":"12000111",
          "codigoIBGECidade":"3554102",
-         "tipoEndereco":"ENREDECO_CORRESPONDENCIA"
+         "tipoEndereco":"ENDERECO_CORRESPONDENCIA"
       },
       {
          "tipo":"RUA",
