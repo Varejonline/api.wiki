@@ -32,6 +32,7 @@ _Requisição inválida:_
 * HTTP STATUS 400 – BAD REQUEST
 * Body: String com o erro de validação
 
+_Requisição bloqueada:_
 * HTTP STATUS 403 – Forbidden
 * Body: Mensagem de bloqueio
 
