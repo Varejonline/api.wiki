@@ -1,5 +1,15 @@
 Veja abaixo as últimas alteração da API:
 
+# 05/10/2017
+## [GET Contas Contábeis](https://github.com/Varejonline/api/wiki/GET-Contas-Contábeis)
+* Novo endpoint para coleta de contas contábeis
+
+## [POST Lançamentos Contábeis](https://github.com/Varejonline/api/wiki/POST-Lançamentos-Contábeis)
+* Novo endpoint para criação de Lançamentos Contábeis
+
+## [GET Lançamentos Contábeis](https://github.com/Varejonline/api/wiki/GET-Lançamentos-Contábeis)
+* Novos Atributos nas contas contábeis do lançamento (Id e Nome)
+
 # 26/07/2017
 ## [GET Saldos Mercadorias](https://github.com/Varejonline/api/wiki/GET-saldos-mercadorias)
 * Inclusão dos dados da mercadoria associada ao item
