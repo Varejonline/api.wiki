@@ -11,6 +11,7 @@ GET https://integrador.varejonline.com.br/apps/api/lancamento-contabil
 * **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 * **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
+* **idOperacaoContabil:** Buscar por id de operação contábil. 
 
 ### Retorno
 
