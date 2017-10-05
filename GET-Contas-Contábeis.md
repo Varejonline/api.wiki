@@ -8,7 +8,7 @@ Informar o número do acesso da conta desejada.
 
 ### Parâmetros
 
-* **acessoSubConta:** Obter a conta específica associada ao número da sub conta (inteiro).
+* **acessoSubConta:** Obter a conta específica associada ao número da sub conta (long).
 
 ### Retorno
 
