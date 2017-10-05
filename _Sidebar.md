@@ -66,6 +66,7 @@ Fiscal
 Contábil
 
  * [GET lancamentos-contabeis](https://github.com/Varejonline/api/wiki/GET-Lançamentos-Contábeis)
+ * [POST lancamentos-contabeis](https://github.com/Varejonline/api/wiki/POST-Lançamentos-Contábeis)
 
 Operacional
 
