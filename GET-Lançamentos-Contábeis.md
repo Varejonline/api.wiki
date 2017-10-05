@@ -24,6 +24,8 @@ GET https://integrador.varejonline.com.br/apps/api/lancamento-contabil
 * **numero:** número do lançamento contábil, informado pelo usuário (string)
 * **historico:** histórico do lançamento contábil (string - possui quebras de linha "\n")
 * **contas:** par de contas contábeis associadas ao lançamento contábil (array)
+    * **id:** id da conta (inteiro)
+    * **nome:** nome da conta (string)
     * **classificador:** classificador completo da conta (string)
     * **acesso:** número de acesso da conta contábil (string)
     * **natureza:** natureza da conta contábil (string "CREDITO" ou "DEBITO")
@@ -46,34 +48,15 @@ GET https://integrador.varejonline.com.br/apps/api/lancamento-contabil
         "historico": "CUPOM FISCAL - 27706",
         "contas": [
             {
+                "id": 721,
+                "nome": "13802 Débitos C/C ENTIDADES",
                 "classificador": "1.01.20.50.01.00.00",
                 "acesso": "13501",
                 "natureza": "DEBITO"
             },
             {
-                "classificador": "1.01.20.90.70.00.00",
-                "acesso": "13970",
-                "natureza": "CREDITO"
-            }
-        ],
-        "tipoDocumento": "CUPOM FISCAL"
-    },
-    {
-        "id": 81,
-        "data": "30-06-2016",
-        "valor": 53.19,
-        "sequencia": 1,
-        "idTerceiro": 606,
-        "idEntidade": 1,
-        "numero": "9887.0",
-        "historico": "CUPOM FISCAL - 9887",
-        "contas": [
-            {
-                "classificador": "1.01.20.50.01.00.00",
-                "acesso": "13501",
-                "natureza": "DEBITO"
-            },
-            {
+                "id": 722,
+                "nome": "13802 CRÉDITOS C/C ENTIDADES",
                 "classificador": "1.01.20.90.70.00.00",
                 "acesso": "13970",
                 "natureza": "CREDITO"
