@@ -15,7 +15,12 @@ GET https://integrador.varejonline.com.br/apps/api/notas-mercadoria/:id
 * **id:** id da nota (long)
 * **tipo:** tipo da nota (string). Os valores possíveis são: ENTRADA e SAIDA
 * **modelo:** modelo da nota (string). Até o momento, existe apenas o modelo: MERCADORIA.
-* **modeloDocumentoFiscal:** modelo da nota fiscal (string). Opções: "NOTA_55", "NOTA_59", "NOTA_65", "CF"
+* **modeloDocumentoFiscal:** modelo da nota fiscal (string). 
+    * Opções Possíveis: 
+        * "NOTA_55" - NFe
+        * "NOTA_59" - SAT
+        * "NOTA_65" - NFCe
+        * "CF" - Cupom Fiscal
 * **serie:** número de série associado com o documento da nota fiscal de mercadoria. (string)
 * **numeroNotaFiscal:** número do documento fiscal da nota de mercadoria. (long)
 * **data:** data de emissão da nota (string)
