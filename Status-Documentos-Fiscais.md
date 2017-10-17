@@ -1,4 +1,4 @@
-###Status disponíveis
+### Status disponíveis
 
 * **EMITIDO:** Status que indica um documento fiscal já foi emitido e é um documento válido, e aceito pelo órgão responsável quando aplicável.
 
