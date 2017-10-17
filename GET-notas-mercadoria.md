@@ -27,7 +27,7 @@ GET https://integrador.varejonline.com.br/apps/api/notas-mercadoria/:id
 * **idTerceiroRemetente:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente ad nota (long)
 * **idTerceiroDestinatario:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) destinatário da nota (long)
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) da nota (long)
-* **status:** status da nota (string). [veja os valores de status de documentos  fiscais] (Status-Documentos-Fiscais)
+* **status:** status da nota (string). [Status Possíveis](https://github.com/Varejonline/api/wiki/Status-Documentos-Fiscais)
 * **valorTotal:** valor total da nota (decimal)
 * **dataAlteracao:** data da última alteração da nota (string)
 * **itens:** lista de itens da nota
