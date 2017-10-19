@@ -13,7 +13,7 @@ GET https://integrador.varejonline.com.br/apps/api/notas-servico/:id
 
 * **id:** id da nota (long)
 * **tipo:** tipo da nota (string). Os valores possíveis são: ENTRADA e SAIDA
-* **modelo:** modelo da nota (string). Até o momento, existe apenas o modelo: SERVICO.
+* **modelo:** [Modelo](https://github.com/Varejonline/api/wiki/Tipo-de-Documentos-Fiscais) da nota fiscal.
 * **numeroNotafiscal:** número do documento da nota de serviço (long). 
 * **data:** data de emissão da nota (string)
 * **idTerceiroRemetente:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente da nota (long)
