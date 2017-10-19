@@ -1,5 +1,5 @@
 <table>
-<tr><td>Id</td><td>Nome</td><td>Nr. Doc. Obrigatório</td><td>Tipo</td></tr>
+<tr><th>Id</th><th>Nome</th><th>Nr. Doc. Obrigatório</th><th>Tipo</th></tr>
 <tr><td>1</td><td>FATURA</td><td>Sim</td><td>Contas Receber</td></tr>
 <tr><td>2</td><td>CHEQUE</td><td>Não</td><td>Contas Receber</td></tr>
 <tr><td>3</td><td>DARF</td><td>Não</td><td>Contas Receber</td></tr>
