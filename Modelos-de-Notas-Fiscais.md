@@ -1,3 +1,5 @@
+Listagem dos possíveis modelos de notas fiscais.
+
 <table>
 <tr><th>Chave</th><th>Tipo</th></tr>
 <tr><td>NOTA_55</td><td>NFe</td></tr>
