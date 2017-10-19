@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
+# 19/10/2017
+## [GET Notas Mercadorias](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria)
+* Novo Atributo: Chave do documento fiscal
+
 # 05/10/2017
 ## [GET Contas Contábeis](https://github.com/Varejonline/api/wiki/GET-Contas-Contábeis)
 * Novo endpoint para coleta de contas contábeis
