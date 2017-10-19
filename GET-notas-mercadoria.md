@@ -16,6 +16,7 @@ GET https://integrador.varejonline.com.br/apps/api/notas-mercadoria/:id
 * **tipo:** tipo da nota (string). Os valores possíveis são: ENTRADA e SAIDA
 * **modelo:** [tipo](https://github.com/Varejonline/api/wiki/Tipo-de-Documentos-Fiscais) da nota fiscal.
 * **modeloDocumentoFiscal:** [modelo](https://github.com/Varejonline/api/wiki/Modelos-de-Notas-Fiscais) do documento.
+* **chave:** Chave de acesso do documento fiscal.
 * **serie:** número de série associado com o documento da nota fiscal de mercadoria. (string)
 * **numeroNotaFiscal:** número do documento fiscal da nota de mercadoria. (long)
 * **data:** data de emissão da nota (string)
