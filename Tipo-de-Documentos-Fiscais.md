@@ -1,3 +1,5 @@
+Listagem dos possíveis tipos de notas fiscais.
+
 <table>
 <tr><th>Tipo</th></tr>
 <tr><td>MERCADORIA</td></tr>
