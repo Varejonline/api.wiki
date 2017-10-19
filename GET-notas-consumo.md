@@ -15,7 +15,7 @@ GET https://integrador.varejonline.com.br/apps/api/notas-consumo/:id
 
 * **id:** id da nota (long)
 * **tipo:** tipo da nota (string). Os valores possíveis são: ENTRADA e SAIDA
-* **modelo:** modelo da nota (string). Os modelos existentes são: AGUA, ENERGIA_ELETRICA, GAS, COMUNICACAO e TELECOMUNICACAO.
+* **modelo:** [Modelo](https://github.com/Varejonline/api/wiki/Tipo-de-Documentos-Fiscais) da nota fiscal.
 * **serie:** número de série associado com o documento de nota de consumo. (string)
 * **numeroNotaConsumo:** número do documento de nota de consumo. (string)
 * **data:** data de emissão da conta (string)
