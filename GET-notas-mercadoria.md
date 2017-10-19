@@ -14,20 +14,16 @@ GET https://integrador.varejonline.com.br/apps/api/notas-mercadoria/:id
 
 * **id:** id da nota (long)
 * **tipo:** tipo da nota (string). Os valores possíveis são: ENTRADA e SAIDA
-* **modelo:** modelo da nota (string). Até o momento, existe apenas o modelo: MERCADORIA.
-* **modeloDocumentoFiscal:** modelo da nota fiscal (string). 
-    * Opções Possíveis: 
-        * "NOTA_55" - NFe
-        * "NOTA_59" - SAT
-        * "NOTA_65" - NFCe
-        * "CF" - Cupom Fiscal
+* **modelo:** [tipo](https://github.com/Varejonline/api/wiki/Tipo-de-Documentos-Fiscais) da nota fiscal.
+* **modeloDocumentoFiscal:** [modelo](https://github.com/Varejonline/api/wiki/Modelos-de-Notas-Fiscais) do documento.
 * **serie:** número de série associado com o documento da nota fiscal de mercadoria. (string)
 * **numeroNotaFiscal:** número do documento fiscal da nota de mercadoria. (long)
 * **data:** data de emissão da nota (string)
 * **idTerceiroRemetente:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente ad nota (long)
 * **idTerceiroDestinatario:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) destinatário da nota (long)
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) da nota (long)
-* **status:** status da nota (string). [Status Possíveis](https://github.com/Varejonline/api/wiki/Status-Documentos-Fiscais)
+* **status:** [status](https://github.com/Varejonline/api/wiki/Status-Documentos-Fiscais) da nota (string).
+* **escriturada:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Escrituração) de escrituração da nota.
 * **valorTotal:** valor total da nota (decimal)
 * **dataAlteracao:** data da última alteração da nota (string)
 * **itens:** lista de itens da nota
@@ -55,7 +51,7 @@ Estrutura comum para tributos:
    * **valor:** valor do tributo (decimal)
    * **cst:** código de situação tributária (string)
 
-Observações: A nota sempre estará associada a (uma ou mais entradas) OU (uma ou mais saídas).
+**Observações:** A nota sempre estará associada a (uma ou mais entradas) OU (uma ou mais saídas).
 
 ### Exemplo
 
@@ -67,6 +63,8 @@ GET https://integrador.varejonline.com.br/apps/api/notas-mercadoria
       "id":281,
       "tipo":"SAIDA",
       "modelo":"MERCADORIA",
+      "modeloDocumentoFiscal":"NOTA_65",
+      "chave":"41170605762499000198650030000413821298892995",
       "serie":"100",
       "numeroNotaFiscal":9999,
       "data":"26-08-2012",
@@ -74,6 +72,7 @@ GET https://integrador.varejonline.com.br/apps/api/notas-mercadoria
       "idTerceiroDestinatario":46,
       "idEntidade":1,
       "status":"EMITIDO",
+      "escriturada":"ESCRITURADA_EXTERNO",
       "valorTotal":16622.20,
       "dataAlteracao":"15-10-2012",
       "entradas": [1]
