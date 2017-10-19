@@ -1,5 +1,5 @@
 <table>
-<tr><th>Tipo de Documento Fiscal</th></tr>
+<tr><th>Tipo</th></tr>
 <tr><td>MERCADORIA</td></tr>
 <tr><td>SERVICO</td></tr>
 <tr><td>AGUA</td></tr>
