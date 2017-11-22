@@ -15,10 +15,10 @@ GET https://integrador.varejonline.com.br/apps/api/saidas/:id
 
 ### Retorno
     
-* **id:** identificador da entrada (long)
-* **dataAlteracao:** data em que a entrada foi efetuada, no formato dd-mm-aaaa hh:mi:ss (string)
+* **id:** identificador da saída (long)
+* **dataAlteracao:** data em que a saída foi efetuada, no formato dd-mm-aaaa hh:mi:ss (string)
 * **cancelado:** indicador se a saida esta cancelada sim ou não (booleano)
-* **idEntidade:** identificador da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) onde ocorreu a entrada (long)
+* **idEntidade:** identificador da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) onde ocorreu a saída (long)
 * **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) associado com o documento de saída (long)
 * **tipoSaida:** identificador do tipo da saída (string)
 * **data:** data em que a saida foi efetuada, no formato dd-mm-aaaa hh:mi:ss (string)
