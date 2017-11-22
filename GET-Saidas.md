@@ -20,7 +20,7 @@ GET https://integrador.varejonline.com.br/apps/api/saidas/:id
 * **cancelado:** indicador se a saida esta cancelada sim ou não (booleano)
 * **idEntidade:** identificador da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) onde ocorreu a saída (long)
 * **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) associado com o documento de saída (long)
-* **tipoSaida:** identificador do tipo da saída (string)
+* **tipoSaida:** identificador do[tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Movimentos) da saída (string)
 * **data:** data em que a saida foi efetuada, no formato dd-mm-aaaa hh:mi:ss (string)
 * **dataEmissao:** data de emissão do documento de saídano formato dd-mm-aaaa hh:mi:ss (string)
 * **numeroDocumento:** número do documento associado à saída (string)
