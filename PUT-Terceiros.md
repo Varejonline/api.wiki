@@ -14,18 +14,18 @@ Envie um JSON no corpo da requisição, contendo:
 * **dataNascimento** data de nascimento do terceiro quando Pessoa Física (dd-mm-aaaa)
 * **ie:** número da Inscrição Estadual do terceiro. Apenas para terceiro com documento de Pessoa Jurídica (string)
 * **enderecos:** lista de endereços do terceiro, contendo:
- * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro)
- * **logradouro:** nome do logradouro (string)
- * **numero:** número do endereco (string)
- * **bairro:** bairro do endereco (string)
- * **cep:** CEP do endereco sem máscara (string)
- * **codigoIBGECidade:** código do IBGE da cidade (string)
- * **tipoEndereco:** tipo de endereço (string). Exemplos: ENDERECO_CORRESPONDENCIA. [Veja a lista completa] (Tipos-de-Endereço)
+   * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro)
+   * **logradouro:** nome do logradouro (string)
+   * **numero:** número do endereco (string)
+   * **bairro:** bairro do endereco (string)
+   * **cep:** CEP do endereco sem máscara (string)
+   * **codigoIBGECidade:** código do IBGE da cidade (string)
+   * **tipoEndereco:** tipo de endereço (string). Exemplos: ENDERECO_CORRESPONDENCIA. [Veja a lista completa] (Tipos-de-Endereço)
 * **telefones:** lista de telefones do terceiro, contendo:
- * **ddd:** Código do DDD (string)
- * **ddi:** Código do DDI (string)
- * **numero:** Número do telefone (string)
- * **ramal:** Número do ramal (string)
+   * **ddd:** Código do DDD (string)
+   * **ddi:** Código do DDI (string)
+   * **numero:** Número do telefone (string)
+   * **ramal:** Número do ramal (string)
 * **classes:** lista de classes às quais o terceiro pertence (string). As classes existentes são: CLIENTE, COOPERADO, ACIONISTA, FORNECEDOR, FUNCIONARIO, OUTROS, PRESTADOR_SERVICO, SOCIO_PROPRIETARIO e TECNICO.
 
 ### Retorno
