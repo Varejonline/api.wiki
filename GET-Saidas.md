@@ -27,6 +27,7 @@ GET https://integrador.varejonline.com.br/apps/api/saidas/:id
 * **valorTotal:** valor total da saida(decimal)
 * **idPedido:** id do pedido de venda associado à saída (long)
 * **idProvisao:** id da [provisão](https://github.com/Varejonline/api/wiki/GET-contas-receber) a receber associada a saída (long)
+* **idEntradaDevolvida:** id da [entrada](https://github.com/Varejonline/api/wiki/GET-entradas) original que está sendo devolvida quando **tipoSaida** for "DEVOLUCAO_COMPRA"
 * **mercadorias:** lista de itens disponíveis da saida, cada um contendo:
 	* **id:** id único do item vendido (long)
 	* **produto:** dados do produto devolvido (objeto complexo)
