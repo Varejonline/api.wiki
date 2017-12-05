@@ -31,24 +31,24 @@ GET https://integrador.varejonline.com.br/apps/api/terceiros/:id
 * **ie:** número da Inscrição Estadual do terceiro. Retornado apenas para terceiros Pessoa Jurídica, se existir (string)
 * **enderecos:** lista de endereços do terceiro, contendo:
 
- * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro)
- * **logradouro:** logradouro do endereço (string)
- * **numero:** número do endereço (string)
- * **complemento:** complemento do endereço (string)
- * **bairro:** bairro do endereço (string)
- * **cep:** CEP do endereço (string)
- * **cidade:** cidade do endereço (string)
- * **siglaEstado:** UF do endereço (string)
- * **pais:** país do endereço (string)
- * **tipoEndereco:** tipo de endereço (string). Exemplos: ENDERECO_CORRESPONDENCIA. [Veja a lista completa] (Tipos-de-Endereço)
- * **codigoIBGECidade:** Código da cidade conforme tabela IBGE (String).
+  * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro)
+  * **logradouro:** logradouro do endereço (string)
+  * **numero:** número do endereço (string)
+  * **complemento:** complemento do endereço (string)
+  * **bairro:** bairro do endereço (string)
+  * **cep:** CEP do endereço (string)
+  * **cidade:** cidade do endereço (string)
+  * **siglaEstado:** UF do endereço (string)
+  * **pais:** país do endereço (string)
+  * **tipoEndereco:** tipo de endereço (string). Exemplos: ENDERECO_CORRESPONDENCIA. [Veja a lista completa] (Tipos-de-Endereço)
+  * **codigoIBGECidade:** Código da cidade conforme tabela IBGE (String).
 
 * **telefones:** lista de telefones do terceiro, contendo:
 
- * **ddd:** Código do DDD (integer)
- * **ddi:** Código do DDI (integer)
- * **numero:** Número do telefone (string)
- * **ramal:** Número do ramal (string)
+  * **ddd:** Código do DDD (integer)
+  * **ddi:** Código do DDI (integer)
+  * **numero:** Número do telefone (string)
+  * **ramal:** Número do ramal (string)
 
 * **classes:** lista de classes às quais o terceiro pertence. As classes existentes são: CLIENTE, COOPERADO, ACIONISTA, FORNECEDOR, FUNCIONARIO, OUTROS, PRESTADOR_SERVICO, SOCIO_PROPRIETARIO e TECNICO.
 
