@@ -40,7 +40,7 @@ GET https://integrador.varejonline.com.br/apps/api/terceiros/:id
   * **cidade:** cidade do endereço (string)
   * **siglaEstado:** UF do endereço (string)
   * **pais:** país do endereço (string)
-  * **tipoEndereco:** tipo de endereço (string). Exemplos: ENDERECO_CORRESPONDENCIA. [Veja a lista completa] (Tipos-de-Endereço)
+  * **tipoEndereco:** [Tipo do Endereço](https://github.com/Varejonline/api/wiki/Tipos-de-endereço) (string)
   * **codigoIBGECidade:** Código da cidade conforme tabela IBGE (String).
 
 * **telefones:** lista de telefones do terceiro, contendo:
