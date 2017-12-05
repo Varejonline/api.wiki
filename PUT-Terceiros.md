@@ -19,7 +19,7 @@ Envie um JSON no corpo da requisição, contendo:
    * **numero:** número do endereco (string)
    * **bairro:** bairro do endereco (string)
    * **cep:** CEP do endereco sem máscara (string)
-   * **codigoIBGECidade:** código do IBGE da cidade (string)
+   * **codigoIBGECidade:** código do IBGE da cidade (string) (Não incluir o atributo quando informado o cep)
    * **tipoEndereco:** [Tipo do Endereço](https://github.com/Varejonline/api/wiki/Tipos-de-endereço) (string).
 * **telefones:** lista de telefones do terceiro, contendo:
    * **ddd:** Código do DDD (string)
