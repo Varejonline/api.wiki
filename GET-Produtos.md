@@ -55,7 +55,7 @@ GET https://integrador.varejonline.com.br/apps/api/produtos/:id
 * **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto.
   * **id:** Id da Categoria (long)
   * **nome:** Nome da Categoria (string)
-  * **nivel:** **Nome** do Nível onde está localizada a categoria (string)
+  * **nivel:** **Nome** do[nível](https://github.com/Varejonline/api/wiki/GET-niveis-categoria) onde está localizada a categoria (string)
 * **produtoBase:** Dados do produto pai do SKU listado.
   * **id:** id do produto pai (long)
   * **codigoSistema:** Código do sistema para o produto pai (string)
