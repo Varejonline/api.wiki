@@ -12,8 +12,8 @@ Envie um JSON no corpo da requisição, contendo:
 * **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string) _(obrigatório)_
 * **custoReferencial:** valor referencial de qual é o custo do produto (decimal) _(obrigatório)_
 * **listCustoReferencial:** Lista de preço de Custo por [entidade](https://github.com/Varejonline/api/wiki/GET-entidades)
- * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long) _(obrigatório)_
- * **precoCusto:** Custo do produto na [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (decimal) _(obrigatório)_
+  * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long) _(obrigatório)_
+  * **precoCusto:** Custo do produto na [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (decimal) _(obrigatório)_
 * **codigoNcm:** código ncm da mercadoria de acordo com a tabela da receita federal.(String) _(obrigatório)_
 * **cnpjFornecedores:** lista com o CNPJ dos [terceiros](https://github.com/Varejonline/api/wiki/GET-terceiros) que são fornecedores do produto  (lista - String) _(opcional)_ - O fornecedor deve estar previamente cadastrado no sistema.
 * **urlsFotosProduto:** lista com as URLs das fotos do produto (lista - string) _(opcional)_
@@ -23,17 +23,17 @@ Envie um JSON no corpo da requisição, contendo:
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal) _(opcional)_
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal) _(opcional)_
 * **produtoBase:** Dados do produto pai do SKU que será atualizado. Obrigatório para itens de grade.
- * **id:** id do produto pai (Long) _(opcional)_
- * **codigoSistema:** Código do sistema para o produto pai (string) _(obrigatório)_
- * **nome:** Nome do produto pai (string) _(obrigatório)_
+  * **id:** id do produto pai (Long) _(opcional)_
+  * **codigoSistema:** Código do sistema para o produto pai (string) _(obrigatório)_
+  * **nome:** Nome do produto pai (string) _(obrigatório)_
 * **valorAtributos:** combinação de atributos da grade que geraram este produto. Obrigatório para itens de grade.
- * **nome:** nome do atributo da grade (string) _(obrigatório)_
- * **valor:** valor do atributo para este produto (string) _(obrigatório)_
- * **codigo:** código do valor do atributo (string) _(opcional)_
+  * **nome:** nome do atributo da grade (string) _(obrigatório)_
+  * **valor:** valor do atributo para este produto (string) _(obrigatório)_
+  * **codigo:** código do valor do atributo (string) _(opcional)_
 * **ativo:** indica se o produto está ativo ou não (boolean) (caso não informado assume valor "true")
 * **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto. Deve ser informada uma categoria para cada nível de categoria cadastrado [nível de categoria cadastrado](/Varejonline/api/wiki/GET niveis-categoria).
- * **nome:** Nome da Categoria (string) _(obrigatório)_
- * **nivel:** **Nome** do Nível onde está localizada a categoria (string) _(obrigatório)_
+  * **nome:** Nome da Categoria (string) _(obrigatório)_
+  * **nivel:** **Nome** do Nível onde está localizada a categoria (string) _(obrigatório)_
 
 Caso a classificação do produto seja INDUSTRIALIZACAO_PROPRIA ou COMERCIALIZACAO_REVENDA, os campos abaixo podem ser preenchidos. 
 Caso não seja, os mesmos não devem ser preenchidos com qualquer valor diferente de zero. 
