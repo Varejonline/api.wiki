@@ -36,7 +36,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **ativo:** indica se o produto está ativo ou não (boolean) (caso não informado assume valor "true")
 * **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto. Deve ser informada uma categoria para cada nível de categoria cadastrado [nível de categoria cadastrado](/Varejonline/api/wiki/GET niveis-categoria).
   * **nome:** Nome da Categoria (string) _(obrigatório)_
-  * **nivel:** **Nome** do Nível onde está localizada a categoria (string) _(obrigatório)_
+  * **nivel:** **Nome** do [nível](https://github.com/Varejonline/api/wiki/GET-niveis-categoria) onde está localizada a categoria (string) _(obrigatório)_
 
 Caso a classificação do produto seja INDUSTRIALIZACAO_PROPRIA ou COMERCIALIZACAO_REVENDA, os campos abaixo podem ser preenchidos. 
 Caso não seja, os mesmos não devem ser preenchidos com qualquer valor diferente de zero. 
