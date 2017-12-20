@@ -1,5 +1,13 @@
 Veja abaixo as últimas alteração da API:
 
+# 21/12/2017
+## [GET Orçamentos](https://github.com/Varejonline/api/wiki/GET-Orcamentos)
+* Inclusão do controle de Status e do Id da Saída que efetivou a venda do orçamento (Quanto aplicável).
+
+# 20/12/2017
+## [POST XML Entrada](https://github.com/Varejonline/api/wiki/POST-XML-Entrada)
+* Inclusão da Documentação para POST de XML de Entrada
+
 # 04/12/2017
 ## [GET Saídas](https://github.com/Varejonline/api/wiki/GET-saidas)
 * Novo Atributo **idEntradaDevolvida** que é o id da [entrada](https://github.com/Varejonline/api/wiki/GET-entradas) original que está sendo devolvida quando **tipoSaida** for "DEVOLUCAO_COMPRA"
