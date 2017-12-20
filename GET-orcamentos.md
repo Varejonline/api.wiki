@@ -17,6 +17,7 @@ GET https://integrador.varejonline.com.br/apps/api/orcamentos/:id
 * **dataAlteracao:** última data de alteração do orçamento (string)
 * **dataValidade:** data de validade do orçamento (string)    
 * **id:** id do orçamento (long)
+* **status:** Status do Orçamento
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o orçamento pertence (long)
 * **idPlanoPagamento:** plano de pagamento utilizado no orçamento (string)
 * **idRepresentante:** id do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) da empresa no orçamento (long)
