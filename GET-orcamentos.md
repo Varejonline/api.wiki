@@ -17,7 +17,8 @@ GET https://integrador.varejonline.com.br/apps/api/orcamentos/:id
 * **dataAlteracao:** última data de alteração do orçamento (string)
 * **dataValidade:** data de validade do orçamento (string)    
 * **id:** id do orçamento (long)
-* **status:** Status do Orçamento
+* **status:** Status do Orçamento (string) APROVADO, AGUARDANDO_APROVACAO, NEGADO, VIROU_PEDIDO
+* **idSaida:** Id da [saída](https://github.com/Varejonline/api/wiki/GET-saidas) gerada na efetivação da venda dos itens do orçamento.
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o orçamento pertence (long)
 * **idPlanoPagamento:** plano de pagamento utilizado no orçamento (string)
 * **idRepresentante:** id do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) da empresa no orçamento (long)
@@ -52,6 +53,8 @@ GET https://integrador.varejonline.com.br/apps/api/orcamentos
       "dataEmissao" : "19-05-2014",
       "dataValidade" : "03-06-2014",
       "id" : 192,
+      "status" : "VIROU_PEDIDO",
+      "idSaida" : 79,
       "idEntidade" : 1,
       "idPlanoPagamento" : 1,
       "idRepresentante" : 3,
