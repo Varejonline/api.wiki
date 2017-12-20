@@ -1,5 +1,8 @@
 Endpoint utilizado para disponibilizar no Varejonline o XML para recebimentos de entradas via XML.
 
+O endpoint fará a leitura do XML e avaliando o CNPJ do emitente e do destinatário da nota, fará a inclusão do XML no sistema. Para ser aceito, o emitente deve estar cadastrado como um fornecedor na base Varejonline e o destinatário, deve ser o CNPJ de uma das empresas da base.
+
+
 ### URL
 
 POST https://integrador.varejonline.com.br/apps/api/recebimentos
