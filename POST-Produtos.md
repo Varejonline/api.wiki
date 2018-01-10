@@ -13,6 +13,9 @@ Envie um JSON no corpo da requisição, contendo:
 * **fci:**  número de controle da Ficha de Conteúdo de Importação, utilizado para origens 3, 5 e 8. (string)
 * **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (string) _(obrigatório)_
 * **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string) _(obrigatório)_
+* **unidadesProporcao:** Lista de Unidades Proporcionais da Mercadoria _(opcional)_
+  * **unidade:** Sigla da unidade proporcional (string)
+  * **proporcao:** Proporção da unidade sobre a unidade principal (decimal)
 * **custoReferencial:** valor referencial de qual é o custo do produto (decimal) _(obrigatório)_
 * **listCustoReferencial:** Lista de preço de Custo por Entidade
   * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long) _(obrigatório)_
@@ -25,6 +28,10 @@ Envie um JSON no corpo da requisição, contendo:
 * **codigoSistema:** Deve ser informado quando a empresa utiliza geração de código manual (string) _(opcional)_
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal) _(opcional)_
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal) _(opcional)_
+* **dadosPorEntidade:** Lista de Configurações por Entidade do Produto _(opcional)_
+  * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long)
+  * **estoqueMinimo:** Estoque mínimo referencial do produto na entidade (decimal)
+  * **estoqueMaximo:** Estoque máximo referencial do produto na entidade (decimal)
 * **produtoBase:** Dados do produto pai do SKU que será criado. Obrigatório para itens de grade.
   * **id:** id do produto pai (Long) _(opcional)_
   * **codigoSistema:** Código do sistema para o produto pai (string) _(obrigatório)_
