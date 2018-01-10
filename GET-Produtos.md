@@ -32,7 +32,10 @@ GET https://integrador.varejonline.com.br/apps/api/produtos/:id
 * **codigoBarras:** código de barras do produto (string)
 * **codigoInterno:** código interno do produto na empresa (string)
 * **codigoSistema:** código do sistema gerado para o produto (string)
-* **unidade:** sigla da unidade de venda do produto (string)
+* **unidade:** sigla da unidade do produto (string)
+* **unidadesProporcao:** Lista de Unidades Proporcionais da Mercadoria
+  * **unidade:** Sigla da unidade proporcional (string)
+  * **proporcao:** Proporção da unidade sobre a unidade principal (decimal)
 * **classificacao:** Classificação do produto, que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
 * **origem:** número de 0 a 7 que representa a [origem](https://github.com/Varejonline/api/wiki/Origens-de-Mercadoria) do produto segundo a receita federal (long)
 * **fci:**  número de controle da Ficha de Conteúdo de Importação. (string)
@@ -46,8 +49,12 @@ GET https://integrador.varejonline.com.br/apps/api/produtos/:id
 * **descontoMaximo:** Porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal)
 * **comissao:** Comissão percentual recebida pelo [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) na venda do produto (decimal)
 * **margemLucro:** Margem percentual de lucro obtida na venda do produto (decimal)
-* **estoqueMaximo:** Quantidade máxima de estoque produto (decimal)
-* **estoqueMinimo:** Quantidade mínima de estoque do produto (decimal)
+* **estoqueMaximo:** Quantidade referencial máxima de estoque do produto (decimal)
+* **estoqueMinimo:** Quantidade referencial mínima de estoque do produto (decimal)
+* **dadosPorEntidade:** Lista de Configurações por Entidade do Produto
+  * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long)
+  * **estoqueMinimo:** Estoque mínimo referencial do produto na entidade (decimal)
+  * **estoqueMaximo:** Estoque máximo referencial do produto na entidade (decimal)
 * **valorAtributos:** Valor dos atributos de grade configurados no SKU (Somente para itens de grade).
   * **nome:** nome do atributo da grade (string)
   * **valor:** valor do atributo para este produto (string)
@@ -82,6 +89,12 @@ GET https://integrador.varejonline.com.br/apps/api/produtos
       "codigoInterno":"12322",
       "codigoSistema":"0001",
       "unidade":"UN",
+      "unidadesProporcao": [
+          {
+             "unidade":"L",
+             "proporcao": 0.02
+          }
+      ],
       "classificacao":"CONSUMO",
       "origem":3,
       "fci":"B01F70AF-10BF-4B1F-848C-65FF57F616FE",
@@ -94,6 +107,18 @@ GET https://integrador.varejonline.com.br/apps/api/produtos
       "margemLucro":30.0,
       "estoqueMaximo":700,
       "estoqueMinimo":100,
+      "dadosPorEntidade":[
+         {
+            "entidade":1,
+            "estoqueMinimo":450,
+            "estoqueMaximo":550
+         },
+         {
+            "entidade":2,
+            "estoqueMinimo":250,
+            "estoqueMaximo":400
+         }
+      ],
       "categorias": [
          {
              "id":"1",
@@ -145,6 +170,18 @@ GET https://integrador.varejonline.com.br/apps/api/produtos
       "margemLucro":60.0,
       "estoqueMaximo":100,
       "estoqueMinimo":10,
+      "dadosPorEntidade":[
+         {
+            "entidade":1,
+            "estoqueMinimo":120,
+            "estoqueMaximo":150
+         },
+         {
+            "entidade":2,
+            "estoqueMinimo":30,
+            "estoqueMaximo":40
+         }
+      ],
       "produtoBase": {
           "id":239,
           "codigoSistema":"0002",
