@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
+# 10/01/2018
+## [GET, POST e PUT Produto](https://github.com/Varejonline/api/wiki/Endpoints-Produtos)
+* Inclusão dos atributos de unidades proporcionais e do controle de estoque mínimo e máximo por SKU e por Loja.
+
 # 21/12/2017
 ## [GET Orçamentos](https://github.com/Varejonline/api/wiki/GET-Orcamentos)
 * Inclusão do controle de Status e do Id da Saída que efetivou a venda do orçamento (Quanto aplicável).
