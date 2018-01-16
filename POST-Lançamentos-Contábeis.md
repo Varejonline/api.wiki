@@ -16,7 +16,7 @@ Envie um JSON no corpo da requisição, contendo:
     * **contaCredito:** id da conta crédito do lançamento (long)
     * **numeroDoc:** Número de controle do lançamento (string)
     * **historico:** Histórico do Lançamento (string)
-    * **terceiro:** id do[terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) associado ao lançamento (long)
+    * **terceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) associado ao lançamento (long)
     * **tipoDoc:** [Tipo do Documento](https://github.com/Varejonline/api/wiki/Tipos-de-Documentos-Financeiros) associado ao lançamento
 
 ### Retorno
