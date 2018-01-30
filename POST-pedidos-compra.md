@@ -14,8 +14,8 @@ Envie um JSON no corpo da requisição, contendo:
 * **valorFrete:** valor de frete do pedido de compra (decimal)
 * **valorOutros:** valor de outros do pedido de compra (decimal)
 * **parcelas:** lista de parcelas do pedido de compra, contendo:
- * **dataVencimento:** data de vencimento da parcela (string)
- * **valor:** valor da parcela (decimal)
+   * **dataVencimento:** data de vencimento da parcela (string)
+   * **valor:** valor da parcela (decimal)
 * **observacao:** observações do pedido de compra (string)
 * **tipoPlanoPagamento:**  id do plano de pagamento (long)
 * **produtos:** lista de produtos do pedido de compra, contendo:
