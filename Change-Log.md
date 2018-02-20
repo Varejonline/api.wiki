@@ -1,6 +1,6 @@
 Veja abaixo as últimas alteração da API:
 
-#20/02/2018
+# 20/02/2018
 ## [GET custo-produtos](https://github.com/Varejonline/api/wiki/GET-Custo-Produtos)
 * Inclusão da API
 
