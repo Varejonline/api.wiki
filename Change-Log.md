@@ -1,5 +1,12 @@
 Veja abaixo as últimas alteração da API:
 
+# 06/03/2018
+## [GET, POST e PUT Produtos](https://github.com/Varejonline/api/wiki/GET-Produtos)
+* Inclusão do atributo custoUnitarioRoyalties - define o valor unitário cobrado em royalties da mercadoria.
+
+## [GET, POST e PUT Serviços](https://github.com/Varejonline/api/wiki/GET-servicos)
+* Novas APIs de POST e PUT de serviços e inúmeros atributos novos no GET.
+
 # 20/02/2018
 ## [GET custo-produtos](https://github.com/Varejonline/api/wiki/GET-Custo-Produtos)
 * Inclusão da API
