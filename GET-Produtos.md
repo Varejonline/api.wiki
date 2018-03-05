@@ -68,6 +68,7 @@ GET https://integrador.varejonline.com.br/apps/api/produtos/:id
   * **codigoSistema:** Código do sistema para o produto pai (string)
   * **nome:** Nome do produto pai (string)
 * **urlsFotosProduto:** Lista com os endereços (https) das imagens associadas a mercadoria (Array String)
+* **custoUnitarioRoyalties:** custo unitário em royalties do produto (decimal)
 
 ### Exemplo
 
@@ -107,6 +108,7 @@ GET https://integrador.varejonline.com.br/apps/api/produtos
       "margemLucro":30.0,
       "estoqueMaximo":700,
       "estoqueMinimo":100,
+      "custoUnitarioRoyalties":10.00,
       "dadosPorEntidade":[
          {
             "entidade":1,
