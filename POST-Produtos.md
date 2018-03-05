@@ -28,6 +28,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **codigoSistema:** Deve ser informado quando a empresa utiliza geração de código manual (string) _(opcional)_
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal) _(opcional)_
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal) _(opcional)_
+* **custoUnitarioRoyalties:** custo unitário em royalties do produto (decimal) _(opcional)_
 * **dadosPorEntidade:** Lista de Configurações por Entidade do Produto _(opcional)_
   * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long)
   * **estoqueMinimo:** Estoque mínimo referencial do produto na entidade (decimal)
@@ -79,6 +80,7 @@ Criação de um produto simples ou base de grade:
       "unidade":"UNIDADE",
       "classificacao":"CONSUMO",
       "custoReferencial":30,
+      "custoUnitarioRoyalties":10.00,
       "listCustoReferencial":[
          {
             "entidade":1,
@@ -126,6 +128,7 @@ Criação de um item de grade. Nesse caso, caso exista no sistema um produto bas
       "unidade":"UNIDADE",
       "classificacao":"REVENDA",
       "custoReferencial":28.20,
+      "custoUnitarioRoyalties":10.00,
       "listCustoReferencial":[
          {
             "entidade":1,
