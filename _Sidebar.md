@@ -98,6 +98,8 @@ Operacional
  * [GET saidas](/Varejonline/api/wiki/GET-saidas)
  * [GET saldos-mercadorias](/Varejonline/api/wiki/GET-saldos-mercadorias)
  * [GET servicos](/Varejonline/api/wiki/GET-servicos)
+ * [POST servicos](/Varejonline/api/wiki/POST-serviços)
+ * [PUT servicos](/Varejonline/api/wiki/PUT-serviços)
  * [GET tabelas-preco](/Varejonline/api/wiki/GET-tabelas-preco)
  * [GET preco-produtos](/Varejonline/api/wiki/GET-tabelas-preco-produtos)
  * [PUT preco-produtos](/Varejonline/api/wiki/PUT-tabelas-preco-produtos)
