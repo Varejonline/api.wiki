@@ -38,6 +38,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **valor:** valor do atributo para este produto (string) _(obrigatório)_
   * **codigo:** código do valor do atributo (string) _(opcional)_
 * **ativo:** indica se o produto está ativo ou não (boolean) (caso não informado assume valor "true")
+* **custoUnitarioRoyalties:** custo unitário em royalties do produto (decimal) _(opcional)_
 * **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto. Deve ser informada uma categoria para cada nível de categoria cadastrado [nível de categoria cadastrado](https://github.com/Varejonline/api/wiki/GET-niveis-categoria).
   * **nome:** Nome da Categoria (string) _(obrigatório)_
   * **nivel:** **Nome** do Nível onde está localizada a categoria (string) _(obrigatório)_
@@ -80,6 +81,7 @@ Atualização de um produto simples ou base de grade. No caso de um produto base
       "unidade":"UNIDADE",
       "classificacao":"CONSUMO",
       "custoReferencial":30,
+      "custoUnitarioRoyalties":10.00,
       "listCustoReferencial":[
          {
             "entidade":1,
@@ -131,6 +133,7 @@ PUT https://integrador.varejonline.com.br/apps/api/produtos/2
       "unidade":"UNIDADE",
       "classificacao":"REVENDA",
       "custoReferencial":28.20,
+      "custoUnitarioRoyalties":10.00,
       "listCustoReferencial":[
          {
             "entidade":1,
