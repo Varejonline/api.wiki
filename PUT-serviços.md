@@ -45,7 +45,7 @@ Requisição inválida:
 
 POST https://integrador.varejonline.com.br/apps/api/servicos
 
-<pre>[
+<pre>
     {
         "id": 70,
         "descricao": "BANHO INTEGRADO T2",
@@ -76,4 +76,4 @@ POST https://integrador.varejonline.com.br/apps/api/servicos
         },
         "precoVenda": 100
     }
-]</pre>
+</pre>
