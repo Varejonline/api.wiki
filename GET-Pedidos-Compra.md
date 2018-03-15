@@ -65,7 +65,7 @@ GET https://integrador.varejonline.com.br/apps/api/pedidos-compra/:id
 
 GET https://integrador.varejonline.com.br/apps/api/pedidos
 
-<pre>
+```json
 [
    {
       "id":4,
@@ -123,4 +123,4 @@ GET https://integrador.varejonline.com.br/apps/api/pedidos
       ]
    }
 ]
-</pre>
+```
