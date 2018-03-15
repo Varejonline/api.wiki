@@ -25,15 +25,15 @@ Requisição inválida:
 POST https://integrador.varejonline.com.br/apps/api/recebimentos/xml
 
 'Content-Type'='application/json'
-<pre>
+```json
 {
    "arquivo" : [60, 110, 102, 101, 80, 114, ..., 62]
 }
-</pre>
+```
 
 Exemplo de Envio:
 
-<pre>
+```java
 public static void sendXml(byte[] xml) throws Exception {
 
     HttpPost httpPost = new HttpPost(new URL("https://integrador.varejonline.com.br/apps/api/recebimentos/xml?token=TOKEN_USER").toURI());
@@ -47,4 +47,4 @@ public static void sendXml(byte[] xml) throws Exception {
 
     new ContentEncodingHttpClient().execute(httpPost);
 }
-</pre>
+```
