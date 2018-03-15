@@ -63,7 +63,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 PUT https://integrador.varejonline.com.br/apps/api/produtos/1
 
 Atualização de um produto simples ou base de grade. No caso de um produto base de grade, os campos padrões serão replicados aos itens da grade (Todos exceto: codigoBarras, codigoInterno, ativo, preco, codigoSistema, custoReferencial, listCustoReferencial e urlsFotosProduto).
-<pre>
+```json
    {
       "cnpjFornecedores":["25.348.796/0001-07"],
       "urlsFotosProduto":[
@@ -109,13 +109,13 @@ Atualização de um produto simples ou base de grade. No caso de um produto base
          }
       ]
    }
-</pre>
+```
 
 Atualização de um item de grade. Somente serão atualizados os campos: codigoBarras, codigoInterno, ativo, preco, codigoSistema, custoReferencial, listCustoReferencial e urlsFotosProduto. Os demais serão utilizado apenas para validação.
 
 PUT https://integrador.varejonline.com.br/apps/api/produtos/2
 
-<pre>
+```json
    {
       "cnpjFornecedores":["25.348.796/0001-07", "90.837.241/0001-82"],
       "urlsFotosProduto":[
@@ -178,7 +178,7 @@ PUT https://integrador.varejonline.com.br/apps/api/produtos/2
          }
       ]
    }
-</pre>
+```
 
 
 ### Exemplo de retorno:
@@ -186,21 +186,21 @@ PUT https://integrador.varejonline.com.br/apps/api/produtos/2
 _Sucesso:_
 * HTTP STATUS 200 – OK
 * Body:
-<pre>
+```json
 {
       "idRecurso": 1,
       "codigoMensagem": 0,
       "mensagem": "Operação realizada com sucesso."
 }
-</pre>
+```
 
 _Requisição inválida:_
 * HTTP STATUS 400 – BAD REQUEST
 * Body: 
-<pre>
+```json
 {
       "idRecurso": 0,
       "codigoMensagem": 10,
       "mensagem": "Produto sem descrição"
 }
-</pre>
+```

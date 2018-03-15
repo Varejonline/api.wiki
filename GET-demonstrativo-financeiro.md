@@ -19,7 +19,7 @@ GET https://integrador.varejonline.com.br/apps/api/planos-gerenciais/:id/demonst
 
 GET https://integrador.varejonline.com.br/apps/api/planos-gerenciais/1/demonstrativo-financeiro
 
-<pre>
+```json
 [
    {
       "nivel":"100.119",
@@ -37,4 +37,4 @@ GET https://integrador.varejonline.com.br/apps/api/planos-gerenciais/1/demonstra
       "valor":-947.5
    }
 ]
-</pre>
+```

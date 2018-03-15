@@ -21,7 +21,7 @@ GET https://integrador.varejonline.com.br/apps/api/dados-login
 
 GET https://integrador.varejonline.com.br/apps/api/dados-login
 
-<pre>
+```json
 {
    "usuario":{
       "id":1,
@@ -36,4 +36,4 @@ GET https://integrador.varejonline.com.br/apps/api/dados-login
       "nomeFantasia":"Lojas XYZ"
    }
 }
-</pre>
+```

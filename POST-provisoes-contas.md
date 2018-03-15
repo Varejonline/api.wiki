@@ -28,7 +28,7 @@ POST https://integrador.varejonline.com.br/apps/api/provisoes-contas
 
 'Content-Type'='application/json'
 
-<pre>
+```json
 {
    "idLancamentoPadrao":3,
    "idEntidade":1,
@@ -37,4 +37,4 @@ POST https://integrador.varejonline.com.br/apps/api/provisoes-contas
    "valor":123.40,
    "historico":"histórico da provisão"
 }
-</pre>
+```

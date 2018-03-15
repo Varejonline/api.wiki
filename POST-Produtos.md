@@ -66,7 +66,7 @@ POST https://integrador.varejonline.com.br/apps/api/produtos
 
 Criação de um produto simples ou base de grade:
 
-<pre>
+```json
    {
       "cnpjFornecedores":["25.348.796/0001-07"],
       "descricao":"GRANOLA 20G",
@@ -109,11 +109,11 @@ Criação de um produto simples ou base de grade:
       ]
    }
 
-</pre>
+```
 
 Criação de um item de grade. Nesse caso, caso exista no sistema um produto base (produtoBase) com o nome e codigoSistema informados, será utilizado para a geração do SKU, caso contrário, será criado um produto base com os dados do SKU e este será vinculado ao produto base, formando uma grade com 1 item de grade. Nas demais requisições da grade, o produto base gerado será reutilizado.
 
-<pre>
+```json
    {
       "cnpjFornecedores":["25.348.796/0001-07", "90.837.241/0001-82"],
       "descricao":"CAMISETA POLO AZUL P",
@@ -173,7 +173,7 @@ Criação de um item de grade. Nesse caso, caso exista no sistema um produto bas
       ],
       "ativo":true
    }
-</pre>
+```
 
 
 ### Exemplo de retorno:
@@ -181,21 +181,21 @@ Criação de um item de grade. Nesse caso, caso exista no sistema um produto bas
 _Sucesso:_
 * HTTP STATUS 201 – CREATED
 * Body:
-<pre>
+```json
 {
       "idRecurso": 1,
       "codigoMensagem": 0,
       "mensagem": "Operação realizada com sucesso."
 }
-</pre>
+```
 
 _Requisição inválida:_
 * HTTP STATUS 400 – BAD REQUEST
 * Body: 
-<pre>
+```json
 {
       "idRecurso": 0,
       "codigoMensagem": 10,
       "mensagem": "Produto sem descrição"
 }
-</pre>
+```

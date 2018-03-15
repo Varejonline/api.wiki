@@ -21,33 +21,33 @@ POST https://integrador.varejonline.com.br/apps/api/unidades
 
 'Content-Type'='application/json'
 
-<pre>
+```json
    {
       "nome":"NOVA UNIDADE",
       "sigla":"NU"
    }
-</pre>
+```
 
 ### Exemplo de retorno:
 
 _Sucesso:_
 * HTTP STATUS 201 – CREATED
 * Body:
-<pre>
+```json
 {
       "idRecurso": 1,
       "codigoMensagem": 0,
       "mensagem": "Operação realizada com sucesso."
 }
-</pre>
+```
 
 _Requisição inválida:_
 * HTTP STATUS 400 – BAD REQUEST
 * Body: 
-<pre>
+```json
 {
       "idRecurso": 0,
       "codigoMensagem": 0,
       "mensagem": "Unidade inválida"
 }
-</pre>
+```

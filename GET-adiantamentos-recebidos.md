@@ -29,7 +29,7 @@ GET https://integrador.varejonline.com.br/apps/api/adiantamentos-recebidos/:id
 
 GET https://integrador.varejonline.com.br/apps/api/adiantamentos-recebidos
 
-<pre>
+```json
 [
    {
       "id":10,
@@ -54,4 +54,4 @@ GET https://integrador.varejonline.com.br/apps/api/adiantamentos-recebidos
       "tipo":3
    }
 ]
-</pre>
+```

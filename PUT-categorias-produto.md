@@ -26,7 +26,7 @@ PUT https://integrador.varejonline.com.br/apps/api/categorias-produto/1
 
 'Content-Type'='application/json'
 
-<pre>
+```json
    {
       "nome":"CATEGORIA LIMPEZA",
       "classificacao":"REVENDA",
@@ -35,7 +35,7 @@ PUT https://integrador.varejonline.com.br/apps/api/categorias-produto/1
       "origem":0,
       "ativo":true
    }
-</pre>
+```
 
 
 ### Exemplo de retorno:
@@ -43,21 +43,21 @@ PUT https://integrador.varejonline.com.br/apps/api/categorias-produto/1
 _Sucesso:_
 * HTTP STATUS 200 – OK
 * Body:
-<pre>
+```json
 {
       "idRecurso": 1,
       "codigoMensagem": 0,
       "mensagem": "Operação realizada com sucesso."
 }
-</pre>
+```
 
 _Requisição inválida:_
 * HTTP STATUS 400 – BAD REQUEST
 * Body: 
-<pre>
+```json
 {
       "idRecurso": 0,
       "codigoMensagem": 51,
       "mensagem": "Categoria sem nome"
 }
-</pre>
+```

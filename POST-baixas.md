@@ -44,7 +44,7 @@ POST https://integrador.varejonline.com.br/apps/api/baixas
 
 'Content-Type'='application/json'
 
-<pre>
+```json
 {
    "idContaBaixar":6,
    "codigoContaDisponibilidade":"947-1",
@@ -85,4 +85,4 @@ POST https://integrador.varejonline.com.br/apps/api/baixas
       ]
    }
 }
-</pre>
+```

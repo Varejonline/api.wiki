@@ -37,7 +37,7 @@ POST https://integrador.varejonline.com.br/apps/api/provisoes-contas/contas-rece
 
 'Content-Type'='application/json'
 
-<pre>
+```json
 {
     "novasParcelas" : [{
         "numero" : 1,
@@ -62,4 +62,4 @@ POST https://integrador.varejonline.com.br/apps/api/provisoes-contas/contas-rece
     "juros" : 4.00,
     "multa" : 2.00
 }
-</pre>
+```

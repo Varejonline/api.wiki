@@ -18,7 +18,7 @@ GET https://integrador.varejonline.com.br/apps/api/planos-gerenciais/:id
 
 GET https://integrador.varejonline.com.br/apps/api/planos-gerenciais
 
-<pre>
+```json
 [
    {
       "id":1,
@@ -29,4 +29,4 @@ GET https://integrador.varejonline.com.br/apps/api/planos-gerenciais
       "nome":"RELATÓRIO DE DESPESAS"
    }
 ]
-</pre>
+```

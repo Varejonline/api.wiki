@@ -21,12 +21,12 @@ PUT https://integrador.varejonline.com.br/apps/api/unidades/1
 
 'Content-Type'='application/json'
 
-<pre>
+```json
    {
       "nome":"UNIDADE ALTERAR",
       "sigla":"UA"
    }
-</pre>
+```
 
 
 ### Exemplo de retorno:
@@ -34,22 +34,22 @@ PUT https://integrador.varejonline.com.br/apps/api/unidades/1
 _Sucesso:_
 * HTTP STATUS 200 – OK
 * Body:
-<pre>
+```json
 {
       "idRecurso": 1,
       "codigoMensagem": 0,
       "mensagem": "Operação realizada com sucesso."
 }
-</pre>
+```
 
 _Requisição inválida:_
 * HTTP STATUS 400 – BAD REQUEST
 * Body: 
-<pre>
+```json
 {
       "idRecurso": 0,
       "codigoMensagem": 0,
       "mensagem": "Unidade Inválida"
 }
-</pre>
+```
 

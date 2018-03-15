@@ -38,7 +38,7 @@ POST https://integrador.varejonline.com.br/apps/api/provisoes-contas
 
 'Content-Type'='application/json'
 
-<pre>
+```json
 {
     "data": "03-04-2017",
     "idLancamentoPadrao": 1009,
@@ -59,4 +59,4 @@ POST https://integrador.varejonline.com.br/apps/api/provisoes-contas
         }
     ]
 }
-</pre>
+```

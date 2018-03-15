@@ -20,7 +20,7 @@ GET https://integrador.varejonline.com.br/apps/api/custo-mercadoria
 
 GET https://integrador.varejonline.com.br/apps/api/custo-mercadoria
 
-<pre>
+```json
 [
     {
         "idProduto": 1,
@@ -37,4 +37,4 @@ GET https://integrador.varejonline.com.br/apps/api/custo-mercadoria
         "dataAlteracao": "27-09-2017 20:17:07"
     }
 ]
-</pre>
+```

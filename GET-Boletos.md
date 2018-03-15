@@ -34,7 +34,7 @@ GET https://integrador.varejonline.com.br/apps/api/boletos/:id
 
 GET https://integrador.varejonline.com.br/apps/api/boletos
 
-<pre>
+```json
 [
    {
       "id":1,
@@ -66,4 +66,4 @@ GET https://integrador.varejonline.com.br/apps/api/boletos
       "idCarteiraCobranca": 1,
       "idContaReceber": 54354,
    }
-]</pre>
+]```

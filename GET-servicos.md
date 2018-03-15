@@ -43,7 +43,7 @@ GET https://integrador.varejonline.com.br/apps/api/servicos/:id
 
 GET https://integrador.varejonline.com.br/apps/api/servicos
 
-<pre>[
+```json[
     {
         "id": 70,
         "descricao": "BANHO INTEGRADO T2",
@@ -74,4 +74,4 @@ GET https://integrador.varejonline.com.br/apps/api/servicos
         },
         "precoVenda": 100
     }
-]</pre>
+]```

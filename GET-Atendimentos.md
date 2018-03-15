@@ -29,7 +29,7 @@ GET https://integrador.varejonline.com.br/apps/api/representantes/atendimentos/:
 
 GET https://integrador.varejonline.com.br/apps/api/representantes/atendimentos
 
-<pre>
+```json
 [
    {
       "id":1,
@@ -38,4 +38,4 @@ GET https://integrador.varejonline.com.br/apps/api/representantes/atendimentos
       "dataAtendimento":"20-01-2013 11:44:45",
       "quantidadeAtendimento":10
    }
-]</pre>
+]```

@@ -21,7 +21,7 @@ GET https://integrador.varejonline.com.br/apps/api/contas-disponibilidade
 
 GET https://integrador.varejonline.com.br/apps/api/contas-disponibilidade?entidades=1,2
 
-<pre>
+```json
 [
    {
       "codigo":"6-1",
@@ -52,4 +52,4 @@ GET https://integrador.varejonline.com.br/apps/api/contas-disponibilidade?entida
       "tipo":"APLIC FINANCEIRA"
    }
 ]
-</pre>
+```

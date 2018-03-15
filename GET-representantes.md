@@ -28,7 +28,7 @@ GET https://integrador.varejonline.com.br/apps/api/representantes/:id
 
 GET https://integrador.varejonline.com.br/apps/api/representantes
 
-<pre>
+```json
 [
    {
       "id":1,
@@ -48,4 +48,4 @@ GET https://integrador.varejonline.com.br/apps/api/representantes
       "perfilVendedor":"CAIXA",
       "terceiroId":102
    }
-]</pre>
+]```

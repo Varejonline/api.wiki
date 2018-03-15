@@ -25,10 +25,10 @@ POST https://integrador.varejonline.com.br/apps/api/categorias-servico
 
 'Content-Type'='application/json'
 
-<pre>
+```json
    {
       "nome":"CATEGORIA SERVIÇO",
       "classificacao":"SERVICO_ISS",
       "unidade":"HR"
    }
-</pre>
+```

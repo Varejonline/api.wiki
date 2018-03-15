@@ -21,7 +21,7 @@ GET https://integrador.varejonline.com.br/apps/api/categorias-servico/:id
 
 GET https://integrador.varejonline.com.br/apps/api/categorias-servico
 
-<pre>
+```json
 [
    {
       "id":1,
@@ -57,4 +57,4 @@ GET https://integrador.varejonline.com.br/apps/api/categorias-servico
       "categoriaPai":4,
       "ativo": true
    }
-]</pre>
+]```

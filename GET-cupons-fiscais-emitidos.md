@@ -51,7 +51,7 @@ Estrutura comum para tributos:
 
 GET https://integrador.varejonline.com.br/apps/api/cupons-fiscais-emitidos
 
-<pre>
+```json
 [
    {
       "id":3500,
@@ -110,4 +110,4 @@ GET https://integrador.varejonline.com.br/apps/api/cupons-fiscais-emitidos
       ]
    }
 ]
-</pre>
+```

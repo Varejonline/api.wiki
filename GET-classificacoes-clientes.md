@@ -19,7 +19,7 @@ GET https://integrador.varejonline.com.br/apps/api/classificacoes-clientes/:id
 
 GET https://integrador.varejonline.com.br/apps/api/classificacao-clientes
 
-<pre>
+```json
 [
   {
      "id":1,
@@ -27,4 +27,4 @@ GET https://integrador.varejonline.com.br/apps/api/classificacao-clientes
      "idsTerceiros":[1,12,11,5,10,15,9]
   }
 ]
-</pre>
+```

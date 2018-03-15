@@ -35,7 +35,7 @@ GET https://integrador.varejonline.com.br/apps/api/lancamento-contabil
 
 GET https://integrador.varejonline.com.br/apps/api/lancamento-contabil
 
-<pre>
+```json
 [
     {
         "id": 80,
@@ -65,4 +65,4 @@ GET https://integrador.varejonline.com.br/apps/api/lancamento-contabil
         "tipoDocumento": "CUPOM FISCAL"
     }
 ]
-</pre>
+```

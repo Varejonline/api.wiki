@@ -24,9 +24,9 @@ PUT https://integrador.varejonline.com.br/apps/api/tabelas-preco/:id_tabela_prec
 
 'Content-Type'='application/json'
 
-<pre>
+```json
    {
       "idServico":23,
       "preco":780.0
    }
-</pre>
+```

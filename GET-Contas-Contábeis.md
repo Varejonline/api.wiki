@@ -22,7 +22,7 @@ Informar o número do acesso da conta desejada.
 
 GET https://integrador.varejonline.com.br/apps/api/conta-contabil/13802
 
-<pre>
+```json
 {
     "id": 721,
     "nome": "13802 CRÉDITOS C/C ENTIDADES",
@@ -30,4 +30,4 @@ GET https://integrador.varejonline.com.br/apps/api/conta-contabil/13802
     "natureza": "CREDITO",
     "classificador": "1.01.20.80.02.00.00"
 }
-</pre>
+```

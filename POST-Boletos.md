@@ -22,12 +22,12 @@ POST https://integrador.varejonline.com.br/apps/api/categorias-produto
 
 'Content-Type'='application/json'
 
-<pre>
+```json
    {
       "idContaReceber":4432432,
       "idCarteiraCobranca":1
    }
-</pre>
+```
 
 
 ### Exemplo de retorno:
@@ -37,21 +37,21 @@ _Sucesso:_
 * Body:
 
 
-<pre>
+```json
 {
       "idRecurso": 1,
       "codigoMensagem": 0,
       "mensagem": "Operação realizada com sucesso."
 }
-</pre>
+```
 
 _Requisição inválida:_
 * HTTP STATUS 400 – BAD REQUEST
 * Body: 
-<pre>
+```json
 {
       "idRecurso": 0,
       "codigoMensagem": 51,
       "mensagem": "Carteira de cobrança não habilitada"
 }
-</pre>
+```

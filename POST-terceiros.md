@@ -44,7 +44,7 @@ POST https://integrador.varejonline.com.br/apps/api/terceiros
 
 'Content-Type'='application/json'
 
-<pre>
+```json
 {
    "nome":"Nome do terceiro",
    "documento":"023.168.132-00",
@@ -94,4 +94,4 @@ POST https://integrador.varejonline.com.br/apps/api/terceiros
       "FUNCIONARIO"
    ]
 }
-</pre>
+```

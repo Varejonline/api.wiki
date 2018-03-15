@@ -23,7 +23,7 @@ GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/:id
 
 GET https://integrador.varejonline.com.br/apps/api/tabelas-preco
 
-<pre>
+```json
 [
    {
       "id":36,
@@ -40,4 +40,4 @@ GET https://integrador.varejonline.com.br/apps/api/tabelas-preco
       "disponivel":true
    }
 ]
-</pre>
+```

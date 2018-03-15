@@ -25,7 +25,7 @@ GET https://integrador.varejonline.com.br/apps/api/niveis-categoria-produto/:id
 
 GET https://integrador.varejonline.com.br/apps/api/niveis-categoria-produto
 
-<pre>
+```json
 [
     { 
     "id": 1, 
@@ -44,4 +44,4 @@ GET https://integrador.varejonline.com.br/apps/api/niveis-categoria-produto
      "nome": "COLEÇÃO", 
      "compoeReferenciaBasica": true, 
    }
-]</pre>
+]```

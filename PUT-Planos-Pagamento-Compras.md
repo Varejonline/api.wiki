@@ -37,7 +37,7 @@ Requisição inválida:
 PUT https://integrador.varejonline.com.br/apps/api/planos-pagamento-compras/1
 
 'Content-Type'='application/json'
-<pre>
+```json
 { 
 	"descricao": "TESTE 001",
 	"acrescimo": 10,
@@ -60,4 +60,4 @@ PUT https://integrador.varejonline.com.br/apps/api/planos-pagamento-compras/1
 		}
 	]
 }
-</pre>
+```

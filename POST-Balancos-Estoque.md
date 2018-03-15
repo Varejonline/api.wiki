@@ -26,7 +26,7 @@ Requisição inválida:
 
 GET https://integrador.varejonline.com.br/apps/api/balancos-estoque?entidade=1
 
-<pre>
+```json
 [
    {
       "id":1,
@@ -44,4 +44,4 @@ GET https://integrador.varejonline.com.br/apps/api/balancos-estoque?entidade=1
    }
 ]
 
-</pre>
+```

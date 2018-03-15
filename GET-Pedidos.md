@@ -80,7 +80,7 @@ GET https://integrador.varejonline.com.br/apps/api/pedidos/:id
 
 GET https://integrador.varejonline.com.br/apps/api/pedidos
 
-<pre>
+```json
 [
    {
       "id":4,
@@ -191,6 +191,6 @@ GET https://integrador.varejonline.com.br/apps/api/pedidos
       ]
    }
 ]
-</pre>
+```
 
 Observação: AS parcelas do pedido só são geradas após a conferência de caixa, ou seja, as parcelas só devem ser retornadas juntamente com o pedido quando o statusConferencia for 'CONCLUIDO' ou 'CONFERIDO_AUTOMATICAMENTE'.

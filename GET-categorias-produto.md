@@ -28,7 +28,7 @@ GET https://integrador.varejonline.com.br/apps/api/categorias-produto/:id
 
 GET https://integrador.varejonline.com.br/apps/api/niveis-categoria-produto
 
-<pre>
+```json
 [
    {
       "id":1,
@@ -88,4 +88,4 @@ GET https://integrador.varejonline.com.br/apps/api/niveis-categoria-produto
       "dataAlteracao": "01-01-2011 01:01:15",
       "nivel": 1
    }
-]</pre>
+]```

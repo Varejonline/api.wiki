@@ -21,7 +21,7 @@ GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/:id_tabela_prec
 
 GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/425/servicos
 
-<pre>
+```json
 [
    {
       "idServico":23,
@@ -36,4 +36,4 @@ GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/425/servicos
       "dataAlteracao":"09-10-2013 19:13:16"
    }
 ]
-</pre>
+```

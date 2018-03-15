@@ -74,7 +74,7 @@ GET https://integrador.varejonline.com.br/apps/api/produtos/:id
 
 GET https://integrador.varejonline.com.br/apps/api/produtos
 
-<pre>
+```json
 [
    {
       "id":241,
@@ -229,4 +229,4 @@ GET https://integrador.varejonline.com.br/apps/api/produtos
       ]
    }
 ]
-</pre>
+```

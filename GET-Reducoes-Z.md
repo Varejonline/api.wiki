@@ -47,7 +47,7 @@ Falha:
 
 GET https://integrador.varejonline.com.br/apps/api/reducoes-z
 
-<pre>
+```json
 [
    {
       "id":1,
@@ -81,4 +81,4 @@ GET https://integrador.varejonline.com.br/apps/api/reducoes-z
       "numeroSequencialECF": "123456789" 
    }
 ]
-</pre>
+```

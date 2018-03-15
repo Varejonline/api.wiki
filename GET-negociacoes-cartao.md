@@ -40,7 +40,7 @@ GET https://integrador.varejonline.com.br/apps/api/negociacoes-cartao/:id
 
 GET https://integrador.varejonline.com.br/apps/api/negociacoes-cartao?tipoCartao=DEBITO
 
-<pre>
+```json
 [
    {
       "id":7,
@@ -102,4 +102,4 @@ GET https://integrador.varejonline.com.br/apps/api/negociacoes-cartao?tipoCartao
       "idTerceiro":1
    }
 ]
-</pre>
+```

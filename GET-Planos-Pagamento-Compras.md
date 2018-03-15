@@ -40,7 +40,7 @@ BIMESTRAL, TRIMESTRAL e ANUAL(String)
 
 GET https://integrador.varejonline.com.br/apps/api/planos-pagamento-compras
 
-<pre>
+```json
 [
    {
         "id": 21,
@@ -71,4 +71,4 @@ GET https://integrador.varejonline.com.br/apps/api/planos-pagamento-compras
         ]
     }
 ]
-</pre>
+```

@@ -44,7 +44,7 @@ Toda devolução quando é cancelada no Varejonline tem seu registro excluído. 
 
 GET https://integrador.varejonline.com.br/apps/api/devolucoes
 
-<pre>
+```json
 [ 
    { 
       "id":1, 
@@ -95,4 +95,4 @@ GET https://integrador.varejonline.com.br/apps/api/devolucoes
       ] 
    } 
 ]
-</pre>
+```

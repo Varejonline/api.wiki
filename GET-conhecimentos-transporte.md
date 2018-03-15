@@ -41,7 +41,7 @@ Estrutura comum para tributos:
 
 GET https://integrador.varejonline.com.br/apps/api/conhecimentos-transporte
 
-<pre>
+```json
 [
    {
       "id":1,
@@ -77,4 +77,4 @@ GET https://integrador.varejonline.com.br/apps/api/conhecimentos-transporte
       }
    }
 ]
-</pre>
+```

@@ -32,7 +32,7 @@ GET https://integrador.varejonline.com.br/apps/api/comissao
 
 GET https://integrador.varejonline.com.br/apps/api/comissao?desde=01/03/2015&ate=31/03/2015
 
-<pre>
+```json
 [
    {
       "dataVencimento":"10-03-2015",
@@ -54,4 +54,4 @@ GET https://integrador.varejonline.com.br/apps/api/comissao?desde=01/03/2015&ate
       "representanteId":13
    }
 ]
-</pre>
+```

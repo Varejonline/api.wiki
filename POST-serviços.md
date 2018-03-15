@@ -44,7 +44,7 @@ Requisição inválida:
 
 POST https://integrador.varejonline.com.br/apps/api/servicos
 
-<pre>
+```json
     {
         "descricao": "BANHO INTEGRADO T2",
         "codigoInterno": "9999.0001",
@@ -74,4 +74,4 @@ POST https://integrador.varejonline.com.br/apps/api/servicos
         },
         "precoVenda": 100
     }
-</pre>
+```

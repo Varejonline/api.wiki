@@ -21,7 +21,7 @@ Retorna o id da nova tabela de preço.
 
 POST https://integrador.varejonline.com.br/apps/api/tabelas-preco
 
-<pre>
+```json
    {
       "nome": "Tabela Promocional",
       "idsEntidades":[9,5],
@@ -32,24 +32,24 @@ POST https://integrador.varejonline.com.br/apps/api/tabelas-preco
       "fim":"10/06/2015 11:00:00"
    }
 
-</pre>
+```
 
 ### Exemplo de retorno:
 
 _Sucesso:_
 * HTTP STATUS 200 – OK
 * Body:
-<pre>
+```json
 1
-</pre>
+```
 
 _Requisição inválida:_
 * HTTP STATUS 400 – BAD REQUEST
 * Body: 
-<pre>
+```json
 {
       "idRecurso": 0,
       "codigoMensagem": 10,
       "mensagem": "Descrição do erro"
 }
-</pre>
+```

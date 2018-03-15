@@ -46,7 +46,7 @@ GET https://integrador.varejonline.com.br/apps/api/orcamentos/:id
 
 GET https://integrador.varejonline.com.br/apps/api/orcamentos
 
-<pre>
+```json
 [
    { 
       "dataAlteracao" : "19-05-2014",
@@ -86,4 +86,4 @@ GET https://integrador.varejonline.com.br/apps/api/orcamentos
       "vendaConsumidorFinal" : true
    }
 ]
-</pre>
+```

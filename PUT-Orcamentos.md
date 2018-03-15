@@ -45,7 +45,7 @@ Requisição inválida:
 PUT https://integrador.varejonline.com.br/apps/api/orcamentos
 
 'Content-Type'='application/json'
-<pre>
+```json
 {
    "validade":15,
    "idEntidade":1,
@@ -77,4 +77,4 @@ PUT https://integrador.varejonline.com.br/apps/api/orcamentos
    "observacao":"Ref. 007",
    "vendaConsumidorFinal":true
 }
-</pre>
+```

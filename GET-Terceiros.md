@@ -56,7 +56,7 @@ GET https://integrador.varejonline.com.br/apps/api/terceiros/:id
 
 GET https://integrador.varejonline.com.br/apps/api/terceiros?classes=PRESTADOR_SERVICO,CLIENTE
 
-<pre>
+```json
 [
    {
       "id":1,
@@ -141,4 +141,4 @@ GET https://integrador.varejonline.com.br/apps/api/terceiros?classes=PRESTADOR_S
       ]
    }
 ]
-</pre>
+```

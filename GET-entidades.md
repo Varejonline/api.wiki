@@ -22,7 +22,7 @@ GET https://integrador.varejonline.com.br/apps/api/entidades/:id
 
 GET https://integrador.varejonline.com.br/apps/api/entidades?inicio=0&quantidade=3
 
-<pre>
+```json
 [
   {
       "id": 1,
@@ -46,4 +46,4 @@ GET https://integrador.varejonline.com.br/apps/api/entidades?inicio=0&quantidade
       "idEmpresa":8
   },
 ]
-</pre>
+```

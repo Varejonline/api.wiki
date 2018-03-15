@@ -43,7 +43,7 @@ PUT https://integrador.varejonline.com.br/apps/api/terceiros/:id_terceiro
 
 'Content-Type'='application/json'
 
-<pre>
+```json
 {
    "nome":"Nome do terceiro",
    "documento":"023.168.132-00",
@@ -91,4 +91,4 @@ PUT https://integrador.varejonline.com.br/apps/api/terceiros/:id_terceiro
       "FUNCIONARIO"
    ]
 }
-</pre>
+```

@@ -66,7 +66,7 @@ Retorna um JSON com as informações do webhook buscado:
 
 **Exemplo de Retorno:**
 
-<pre>
+```json
 {
    "url":"http://seudominio.com.br/notification/event/produto",
    "event":"PRODUTOS",
@@ -76,7 +76,7 @@ Retorna um JSON com as informações do webhook buscado:
       "PUT"
    ]
 }
-</pre>
+```
 
 ***
 
@@ -101,7 +101,7 @@ Retorna um JSON com informações sobre o resultado da operação realizada, con
 
 **Exemplo de Envio:**
 
-<pre>
+```json
 {
    "url":"http://seudominio.com.br/notification/event/produto",
    "event":"PRODUTOS",
@@ -110,7 +110,7 @@ Retorna um JSON com informações sobre o resultado da operação realizada, con
       "PUT"
    ]
 }
-</pre>
+```
 
 ***
 
@@ -136,7 +136,7 @@ Retorna um JSON com informações sobre o resultado da operação realizada, con
 
 **Exemplo de Envio:**
 
-<pre>
+```json
 {
    "url":"http://seudominio.com.br/notification/event/produto",
    "event":"PRODUTOS",
@@ -146,7 +146,7 @@ Retorna um JSON com informações sobre o resultado da operação realizada, con
       "PUT"
    ]
 }
-</pre>
+```
 
 
 ***

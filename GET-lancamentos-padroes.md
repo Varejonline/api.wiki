@@ -27,7 +27,7 @@ GET https://integrador.varejonline.com.br/apps/api/lancamentos-padroes/:id
 
 GET https://integrador.varejonline.com.br/apps/api/lancamentos-padroes?tipo=PROVISAO_PAGAMENTO
 
-<pre>
+```json
 [
    {
       "id":1,
@@ -62,4 +62,4 @@ GET https://integrador.varejonline.com.br/apps/api/lancamentos-padroes?tipo=PROV
       "idTerceiro":1
    }
 ]
-</pre>
+```

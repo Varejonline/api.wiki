@@ -22,7 +22,7 @@ GET https://integrador.varejonline.com.br/apps/api/unidades/:id
 
 GET https://integrador.varejonline.com.br/apps/api/unidades
 
-<pre>
+```json
 [
    {
       "id":1002,
@@ -38,4 +38,4 @@ GET https://integrador.varejonline.com.br/apps/api/unidades
       "ativo": false,
       "dataAlteracao":"20-01-2013 11:44:45"
    }
-]</pre>
+]```

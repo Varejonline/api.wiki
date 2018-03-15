@@ -26,11 +26,11 @@ POST https://integrador.varejonline.com.br/apps/api/adiantamentos-recebidos
 
 'Content-Type'='application/json'
 
-<pre>
+```json
 {
    "data":"05-11-2012",
    "idTerceiro": 1,
    "codigoContaDisponibilidade": "6-1",
    "valor":99.0
 }
-</pre>
+```

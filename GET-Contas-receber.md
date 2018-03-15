@@ -75,7 +75,7 @@ GET https://integrador.varejonline.com.br/apps/api/contas-receber/:id
 
 GET https://integrador.varejonline.com.br/apps/api/contas-pagar
 
-<pre>
+```json
 [
    {
       "id":331,
@@ -227,4 +227,4 @@ GET https://integrador.varejonline.com.br/apps/api/contas-pagar
     }
   }
 ]
-</pre>
+```

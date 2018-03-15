@@ -30,7 +30,7 @@ GET https://integrador.varejonline.com.br/apps/api/saldos-mercadorias
 
 GET https://integrador.varejonline.com.br/apps/api/saldos-mercadorias?produtos=11,4,5&entidades=1,2,3
 
-<pre>
+```json
 [
    {
       "idEntidade":1,
@@ -59,4 +59,4 @@ GET https://integrador.varejonline.com.br/apps/api/saldos-mercadorias?produtos=1
       "data": "12/12/2012"
    }
 ]
-</pre>
+```

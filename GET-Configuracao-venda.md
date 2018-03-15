@@ -38,7 +38,7 @@ Falha:
 
 GET https://integrador.varejonline.com.br/apps/api/configuracao-venda
 
-<pre>
+```json
 [
    {
       "id":1,
@@ -59,4 +59,4 @@ GET https://integrador.varejonline.com.br/apps/api/configuracao-venda
       "tabelaPreco":1112
    }
 ]
-</pre>
+```
