@@ -1,6 +1,6 @@
 ### URL
 
-GET https://integrador.varejonline.com.br/apps/api/contas-disponibilidade
+> GET https://integrador.varejonline.com.br/apps/api/contas-disponibilidade
 
 ### Parâmetros
 
@@ -19,7 +19,7 @@ GET https://integrador.varejonline.com.br/apps/api/contas-disponibilidade
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/contas-disponibilidade?entidades=1,2
+> GET https://integrador.varejonline.com.br/apps/api/contas-disponibilidade?entidades=1,2
 
 ```json
 [

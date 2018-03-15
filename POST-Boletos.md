@@ -1,6 +1,6 @@
 ### URL
 
-POST https://integrador.varejonline.com.br/apps/api/boletos
+> POST https://integrador.varejonline.com.br/apps/api/boletos
 
 ### Parâmetros
 
@@ -18,7 +18,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 
 ### Exemplo
 
-POST https://integrador.varejonline.com.br/apps/api/categorias-produto
+> POST https://integrador.varejonline.com.br/apps/api/categorias-produto
 
 'Content-Type'='application/json'
 

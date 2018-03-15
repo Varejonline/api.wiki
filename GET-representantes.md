@@ -4,9 +4,9 @@ Vendedores cadastrados no Varejonline.
 
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/representantes
+> GET https://integrador.varejonline.com.br/apps/api/representantes
 
-GET https://integrador.varejonline.com.br/apps/api/representantes/:id
+> GET https://integrador.varejonline.com.br/apps/api/representantes/:id
 
 ### Parâmetros
 
@@ -26,7 +26,7 @@ GET https://integrador.varejonline.com.br/apps/api/representantes/:id
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/representantes
+> GET https://integrador.varejonline.com.br/apps/api/representantes
 
 ```json
 [

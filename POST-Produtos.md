@@ -1,6 +1,6 @@
 ### URLs
 
-POST https://integrador.varejonline.com.br/apps/api/produtos
+> POST https://integrador.varejonline.com.br/apps/api/produtos
 
 _**API Synchronized**: Garante consistência na integracão concorrente de grades de produtos._
 
@@ -62,7 +62,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 
 ### Exemplo
 
-POST https://integrador.varejonline.com.br/apps/api/produtos
+> POST https://integrador.varejonline.com.br/apps/api/produtos
 
 Criação de um produto simples ou base de grade:
 

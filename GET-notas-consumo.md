@@ -2,9 +2,9 @@ Estas são as contas de consumo, como, por exemplo, contas de água, energia el�
 
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/notas-consumo
+> GET https://integrador.varejonline.com.br/apps/api/notas-consumo
 
-GET https://integrador.varejonline.com.br/apps/api/notas-consumo/:id
+> GET https://integrador.varejonline.com.br/apps/api/notas-consumo/:id
 
 ### Parâmetros
 
@@ -38,7 +38,7 @@ Estrutura comum para tributos:
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/notas-consumo
+> GET https://integrador.varejonline.com.br/apps/api/notas-consumo
 
 ```json
 [

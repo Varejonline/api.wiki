@@ -2,7 +2,7 @@ Endpoint para criação de lançamentos contábeis.
 
 ### URLs
 
-POST https://integrador.varejonline.com.br/apps/api/lancamento-contabil
+> POST https://integrador.varejonline.com.br/apps/api/lancamento-contabil
 
 ### Parâmetros
 
@@ -38,7 +38,7 @@ _Requisição bloqueada:_
 
 ### Exemplo
 
-POST https://integrador.varejonline.com.br/apps/api/lancamento-contabil
+> POST https://integrador.varejonline.com.br/apps/api/lancamento-contabil
 
 ```json
 {

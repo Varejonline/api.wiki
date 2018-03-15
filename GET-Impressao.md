@@ -1,6 +1,6 @@
 ### URL
 
-GET https://integrador.varejonline.com.br/apps/api/boletos/:id/impressao
+> GET https://integrador.varejonline.com.br/apps/api/boletos/:id/impressao
 
 ### Parâmetros
 

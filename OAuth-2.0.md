@@ -42,7 +42,7 @@ http://www.meuapp.com.br/oauth/callback?code=<b>AUTHORIZATION_CODE</b>
 Ao receber a requisição na redirect_uri o aplicativo deve guardar o authorization_code recebido e realizar a seguinte chamada para obter o token, direto do seu servidor para o servidor da Varejonline:
 
 ```json
-POST https://integrador.varejonline.com.br/apps/oauth/token
+> POST https://integrador.varejonline.com.br/apps/oauth/token
 ```
 
 Passando no corpo da requisição os seguintes parâmetros:
@@ -58,7 +58,7 @@ Esses parâmetros podem ser enviados tanto com "Content-Type: application/x-www-
 Exemplos:
 
 ```json
-POST https://integrador.varejonline.com.br/apps/oauth/token
+> POST https://integrador.varejonline.com.br/apps/oauth/token
 Content-Type: application/x-www-form-urlencoded
 
 client_id=506329c6d93aab197a000013&client_secret=9182dcef5abc948c845236c0dad0b3c6201f56545a232a9c21803e3a2433372b&
@@ -67,7 +67,7 @@ redirect_uri=http%3A%2F%2Fmeudominio%2Foauth%2Fcallback
 ```
 
 ```json
-POST https://integrador.varejonline.com.br/apps/oauth/token
+> POST https://integrador.varejonline.com.br/apps/oauth/token
 Content-Type: application/json
 
 {
@@ -108,7 +108,7 @@ Com o token, o aplicativo pode realizar as chamadas à API do Varejonline.
 O token pode ser enviado no body da requisição, em um JSON. Exemplo:
 
 ```json
-GET: https://integrador.varejonline.com.br/apps/api/terceiros
+> GET: https://integrador.varejonline.com.br/apps/api/terceiros
 {
   "token":"4285007069f6e024ff10bece2c772acd4733bc4f363e316517147f751fd351e9"
 }
@@ -116,7 +116,7 @@ GET: https://integrador.varejonline.com.br/apps/api/terceiros
 Ou pode ser enviado como parâmetro da requisição. Exemplo:
 
 ```json
-GET: https://integrador.varejonline.com.br/apps/api/terceiros?token=4285007069f6e024ff10bece2c772acd4733bc4f363e316517147f751fd351e9
+> GET: https://integrador.varejonline.com.br/apps/api/terceiros?token=4285007069f6e024ff10bece2c772acd4733bc4f363e316517147f751fd351e9
 ```
 
 ## Exemplos de implementação

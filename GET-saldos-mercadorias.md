@@ -2,7 +2,7 @@ O saldo de uma mercadoria representa a quantidade disponível em estoque de um p
 
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/saldos-mercadorias
+> GET https://integrador.varejonline.com.br/apps/api/saldos-mercadorias
 
 ### Parâmetros
 
@@ -28,7 +28,7 @@ GET https://integrador.varejonline.com.br/apps/api/saldos-mercadorias
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/saldos-mercadorias?produtos=11,4,5&entidades=1,2,3
+> GET https://integrador.varejonline.com.br/apps/api/saldos-mercadorias?produtos=11,4,5&entidades=1,2,3
 
 ```json
 [

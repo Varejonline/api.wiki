@@ -2,9 +2,9 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/terceiros
+> GET https://integrador.varejonline.com.br/apps/api/terceiros
 
-GET https://integrador.varejonline.com.br/apps/api/terceiros/:id
+> GET https://integrador.varejonline.com.br/apps/api/terceiros/:id
 
 ### Parâmetros
 
@@ -54,7 +54,7 @@ GET https://integrador.varejonline.com.br/apps/api/terceiros/:id
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/terceiros?classes=PRESTADOR_SERVICO,CLIENTE
+> GET https://integrador.varejonline.com.br/apps/api/terceiros?classes=PRESTADOR_SERVICO,CLIENTE
 
 ```json
 [

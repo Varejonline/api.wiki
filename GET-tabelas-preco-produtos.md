@@ -1,8 +1,8 @@
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/:id_tabela_preco/produtos
+> GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/:id_tabela_preco/produtos
 
-GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/:id_tabela_preco/produtos/:id
+> GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/:id_tabela_preco/produtos/:id
 
 ### Parâmetros
 
@@ -19,7 +19,7 @@ GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/:id_tabela_prec
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/425/produtos
+> GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/425/produtos
 
 ```json
 [
@@ -39,7 +39,7 @@ GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/425/produtos
 ```
 
 
-GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/237/produtos?alteradoApos=01/01/2013 12:00:00
+> GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/237/produtos?alteradoApos=01/01/2013 12:00:00
 
 ```json
 [

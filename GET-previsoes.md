@@ -1,6 +1,6 @@
 ### URL
 
-GET https://integrador.varejonline.com.br/apps/api/previsoes
+> GET https://integrador.varejonline.com.br/apps/api/previsoes
 
 ### Parâmetros
 
@@ -24,7 +24,7 @@ GET https://integrador.varejonline.com.br/apps/api/previsoes
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/previsoes?desde=01-01-2013&ate=30-04-2013
+> GET https://integrador.varejonline.com.br/apps/api/previsoes?desde=01-01-2013&ate=30-04-2013
 
 ```json
 [

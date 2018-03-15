@@ -8,5 +8,5 @@ Por padrão, se não for informado o parâmetro, o Varejonline assumirá que se 
 
 ### Exemplos de uso
 
-GET https://integrador.varejonline.com.br/apps/api/comissao/?representantes=1,3,6&desde=01/03/2015&ate=31/03/2015
+> GET https://integrador.varejonline.com.br/apps/api/comissao/?representantes=1,3,6&desde=01/03/2015&ate=31/03/2015
 >Essa busca retornará as apurações de comissão associadas aos vendedores com ids 1, 3 e 6.

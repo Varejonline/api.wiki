@@ -1,8 +1,8 @@
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/adiantamentos-pagos
+> GET https://integrador.varejonline.com.br/apps/api/adiantamentos-pagos
 
-GET https://integrador.varejonline.com.br/apps/api/adiantamentos-pagos/:id
+> GET https://integrador.varejonline.com.br/apps/api/adiantamentos-pagos/:id
 
 ### Parâmetros
 
@@ -27,7 +27,7 @@ GET https://integrador.varejonline.com.br/apps/api/adiantamentos-pagos/:id
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/adiantamentos-pagos
+> GET https://integrador.varejonline.com.br/apps/api/adiantamentos-pagos
 
 ```json
 [

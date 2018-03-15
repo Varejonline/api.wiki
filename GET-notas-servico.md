@@ -1,8 +1,8 @@
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/notas-servico
+> GET https://integrador.varejonline.com.br/apps/api/notas-servico
 
-GET https://integrador.varejonline.com.br/apps/api/notas-servico/:id
+> GET https://integrador.varejonline.com.br/apps/api/notas-servico/:id
 
 ### Parâmetros
 
@@ -43,7 +43,7 @@ Estrutura comum para tributos:
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/notas-servico
+> GET https://integrador.varejonline.com.br/apps/api/notas-servico
 
 ```json
 [

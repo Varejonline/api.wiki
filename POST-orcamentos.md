@@ -1,6 +1,6 @@
 ### URL
 
-POST https://integrador.varejonline.com.br/apps/api/orcamentos
+> POST https://integrador.varejonline.com.br/apps/api/orcamentos
 
 ### Parâmetros
 
@@ -41,7 +41,7 @@ Requisição inválida:
 
 ### Exemplo
 
-POST https://integrador.varejonline.com.br/apps/api/orcamentos
+> POST https://integrador.varejonline.com.br/apps/api/orcamentos
 
 'Content-Type'='application/json'
 ```json

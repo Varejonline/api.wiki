@@ -1,8 +1,8 @@
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/lancamentos-padroes
+> GET https://integrador.varejonline.com.br/apps/api/lancamentos-padroes
 
-GET https://integrador.varejonline.com.br/apps/api/lancamentos-padroes/:id
+> GET https://integrador.varejonline.com.br/apps/api/lancamentos-padroes/:id
 
 ### Parâmetros
 
@@ -25,7 +25,7 @@ GET https://integrador.varejonline.com.br/apps/api/lancamentos-padroes/:id
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/lancamentos-padroes?tipo=PROVISAO_PAGAMENTO
+> GET https://integrador.varejonline.com.br/apps/api/lancamentos-padroes?tipo=PROVISAO_PAGAMENTO
 
 ```json
 [

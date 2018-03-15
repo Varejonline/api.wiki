@@ -1,8 +1,8 @@
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/niveis-categoria-produto
+> GET https://integrador.varejonline.com.br/apps/api/niveis-categoria-produto
 
-GET https://integrador.varejonline.com.br/apps/api/niveis-categoria-produto/:id
+> GET https://integrador.varejonline.com.br/apps/api/niveis-categoria-produto/:id
 
 ### Parâmetros
 
@@ -23,7 +23,7 @@ GET https://integrador.varejonline.com.br/apps/api/niveis-categoria-produto/:id
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/niveis-categoria-produto
+> GET https://integrador.varejonline.com.br/apps/api/niveis-categoria-produto
 
 ```json
 [

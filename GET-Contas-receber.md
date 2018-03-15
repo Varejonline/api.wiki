@@ -2,9 +2,9 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
 
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/contas-receber
+> GET https://integrador.varejonline.com.br/apps/api/contas-receber
 
-GET https://integrador.varejonline.com.br/apps/api/contas-receber/:id
+> GET https://integrador.varejonline.com.br/apps/api/contas-receber/:id
 
 ### Parâmetros
 
@@ -73,7 +73,7 @@ GET https://integrador.varejonline.com.br/apps/api/contas-receber/:id
 * **idContaContabilDebito:** id da conta débito
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/contas-pagar
+> GET https://integrador.varejonline.com.br/apps/api/contas-pagar
 
 ```json
 [

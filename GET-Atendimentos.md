@@ -6,9 +6,9 @@ Seu uso mais comum está no cálculo da taxa de conversão de vendas.
 
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/representantes/atendimentos
+> GET https://integrador.varejonline.com.br/apps/api/representantes/atendimentos
 
-GET https://integrador.varejonline.com.br/apps/api/representantes/atendimentos/:idRepresentante
+> GET https://integrador.varejonline.com.br/apps/api/representantes/atendimentos/:idRepresentante
 
 ### Parâmetros
 
@@ -27,7 +27,7 @@ GET https://integrador.varejonline.com.br/apps/api/representantes/atendimentos/:
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/representantes/atendimentos
+> GET https://integrador.varejonline.com.br/apps/api/representantes/atendimentos
 
 ```json
 [

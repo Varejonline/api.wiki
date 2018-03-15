@@ -1,6 +1,6 @@
 ### URL
 
-POST https://integrador.varejonline.com.br/apps/api/servicos/:id_servico
+> POST https://integrador.varejonline.com.br/apps/api/servicos/:id_servico
 
 ### Parâmetros
 
@@ -43,7 +43,7 @@ Requisição inválida:
 
 ### Exemplo
 
-POST https://integrador.varejonline.com.br/apps/api/servicos
+> POST https://integrador.varejonline.com.br/apps/api/servicos
 
 ```json
     {

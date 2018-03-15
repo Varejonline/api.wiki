@@ -1,6 +1,6 @@
 ### URL
 
-POST https://integrador.varejonline.com.br/apps/api/planos-pagamento-compras
+> POST https://integrador.varejonline.com.br/apps/api/planos-pagamento-compras
 
 ### Parâmetros
 
@@ -33,7 +33,7 @@ Requisição inválida:
 
 ### Exemplo
 
-POST https://integrador.varejonline.com.br/apps/api/planos-pagamento-compras
+> POST https://integrador.varejonline.com.br/apps/api/planos-pagamento-compras
 
 'Content-Type'='application/json'
 ```json

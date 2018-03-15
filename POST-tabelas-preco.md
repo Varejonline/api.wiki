@@ -1,6 +1,6 @@
 ### URLs
 
-POST https://integrador.varejonline.com.br/apps/api/tabelas-preco
+> POST https://integrador.varejonline.com.br/apps/api/tabelas-preco
 
 ### Parâmetros
 Envie um JSON no corpo da requisição, contendo:
@@ -19,7 +19,7 @@ Retorna o id da nova tabela de preço.
 
 ### Exemplo
 
-POST https://integrador.varejonline.com.br/apps/api/tabelas-preco
+> POST https://integrador.varejonline.com.br/apps/api/tabelas-preco
 
 ```json
    {

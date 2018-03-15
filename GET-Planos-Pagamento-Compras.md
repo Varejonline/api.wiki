@@ -1,8 +1,8 @@
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/planos-pagamento-compras
+> GET https://integrador.varejonline.com.br/apps/api/planos-pagamento-compras
 
-GET https://integrador.varejonline.com.br/apps/api/planos-pagamento-compras/:id
+> GET https://integrador.varejonline.com.br/apps/api/planos-pagamento-compras/:id
 
 
 ### Parâmetros
@@ -38,7 +38,7 @@ BIMESTRAL, TRIMESTRAL e ANUAL(String)
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/planos-pagamento-compras
+> GET https://integrador.varejonline.com.br/apps/api/planos-pagamento-compras
 
 ```json
 [

@@ -2,7 +2,7 @@ Endpoint para coleta de lançamentos contábeis.
 
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/lancamento-contabil
+> GET https://integrador.varejonline.com.br/apps/api/lancamento-contabil
 
 ### Parâmetros
 
@@ -33,7 +33,7 @@ GET https://integrador.varejonline.com.br/apps/api/lancamento-contabil
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/lancamento-contabil
+> GET https://integrador.varejonline.com.br/apps/api/lancamento-contabil
 
 ```json
 [

@@ -2,7 +2,7 @@ Endpoint para coleta de contas contábeis.
 
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/conta-contabil/:acesso
+> GET https://integrador.varejonline.com.br/apps/api/conta-contabil/:acesso
 
 Informar o número do acesso da conta desejada.
 
@@ -20,7 +20,7 @@ Informar o número do acesso da conta desejada.
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/conta-contabil/13802
+> GET https://integrador.varejonline.com.br/apps/api/conta-contabil/13802
 
 ```json
 {

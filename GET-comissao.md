@@ -2,7 +2,7 @@ API para consulta de apurações de comissão. Somente são retornados registros
 
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/comissao
+> GET https://integrador.varejonline.com.br/apps/api/comissao
 
 ### Parâmetros
 
@@ -30,7 +30,7 @@ GET https://integrador.varejonline.com.br/apps/api/comissao
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/comissao?desde=01/03/2015&ate=31/03/2015
+> GET https://integrador.varejonline.com.br/apps/api/comissao?desde=01/03/2015&ate=31/03/2015
 
 ```json
 [

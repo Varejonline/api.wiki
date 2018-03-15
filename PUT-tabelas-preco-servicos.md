@@ -1,6 +1,6 @@
 ### URL
 
-PUT https://integrador.varejonline.com.br/apps/api/tabelas-preco/:id_tabela_preco/servicos/:id_servico
+> PUT https://integrador.varejonline.com.br/apps/api/tabelas-preco/:id_tabela_preco/servicos/:id_servico
 
 ### Parâmetros
 
@@ -20,7 +20,7 @@ Requisição inválida:
 
 ### Exemplo
 
-PUT https://integrador.varejonline.com.br/apps/api/tabelas-preco/:id_tabela_preco/servicos
+> PUT https://integrador.varejonline.com.br/apps/api/tabelas-preco/:id_tabela_preco/servicos
 
 'Content-Type'='application/json'
 

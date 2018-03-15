@@ -4,4 +4,4 @@ Permite filtrar objetos pelo terceiro associado, informe o parâmetro abaixo na 
 
 ## Exemplos de uso
 
-GET [https://integrador.varejonline.com.br/apps/api/pedidos?terceiro=1](https://integrador.varejonline.com.br/apps/api/pedidos?terceiro=1)
+> GET [https://integrador.varejonline.com.br/apps/api/pedidos?terceiro=1](https://integrador.varejonline.com.br/apps/api/pedidos?terceiro=1)

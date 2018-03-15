@@ -1,6 +1,6 @@
 ### URL
 
-PUT https://integrador.varejonline.com.br/apps/api/unidades/:id_unidade
+> PUT https://integrador.varejonline.com.br/apps/api/unidades/:id_unidade
 
 ### Parâmetros
 
@@ -17,7 +17,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 
 ### Exemplo
 
-PUT https://integrador.varejonline.com.br/apps/api/unidades/1
+> PUT https://integrador.varejonline.com.br/apps/api/unidades/1
 
 'Content-Type'='application/json'
 

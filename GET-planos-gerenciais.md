@@ -1,8 +1,8 @@
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/planos-gerenciais
+> GET https://integrador.varejonline.com.br/apps/api/planos-gerenciais
 
-GET https://integrador.varejonline.com.br/apps/api/planos-gerenciais/:id
+> GET https://integrador.varejonline.com.br/apps/api/planos-gerenciais/:id
 
 ### Parâmetros
 
@@ -16,7 +16,7 @@ GET https://integrador.varejonline.com.br/apps/api/planos-gerenciais/:id
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/planos-gerenciais
+> GET https://integrador.varejonline.com.br/apps/api/planos-gerenciais
 
 ```json
 [

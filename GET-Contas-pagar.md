@@ -2,9 +2,9 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
 
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/contas-pagar
+> GET https://integrador.varejonline.com.br/apps/api/contas-pagar
 
-GET https://integrador.varejonline.com.br/apps/api/contas-pagar/:id
+> GET https://integrador.varejonline.com.br/apps/api/contas-pagar/:id
 
 ### Parâmetros
 
@@ -52,7 +52,7 @@ GET https://integrador.varejonline.com.br/apps/api/contas-pagar/:id
    * **porcentagemApropriada:** porcentagem da conta a pagar a ser apropriado na conta contábil(string)
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/contas-pagar
+> GET https://integrador.varejonline.com.br/apps/api/contas-pagar
 
 ```json
 [

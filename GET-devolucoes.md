@@ -1,8 +1,8 @@
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/devolucoes
+> GET https://integrador.varejonline.com.br/apps/api/devolucoes
 
-GET https://integrador.varejonline.com.br/apps/api/devolucoes/:id
+> GET https://integrador.varejonline.com.br/apps/api/devolucoes/:id
 
 ### Parâmetros
 
@@ -42,7 +42,7 @@ Toda devolução quando é cancelada no Varejonline tem seu registro excluído. 
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/devolucoes
+> GET https://integrador.varejonline.com.br/apps/api/devolucoes
 
 ```json
 [ 

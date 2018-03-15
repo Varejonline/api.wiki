@@ -1,6 +1,6 @@
 ### URL
 
-POST https://integrador.varejonline.com.br/apps/api/provisoes-contas/contas-pagar/renegociacao
+> POST https://integrador.varejonline.com.br/apps/api/provisoes-contas/contas-pagar/renegociacao
 
 ### Parâmetros
 
@@ -33,7 +33,7 @@ Requisição inválida:
 
 ### Exemplo
 
-POST https://integrador.varejonline.com.br/apps/api/provisoes-contas/contas-receber/renegociacao
+> POST https://integrador.varejonline.com.br/apps/api/provisoes-contas/contas-receber/renegociacao
 
 'Content-Type'='application/json'
 

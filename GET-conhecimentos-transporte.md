@@ -2,9 +2,9 @@ Lista os conhecimentos de transporte, tanto de entrada quanto de saída.
 
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/conhecimentos-transporte
+> GET https://integrador.varejonline.com.br/apps/api/conhecimentos-transporte
 
-GET https://integrador.varejonline.com.br/apps/api/conhecimentos-transporte/:id
+> GET https://integrador.varejonline.com.br/apps/api/conhecimentos-transporte/:id
 
 ### Parâmetros
 
@@ -39,7 +39,7 @@ Estrutura comum para tributos:
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/conhecimentos-transporte
+> GET https://integrador.varejonline.com.br/apps/api/conhecimentos-transporte
 
 ```json
 [

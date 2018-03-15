@@ -6,4 +6,4 @@ Para utilizar o filtro informa o parâmetro abaixo na URL, conforme exemplo.
 
 ## Exemplos de uso
 
-GET [https://integrador.varejonline.com.br/apps/api/terceiros?documento=64.033.248/0001-31](https://integrador.varejonline.com.br/apps/api/terceiros?documento=64.033.248/0001-31)
+> GET [https://integrador.varejonline.com.br/apps/api/terceiros?documento=64.033.248/0001-31](https://integrador.varejonline.com.br/apps/api/terceiros?documento=64.033.248/0001-31)

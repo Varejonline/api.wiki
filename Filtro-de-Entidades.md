@@ -12,5 +12,5 @@ Por padrão, se não for informado o parâmetro, o Varejonline assumirá que se 
 
 ### Exemplos de uso
 
-GET https://integrador.varejonline.com.br/apps/api/pedidos/?entidades=3,4,5
+> GET https://integrador.varejonline.com.br/apps/api/pedidos/?entidades=3,4,5
 >Essa busca trará os pedidos das entidades 3, 4 e 5 apenas.

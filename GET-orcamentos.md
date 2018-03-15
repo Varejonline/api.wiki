@@ -1,8 +1,8 @@
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/orcamentos
+> GET https://integrador.varejonline.com.br/apps/api/orcamentos
 
-GET https://integrador.varejonline.com.br/apps/api/orcamentos/:id
+> GET https://integrador.varejonline.com.br/apps/api/orcamentos/:id
 
 ### Parâmetros
 
@@ -44,7 +44,7 @@ GET https://integrador.varejonline.com.br/apps/api/orcamentos/:id
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/orcamentos
+> GET https://integrador.varejonline.com.br/apps/api/orcamentos
 
 ```json
 [

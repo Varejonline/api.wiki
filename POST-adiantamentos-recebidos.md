@@ -1,6 +1,6 @@
 ### URL
 
-POST https://integrador.varejonline.com.br/apps/api/adiantamentos-recebidos
+> POST https://integrador.varejonline.com.br/apps/api/adiantamentos-recebidos
 
 ### Parâmetros
 
@@ -22,7 +22,7 @@ Requisição inválida:
 
 ### Exemplo
 
-POST https://integrador.varejonline.com.br/apps/api/adiantamentos-recebidos
+> POST https://integrador.varejonline.com.br/apps/api/adiantamentos-recebidos
 
 'Content-Type'='application/json'
 

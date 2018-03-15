@@ -1,6 +1,6 @@
 ### URLs
 
-GET https://integrador.varejonline.com.br/apps/api/custo-mercadoria
+> GET https://integrador.varejonline.com.br/apps/api/custo-mercadoria
 
 ### Parâmetros
 
@@ -18,7 +18,7 @@ GET https://integrador.varejonline.com.br/apps/api/custo-mercadoria
 
 ### Exemplo
 
-GET https://integrador.varejonline.com.br/apps/api/custo-mercadoria
+> GET https://integrador.varejonline.com.br/apps/api/custo-mercadoria
 
 ```json
 [

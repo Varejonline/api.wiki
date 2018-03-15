@@ -2,7 +2,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 
 ### URL
 
-POST https://integrador.varejonline.com.br/apps/api/terceiros
+> POST https://integrador.varejonline.com.br/apps/api/terceiros
 
 ### Parâmetros
 
@@ -40,7 +40,7 @@ Requisição inválida:
 
 ### Exemplo
 
-POST https://integrador.varejonline.com.br/apps/api/terceiros
+> POST https://integrador.varejonline.com.br/apps/api/terceiros
 
 'Content-Type'='application/json'
 

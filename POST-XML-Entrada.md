@@ -5,7 +5,7 @@ O endpoint fará a leitura do XML e avaliando o CNPJ do emitente e do destinatá
 
 ### URL
 
-POST https://integrador.varejonline.com.br/apps/api/recebimentos/xml
+> POST https://integrador.varejonline.com.br/apps/api/recebimentos/xml
 
 ### Parâmetros
 
@@ -22,7 +22,7 @@ Requisição inválida:
 
 ### Exemplo
 
-POST https://integrador.varejonline.com.br/apps/api/recebimentos/xml
+> POST https://integrador.varejonline.com.br/apps/api/recebimentos/xml
 
 'Content-Type'='application/json'
 ```json
