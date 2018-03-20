@@ -17,8 +17,8 @@
     
 * **id:** identificador da entrada (long)
 * **idEntidade:** identificador da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) onde ocorreu a entrada (long)
-* **idTerceiro:** id do [emitente](https://github.com/Varejonline/api/wiki/GET-terceiros) da nota.
-* **nomeTerceiro:** nome do [emitente](https://github.com/Varejonline/api/wiki/GET-terceiros) da nota.
+* **idTerceiro:** id do [emitente](https://github.com/Varejonline/api/wiki/GET-terceiros) da nota (long).
+* **nomeTerceiro:** nome do [emitente](https://github.com/Varejonline/api/wiki/GET-terceiros) da nota (string).
 * **tipoEntrada:** identificador do [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Movimentos) da entrada (string)
 * **data:** data em que a entrada foi efetuada (string dd-mm-aaaa hh:mm:ss)
 * **numeroDocumento:** número do documento associado com a entrada (string)
