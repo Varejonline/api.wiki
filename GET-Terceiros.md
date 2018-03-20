@@ -51,6 +51,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
   * **ramal:** Número do ramal (string)
 
 * **classes:** lista de classes às quais o terceiro pertence. As classes existentes são: CLIENTE, COOPERADO, ACIONISTA, FORNECEDOR, FUNCIONARIO, OUTROS, PRESTADOR_SERVICO, SOCIO_PROPRIETARIO e TECNICO.
+* **categoria:** Define a categorização do terceiro no Varejonline
 
 ### Exemplo
 
@@ -97,7 +98,8 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
       ],
       "classes":[
          "PRESTADOR_SERVICO"
-      ]
+      ],
+      "categoria":"PADRÃO"
    },
    {
       "id":2,
@@ -138,7 +140,8 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
       "classes":[
          "CLIENTE",
          "OUTROS"
-      ]
+      ],
+      "categoria":"PADRÃO"
    }
 ]
 ```
