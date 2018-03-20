@@ -66,7 +66,7 @@ Retorna um JSON com as informações do webhook buscado:
 
 **Exemplo de Retorno:**
 
-```json
+```javascript
 {
    "url":"http://seudominio.com.br/notification/event/produto",
    "event":"PRODUTOS",
@@ -101,7 +101,7 @@ Retorna um JSON com informações sobre o resultado da operação realizada, con
 
 **Exemplo de Envio:**
 
-```json
+```javascript
 {
    "url":"http://seudominio.com.br/notification/event/produto",
    "event":"PRODUTOS",
@@ -136,7 +136,7 @@ Retorna um JSON com informações sobre o resultado da operação realizada, con
 
 **Exemplo de Envio:**
 
-```json
+```javascript
 {
    "url":"http://seudominio.com.br/notification/event/produto",
    "event":"PRODUTOS",

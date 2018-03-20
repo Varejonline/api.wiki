@@ -40,7 +40,7 @@ _Requisição bloqueada:_
 
 > POST https://integrador.varejonline.com.br/apps/api/lancamento-contabil
 
-```json
+```javascript
 {
     "idEntidade": 1,
     "data": "05/10/2017 13:50:50",

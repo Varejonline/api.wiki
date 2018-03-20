@@ -29,7 +29,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/adiantamentos-recebidos
 
-```json
+```javascript
 [
    {
       "id":10,

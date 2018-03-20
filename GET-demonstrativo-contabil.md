@@ -19,7 +19,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/planos-gerenciais/1/demonstrativo-contabil
 
-```json
+```javascript
 [
    {
       "nivel":"100",

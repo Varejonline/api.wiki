@@ -28,7 +28,7 @@ Vendedores cadastrados no Varejonline.
 
 > GET https://integrador.varejonline.com.br/apps/api/representantes
 
-```json
+```javascript
 [
    {
       "id":1,

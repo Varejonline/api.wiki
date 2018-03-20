@@ -25,7 +25,7 @@ Requisição inválida:
 > POST https://integrador.varejonline.com.br/apps/api/recebimentos/xml
 
 'Content-Type'='application/json'
-```json
+```javascript
 {
    "arquivo" : [60, 110, 102, 101, 80, 114, ..., 62]
 }

@@ -63,7 +63,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 > PUT https://integrador.varejonline.com.br/apps/api/produtos/1
 
 Atualização de um produto simples ou base de grade. No caso de um produto base de grade, os campos padrões serão replicados aos itens da grade (Todos exceto: codigoBarras, codigoInterno, ativo, preco, codigoSistema, custoReferencial, listCustoReferencial e urlsFotosProduto).
-```json
+```javascript
    {
       "cnpjFornecedores":["25.348.796/0001-07"],
       "urlsFotosProduto":[
@@ -115,7 +115,7 @@ Atualização de um item de grade. Somente serão atualizados os campos: codigoB
 
 > PUT https://integrador.varejonline.com.br/apps/api/produtos/2
 
-```json
+```javascript
    {
       "cnpjFornecedores":["25.348.796/0001-07", "90.837.241/0001-82"],
       "urlsFotosProduto":[
@@ -186,7 +186,7 @@ Atualização de um item de grade. Somente serão atualizados os campos: codigoB
 _Sucesso:_
 * HTTP STATUS 200 – OK
 * Body:
-```json
+```javascript
 {
       "idRecurso": 1,
       "codigoMensagem": 0,
@@ -197,7 +197,7 @@ _Sucesso:_
 _Requisição inválida:_
 * HTTP STATUS 400 – BAD REQUEST
 * Body: 
-```json
+```javascript
 {
       "idRecurso": 0,
       "codigoMensagem": 10,

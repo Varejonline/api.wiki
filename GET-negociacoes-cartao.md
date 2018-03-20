@@ -40,7 +40,7 @@ Negociações de Cartão são qualquer negociação feita com a operadora de car
 
 > GET https://integrador.varejonline.com.br/apps/api/negociacoes-cartao?tipoCartao=DEBITO
 
-```json
+```javascript
 [
    {
       "id":7,

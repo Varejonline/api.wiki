@@ -32,7 +32,7 @@ API para consulta de apurações de comissão. Somente são retornados registros
 
 > GET https://integrador.varejonline.com.br/apps/api/comissao?desde=01/03/2015&ate=31/03/2015
 
-```json
+```javascript
 [
    {
       "dataVencimento":"10-03-2015",

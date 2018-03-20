@@ -22,7 +22,7 @@ Informar o número do acesso da conta desejada.
 
 > GET https://integrador.varejonline.com.br/apps/api/conta-contabil/13802
 
-```json
+```javascript
 {
     "id": 721,
     "nome": "13802 CRÉDITOS C/C ENTIDADES",

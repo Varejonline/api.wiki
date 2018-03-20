@@ -29,7 +29,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/adiantamentos-pagos
 
-```json
+```javascript
 [
    {
       "id":10,

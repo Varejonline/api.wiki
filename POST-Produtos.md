@@ -66,7 +66,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 
 Criação de um produto simples ou base de grade:
 
-```json
+```javascript
    {
       "cnpjFornecedores":["25.348.796/0001-07"],
       "descricao":"GRANOLA 20G",
@@ -113,7 +113,7 @@ Criação de um produto simples ou base de grade:
 
 Criação de um item de grade. Nesse caso, caso exista no sistema um produto base (produtoBase) com o nome e codigoSistema informados, será utilizado para a geração do SKU, caso contrário, será criado um produto base com os dados do SKU e este será vinculado ao produto base, formando uma grade com 1 item de grade. Nas demais requisições da grade, o produto base gerado será reutilizado.
 
-```json
+```javascript
    {
       "cnpjFornecedores":["25.348.796/0001-07", "90.837.241/0001-82"],
       "descricao":"CAMISETA POLO AZUL P",
@@ -181,7 +181,7 @@ Criação de um item de grade. Nesse caso, caso exista no sistema um produto bas
 _Sucesso:_
 * HTTP STATUS 201 – CREATED
 * Body:
-```json
+```javascript
 {
       "idRecurso": 1,
       "codigoMensagem": 0,
@@ -192,7 +192,7 @@ _Sucesso:_
 _Requisição inválida:_
 * HTTP STATUS 400 – BAD REQUEST
 * Body: 
-```json
+```javascript
 {
       "idRecurso": 0,
       "codigoMensagem": 10,

@@ -40,7 +40,7 @@ Estrutura comum para os tributos das classificações fiscais:
 
 > GET https://integrador.varejonline.com.br/apps/api/classificacoes-fiscais-produtos
 
-```json
+```javascript
 [
 	{
 		"idEntidade":1,

@@ -44,7 +44,7 @@ Requisição inválida:
 
 'Content-Type'='application/json'
 
-```json
+```javascript
 {
    "idContaBaixar":6,
    "codigoContaDisponibilidade":"947-1",

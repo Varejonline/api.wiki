@@ -21,7 +21,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 
 'Content-Type'='application/json'
 
-```json
+```javascript
    {
       "nome":"UNIDADE ALTERAR",
       "sigla":"UA"
@@ -34,7 +34,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 _Sucesso:_
 * HTTP STATUS 200 – OK
 * Body:
-```json
+```javascript
 {
       "idRecurso": 1,
       "codigoMensagem": 0,
@@ -45,7 +45,7 @@ _Sucesso:_
 _Requisição inválida:_
 * HTTP STATUS 400 – BAD REQUEST
 * Body: 
-```json
+```javascript
 {
       "idRecurso": 0,
       "codigoMensagem": 0,

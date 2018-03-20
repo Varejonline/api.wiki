@@ -23,7 +23,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/tabelas-preco
 
-```json
+```javascript
 [
    {
       "id":36,

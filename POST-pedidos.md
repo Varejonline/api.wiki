@@ -45,7 +45,7 @@ Requisição inválida:
 > POST https://integrador.varejonline.com.br/apps/api/pedidos
 
 'Content-Type'='application/json'
-```json
+```javascript
 {
   "data":"04-09-2012",
   "horario":"15:28:05",

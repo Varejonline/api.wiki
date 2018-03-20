@@ -26,7 +26,7 @@ Requisição inválida:
 
 'Content-Type'='application/json'
 
-```json
+```javascript
 {
    "data":"05-11-2012",
    "idTerceiro": 1,

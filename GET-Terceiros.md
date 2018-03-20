@@ -57,7 +57,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 
 > GET https://integrador.varejonline.com.br/apps/api/terceiros?classes=PRESTADOR_SERVICO,CLIENTE
 
-```json
+```javascript
 [
    {
       "id":1,

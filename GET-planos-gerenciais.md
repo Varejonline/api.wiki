@@ -18,7 +18,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/planos-gerenciais
 
-```json
+```javascript
 [
    {
       "id":1,

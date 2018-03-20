@@ -28,7 +28,7 @@ Requisição inválida:
 
 'Content-Type'='application/json'
 
-```json
+```javascript
 {
    "idLancamentoPadrao":3,
    "idEntidade":1,

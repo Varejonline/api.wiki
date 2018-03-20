@@ -24,7 +24,7 @@ Requisição inválida:
 
 'Content-Type'='application/json'
 
-```json
+```javascript
    {
       "idServico":23,
       "preco":780.0

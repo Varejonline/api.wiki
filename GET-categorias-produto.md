@@ -28,7 +28,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/niveis-categoria-produto
 
-```json
+```javascript
 [
    {
       "id":1,

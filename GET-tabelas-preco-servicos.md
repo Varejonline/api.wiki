@@ -21,7 +21,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/425/servicos
 
-```json
+```javascript
 [
    {
       "idServico":23,

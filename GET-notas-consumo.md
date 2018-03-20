@@ -40,7 +40,7 @@ Estrutura comum para tributos:
 
 > GET https://integrador.varejonline.com.br/apps/api/notas-consumo
 
-```json
+```javascript
 [
    {
       "id":757,

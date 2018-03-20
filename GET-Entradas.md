@@ -78,7 +78,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/entradas?entidades=1
 
-```json
+```javascript
 [
    {
       "id":1,

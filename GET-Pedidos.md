@@ -80,7 +80,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/pedidos
 
-```json
+```javascript
 [
    {
       "id":4,

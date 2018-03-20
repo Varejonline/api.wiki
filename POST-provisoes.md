@@ -38,7 +38,7 @@ Requisição inválida:
 
 'Content-Type'='application/json'
 
-```json
+```javascript
 {
     "data": "03-04-2017",
     "idLancamentoPadrao": 1009,

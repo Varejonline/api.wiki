@@ -22,7 +22,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 
 'Content-Type'='application/json'
 
-```json
+```javascript
    {
       "idContaReceber":4432432,
       "idCarteiraCobranca":1
@@ -37,7 +37,7 @@ _Sucesso:_
 * Body:
 
 
-```json
+```javascript
 {
       "idRecurso": 1,
       "codigoMensagem": 0,
@@ -48,7 +48,7 @@ _Sucesso:_
 _Requisição inválida:_
 * HTTP STATUS 400 – BAD REQUEST
 * Body: 
-```json
+```javascript
 {
       "idRecurso": 0,
       "codigoMensagem": 51,

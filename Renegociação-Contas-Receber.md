@@ -37,7 +37,7 @@ Requisição inválida:
 
 'Content-Type'='application/json'
 
-```json
+```javascript
 {
     "novasParcelas" : [{
         "numero" : 1,

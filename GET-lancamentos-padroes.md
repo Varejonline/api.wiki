@@ -27,7 +27,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/lancamentos-padroes?tipo=PROVISAO_PAGAMENTO
 
-```json
+```javascript
 [
    {
       "id":1,

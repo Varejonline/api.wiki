@@ -21,7 +21,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/categorias-servico
 
-```json
+```javascript
 [
    {
       "id":1,

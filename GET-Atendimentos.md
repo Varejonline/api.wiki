@@ -29,7 +29,7 @@ Seu uso mais comum está no cálculo da taxa de conversão de vendas.
 
 > GET https://integrador.varejonline.com.br/apps/api/representantes/atendimentos
 
-```json
+```javascript
 [
    {
       "id":1,

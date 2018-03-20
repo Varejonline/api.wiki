@@ -22,7 +22,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/unidades
 
-```json
+```javascript
 [
    {
       "id":1002,

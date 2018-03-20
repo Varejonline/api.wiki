@@ -43,7 +43,7 @@ Requisição inválida:
 
 'Content-Type'='application/json'
 
-```json
+```javascript
 {
    "nome":"Nome do terceiro",
    "documento":"023.168.132-00",

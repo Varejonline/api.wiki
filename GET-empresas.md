@@ -21,7 +21,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/empresas?inicio=0&quantidade=3
 
-```json
+```javascript
 [
   {
       "id":1,

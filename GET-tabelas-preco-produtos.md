@@ -21,7 +21,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/425/produtos
 
-```json
+```javascript
 [
    {
       "idProduto":119,
@@ -41,7 +41,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/237/produtos?alteradoApos=01/01/2013 12:00:00
 
-```json
+```javascript
 [
    {
       "idProduto":19,

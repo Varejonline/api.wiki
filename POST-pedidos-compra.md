@@ -42,7 +42,7 @@ Requisição inválida:
 > POST https://integrador.varejonline.com.br/apps/api/pedidos-compra
 
 'Content-Type'='application/json'
-```json
+```javascript
 {
    "dataCompra":"07-04-2014",
    "dataLimiteEntrega":"07-05-2014",

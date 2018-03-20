@@ -41,7 +41,7 @@ Requisição inválida:
 > PUT https://integrador.varejonline.com.br/apps/api/pedidos-compra/1
 
 'Content-Type'='application/json'
-```json
+```javascript
 {
    "dataCompra":"07-04-2014",
    "dataLimiteEntrega":"07-05-2014",

@@ -25,7 +25,7 @@ Requisição inválida:
 
 'Content-Type'='application/json'
 
-```json
+```javascript
    {
       "nome":"CATEGORIA SERVIÇO",
       "classificacao":"SERVICO_ISS",

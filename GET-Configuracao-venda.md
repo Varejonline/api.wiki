@@ -38,7 +38,7 @@ Falha:
 
 > GET https://integrador.varejonline.com.br/apps/api/configuracao-venda
 
-```json
+```javascript
 [
    {
       "id":1,

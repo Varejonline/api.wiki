@@ -36,7 +36,7 @@ Requisição inválida:
 > POST https://integrador.varejonline.com.br/apps/api/planos-pagamento-compras
 
 'Content-Type'='application/json'
-```json
+```javascript
 { 
 	"descricao": "PLANO PAGAMENTO 001",
 	"acrescimo": 10,

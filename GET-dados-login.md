@@ -21,7 +21,7 @@ Esta API traz informações sobre o usuário logado e sobre a empresa, cliente d
 
 > GET https://integrador.varejonline.com.br/apps/api/dados-login
 
-```json
+```javascript
 {
    "usuario":{
       "id":1,

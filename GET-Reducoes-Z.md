@@ -47,7 +47,7 @@ Falha:
 
 > GET https://integrador.varejonline.com.br/apps/api/reducoes-z
 
-```json
+```javascript
 [
    {
       "id":1,

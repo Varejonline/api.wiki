@@ -30,7 +30,7 @@ O saldo de uma mercadoria representa a quantidade disponível em estoque de um p
 
 > GET https://integrador.varejonline.com.br/apps/api/saldos-mercadorias?produtos=11,4,5&entidades=1,2,3
 
-```json
+```javascript
 [
    {
       "idEntidade":1,

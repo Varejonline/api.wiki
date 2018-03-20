@@ -21,7 +21,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/contas-disponibilidade?entidades=1,2
 
-```json
+```javascript
 [
    {
       "codigo":"6-1",

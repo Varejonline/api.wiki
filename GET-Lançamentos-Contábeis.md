@@ -35,7 +35,7 @@ Endpoint para coleta de lançamentos contábeis.
 
 > GET https://integrador.varejonline.com.br/apps/api/lancamento-contabil
 
-```json
+```javascript
 [
     {
         "id": 80,

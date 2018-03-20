@@ -75,7 +75,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
 
 > GET https://integrador.varejonline.com.br/apps/api/contas-pagar
 
-```json
+```javascript
 [
    {
       "id":331,

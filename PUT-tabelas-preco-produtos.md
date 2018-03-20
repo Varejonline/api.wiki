@@ -24,7 +24,7 @@ Requisição inválida:
 
 'Content-Type'='application/json'
 
-```json
+```javascript
    {
       "idProduto":119,
       "preco":26.5

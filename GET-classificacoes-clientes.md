@@ -19,7 +19,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/classificacao-clientes
 
-```json
+```javascript
 [
   {
      "id":1,

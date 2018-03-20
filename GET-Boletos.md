@@ -34,7 +34,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/boletos
 
-```json
+```javascript
 [
    {
       "id":1,

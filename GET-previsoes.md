@@ -26,7 +26,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/previsoes?desde=01-01-2013&ate=30-04-2013
 
-```json
+```javascript
 [
    {
       "idTerceiro":46,

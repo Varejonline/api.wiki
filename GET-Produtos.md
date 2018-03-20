@@ -74,7 +74,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/produtos
 
-```json
+```javascript
 [
    {
       "id":241,

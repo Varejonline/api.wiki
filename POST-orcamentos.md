@@ -44,7 +44,7 @@ Requisição inválida:
 > POST https://integrador.varejonline.com.br/apps/api/orcamentos
 
 'Content-Type'='application/json'
-```json
+```javascript
 {
    "validade":15,
    "idEntidade":1,

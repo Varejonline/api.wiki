@@ -22,7 +22,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/entidades?inicio=0&quantidade=3
 
-```json
+```javascript
 [
   {
       "id": 1,

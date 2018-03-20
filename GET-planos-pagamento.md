@@ -26,7 +26,7 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/planos-pagamento
 
-```json
+```javascript
 [
    {
       "id":1,

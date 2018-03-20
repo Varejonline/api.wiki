@@ -58,7 +58,7 @@ Estrutura comum para tributos:
 
 > GET https://integrador.varejonline.com.br/apps/api/notas-mercadoria
 
-```json
+```javascript
 [
    {
       "id":281,
