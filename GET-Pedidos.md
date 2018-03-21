@@ -40,7 +40,9 @@
 	* **unidade:** unidade utilizada na venda (string)
 	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
 	* **valorTotal:** valor total do item (decimal)
-	* **valorDesconto:** valor de desconto oferecido no item (decimal)
+	* **valorDesconto:** valor de desconto total do item (decimal)
+	* **valorDescontoItem:** valor de desconto oferecido no item (decimal)
+	* **valorDescontoRateado:** valor de desconto oferecido na venda, rateado no item (decimal)
 	* **valorPIS:** valor do PIS aplicado ao item (decimal)
 	* **valorICMS:** valor do ICMS aplicado ao item (decimal)
 	* **valorCOFINS:** valor do CONFINS aplicado ao item (decimal)
@@ -113,7 +115,9 @@
             "unidade":"pote",
             "quantidade":7,
             "valorTotal":28,
-            "valorDesconto":0,
+            "valorDesconto":10,
+            "valorDescontoItem":5,
+            "valorDescontoRateado":5,
             "valorPIS": 0,
             "valorICMS": 0,
             "valorCOFINS": 0,
@@ -128,6 +132,8 @@
             "quantidade":3,
             "valorTotal":12.50,
             "valorDesconto":0.08,
+            "valorDescontoItem":0,
+            "valorDescontoRateado":0.08,
             "valorCusto":8.98,
             "lote": {
                 "id":1430,
@@ -142,7 +148,9 @@
             "unidade":"barra",
             "quantidade":5,
             "valorTotal":10,
-            "valorDesconto":0,
+            "valorDesconto":15,
+            "valorDescontoItem":10,
+            "valorDescontoRateado":5,
             "valorCusto":5.34,
             "series":[
                 {
