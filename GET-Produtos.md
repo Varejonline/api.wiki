@@ -42,7 +42,7 @@
 * **codigoNcm:** código do NCM( Nomenclature Comum Mercosul) que identifica a natureza do produto (string)
 * **metodoControle:** método de controle de estoque do produto, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (string)
 * **permiteVenda:** indica se o produto pode ser vendido através da API de pedidos. Esta regra está relacionada à classificação do produto (boolean)
-* **listPrecoCusto:** Lista de preço de Custo por [entidade](https://github.com/Varejonline/api/wiki/GET-entidades).
+* ** listCustoReferencial:** Lista de preço de Custo por [entidade](https://github.com/Varejonline/api/wiki/GET-entidades).
    * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long)
    * **precoCusto:** Custo do produto na [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (decimal)
 * **preco:** Preço do Produto na tabela Padrão (decimal)
@@ -133,7 +133,7 @@
              "nivel":"SETOR",
          }
       ],
-      "listPrecoCusto":[
+      "listCustoReferencial":[
          {
             "entidade":1,
             "precoCusto":29.85
@@ -213,7 +213,7 @@
             "codigo":"456"
          }
       ],
-      "listPrecoCusto":[
+      "listCustoReferencial":[
          {
             "entidade":1,
             "precoCusto":31.85
