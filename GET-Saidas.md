@@ -42,6 +42,8 @@
 	* **valorCusto:** custo da mercadoria vendida (decimal)
 	* **idRepresentante:** [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) associado ao item vendido (long)
 	* **valorTotalDesconto:** valor total do desconto do item (decimal)
+	* **valorDescontoItem:** valor do desconto concedido no item (decimal)
+	* **valorDescontoRateado:** valor do desconto total da venda rateado no item (decimal)
 	* **valorTotalPis:** valor pis (decimal)
 	* **valorTotalCofins:** valor cofins (decimal)
 	* **valorTotalFrete:** valor do frete rateado no item (decimal)
@@ -106,6 +108,8 @@
                 "unidade": "UN",
                 "idRepresentante": 9,
                 "valorTotalDesconto": 0,
+                "valorDescontoItem": 0,
+                "valorDescontoRateado": 0,
                 "valorTotalPis": 0,
                 "valorTotalCofins": 0,
                 "valorTotalFrete": 0,
