@@ -27,6 +27,7 @@ Envie um JSON no corpo da requisição, contendo:
    * **ddi:** Código do DDI (string)
    * **numero:** Número do telefone (string)
    * **ramal:** Número do ramal (string)
+   * **tipoTelefone:** CELULAR, RESIDENCIAL, COMERCIAL, RECADO (string)
 * **classes:** lista de classes às quais o terceiro pertence (string). As classes existentes são: CLIENTE, COOPERADO, ACIONISTA, FORNECEDOR, FUNCIONARIO, OUTROS, PRESTADOR_SERVICO, SOCIO_PROPRIETARIO e TECNICO.
 
 ### Retorno
@@ -80,13 +81,15 @@ Requisição inválida:
       {
          "ddi":"55",
          "ddd":"12",
-         "numero":"12341234"
+         "numero":"12341234",
+         "tipoTelefone":"RESIDENCIAL"  
       },
       {
          "ddi":"0",
          "ddd":"31",
          "numero":"12340000",
-         "ramal":"1234"
+         "ramal":"1234",
+         "tipoTelefone":"CELULAR"  
       }
    ],
    "classes":[
