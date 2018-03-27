@@ -30,7 +30,6 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 * **dataNascimento:** data de nascimento do terceiro. Retornado apenas para terceiros Pessoa Fisica, no formato dd-mm-aaaa hh:mi:ss.
 * **ie:** número da Inscrição Estadual do terceiro. Retornado apenas para terceiros Pessoa Jurídica, se existir (string)
 * **enderecos:** lista de endereços do terceiro, contendo:
-
   * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro)
   * **logradouro:** logradouro do endereço (string)
   * **numero:** número do endereço (string)
@@ -42,15 +41,12 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
   * **pais:** país do endereço (string)
   * **tipoEndereco:** [Tipo do Endereço](https://github.com/Varejonline/api/wiki/Tipos-de-endereço) (string)
   * **codigoIBGECidade:** Código da cidade conforme tabela IBGE (String).
-
 * **telefones:** lista de telefones do terceiro, contendo:
-
   * **ddd:** Código do DDD (integer)
   * **ddi:** Código do DDI (integer)
   * **numero:** Número do telefone (string)
   * **ramal:** Número do ramal (string)
   * **tipoTelefone:** Opções: CELULAR, RESIDENCIAL, COMERCIAL, RECADO (string)
-
 * **classes:** lista de classes às quais o terceiro pertence. As classes existentes são: CLIENTE, COOPERADO, ACIONISTA, FORNECEDOR, FUNCIONARIO, OUTROS, PRESTADOR_SERVICO, SOCIO_PROPRIETARIO e TECNICO.
 * **categoria:** Define a categorização do terceiro no Varejonline (string)
 
