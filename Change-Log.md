@@ -4,6 +4,10 @@ Veja abaixo as últimas alteração da API:
 ## [GET, POST e PUT Terceiros](https://github.com/Varejonline/api/wiki/GET-Terceiros)
 * Inclusão do tipo do telefone
 
+## [GET Pedido](https://github.com/Varejonline/api/wiki/GET-pedidos)
+## [GET Saídas](https://github.com/Varejonline/api/wiki/GET-saidas)
+* Inclusão do detalhamento do desconto dos itens (Desconto no item ou no total da venda)
+
 # 06/03/2018
 ## [GET, POST e PUT Produtos](https://github.com/Varejonline/api/wiki/GET-Produtos)
 * Inclusão do atributo custoUnitarioRoyalties - define o valor unitário cobrado em royalties da mercadoria.
