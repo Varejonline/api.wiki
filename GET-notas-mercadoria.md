@@ -30,7 +30,12 @@
 * **valorTotal:** valor total da nota (decimal)
 * **dataAlteracao:** data da última alteração da nota (string)
 * **itens:** lista de itens da nota
-   * **idProduto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
+   * **produto:** dados do produto (objeto complexo)
+      * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+      * **descricao:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+      * **codigoSistema:** Código Sistema da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+      * **codigoInterno:** Código Interno da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+      * **codigoBarras:** Código de Barras da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
    * **cfop:** código CFOP da operação (integer)
    * **quantidade:** quantidade do produto (decimal)
    * **valorUnitario:** valor unitário do produto na nota (decimal)
@@ -81,7 +86,13 @@ Estrutura comum para tributos:
       "entradas": [1]
       "itens":[
          {
-            "idProduto":1,
+            "produto": {
+                "id":9342,
+                "descricao":"BLUSA MALHA PRETA GG",
+                "codigoSistema":"0001.0001",
+                "codigoInterno":"",
+                "codigoBarras":""
+            },
             "cfop":5102,
             "quantidade":1000,
             "valorUnitario":14.00,
