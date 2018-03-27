@@ -1,6 +1,6 @@
 Veja abaixo as últimas alteração da API:
 
-# 06/03/2018
+# 27/03/2018
 ## [GET, POST e PUT Terceiros](https://github.com/Varejonline/api/wiki/GET-Terceiros)
 * Inclusão do tipo do telefone
 
