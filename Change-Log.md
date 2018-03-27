@@ -5,6 +5,8 @@ Veja abaixo as últimas alteração da API:
 * Inclusão do tipo do telefone
 
 ## [GET Pedido](https://github.com/Varejonline/api/wiki/GET-pedidos)
+* Inclusão do detalhamento do desconto dos itens (Desconto no item ou no total da venda)
+
 ## [GET Saídas](https://github.com/Varejonline/api/wiki/GET-saidas)
 * Inclusão do detalhamento do desconto dos itens (Desconto no item ou no total da venda)
 
