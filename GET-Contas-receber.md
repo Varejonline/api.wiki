@@ -124,7 +124,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
       "contaContabilCredito":"22601 - CONTAS A PAGAR DIVERSAS",
       "classificacoesContabeis":[
          {
-            "contaContabil":"11215 - CAIXA DESPESAS DIARIAS"",
+            "contaContabil":"11215 - CAIXA DESPESAS DIARIAS",
             "porcentagemApropriada":100.0
          }
       ],
@@ -158,7 +158,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
       "contaContabilCredito":"22601 - CONTAS A PAGAR DIVERSAS",
       "classificacoesContabeis":[
          {
-            "contaContabil":"11215 - CAIXA DESPESAS DIARIAS"",
+            "contaContabil":"11215 - CAIXA DESPESAS DIARIAS",
             "porcentagemApropriada":100.0
          }
       ]
