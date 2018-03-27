@@ -49,6 +49,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
   * **ddi:** Código do DDI (integer)
   * **numero:** Número do telefone (string)
   * **ramal:** Número do ramal (string)
+  * **tipoTelefone:** Opções: CELULAR, RESIDENCIAL, COMERCIAL, RECADO (string)
 
 * **classes:** lista de classes às quais o terceiro pertence. As classes existentes são: CLIENTE, COOPERADO, ACIONISTA, FORNECEDOR, FUNCIONARIO, OUTROS, PRESTADOR_SERVICO, SOCIO_PROPRIETARIO e TECNICO.
 * **categoria:** Define a categorização do terceiro no Varejonline (string)
@@ -93,7 +94,8 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
             "ddd":12,
             "ddi":55,
             "numero":"99998888",
-            "ramal":"1002"
+            "ramal":"1002",
+            "tipoTelefone":"CELULAR"           
          }
       ],
       "classes":[
@@ -134,7 +136,8 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
             "ddd":12,
             "ddi":55,
             "numero":"88888888",
-            "ramal":"1002"
+            "ramal":"1002",
+            "tipoTelefone":"CELULAR" 
          }
       ],
       "classes":[
