@@ -9,8 +9,8 @@
 * **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
-* **naoEscrituradas:** Indica se devem ser retornadas notas não escrituradas na consulta (boolean)
 * **tipo:** Filtra as notas por tipo: ENTRADA, SAIDA (string)
+* **naoEscrituradas:** Indica se devem ser retornadas notas não escrituradas na consulta (boolean)
 
 ### Retorno
 
