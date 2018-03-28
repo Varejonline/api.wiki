@@ -33,24 +33,24 @@ Balanço de estoque é o aferimento da quantidade em estoque físico real com a 
       "idEntidade":1,
       "descricao":”Balanço de Final de Ano FILIAL 1”,
       "contagens":[{
-			     "idProduto":7,
-			     "quantidade":0.00,
-			     "codigoEAN":"2012547855447",
-			     "descricao":"Extrato de Tomate",
-			     "siglaUnidade":"UN"
-			}]
+          "idProduto":7,
+          "quantidade":0.00,
+          "codigoEAN":"2012547855447",
+          "descricao":"Extrato de Tomate",
+          "siglaUnidade":"UN"
+      }]
    },
    {
       "id":2,
       "idEntidade":1,
       "descricao":”Balanço de Final de Ano 2”,
       "contagens":[{
-			     "idProduto":9,
-			     "quantidade":0.00,
-			     "codigoEAN":"9874555554",
-			     "descricao":"Oléo de Cozinha",
-			     "siglaUnidade":"UN"
-			}]
+          "idProduto":9,
+          "quantidade":0.00,
+          "codigoEAN":"9874555554",
+          "descricao":"Oléo de Cozinha",
+          "siglaUnidade":"UN"
+      }]
    }
 ]
 
