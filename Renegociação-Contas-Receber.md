@@ -6,9 +6,9 @@
 
 Envie um JSON no corpo da requisição, contendo:
 * **novasParcelas:** 
- * **numero:** Número sequencial da parcela (long) _(obrigatório)_
- * **valor:** Valor da parcela (decimal) _(obrigatório)_
- * **dataVencimento:** Data de vencimento da parcela (data no formato dd/mm/yyyy) _(obrigatório)_
+   * **numero:** Número sequencial da parcela (long) _(obrigatório)_
+   * **valor:** Valor da parcela (decimal) _(obrigatório)_
+   * **dataVencimento:** Data de vencimento da parcela (data no formato dd/mm/yyyy) _(obrigatório)_
 * **idsParcelasRenegociadas:** ids das parcelas renegociadas (array de long) _(obrigatório)_
 * **numeroDoc:**  Identificação da Renegociação (string) _(opcional)_
 * **dataLancamento:**  Data da renegociação (data no formato dd/mm/yyyy) _(obrigatório)_
