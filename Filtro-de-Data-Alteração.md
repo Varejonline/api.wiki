@@ -43,14 +43,14 @@ Quando terminar sua sincronização completa você deve armazenar como data de �
 Na próxima sincronização de mercadorias, utilize a seguinte composição de parâmetros:
 
 * **Página 1**
- * dataAlteracao = 12/12/2016 00:00:00
- * inicio = 0
- * quantidade = 100
+   * dataAlteracao = 12/12/2016 00:00:00
+   * inicio = 0
+   * quantidade = 100
 
 * **Página 2**
- * dataAlteracao = 12/12/2016 00:00:00
- * inicio = 100
- * quantidade = 100
+   * dataAlteracao = 12/12/2016 00:00:00
+   * inicio = 100
+   * quantidade = 100
 
 e assim por diante.
 
