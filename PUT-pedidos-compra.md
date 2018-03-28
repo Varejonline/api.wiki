@@ -19,13 +19,13 @@ Envie um JSON no corpo da requisição, contendo:
 * **observacao:** observações do pedido de compra (string)
 * **tipoPlanoPagamento:**  id do plano de pagamento (long)
 * **produtos:** lista de produtos do pedido de compra, contendo:
- * **produto:**
+   * **produto:**
       * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
       * **codigoSistema:** código de sistema do produto.
- * **quantidade:** quantidade de produtos (decimal)
- * **valorDesconto:** valor de desconto no produto (decimal)
- * **valorUnitario:** valor unitário do produto (decimal)
- * **idOperacao:** valor que indica o id operação de compra do produto, conforme a lista a seguir (long) [veja a lista de operações] (Operações de Compra)
+   * **quantidade:** quantidade de produtos (decimal)
+   * **valorDesconto:** valor de desconto no produto (decimal)
+   * **valorUnitario:** valor unitário do produto (decimal)
+   * **idOperacao:** valor que indica o id operação de compra do produto, conforme a lista a seguir (long) [veja a lista de operações] (Operações de Compra)
 
 ### Retorno
 
