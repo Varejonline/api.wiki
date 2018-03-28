@@ -38,4 +38,5 @@ Seu uso mais comum está no cálculo da taxa de conversão de vendas.
       "dataAtendimento":"20-01-2013 11:44:45",
       "quantidadeAtendimento":10
    }
-]```
+]
+```
