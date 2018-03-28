@@ -36,8 +36,8 @@ Sucesso:
 * **vendaBrutaDiaria:** venda bruta diária (decimal)
 * **numeroSerieECF:** número de série ECF (string)
 * **totalizadores:** lista de totalizadores, contendo:
- * **codigo:** código do totalizador(string) [veja os códigos de totalizadores] (Totalizadores-Reducao-Z)
- * **valorAcumulado:** valor acumulado(decimal)
+   * **codigo:** código do totalizador(string) [veja os códigos de totalizadores] (Totalizadores-Reducao-Z)
+   * **valorAcumulado:** valor acumulado(decimal)
 
 Falha:
 * **codigoErro:** Código de erro retornado pela aplicação (string)
