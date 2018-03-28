@@ -22,19 +22,19 @@ Imaginando que você nunca sincronizou produtos da base do cliente Varejonline p
 Na primeira sincronização, irá consultar com a seguinte composição de parâmetros:
 
 * **Página 1**
- * dataAlteracao = 01/01/1900 00:00:00
- * inicio = 0
- * quantidade = 100
+   * dataAlteracao = 01/01/1900 00:00:00
+   * inicio = 0
+   * quantidade = 100
 
 * **Página 2**
- * dataAlteracao = 01/01/1900 00:00:00
- * inicio = 100
- * quantidade = 100
+   * dataAlteracao = 01/01/1900 00:00:00
+   * inicio = 100
+   * quantidade = 100
 
 * **Página 3**
- * dataAlteracao = 01/01/1900 00:00:00
- * inicio = 300
- * quantidade = 100
+   * dataAlteracao = 01/01/1900 00:00:00
+   * inicio = 300
+   * quantidade = 100
 
 e assim por diante até finalizar às 02:00, quando o total de registros retornados na página for menor que a quantidade solicitada no parâmetro quantidade (critério de parada).
 
