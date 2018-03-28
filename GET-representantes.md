@@ -48,4 +48,5 @@ Vendedores cadastrados no Varejonline.
       "perfilVendedor":"CAIXA",
       "terceiroId":102
    }
-]```
+]
+```
