@@ -32,8 +32,8 @@
     "ativo": true, 
     "dataAlteracao": "01-01-2014 00:00:00" 
     "nivel": 1, 
-     "nome": "MARCA", 
-     "compoeReferenciaBasica": true, 
+    "nome": "MARCA", 
+    "compoeReferenciaBasica": true, 
    }, 
   { 
     "id": 2, 
@@ -41,7 +41,7 @@
     "dataAlteracao": "01-01-2014 00:00:00" 
     "nivel": 2, 
     "idNivelCategoriaProdutoPai": 1, 
-     "nome": "COLEÇÃO", 
-     "compoeReferenciaBasica": true, 
+    "nome": "COLEÇÃO", 
+    "compoeReferenciaBasica": true, 
    }
 ]```
