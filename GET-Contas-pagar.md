@@ -39,13 +39,13 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
 * **valorBaixado:** valor pago ao [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros), caso a conta esteja baixada (decimal)
 * **dataBaixa:** data em que foi dada a baixa da conta (string)
 * **composicaoValorBaixado:** mostra como o pagamento foi dividido entre cartão, cheque, dinheiro ou outras formas de pagamento
- * **dinheiro:** valor pago em dinheiro (decimal)
- * **cheque:** valor pago em cheque(decimal)
- * **cartao:** valor pago em cartão(decimal)
- * **renegociacao:** valor baixado com renegociação(decimal) 
- * **saldoDevedor:** valor de saldo devedor(decimal) 
- * **baixaContabil:** valor baixado como baixa contábil(decimal) 
- * **adiantamentoRecebido:** valor baixado com adiantamentos(decimal)
+   * **dinheiro:** valor pago em dinheiro (decimal)
+   * **cheque:** valor pago em cheque(decimal)
+   * **cartao:** valor pago em cartão(decimal)
+   * **renegociacao:** valor baixado com renegociação(decimal) 
+   * **saldoDevedor:** valor de saldo devedor(decimal) 
+   * **baixaContabil:** valor baixado como baixa contábil(decimal) 
+   * **adiantamentoRecebido:** valor baixado com adiantamentos(decimal)
 * **contaContabilCredito:** conta contabil que indica o pagamento da conta no passivo da empresa
 * **classificacoesContabeis:** classificações contábeis que indicam como a conta a pagar está distribuida nas despesas ou custos da empresa.
    * **contaContabil:** conta contabil onde foi lançado a despesa/custo(string)
