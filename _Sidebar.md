@@ -135,4 +135,3 @@ Operacional
 ### Atualizações
 
 * [Change Log](https://github.com/Varejonline/api/wiki/Change-Log)
-* [Roadmap](https://github.com/Varejonline/api/wiki/Roadmap)
