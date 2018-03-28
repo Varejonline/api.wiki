@@ -19,8 +19,8 @@
 * **tipoOperacao:** indica se a operação é de "PAGAMENTO" ou "RECEBIMENTO"  (string)
 * **contaContabilPrevisao:** conta contábil utilizada na previsão (string)
 * **classificacoesContabeis:** classificações contábeis que indicam como a conta está distribuida.
- * **contaContabil:** conta contábil onde foi realizado o lançado(string)
- * **porcentagemApropriada:** porcentagem a ser apropriado na conta contábil(string)
+   * **contaContabil:** conta contábil onde foi realizado o lançado(string)
+   * **porcentagemApropriada:** porcentagem a ser apropriado na conta contábil(string)
 
 ### Exemplo
 
