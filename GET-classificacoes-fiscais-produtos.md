@@ -24,11 +24,11 @@
 * **icms:** dados do ICMSST aplicado ao item  - existe saomente se a classificação for de uma mercadoria (segue a estrutura comum abaixo)
 * **icmssn:**  dados do ICMSSN aplicado ao item - pode opcionalmente existir somente se a classificação for de uma mercadoria (segue a estrutura comum abaixo)
 * **icmsst:** dados do ICMSST - pode opcionalmente existir somente se a classificação for de uma mercadoria 
- * **cst:** código de situação tributária  (string)
- * **base:** base de cálculo a ser aplicada na classificação fiscal do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (decimal)
- * **aliquota:** alíquota a ser aplicada na classificação fiscal do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (decimal)
- * **iva:** indica o índica de IVA do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (decimal)
- * **pauta:**  indica se há valor de pauta de ICMSST ou não (boolean)
+   * **cst:** código de situação tributária  (string)
+   * **base:** base de cálculo a ser aplicada na classificação fiscal do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (decimal)
+   * **aliquota:** alíquota a ser aplicada na classificação fiscal do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (decimal)
+   * **iva:** indica o índica de IVA do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (decimal)
+   * **pauta:**  indica se há valor de pauta de ICMSST ou não (boolean)
 
 Estrutura comum para os tributos das classificações fiscais:
    * **cst:** código de situação tributária (string)
