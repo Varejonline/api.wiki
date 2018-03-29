@@ -11,6 +11,8 @@ Envie um JSON no corpo da requisição, contendo:
 * **classificacao:** classificação que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string) _(obrigatório)_
 * **origem:** número de 0 a 7 que representa a [origem](https://github.com/Varejonline/api/wiki/Origens-de-Mercadoria) a ser sugerida aos produtos da categoria, segundo a tabela da receita federal (long) _(obrigatório)_
 * **fci:**  número de controle da Ficha de Conteúdo de Importação, utilizado para origens 3, 5 e 8. (string)
+* **codigoCest:** Código Especificador da Substituição Tributária. (String)
+* **codigoNcm:** código do NCM( Nomenclatura Comum Mercosul) que identifica a natureza do produto (string)
 * **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (string) _(obrigatório)_
 * **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string) _(obrigatório)_
 * **unidadesProporcao:** Lista de Unidades Proporcionais da Mercadoria _(opcional)_
@@ -20,7 +22,6 @@ Envie um JSON no corpo da requisição, contendo:
 * **listCustoReferencial:** Lista de preço de Custo por Entidade
   * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long) _(obrigatório)_
   * **precoCusto:** Custo do produto na [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (decimal) _(obrigatório)_
-* **codigoNcm:** código ncm da mercadoria de acordo com a tabela da receita federal.(String) _(obrigatório)_
 * **cnpjFornecedores:** lista com o CNPJ dos [terceiros](https://github.com/Varejonline/api/wiki/GET-terceiros) que são fornecedores do produto  (lista - String) _(opcional)_ - O fornecedor deve estar previamente cadastrado no sistema.
 * **especificacao:** texto contendo uma especificação para o produto (string) _(opcional)_
 * **codigoBarras:** código de barras do produto (string) _(opcional)_
@@ -57,7 +58,7 @@ Caso não seja, os mesmos não devem ser preenchidos com qualquer valor diferent
 
 Retorna um Json com informações do resultado da operação realizada, contendo:
  * **idRecurso:** id do produto gerado.
- * **codigoMensagem:** Código de identificação da operação realizada. [veja a lista de Códigos] (Retorno-API)
+ * **codigoMensagem:** Código de identificação da operação realizada. [veja a lista de Códigos](https://github.com/Varejonline/api/wiki/Retorno-API)
  * **mensagem:** Mensagem da operação realizada
 
 ### Exemplo
@@ -122,6 +123,7 @@ Criação de um item de grade. Nesse caso, caso exista no sistema um produto bas
       "codigoNcm": "2313.23.23",	
       "origem":3,
       "fci":"B01F70AF-10BF-4B1F-848C-65FF57F616FE",
+      "codigoCest":"22.001.00",
       "codigoBarras":"6465464654567",
       "codigoInterno":"12002",
       "codigoSistema":"0002.0001",
