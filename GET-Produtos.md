@@ -38,7 +38,8 @@
   * **proporcao:** Proporção da unidade sobre a unidade principal (decimal)
 * **classificacao:** Classificação do produto, que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
 * **origem:** número de 0 a 7 que representa a [origem](https://github.com/Varejonline/api/wiki/Origens-de-Mercadoria) do produto segundo a receita federal (long)
-* **fci:**  número de controle da Ficha de Conteúdo de Importação. (string)
+* **fci:** número de controle da Ficha de Conteúdo de Importação. (string)
+* **codigoCest:** Código Especificador da Substituição Tributária. (String)
 * **codigoNcm:** código do NCM( Nomenclature Comum Mercosul) que identifica a natureza do produto (string)
 * **metodoControle:** método de controle de estoque do produto, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (string)
 * **permiteVenda:** indica se o produto pode ser vendido através da API de pedidos. Esta regra está relacionada à classificação do produto (boolean)
@@ -99,6 +100,7 @@
       "classificacao":"CONSUMO",
       "origem":3,
       "fci":"B01F70AF-10BF-4B1F-848C-65FF57F616FE",
+      "codigoCest":"22.001.00",
       "metodoControle":"ESTOCAVEL",
       "codigoNCM":"9999.99.99",
       "permiteVenda":false,
@@ -169,6 +171,7 @@
       "preco":40.50,
       "descontoMaximo":0,
       "comissao":5.0,
+      "codigoCest":"22.001.00",
       "margemLucro":60.0,
       "estoqueMaximo":100,
       "estoqueMinimo":10,
