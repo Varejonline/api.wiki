@@ -4,7 +4,7 @@
 
 ### Parâmetros
 
-* **produtos:** Lista de ID de produtos concatenada por vírgula (Ex: 1,2,3,4) (opcional)
+* **produtos:** lista de ids dos produtos cujos saldos se deseja obter, separados por vírgula
 * **entidades:** [Veja como Funciona este Filtro](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
 * **data:** data do custo desejado, no formato dd-mm-aaaa HH:mm:ss (opcional)
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração) (opcional)
