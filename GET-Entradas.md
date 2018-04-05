@@ -21,9 +21,13 @@
 * **nomeTerceiro:** nome do [emitente](https://github.com/Varejonline/api/wiki/GET-terceiros) da nota (string).
 * **tipoEntrada:** identificador do [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Movimentos) da entrada (string)
 * **data:** data em que a entrada foi efetuada (string dd-mm-aaaa hh:mm:ss)
+* **dataAlteracao:** data em que a entrada sofreu a última alteração no sistema (string dd-mm-aaaa hh:mm:ss)
 * **numeroDocumento:** número do documento associado com a entrada (string)
 * **valorTotal:** valor total da entrada(decimal)
 * **idProvisao:** id da [provisão](https://github.com/Varejonline/api/wiki/GET-contas-pagar) a pagar associada a entrada (long)
+* **operacao:** dados da operação do movimento
+    * **descricao:** descrição da operação
+    * **idOperacao:** id da operação
 * **itensDisponiveis:** lista de itens disponíveis da entrada, cada um contendo:
     * **produto:** dados do produto devolvido (objeto complexo)
         * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
@@ -86,11 +90,16 @@
       "id":1,
       "tipoEntrada": "COMPRA",
       "data":”01-01-2013 23:59:59”,
+      "dataAlteracao": "21-11-2017 16:19:54",
       "idTerceiro":1,
       "nomeTerceiro":”DIVERSOS”,
       "nomeDocumento":”Nota Fiscal”,
       "numeroDocumento":”124578”,
       "idProvisao":13547,
+      "operacao": {
+            "descricao": "Compra p/ comercialização",
+            "idOperacao": 20
+       },
       "itensDisponiveis":[{
             "produto": {
                 "id":9342,
@@ -152,12 +161,17 @@
    {
       "id":3,
       "data":”15-12-2012 23:59:59”,
+      "dataAlteracao": "21-11-2017 16:19:54",
       "idTerceiro":1,
       "tipoEntrada": "TRANSFERENCIA",
       "nomeTerceiro":”DIVERSOS”,
       "nomeDocumento":”Nota Fiscal”,
       "numeroDocumento":”456789”,
       "idProvisao":13548,
+      "operacao": {
+            "descricao": "Compra p/ comercialização",
+            "idOperacao": 20
+       },
       "itensDisponiveis":[{
             "produto": {
                 "id":9342,
