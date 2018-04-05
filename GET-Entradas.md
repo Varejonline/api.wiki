@@ -99,7 +99,7 @@
       "operacao": {
             "descricao": "Compra p/ comercialização",
             "idOperacao": 20
-       },
+      },
       "itensDisponiveis":[{
             "produto": {
                 "id":9342,
@@ -171,7 +171,7 @@
       "operacao": {
             "descricao": "Compra p/ comercialização",
             "idOperacao": 20
-       },
+      },
       "itensDisponiveis":[{
             "produto": {
                 "id":9342,
