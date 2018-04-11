@@ -6,8 +6,6 @@
 
 ### Parâmetros
 
-* **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
-* **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **categoria:** id da [categoria](https://github.com/Varejonline/api/wiki/GET-categorias-servico) de serviço
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 
