@@ -56,17 +56,3 @@ Inclusão de atributos:
 # 04/12/2017
 ## [GET Saídas](https://github.com/Varejonline/api/wiki/GET-saidas)
 * Novo Atributo **idEntradaDevolvida** que é o id da [entrada](https://github.com/Varejonline/api/wiki/GET-entradas) original que está sendo devolvida quando **tipoSaida** for "DEVOLUCAO_COMPRA"
-
-# 19/10/2017
-## [GET Notas Mercadorias](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria)
-* Novo Atributo: Chave do documento fiscal
-
-# 05/10/2017
-## [GET Contas Contábeis](https://github.com/Varejonline/api/wiki/GET-Contas-Contábeis)
-* Novo endpoint para coleta de contas contábeis
-
-## [POST Lançamentos Contábeis](https://github.com/Varejonline/api/wiki/POST-Lançamentos-Contábeis)
-* Novo endpoint para criação de Lançamentos Contábeis
-
-## [GET Lançamentos Contábeis](https://github.com/Varejonline/api/wiki/GET-Lançamentos-Contábeis)
-* Novos Atributos nas contas contábeis do lançamento (Id e Nome)
