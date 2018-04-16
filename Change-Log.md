@@ -1,5 +1,19 @@
 Veja abaixo as últimas alteração da API:
 
+# 16/04/2018
+## [GET tabelas-preco](/Varejonline/api/wiki/GET-tabelas-preco)
+Inclusão de atributos:
+
+* **ativo:** indica se a tabela pode (true) ou não (false) ser aplicada (boolean).
+
+* **excluido:** indica se a tabela foi (true) ou não (false) excluída no sistema (boolean).
+
+* **inicioVigencia:** data inicial na qual a tabela pode ser aplicada, no formato dd-mm-aaaa hh:mi:ss (string).
+
+* **fimVigencia:** data final na qual a tabela pode ser aplicada, no formato dd-mm-aaaa hh:mi:ss (string).
+
+
+
 # 28/03/2018
 ## [GET Notas Mercadoria](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria)
 * Inclusão do filtro tipo
