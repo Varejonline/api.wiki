@@ -9,6 +9,7 @@
 * **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
+* **getHistorico:** Indica se deve ser incluído no JSON o histórico de alterações de preço (boolean opcional)
 
 ### Retorno
 
@@ -19,21 +20,55 @@
 
 ### Exemplo
 
-> GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/425/produtos
+> GET https://integrador.varejonline.com.br/apps/api/tabelas-preco/425/produtos?getHistorico=true...
 
 ```javascript
 [
    {
-      "idProduto":119,
-      "preco":26.5,
+      "id":245,
+      "dataAlteracao":"13-11-2017 14:38:58",
+      "preco":26.9,
+      "historico":[
+         {
+            "dataAlteracao":"02-12-2016 01:11:21",
+            "preco":25.9,
+            "ativo":true
+         },
+         {
+            "dataAlteracao":"11-08-2017 20:52:04",
+            "preco":26.9,
+            "ativo":true,
+            "terceiroAlteracao":3
+         }
+      ],
       "ativo":true,
-      "dataAlteracao":"09-10-2013 19:13:16"
+      "idProduto":245,
+      "nomeTabelaPreco":"PADRÃO",
+      "isFromESB":false,
+      "idTabelaPreco":1
    },
    {
-      "idProduto":118,
-      "preco":79.2,
-      "ativo":false,
-      "dataAlteracao":"09-10-2013 19:13:16"
+      "id":243,
+      "dataAlteracao":"13-11-2017 14:38:58",
+      "preco":26.9,
+      "historico":[
+         {
+            "dataAlteracao":"02-12-2016 01:11:11",
+            "preco":25.9,
+            "ativo":true
+         },
+         {
+            "dataAlteracao":"11-08-2017 20:52:04",
+            "preco":26.9,
+            "ativo":true,
+            "terceiroAlteracao":3
+         }
+      ],
+      "ativo":true,
+      "idProduto":243,
+      "nomeTabelaPreco":"PADRÃO",
+      "isFromESB":false,
+      "idTabelaPreco":1
    }
 ]
 ```
