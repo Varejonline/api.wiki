@@ -1,5 +1,12 @@
 Veja abaixo as últimas alteração da API:
 
+# 20/04/2018
+## [GET preco-produtos](/Varejonline/api/wiki/GET-tabelas-preco-produtos)
+
+Inclusão de filtro:
+
+* **getHistorico:** Indica se deve ser incluído no JSON o histórico de alterações de preço (boolean opcional)
+
 # 16/04/2018
 ## [GET tabelas-preco](/Varejonline/api/wiki/GET-tabelas-preco)
 Inclusão de atributos:
