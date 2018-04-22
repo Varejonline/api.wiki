@@ -7,15 +7,15 @@ Esta API traz informações sobre o usuário logado e sobre a empresa, cliente d
 ### Retorno
 
 * **usuario:** 
- * **id:** id do usuário (long)
- * **login:** login do usuário (string)
- * **nome:** nome do usuário (string)
- * **admin:** indica se o usuário é o adminstrador da empresa (boolean)
- * **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) relacionado ao usuário (long)
- * **idRepresentante:** id do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes), informado apenas se o usuário logado for um [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) (long)
+   * **id:** id do usuário (long)
+   * **login:** login do usuário (string)
+   * **nome:** nome do usuário (string)
+   * **admin:** indica se o usuário é o adminstrador da empresa (boolean)
+   * **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) relacionado ao usuário (long)
+   * **idRepresentante:** id do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes), informado apenas se o usuário logado for um [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) (long)
 * **empresa:** 
- * **cnpj:** CNPJ da empresa em que o usuário logou (string)
- * **nomeFantasia:** nome fantasia da empresa em que o usuário logou (string)
+   * **cnpj:** CNPJ da empresa em que o usuário logou (string)
+   * **nomeFantasia:** nome fantasia da empresa em que o usuário logou (string)
 
 ### Exemplo
 
