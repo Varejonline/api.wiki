@@ -20,13 +20,13 @@ API para consulta de apurações de comissão. Somente são retornados registros
 * **valorComissao** valor da comissão calculada (BigDecimal).
 * **dataVencimento** data do primeiro vencimento para pagamento da comissão ao [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes), no formato dd-mm-aaaa (string).
 * **itens:** itens de venda considerados no cálculo da comissão
- * **idProduto:** id do produto/serviço vendido considerado na apuração da comissão (long)
- * **idPedido:** id do pedido de venda onde está o item vendido (long)
- * **dataPedido** data do pedido de venda onde está o item vendido, no formato dd-mm-aaaa (string)
- * **valorUnitario:** valor unitário do produto/serviço vendido (BigDecimal)
- * **porcentagemComissao:** percentual de comissão aplicado sobre o valor líquido do item na venda (decimal)
- * **valorRealizado:** valor da comissão realizada (pendente de pagamento ao [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes)) (decimal)
- * **valorFaturado:** valor da comissão faturado (decimal)
+   * **idProduto:** id do produto/serviço vendido considerado na apuração da comissão (long)
+   * **idPedido:** id do pedido de venda onde está o item vendido (long)
+   * **dataPedido** data do pedido de venda onde está o item vendido, no formato dd-mm-aaaa (string)
+   * **valorUnitario:** valor unitário do produto/serviço vendido (BigDecimal)
+   * **porcentagemComissao:** percentual de comissão aplicado sobre o valor líquido do item na venda (decimal)
+   * **valorRealizado:** valor da comissão realizada (pendente de pagamento ao [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes)) (decimal)
+   * **valorFaturado:** valor da comissão faturado (decimal)
 
 ### Exemplo
 
