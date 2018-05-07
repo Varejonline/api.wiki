@@ -71,7 +71,7 @@ Requisição inválida:
    "valorFrete":2,
    "valorSeguro":6,
    "valorOutros":4,
-   "numeroOrcamento" : "1 - 1"
+   "numeroOrcamento" : "1 - 1",
    "numeroPedidoCliente" : "111-12",
    "idPlanoPagamento":1,
    "observacao":"Ref. 007",
