@@ -8,12 +8,12 @@ Listagem dos possíveis tipos de campos customizados:
 
 <table>
 <tr><th>Nome</th><th>Tipo</th></tr>
-<tr><td>TEXTO</td><td>STRING</td></tr>
-<tr><td>NUMERO</td><td>INTEGER</td></tr>
-<tr><td>DECIMAL</td><td>DECIMAL</td></tr>
-<tr><td>DATA</td><td>CALENDAR</td></tr>
-<tr><td>EMAIL</td><td>STRING</td></tr>
-<tr><td>OPCIONAL</td><td>STRING</td></tr>
-<tr><td>COMPOSICAO</td><td>COMPOSITE</td></tr>
-<tr><td>LISTA</td><td>LIST</td></tr>
+<tr><td>TEXTO</td><td>STRING Primitivo</td></tr>
+<tr><td>NUMERO</td><td>INTEGER Primitivo</td></tr>
+<tr><td>DECIMAL</td><td>DECIMAL Primitivo</td></tr>
+<tr><td>DATA</td><td>CALENDAR Primitivo</td></tr>
+<tr><td>EMAIL</td><td>STRING Primitivo</td></tr>
+<tr><td>OPCIONAL</td><td>STRING Primitivo</td></tr>
+<tr><td>COMPOSICAO</td><td>COMPOSITE Complexo</td></tr>
+<tr><td>LISTA</td><td>LIST Complexo</td></tr>
 </table>
