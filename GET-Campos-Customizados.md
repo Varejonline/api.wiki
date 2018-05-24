@@ -38,6 +38,8 @@ Campos com tipagem "COMPOSICAO", indicam que o campo é uma composição de outr
 
 ### Exemplo
 
+![Estrutura em Tela](https://github.com/Varejonline/api/blob/master/images/camposCustom.png)
+
 > GET https://integrador.varejonline.com.br/apps/api/campo-customizado?telacustomizavel=CADASTRO_TERCEIRO
 
 ```javascript
