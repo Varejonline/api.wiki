@@ -51,6 +51,30 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
   * **tipoTelefone:** Opções: CELULAR, RESIDENCIAL, COMERCIAL, RECADO (string)
 * **classes:** lista de [classes](https://github.com/Varejonline/api/wiki/Classes-de-Terceiro) às quais o terceiro pertence. 
 * **categoria:** Define a categorização do terceiro no Varejonline (string)
+* **camposCustomizados:** Define os valores da estrutura de [campos customizados](https://github.com/Varejonline/api/wiki/GET-Campos-Customizados) da base.
+  * **id:** id do terceiro associado aos valores informados (long)
+  * **valoresPrimitivo:** valores dos campos customizados [primitivos](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados)
+    * **id:** id do campo customizado (long)
+    * **value:** valor do campo customizado (object - varia conforme tipagem do campo)
+    * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string)
+  * **valoresComposicao:** valores dos campos customizados do [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) COMPOSICAO
+    * **id:** id do campo customizado (long)
+    * **valores:** lista de valores primitivos 
+      * **id:** id do campo customizado (long)
+      * **value:** valor do campo customizado (object - varia conforme tipagem do campo)
+      * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string)
+  * **valoresLista:** valores dos campos customizados do [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) LISTA 
+    * **campoId:** id do campo customizado retornado pela lista (long)
+    * **valoresPrimitivo:** lista de valores primitivos 
+      * **id:** id do campo customizado (long)
+      * **value:** valor do campo customizado (object - varia conforme tipagem do campo)
+      * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string)
+    * **valoresComposicao:** valores dos campos customizados do [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) COMPOSICAO
+      * **id:** id do campo customizado (long)
+      * **valores:** lista de valores primitivos 
+        * **id:** id do campo customizado (long)
+        * **value:** valor do campo customizado (object - varia conforme tipagem do campo)
+        * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string)
 
 ### Exemplo
 
@@ -142,7 +166,55 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
          "CLIENTE",
          "OUTROS"
       ],
-      "categoria":"PADRÃO"
+      "categoria":"PADRÃO",
+      "camposCustomizados": {
+        "id": 3702,
+        "valoresPrimitivo": [],
+        "valoresLista": [
+            {
+                "valoresPrimitivo": [],
+                "valoresComposicao": [
+                    {
+                        "id": 27,
+                        "valores": [
+                            {
+                                "value": "BOB",
+                                "id": 21,
+                                "type": "TEXTO"
+                            },
+                            {
+                                "value": "24/05/2018 00:00:00",
+                                "id": 23,
+                                "type": "DATA"
+                            },
+                            {
+                                "value": "M",
+                                "id": 22,
+                                "type": "OPCIONAL"
+                            },
+                            {
+                                "value": "SHIH TZU",
+                                "id": 25,
+                                "type": "OPCIONAL"
+                            },
+                            {
+                                "value": "CAES",
+                                "id": 24,
+                                "type": "OPCIONAL"
+                            },
+                            {
+                                "value": "GRANDE",
+                                "id": 26,
+                                "type": "OPCIONAL"
+                            }
+                        ]
+                    }
+                ],
+                "campoId": 28
+            }
+        ],
+        "valoresComposicao": []
+      }
    }
 ]
 ```
