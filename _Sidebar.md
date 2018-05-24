@@ -12,6 +12,7 @@ Administrativo
  * [GET dados-login](/Varejonline/api/wiki/GET-dados-login)
  * [GET empresas](/Varejonline/api/wiki/GET-empresas)
  * [GET entidades](/Varejonline/api/wiki/GET-entidades)
+ * [GET Campos Custom.](/Varejonline/api/wiki/GET-Campos-Customizados)
  * [GET terceiros](/Varejonline/api/wiki/GET-terceiros)
  * [POST terceiros](/Varejonline/api/wiki/POST-terceiros)
  * [PUT terceiros](/Varejonline/api/wiki/PUT-terceiros)
