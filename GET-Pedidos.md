@@ -77,6 +77,10 @@
 * **valeTrocasUtilizados:** lista de vale trocas utilizados no pagamento do pedido
   * **numeroValeTroca:** numero do vale troca utilizado (string)
   * **valorUtilizado:** valor utilizado no pagamento (decimal)
+
+### Observações Importantes
+
+As parcelas do pedido só são geradas após a conferência de caixa, ou seja, as parcelas só serão retornadas no endpoint quando o statusConferencia for 'CONCLUIDO' ou 'CONFERIDO_AUTOMATICAMENTE'.
  
 ### Exemplo
 
@@ -200,5 +204,3 @@
    }
 ]
 ```
-
-Observação: As parcelas do pedido só são geradas após a conferência de caixa, ou seja, as parcelas só serão retornadas no endpoint quando o statusConferencia for 'CONCLUIDO' ou 'CONFERIDO_AUTOMATICAMENTE'.
