@@ -42,6 +42,8 @@ Toda devolução quando é cancelada no Varejonline tem seu registro excluído. 
 
 A data da devolução (atributo "data" retornado pelo endpoint) representa o dia em que a devolução foi realizada. Para obter a data da operação (data fiscal do movimento), deve ser buscada a entrada associada à devolução e colhido o atributo "data" da entrada associada. Já os filtros "desde" e "até" operam sobre a data fiscal do movimento (data da operação informada na entrada associada)
 
+O valor devolvido representa o preço de venda aplicado no item que está sendo devolvido na época da venda. Ao buscar a entrada gerada na devolução, os valores dos itens na entrada representam o custo médio dos produtos na época da venda. 
+
 ### Exemplo
 
 > GET https://integrador.varejonline.com.br/apps/api/devolucoes
