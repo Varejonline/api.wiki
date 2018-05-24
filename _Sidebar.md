@@ -128,6 +128,7 @@ Operacional
  * [Tipos de Docs Financeiros](https://github.com/Varejonline/api/wiki/Tipos-de-Documentos-Financeiros)
  * [Origens de Mercadorias](https://github.com/Varejonline/api/wiki/Origens-de-Mercadoria)
  * [Tipos de Escrituração](https://github.com/Varejonline/api/wiki/Tipos-de-Escrituração)
+ * [Tipos de Campos Custom.](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados)
  * [Modelos de Docs Fiscais](https://github.com/Varejonline/api/wiki/Modelos-de-Notas-Fiscais)
  * [Tipos de Docs Fiscais](https://github.com/Varejonline/api/wiki/Tipo-de-Documentos-Fiscais)
  * [Tipos de Movimento](https://github.com/Varejonline/api/wiki/Tipos-de-Movimentos)
