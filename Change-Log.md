@@ -1,5 +1,13 @@
 Veja abaixo as últimas alteração da API:
 
+# 24/05/2018
+## [GET Terceiros](/Varejonline/api/wiki/GET-Terceiros)
+
+Inclusão da documentação de retorno de valores de campos customizados
+
+## [GET Campos Custom.](/Varejonline/api/wiki/GET-Campos-Customizados)
+Inclusão da documentação do endpoint
+
 # 20/04/2018
 ## [GET preco-produtos](/Varejonline/api/wiki/GET-tabelas-preco-produtos)
 
