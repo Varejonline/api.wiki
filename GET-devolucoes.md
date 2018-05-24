@@ -10,8 +10,8 @@
 * **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
-* **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas) Data da Entrada Associada (Vide Observações)
-* **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas) Data da Entrada Associada (Vide Observações)
+* **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas) Data da Entrada Associada ([Vide Observações](https://github.com/Varejonline/api/wiki/GET-devolucoes#observações-importantes))
+* **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas) Data da Entrada Associada ([Vide Observações](https://github.com/Varejonline/api/wiki/GET-devolucoes#observações-importantes))
 * **produto:** id do produto devolvido (long)
 
 ### Retorno
