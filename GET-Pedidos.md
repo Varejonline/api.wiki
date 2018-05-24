@@ -201,4 +201,4 @@
 ]
 ```
 
-Observação: AS parcelas do pedido só são geradas após a conferência de caixa, ou seja, as parcelas só devem ser retornadas juntamente com o pedido quando o statusConferencia for 'CONCLUIDO' ou 'CONFERIDO_AUTOMATICAMENTE'.
+Observação: As parcelas do pedido só são geradas após a conferência de caixa, ou seja, as parcelas só serão retornadas no endpoint quando o statusConferencia for 'CONCLUIDO' ou 'CONFERIDO_AUTOMATICAMENTE'.
