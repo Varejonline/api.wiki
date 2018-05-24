@@ -40,6 +40,8 @@
 
 Toda devolução quando é cancelada no Varejonline tem seu registro excluído. Logo, não ocorre a notificação de cancelamento da devolução por este endpoint (Veja que não existe um controle sobre cancelamento no retorno do endpoint). Para isso, deve ser acompanhado os retornos do [endpoint de entradas](https://github.com/Varejonline/api/wiki/GET-entradas), verificando se a entrada retornada está cancelada e se ela se refere à uma devolução. Caso isso ocorra, significa que a devolução foi cancelada no Varejonline.
 
+A data da devolução (atributo "data" retornado pelo endpoint) representa o dia em que a devolução foi realizada. Para obter a data da operação (data fiscal do movimento), deve ser buscada a entrada associada à devolução e colhido o atributo "data" da entrada associada. Já os filtros "desde" e "até" operam sobre a data fiscal do movimento (data da operação informada na entrada associada)
+
 ### Exemplo
 
 > GET https://integrador.varejonline.com.br/apps/api/devolucoes
