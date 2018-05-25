@@ -1,8 +1,10 @@
-Para acessar as APIs do Varejonline, o aplicativo deve solicitar a permissão do seu usuário. Este processo é feito através do protoloco OAuth. Quando o aplicativo desejar acessar os serviços da API do Varejonline, ele deve iniciar o fluxo abaixo para obter um token de acesso. Este token fornecerá ao aplicativo permissões para acessar os dados da empresa do seu usuário.
+Para acessar os endpoints da API Varejonline, um app deve executar o fluxo OAuth para coletar um token de acesso por meio de uma conta de usuário no Varejonline. Este token fornecerá ao aplicativo as permissões necessárias para consumir nossos endpoints e coletar os dados necessários.
+
+Siga os passos abaixo para implementar e utilizar nossos endpoints por meio de um app:
 
 ## Cadastro do aplicativo
 
-Para acessar os dados no Varejonline, o desenvolvedor deve criar uma conta no [DevCenter](https://erp.varejonline.com.br/store/devcenter/aplicativos) e cadastrar seu aplicativo. Este cadastro gerará duas informações:
+Para acessar os dados no Varejonline, o desenvolvedor deve criar uma conta no [DevCenter](https://erp.varejonline.com.br/store/devcenter/aplicativos) e cadastrar seu aplicativo. Este cadastro vai gerar duas informações:
 
 * **client_id:** o ID do aplicativo no Varejonline
 * **client_secret:** a chave do aplicativo para acesso à API. Esta chave deve ser mantida em segredo.
@@ -11,7 +13,7 @@ Ambas as informações serão necessárias para realizar o fluxo de autorizaçã
 
 ## Fluxo de autorização
 
-A obtenção do token se dá em duas etapas. Na primeira, o aplicativo obtém um authorization code. Na segunda, o aplicativo usa o authorization code para obter o token.
+A obtenção do token se dá em duas etapas. Na primeira, o aplicativo obtém um authorization code. Na segunda, o aplicativo usa o authorization code para obter o token de acesso.
 
 ### Obtendo o authorization code
 
