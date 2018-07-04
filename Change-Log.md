@@ -1,8 +1,11 @@
 Veja abaixo as últimas alteração da API:
 
+# 04/07/2018
+## [PUT Pedidos Compra](/Varejonline/api/wiki/PUT-pedidos-compra)
+Viabilizar o encerramento de pedido de compra via endpoint PUT.
+
 # 24/05/2018
 ## [GET Terceiros](/Varejonline/api/wiki/GET-Terceiros)
-
 Inclusão da documentação de retorno de valores de campos customizados
 
 ## [GET Campos Custom.](/Varejonline/api/wiki/GET-Campos-Customizados)
