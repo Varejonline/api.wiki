@@ -2,7 +2,11 @@
 
 > PUT https://integrador.varejonline.com.br/apps/api/pedidos-compra/:id
 
+> PUT https://integrador.varejonline.com.br/apps/api/pedidos-compra/encerrar/:id
+
 ### Parâmetros
+
+**Obs:** Ao chamar o endereço de encerramento, nenhuma informação é necessária no corpo da requisição. Lembre-se de que pedidos encerrados não podem ser mais manipulados no sistema e seus saldos pendentes passar a não ser mais considerados como estoque em trânsito.
 
 Envie um JSON no corpo da requisição, contendo:
 * **dataCompra:** data do pedido de compra (string)
