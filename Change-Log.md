@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
+# 11/07/2018
+## [Obter Pagamento de Vendas](/Varejonline/api/wiki/Capturar-Pagamento-de-Vendas)
+Nova página explicativa para coleta de formas de pagamento e composições de pagamento de vendas realizadas.
+
 # 04/07/2018
 ## [PUT Pedidos Compra](/Varejonline/api/wiki/PUT-pedidos-compra)
 Viabilizar o encerramento de pedido de compra via endpoint PUT.
