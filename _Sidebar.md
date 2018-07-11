@@ -114,15 +114,16 @@ Operacional
 ### Dicas Gerais
 
  * [Coleta de Alterações](/Varejonline/api/wiki/Filtro-de-Data-Alteração)
- * [Paginação de Resultados](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+ * [Paginação de Resultados](/Varejonline/api/wiki/Paginação-de-resultados)
+ * [Obter Pagamento de Vendas](/Varejonline/api/wiki/Capturar-Pagamento-de-Vendas)
 
 ### Filtros Padrões
 
- * [Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
- * [Filtro de Entidades](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
- * [Filtro de CPF ou CNPJ](https://github.com/Varejonline/api/wiki/Filtro-documento)
- * [Filtro de Representantes](https://github.com/Varejonline/api/wiki/Filtro-de-Representantes)
- * [Filtro de Terceiro](https://github.com/Varejonline/api/wiki/Filtro-de-Terceiro)
+ * [Filtro de Datas](/Varejonline/api/wiki/Filtro-de-Datas)
+ * [Filtro de Entidades](/Varejonline/api/wiki/Filtro-de-Entidades)
+ * [Filtro de CPF ou CNPJ](/Varejonline/api/wiki/Filtro-documento)
+ * [Filtro de Representantes](/Varejonline/api/wiki/Filtro-de-Representantes)
+ * [Filtro de Terceiro](/Varejonline/api/wiki/Filtro-de-Terceiro)
 
 ### Tabelas Padrões
 
