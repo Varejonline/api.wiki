@@ -35,38 +35,42 @@
 * **valorOutros:** outros valores do pedido (decimal)
 * **observacao:** observações incluídas no pedido (string)
 * **itens:** lista de itens do pedido, cada um contendo:
-	* **idProduto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
-	* **descricao:** descrição do produto (string)
-	* **unidade:** unidade utilizada na venda (string)
-	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
-	* **valorTotal:** valor total do item (decimal)
-	* **valorDesconto:** valor de desconto total do item (decimal)
-	* **valorDescontoItem:** valor de desconto oferecido no item (decimal)
-	* **valorDescontoRateado:** valor de desconto oferecido na venda, rateado no item (decimal)
-	* **valorPIS:** valor do PIS aplicado ao item (decimal)
-	* **valorICMS:** valor do ICMS aplicado ao item (decimal)
-	* **valorCOFINS:** valor do CONFINS aplicado ao item (decimal)
-	* **valorICMSST:** valor do ICMS ST aplicado ao item (decimal)
-	* **valorIPI:** valor do IPI aplicado ao item (decimal)
-	* **valorCusto:** valor apurado de quanto custou a mercadoria vendida para a empresa. Este é o valor total para toda a quantidade dos itens, o valor individual pode ser obtido dividindo-se este valor pela quantidade de itens (decimal)
-	* **lote:** o lote de origem do item, contendo
-		* **id:** id do lote (long)
-		* **codigo:** código do lote (string)
-		* **dataFabricacao:** data de fabricação do lote (string)
-		* **dataVencimento:** data de vencimento do lote (string)
-	* **serie:** lista de séries dos produtos vendidos, cada uma contendo:
-		* **id:** id da série (long)
-		* **numero:** número de série do produto (string)
-		* **dataFabricacao:** data de fabricação do produto (string)
+    * **produto:** dados do produto devolvido (objeto complexo)
+        * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+        * **descricao:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+        * **codigoSistema:** Código Sistema da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+        * **codigoInterno:** Código Interno da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+        * **codigoBarras:** Código de Barras da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+    * **unidade:** unidade utilizada na venda (string)
+    * **quantidade:** quantidade vendida do produto na unidade informada (decimal)
+    * **valorTotal:** valor total do item (decimal)
+    * **valorDesconto:** valor de desconto total do item (decimal)
+    * **valorDescontoItem:** valor de desconto oferecido no item (decimal)
+    * **valorDescontoRateado:** valor de desconto oferecido na venda, rateado no item (decimal)
+    * **valorPIS:** valor do PIS aplicado ao item (decimal)
+    * **valorICMS:** valor do ICMS aplicado ao item (decimal)
+    * **valorCOFINS:** valor do CONFINS aplicado ao item (decimal)
+    * **valorICMSST:** valor do ICMS ST aplicado ao item (decimal)
+    * **valorIPI:** valor do IPI aplicado ao item (decimal)
+    * **valorCusto:** valor apurado de quanto custou a mercadoria vendida para a empresa. Este é o valor total para toda a quantidade dos itens, o valor individual pode ser obtido dividindo-se este valor pela quantidade de itens (decimal)
+    * **lote:** o lote de origem do item, contendo
+        * **id:** id do lote (long)
+        * **codigo:** código do lote (string)
+        * **dataFabricacao:** data de fabricação do lote (string)
+        * **dataVencimento:** data de vencimento do lote (string)
+    * **serie:** lista de séries dos produtos vendidos, cada uma contendo:
+        * **id:** id da série (long)
+        * **numero:** número de série do produto (string)
+        * **dataFabricacao:** data de fabricação do produto (string)
 * **servicos:** lista de servicos vendidos no pedido, cada um contendo:
-	* **idServico:** id do [serviço](https://github.com/Varejonline/api/wiki/GET-servicos)(long)
-	* **unidade:** unidade utilizada na venda (string)
-	* **quantidade:** quantidade vendida do serviço na unidade informada (decimal)
-	* **valorTotal:** valor total do serviço (decimal)
-	* **valorDesconto:** valor de desconto oferecido no serviço (decimal)
-	* **valorPIS:** valor do PIS aplicado ao serviço (decimal)
-	* **valorCOFINS:** valor do CONFINS aplicado ao serviço(decimal)
-	* **valorISS:** valor do ISS aplicado ao serviço(decimal)
+    * **idServico:** id do [serviço](https://github.com/Varejonline/api/wiki/GET-servicos)(long)
+    * **unidade:** unidade utilizada na venda (string)
+    * **quantidade:** quantidade vendida do serviço na unidade informada (decimal)
+    * **valorTotal:** valor total do serviço (decimal)
+    * **valorDesconto:** valor de desconto oferecido no serviço (decimal)
+    * **valorPIS:** valor do PIS aplicado ao serviço (decimal)
+    * **valorCOFINS:** valor do CONFINS aplicado ao serviço(decimal)
+    * **valorISS:** valor do ISS aplicado ao serviço(decimal)
 * **parcelas:** lista das parcelas do pedido, cada uma contendo:
   * **id:** id da [parcela](https://github.com/Varejonline/api/wiki/GET-contas-receber) (long)
   * **dataVencimento:** data de vencimento da parcela (string)
@@ -114,8 +118,13 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
       ],
       "itens":[
          {
-            "idProduto":244,
-            "descricao":"GRANOLA 200G",
+            "produto": {
+                "id":112,
+                "descricao":"BLUSA MALHA PRETA GG",
+                "codigoSistema":"0001.0001",
+                "codigoInterno":"",
+                "codigoBarras":""
+            },
             "unidade":"pote",
             "quantidade":7,
             "valorTotal":28,
@@ -130,7 +139,13 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
             "valorCusto":22.56
          },
          {
-            "idProduto":245,
+            "produto": {
+                "id":123,
+                "descricao":"BLUSA MALHA PRETA GG",
+                "codigoSistema":"0001.0001",
+                "codigoInterno":"",
+                "codigoBarras":""
+            },
             "descricao":"AVEIA 180G",
             "unidade":"pote",
             "quantidade":3,
@@ -147,8 +162,13 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
             }
          },
          {
-            "idProduto":246,
-            "descricao":"BARRA DE CEREAIS",
+            "produto": {
+                "id":321,
+                "descricao":"BLUSA MALHA PRETA GG",
+                "codigoSistema":"0001.0001",
+                "codigoInterno":"",
+                "codigoBarras":""
+            },
             "unidade":"barra",
             "quantidade":5,
             "valorTotal":10,
