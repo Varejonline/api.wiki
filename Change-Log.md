@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
+# 30/07/2018
+## [GET Pedidos](/Varejonline/api/wiki/GET-Pedidos), [GET Saidas](/Varejonline/api/wiki/GET-saidas) e [GET Pedidos](/Varejonline/api/wiki/GET-notas-mercadoria)
+Inclusão do CNPJ dos terceiros envolvidos no movimento.
+
 # 11/07/2018
 ## [Obter Pagamento de Vendas](/Varejonline/api/wiki/Capturar-Pagamento-de-Vendas)
 Nova página explicativa para coleta de formas de pagamento e composições de pagamento de vendas realizadas.
