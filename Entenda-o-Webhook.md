@@ -174,3 +174,7 @@ Ao serem disparadas ocorrências sobre os objetos associados aos eventos configu
 * **webhookEvent:** Evento disparado.
 * **eventType:** Tipo do gatilho disparado. Define se foi uma criação, atualização ou remoção do objeto.
 * **contractId:** UUID do cadastro do webhook para o evento disparado.
+
+## Observações Gerais
+
+Após registrar ou alterar o endereço de um webhook, aguarde 30 minutos para sua atualização no barramento.
