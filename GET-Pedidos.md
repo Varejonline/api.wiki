@@ -26,6 +26,7 @@
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o pedido pertence (long)
 * **idRepresentante:** id do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) da empresa na venda (long)
 * **idTerceiroCliente:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) que foi o cliente na venda (long)
+* **documentoTerceiro:** CPF ou CNPJ formatado do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) que foi o cliente na venda (string)
 * **statusConferencia:** status da conferência de caixa: 'NAO_CONFERIDO', 'CONFERIDO', 'CONFIRMADO', 'PROCESSANDO', 'CONCLUIDO', 'CONFERIDO_AUTOMATICAMENTE' e 'ERRO'  (string)
 * **planoPagamento:** [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento) utilizado na venda (string)
 * **valorTotal:** valor total do pedido (decimal)
@@ -102,6 +103,7 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
       "cancelado":"false",
       "idEntidade":3,
       "idRepresentante":144,
+      "documentoTerceiro":"12.123.123/0001-12",
       "idTerceiroCliente":137,
       "planoPagamento":"A VISTA",
       "valorTotal":28,
