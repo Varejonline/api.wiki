@@ -24,7 +24,9 @@
 * **numeroNotaFiscal:** número do documento fiscal da nota de mercadoria. (long)
 * **data:** data de emissão da nota (string)
 * **idTerceiroRemetente:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente ad nota (long)
+* **documentoRemetente:** CPF ou CNPJ formatado do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente ad nota (string)
 * **idTerceiroDestinatario:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) destinatário da nota (long)
+* **documentoDestinatario:** CPF ou CNPJ formatado do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) destinatário ad nota (string)
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) da nota (long)
 * **status:** [status](https://github.com/Varejonline/api/wiki/Status-Documentos-Fiscais) da nota (string).
 * **escriturada:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Escrituração) de escrituração da nota.
@@ -78,7 +80,9 @@ Estrutura comum para tributos:
       "numeroNotaFiscal":9999,
       "data":"26-08-2012",
       "idTerceiroRemetente":46,
+      "documentoRemetente":"12.123.123/0001-12",
       "idTerceiroDestinatario":46,
+      "documentoDestinatario":"19.100.999/0001-12",
       "idEntidade":1,
       "status":"EMITIDO",
       "escriturada":"ESCRITURADA_EXTERNO",
