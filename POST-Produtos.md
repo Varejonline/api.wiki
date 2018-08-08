@@ -36,7 +36,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **estoqueMaximo:** Estoque máximo referencial do produto na entidade (decimal)
 * **produtoBase:** Dados do produto pai do SKU que será criado. Obrigatório para itens de grade.
   * **id:** id do produto pai (Long) _(opcional)_
-  * **codigoSistema:** Código do sistema para o produto pai (string) _(obrigatório)_
+  * **codigoSistema:** Código do sistema para o produto pai (string)
   * **nome:** Nome do produto pai (string) _(obrigatório)_
 * **valorAtributos:** combinação de atributos da grade que geraram este produto. Obrigatório para itens de grade.
   * **nome:** nome do atributo da grade (string) _(obrigatório)_
