@@ -1,4 +1,4 @@
-###Operações
+### Operações
 
 * **19:** Compra p/ industrialização.
 * **20:** Compra p/ comercialização.
