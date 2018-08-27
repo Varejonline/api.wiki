@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
+# 27/08/2018
+## [PUT transacao-cartao](https://github.com/Varejonline/api/wiki/PUT-Ajuste-Transações-de-Cartão)
+Criação do endpoint para ajuste de pagamentos com cartão.
+
 # 30/07/2018
 ## [GET Pedidos](/Varejonline/api/wiki/GET-Pedidos), [GET Saidas](/Varejonline/api/wiki/GET-saidas) e [GET Pedidos](/Varejonline/api/wiki/GET-notas-mercadoria)
 Inclusão do CNPJ dos terceiros envolvidos no movimento.
