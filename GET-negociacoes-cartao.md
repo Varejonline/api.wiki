@@ -20,8 +20,8 @@ Negociações de Cartão são qualquer negociação feita com a operadora de car
 * **ativo:** indica se a negociação do cartão está ativo ou não (boolean)
 * **dataAlteração:** última data de alteração da negociação do cartão, no formato dd-mm-aaaa hh:mi:ss 
 * **descricao:** descrição da negociação do cartão (string)
-* **operadora:** nome da operadora de cartão associado a negociação de cartão (string)
-* **bandeira:** nome da bandeira do cartão associado a negociação de cartão (string)
+* **operadora:** nome da [operadora](https://github.com/Varejonline/api/wiki/Operadoras-de-Cartão) de cartão associado a negociação de cartão (string)
+* **bandeira:** nome da [bandeira](https://github.com/Varejonline/api/wiki/Bandeiras-de-Cartão) do cartão associado a negociação de cartão (string)
 * **tipoCartao:** tipo do cartão cadastrado na negociação de cartão (string). Os valores disponíveis são: CREDITO, DEBITO, OUTROS.
 * **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) da negociação do cartão (long)
 * **entidades:** ids das [entidades](https://github.com/Varejonline/api/wiki/GET-entidades) da negociação do cartão (array)
