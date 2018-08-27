@@ -11,7 +11,7 @@ Negociações de Cartão são qualquer negociação feita com a operadora de car
 * **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **tipoCartao:** tipo de cartão desejado, podendo assumir valores entre CREDITO,DEBITO ou OUTROS.
-* **bandeiraCartao:** [bandeira](https://github.com/Varejonline/api/wiki/Bandeiras-de-Cartao) desejada.
+* **bandeiraCartao:** [bandeira](https://github.com/Varejonline/api/wiki/Bandeiras-de-Cartão) desejada.
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 
 ### Retorno
