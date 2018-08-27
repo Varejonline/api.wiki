@@ -21,35 +21,59 @@ Serão rejeitadas solicitações onde:
 
 Envie um JSON no corpo da requisição, contendo:
 * **nsu:** NSU da operação de pagamento (string) _(obrigatório)_
-* **unidade:** sigla da unidade de medida utilizada pelos produtos desta categoria (string) _(obrigatório)_
-* **origem:** número de 0 a 7 que representa a origem a ser sugerida aos produtos da categoria, segundo a tabela da receita federal (long) _(obrigatório)_ [veja a lista de Origens] (Origens-de-Mercadoria)
-* **categoriaPai:** lista de ids das categorias de produtos pai, caso a nova categoria a ser criada for uma subcategoria de outras categorias de produtos já existente(long) _(opcional)_
-* **classificacao:** classificação a ser sugerida aos produtos desta categoria, que indica a finalidade para a qual eles serão utilizados. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string) _(obrigatório)_
-* **metodoControle:** método de controle de estoque a ser sugerido aos produtos associados à categoria, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (string) _(obrigatório)_
-* **ativo:** indica se a categoria de produto está ativa ou não. Se não for informado, é mantido o status atual do produto. (boolean) _(opcional)_
+* **autorizacao:** Número da autorização da operação de pagamento (string)
+* **nrParcelas:** Número de parcelas da operação de pagamento (inteiro) _(obrigatório)_
+* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) onde foi realizado o pagamento (long) _(obrigatório)_
+* **operadora:** nome da operadora que roteou o pagamento (string) _(obrigatório)_
+* **bandeira:** nome da [bandeira](https://github.com/Varejonline/api/wiki/Bandeiras-de-Cartao) do cartão utilizado no pagamento (string) _(obrigatório)_
+* **valorBruto:** Valor Bruto total do pagamento (decimal) _(obrigatório)_
+* **valorLiquido:** Valor Líquido total do pagamento (decimal) _(obrigatório)_
+* **parcelas:**
+    * **valorBruto:** Valor Bruto da parcela (decimal) _(obrigatório)_
+    * **valorLiquido:** Valor Líquido da parcela (decimal) _(obrigatório)_
+    * **dataPrevistaPagamento:** Data prevista na qual a operadora fará o pagamento (data dd/mm/yyyy) _(obrigatório)_
+    * **nrParcela:** Número sequêncial da parcela no pagamento, iniciando em 1 (inteiro) _(obrigatório)_
 
 ### Retorno
 
-Retorna um Json com informações do resultado da operação realizada, contendo:
- * **idRecurso:** id da categoria atualizada.
- * **codigoMensagem:** Código de identificação da operação realizada. [veja a lista de Códigos] (Retorno-API)
- * **mensagem:** Mensagem da operação realizada
+Retorna um JSON espelho da requisição com os dados ajustados.
 
 ### Exemplo
 
-> PUT https://integrador.varejonline.com.br/apps/api/categorias-produto/1
+> PUT https://integrador.varejonline.com.br/apps/api/transacao-cartao/ajuste
 
 'Content-Type'='application/json'
 
 ```javascript
-   {
-      "nome":"CATEGORIA LIMPEZA",
-      "classificacao":"REVENDA",
-      "unidade":"CAIXA",
-      "metodoControle":"ESTOCAVEL",
-      "origem":0,
-      "ativo":true
-   }
+{
+  "nsu": "415156",
+  "nrParcelas": 3,
+  "idEntidade": 1018,
+  "operadora": "REDECARD",
+  "bandeira": "MASTERCARD",
+  "valorBruto": 192.5,
+  "valorLiquido": 188,
+  "parcelas": [
+    {
+      "valorBruto": 1.75,
+      "valorLiquido": 1,
+      "dataPrevistaPagamento": "01/09/2018",
+      "nrParcela": 1
+    },
+    {
+      "valorBruto": 95,
+      "valorLiquido": 93.5,
+      "dataPrevistaPagamento": "01/09/2018",
+      "nrParcela": 2
+    },
+    {
+      "valorBruto": 95.75,
+      "valorLiquido": 93.5,
+      "dataPrevistaPagamento": "01/09/2018",
+      "nrParcela": 3
+    }
+  ]
+}
 ```
 
 
@@ -70,9 +94,5 @@ _Requisição inválida:_
 * HTTP STATUS 400 – BAD REQUEST
 * Body: 
 ```javascript
-{
-      "idRecurso": 0,
-      "codigoMensagem": 51,
-      "mensagem": "Categoria sem nome"
-}
+texto explicativo com a mensagem de erro
 ```
