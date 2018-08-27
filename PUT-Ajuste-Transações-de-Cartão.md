@@ -84,9 +84,34 @@ _Sucesso:_
 * Body:
 ```javascript
 {
-      "idRecurso": 1,
-      "codigoMensagem": 0,
-      "mensagem": "Operação realizada com sucesso."
+    "parcelas": [
+        {
+            "dataPrevistaPagamento": "01-09-2018 00:00:00",
+            "valorLiquido": 1,
+            "valorBruto": 1.75,
+            "nrParcela": 1
+        },
+        {
+            "dataPrevistaPagamento": "01-09-2018 00:00:00",
+            "valorLiquido": 93.5,
+            "valorBruto": 95,
+            "nrParcela": 2
+        },
+        {
+            "dataPrevistaPagamento": "01-09-2018 00:00:00",
+            "valorLiquido": 93.5,
+            "valorBruto": 95.75,
+            "nrParcela": 3
+        }
+    ],
+    "autorizacao": "29615",
+    "valorLiquido": 188,
+    "bandeira": "MASTERCARD",
+    "nsu": "415156",
+    "valorBruto": 192.5,
+    "idEntidade": 1018,
+    "operadora": "REDECARD",
+    "nrParcelas": 3
 }
 ```
 
