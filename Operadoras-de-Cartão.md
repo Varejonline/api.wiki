@@ -15,7 +15,6 @@ O Varejonline suporta operações com cartão de crédito realizadas com diverso
 * CREDSYSTEM
 * STONE
 * GETNETLAC
-* BANRICOMPRAS
 * SANTANDER
 * MULTIPLUS
 * VOUCHER TRIP
