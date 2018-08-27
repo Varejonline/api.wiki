@@ -24,8 +24,8 @@ Envie um JSON no corpo da requisição, contendo:
 * **autorizacao:** Número da autorização da operação de pagamento (string)
 * **nrParcelas:** Número de parcelas da operação de pagamento (inteiro) _(obrigatório)_
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) onde foi realizado o pagamento (long) _(obrigatório)_
-* **operadora:** nome da operadora que roteou o pagamento (string) _(obrigatório)_
-* **bandeira:** nome da [bandeira](https://github.com/Varejonline/api/wiki/Bandeiras-de-Cartao) do cartão utilizado no pagamento (string) _(obrigatório)_
+* **operadora:** nome da [operadora](https://github.com/Varejonline/api/wiki/Operadoras-de-Cartão) que roteou o pagamento (string) _(obrigatório)_
+* **bandeira:** nome da [bandeira](https://github.com/Varejonline/api/wiki/Bandeiras-de-Cartão) do cartão utilizado no pagamento (string) _(obrigatório)_
 * **valorBruto:** Valor Bruto total do pagamento (decimal) _(obrigatório)_
 * **valorLiquido:** Valor Líquido total do pagamento (decimal) _(obrigatório)_
 * **parcelas:**
