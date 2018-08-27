@@ -12,7 +12,13 @@ Serão rejeitadas solicitações onde:
 * O valor total das parcelas não corresponda ao valor total da capa, tanto para líquido quanto para bruto. 
 * Alguma parcela tenha valores bruto ou líquido inválidos: Menores ou iguais à zero
 * Não tenha sido enviado algum campo obrigatório na requisição.
+* Não seja encontrado no sistema uma operação de pagamento com os parâmetros informados: 
 
+    * A busca será realizada com as seguintes chaves de consulta: 
+
+        * entidade, bandeira, operadora, nsu, autorização e nr de parcelas.
+        * entidade, bandeira, operadora, nsu, valor bruto e nr de parcelas (quando não informado autorização).
+					
 ### URL
 
 > PUT https://integrador.varejonline.com.br/apps/api/transacao-cartao/ajuste
