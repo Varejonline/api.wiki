@@ -2,7 +2,7 @@
 
 No ERP Varejonline, a estrutura mercadológica de um produto é definida pelo arranjo das categorias associadas ao produto. 
 
-Durante uma implantação, são configurados os níveis de categorias presentes na empresa. Na manipulação dos produtos, para cada um desses níveis, uma categoria será associada ao produto. Dessa forma, ao final da configuração, um produto deve possuir uma categoria em cada nível do sistema, definindo assim, seu arranjo. As categorias dos diferentes níveis associadas ao produto, devem estar relacionadas entre si. Dessa forma, a estrutura mercadológica do negócio será mantida.
+Durante uma implantação, são configurados os níveis de categorias presentes na empresa. Na manipulação dos produtos, para cada um desses níveis, uma categoria será associada ao produto. Dessa forma, ao final da configuração, um produto deve possuir uma categoria em cada nível do sistema (obrigatoriamente), definindo assim seu arranjo.
 
 **Exemplo 1 :** Departamento A comercializa as marcas A e B
 
@@ -76,3 +76,9 @@ Para manutenção de produtos, são disponibilizados três endpoints: GET, POST 
 ## [PUT Produtos](https://github.com/Varejonline/api/wiki/PUT-Produtos)
 **Particularidades:** 
 * Se estiver sendo realizado o PUT de um SKU que faz parte de uma grade, somente os campos específicos daquele SKU serão atualizados. Para atualizar os campos padrões de toda a grade, deve ser atualizado o produto base.
+
+# Notas Importantes sobre Integração de Grades
+
+Não é permitido o cadastro de duas mercadorias ativas com mesmo nome ou código. Em outras palavras, os códigos: interno, barras, sistema e o nome da mercadoria devem ser únicos por produto cadastrado, inclusive para produtos base. 
+
+Em geral, ao configurar uma grade de produtos, utiliza-se o campo codigoSistema do produto base para definir a referência base da grade e o campo codigoSistema do item da grade para definir o código SKU. Também é recomendado que se siga o padrão de mercado que define que o código SKU é composto pelo código da referência mais um discriminador do item na grade.
