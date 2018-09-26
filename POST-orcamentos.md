@@ -28,6 +28,7 @@ Envie um JSON no corpo da requisição, contendo:
    Utilizar a API https://github.com/Varejonline/api/wiki/GET%20planos-pagamento para obter o id do Plano de Pagamentos.
 * **observacao:** observações do orçamento (string opcional)
 * **vendaConsumidorFinal:** indica se o orçamento é para consumidor final (boolean obrigatório)
+* **reservarEstoque:** indica se deverá ser criado uma reserva de estoque para os itens do orçamento (boolean opcional).
 
 ### Retorno
 
@@ -73,6 +74,7 @@ Requisição inválida:
    "numeroPedidoCliente" : "111-12",
    "idPlanoPagamento":1,
    "observacao":"Ref. 007",
-   "vendaConsumidorFinal":true
+   "vendaConsumidorFinal":true,
+   "reservarEstoque":true
 }
 ```
