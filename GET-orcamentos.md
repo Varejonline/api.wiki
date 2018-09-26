@@ -12,11 +12,11 @@
 * **numeroPedidoCliente:** Número do pedido que originou o orçamento (Pedido de compra em software terceiro gerando orçamento de venda no ERP Varejonline)
 
 ### Retorno
-
+  
+* **id:** id do orçamento (long)
 * **dataEmissao:** data de emissão do orçamento (string)
 * **dataAlteracao:** última data de alteração do orçamento (string)
-* **dataValidade:** data de validade do orçamento (string)    
-* **id:** id do orçamento (long)
+* **dataValidade:** data de validade do orçamento (string)  
 * **status:** Status do Orçamento (string) APROVADO, AGUARDANDO_APROVACAO, NEGADO, VIROU_PEDIDO
 * **idSaida:** Id da [saída](https://github.com/Varejonline/api/wiki/GET-saidas) gerada na efetivação da venda dos itens do orçamento.
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o orçamento pertence (long)
@@ -25,16 +25,27 @@
 * **idTerceiro:** id do [cliente](https://github.com/Varejonline/api/wiki/GET-terceiros) associado ao orçamento (long)
 * **documentoTerceiro:** documento do cliente associado ao orçamento (string)
 * **itens:** lista de itens do orçamento, cada um contendo:
+   * **id:** id do item no orçamento
    * **produto:**
      * **id:** id do produto
      * **codigoSistema:** código de sistema do produto.
+     * **codigoInterno:** código interno do produto.
+     * **codigoBarras:** código de barras do produto.
+     * **descricao:** descrição do produto.
    * **quantidade:** quantidade orçada do produto (decimal)
    * **valorUnitario:** valor unitário do produto (decimal)
+   * **valorDesconto:** valor do desconto concedido no produto (decimal)
+   * **ordem:** ordem do item no orçamento (inteiro)
+   * **tabelaPrecoId:** id da tabela de preço aplicada no item (long)
 * **servicos:** lista de serviços do orçamento, cada um contendo:
+   * **id:** id do item no orçamento
    * **idServico:** id do serviço (long)
    * **quantidade:** quantidade orçada do serviço (decimal)
    * **valorUnitario:** valor unitário do serviço (decimal)
-* **numeroOrcamento:**  (string)
+   * **valorDesconto:** valor do desconto concedido no produto (decimal)
+   * **ordem:** ordem do item no orçamento (inteiro)
+   * **tabelaPrecoId:** id da tabela de preço aplicada no item (long)
+* **numeroOrcamento:** número do orçamento no sistema (string)
 * **numeroPedidoCliente:** Número do pedido que originou o orçamento (string)
 * **observacao:** observações incluídas no pedido (string)
 * **valorFrete:** valor de frete do orçamento (decimal)
@@ -61,25 +72,36 @@
       "idTerceiro" : 2,
       "documentoTerceiro" : "88.559.252/0001-04",
       "itens" : [ 
-            { 
+          { 
+            "id" : 1002,
             "produto": {
                  "id" : 245,
-                 "codigoSistema" : "0001.0001" 
+                 "descricao":"BLUSA MALHA PRETA GG",
+                 "codigoSistema":"0001.0001",
+                 "codigoInterno":"",
+                 "codigoBarras":""
             },
             "quantidade" : 8,
-            "valorUnitario" : 10
-            } 
+            "valorUnitario" : 10,
+            "valorDesconto" : 1,
+            "ordem" : 1,
+            "tabelaPrecoId" : 1
+          } 
       ],
       "servicos" : [ 
-            { 
+          { 
+            "id" : 1003,
             "idServico" : 10,
             "quantidade" : 1,
-            "valorUnitario" : 5
-            } 
+            "valorUnitario" : 5,
+            "valorDesconto" : 0,
+            "ordem" : 2,
+            "tabelaPrecoId" : 1
+          } 
       ],
-      "numeroOrcamento" : null,
+      "numeroOrcamento" : "1-1212",
       "numeroPedidoCliente" : "111-12",
-      "observacao" : "obsobsobs",
+      "observacao" : "Entrar em contato pelo tel: XXXXXXX",
       "valorFrete" : 2,
       "valorOutros" : 4,
       "valorSeguro" : 6,
