@@ -7,6 +7,9 @@ Possibilidade de solicitar a criação de uma reserva de estoque para o orçamen
 ## [PUT orcamento](https://github.com/Varejonline/api/wiki/PUT-Orcamentos)
 Possibilidade de solicitar a criação ou atualização de uma reserva de estoque para o orçamento.
 
+## [GET orcamento](https://github.com/Varejonline/api/wiki/GET-orcamentos)
+Indicação dos IDs dos itens de orçamento.
+
 ## [GET Reserva estoque](https://github.com/Varejonline/api/wiki/GET-Reserva-Estoque)
 Novo endpoint de coleta de reservas de estoque.
 
