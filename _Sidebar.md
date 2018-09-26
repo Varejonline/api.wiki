@@ -90,6 +90,8 @@ Operacional
  * [GET Orcamentos](/Varejonline/api/wiki/GET-Orcamentos)
  * [PUT Orcamentos](/Varejonline/api/wiki/PUT-Orcamentos)
  * [POST Orcamentos](/Varejonline/api/wiki/POST-Orcamentos)
+ * [GET Reserva estoque](/Varejonline/api/wiki/GET-Reserva-Estoque)
+ * [PUT Cancelar Reserva](/Varejonline/api/wiki/PUT-Cancelar-Reserva)
  * [GET pedidos](/Varejonline/api/wiki/GET-pedidos)
  * [POST pedidos](/Varejonline/api/wiki/POST-pedidos)
  * [POST pedidos-cancelar](/Varejonline/api/wiki/POST-pedidos-cancelar)
