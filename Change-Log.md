@@ -1,5 +1,18 @@
 Veja abaixo as últimas alteração da API:
 
+# 01/10/2018
+## [POST orcamento](https://github.com/Varejonline/api/wiki/POST-orcamentos)
+Possibilidade de solicitar a criação de uma reserva de estoque para o orçamento.
+
+## [PUT orcamento](https://github.com/Varejonline/api/wiki/PUT-Orcamentos)
+Possibilidade de solicitar a criação ou atualização de uma reserva de estoque para o orçamento.
+
+## [GET Reserva estoque](https://github.com/Varejonline/api/wiki/GET-Reserva-Estoque)
+Novo endpoint de coleta de reservas de estoque.
+
+## [PUT Cancelar Reserva](https://github.com/Varejonline/api/wiki/PUT-Cancelar-Reserva)
+Novo endpoint de coleta de reservas de estoque.
+
 # 27/08/2018
 ## [PUT transacao-cartao](https://github.com/Varejonline/api/wiki/PUT-Ajuste-Transações-de-Cartão)
 Criação do endpoint para ajuste de pagamentos com cartão.
