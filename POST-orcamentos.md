@@ -32,13 +32,10 @@ Envie um JSON no corpo da requisição, contendo:
 
 ### Retorno
 
-Sucesso:
-* HTTP STATUS 201 – CREATED
-* Body: id do orçamento gerado
-
-Requisição inválida: 
-* HTTP STATUS 400 – BAD REQUEST
-* Body: mensagem de erro
+Retorna um Json com informações do resultado da operação realizada, contendo:
+ * **idRecurso:** id do orçamento gerado.
+ * **codigoMensagem:** Código de identificação da operação realizada. [veja a lista de Códigos](https://github.com/Varejonline/api/wiki/Retorno-API)
+ * **mensagem:** Mensagem da operação realizada
 
 ### Exemplo
 
