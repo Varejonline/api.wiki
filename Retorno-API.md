@@ -53,3 +53,6 @@ _Categoria_
 _Boleto_
 * **100:** Conta a Receber já foi baixada.
 * **101:** Já existe boleto gerado para esta Conta a Receber.
+
+_Estoque_
+* **200:** Saldo da mercadoria insuficiente para executar a operação.
