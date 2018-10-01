@@ -26,6 +26,7 @@
 * **idOrcamentoItem:** Id do item de orçamento reservado (long)
 * **idOrcamento:** Id do [orçamento](https://github.com/Varejonline/api/wiki/GET-Orcamentos) para o qual foi realizada a reserva (long)
 * **dataAlteracao:** Última data de alteração da reserva de estoque, no formato dd-mm-aaaa hh:mi:ss
+* **dataValidade:** Data de validade da reserva de estoque, no formato dd-mm-aaaa hh:mi:ss
 * **ativo**: Indica se a reserva está ativa ou não (boolean)
 * **deletado**: Indica se a reserva está deletada ou não (boolean)
 
@@ -47,7 +48,8 @@
       },
       "idOrcamentoItem": 22345,
       "idOrcamento": 1200,
-      "dataAlteracao":"21-01-2013 15:28:05",
+      "dataAlteracao":"21-09-2018 15:28:05",
+      "dataValidade":"21-10-2018 15:28:05",
       "ativo":true,
       "deletado":false
    }
