@@ -34,6 +34,9 @@ _Produto_
 * **40:** Tipo de geração de código atual não permite a inserção do código referência base ou código SKU 
 manualmente.
 * **41:** Não foram informadas categorias para todos os níveis cadastrados no sistema.
+* **43:** Código de Barras informado já utilizado em outra mercadoria.
+* **44:** Código Interno informado já utilizado em outra mercadoria.
+* **45:** Nome da mercadoria já utilizado em outra mercadoria.
 
 _Categoria_
 * **51:** Categoria sem nome.
