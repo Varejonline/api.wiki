@@ -227,9 +227,6 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
                "idNegociacao":30,
                "codAutorizacao":"833204",
                "numParcelas":1,
-               "idsParcelasOperadoraCartao":[
-                  291274
-               ],
                "recebimentoOperadoraCartao":[
                   {
                      "autorizacao":"833204",
