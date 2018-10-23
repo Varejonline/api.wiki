@@ -241,7 +241,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
       },
       "enderecoTerceiro":"/SC",
       "idOperacaoFinanceira":0,
-      "valorTotalParcelas":570.299999999999954525264911353588104248046875,
+      "valorTotalParcelas":570.3,
       "classificacoesContabeis":[
          {
             "contaContabil":"41301 - VENDAS DE MERCADORIAS",
