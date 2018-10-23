@@ -181,7 +181,6 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
    },
    {
       "id":291273,
-      "autorizado":false,
       "idTerceiro":11615,
       "idEntidade":7,
       "valor":570.3,
