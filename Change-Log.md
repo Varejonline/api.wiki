@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
+# 23/10/2018
+## [GET Contas Receber](https://github.com/Varejonline/api/wiki/GET-contas-receber)
+Atualização da documentação incluindo os atributos associados aos pagamentos via cartão.
+
 # 01/10/2018
 ## [POST orcamento](https://github.com/Varejonline/api/wiki/POST-orcamentos)
 Possibilidade de solicitar a criação de uma reserva de estoque para o orçamento.
