@@ -199,7 +199,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
       "aliqDescontoDiario":0.0,
       "dataEmissao":"23-10-2018",
       "tipoDocumento":"CUPOM FISCAL",
-      "nomeTerceiro":"ELANIA DE FATIMA GRANEL FILIPIM",
+      "nomeTerceiro":"ANA MARIA BRAGA",
       "dataAlteracao":"23-10-2018 11:09:58",
       "historico":"Parcela 1 de 1.",
       "multa":0.0,
