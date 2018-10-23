@@ -88,7 +88,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
       "id":331,
       "dataAlteração":"19-06-2012 15:28:05",
       "idEntidade":2,
-      "idProvisao": 33769,
+      "idProvisao":33769,
       "idTerceiro":12,
       "valor":5734.72,
       "dataVencimento":"06-07-2012",
@@ -104,30 +104,30 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
       "valorBaixado":5834.72,
       "dataBaixa":"05-07-2012",
       "composicaoValorBaixado":[
-          "dinheiro":5000.00,
-          "cheque": [
-              {
-                "valor": 1000,
-                "dataVencimento": "03-07-2013",
-                "numeroCheque": "4296",
-                "agencia": "3647",
-                "conta": "0202975",
-                "banco": "237"
-              },
-              {
-                "valor": 4000,
-                "dataVencimento": "19-06-2013",
-                "numeroCheque": "850030",
-                "agencia": "6831",
-                "conta": "93394",
-                "banco": "001"
-              }
-          ],
-          "renegociacao":0,
-          "saldoDevedor":0,
-          "baixaContabil":0,
-          "adiantamentoRecebido":0
-      ]
+         "dinheiro":5000.00,
+         "cheque":[
+            {
+               "valor":1000,
+               "dataVencimento":"03-07-2013",
+               "numeroCheque":"4296",
+               "agencia":"3647",
+               "conta":"0202975",
+               "banco":"237"
+            },
+            {
+               "valor":4000,
+               "dataVencimento":"19-06-2013",
+               "numeroCheque":"850030",
+               "agencia":"6831",
+               "conta":"93394",
+               "banco":"001"
+            }
+         ],
+         "renegociacao":0,
+         "saldoDevedor":0,
+         "baixaContabil":0,
+         "adiantamentoRecebido":0
+      ],
       "contaContabilCredito":"22601 - CONTAS A PAGAR DIVERSAS",
       "classificacoesContabeis":[
          {
@@ -135,21 +135,21 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
             "porcentagemApropriada":100.0
          }
       ],
-      "juros": 0.0,
-      "multa": 0.0,
-      "diasCarenciaJuros": 0,
-      "diasCarenciaMulta": 0,
-      "carenciaCalculo": false,
-      "idRenegociacao": 0,
-      "idContaContabilDebito": 19,
-      "descontoMaxParcela": 0.0,
-      "aliqDescontoDiario": 0.0
+      "juros":0.0,
+      "multa":0.0,
+      "diasCarenciaJuros":0,
+      "diasCarenciaMulta":0,
+      "carenciaCalculo":false,
+      "idRenegociacao":0,
+      "idContaContabilDebito":19,
+      "descontoMaxParcela":0.0,
+      "aliqDescontoDiario":0.0
    },
    {
       "id":332,
       "dataAlteração":"24-02-2013 08:44:11",
       "idEntidade":2,
-      "idProvisao": 33769,
+      "idProvisao":33769,
       "idTerceiro":12,
       "valor":100.0,
       "dataVencimento":"06-08-2012",
@@ -168,70 +168,94 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
             "contaContabil":"11215 - CAIXA DESPESAS DIARIAS",
             "porcentagemApropriada":100.0
          }
-      ]
-      "juros": 0.0,
-      "multa": 0.0,
-      "diasCarenciaJuros": 0,
-      "diasCarenciaMulta": 0,
-      "carenciaCalculo": false,
-      "idRenegociacao": 0,
-      "idContaContabilDebito": 19,
-      "descontoMaxParcela": 0.0,
-      "aliqDescontoDiario": 0.0
+      ],
+      "juros":0.0,
+      "multa":0.0,
+      "diasCarenciaJuros":0,
+      "diasCarenciaMulta":0,
+      "carenciaCalculo":false,
+      "idRenegociacao":0,
+      "idContaContabilDebito":19,
+      "descontoMaxParcela":0.0,
+      "aliqDescontoDiario":0.0
    },
    {
-      "id": 6
-      "valor": 2577,
-      "dataAlteracao": "04-04-2013 12:37:11",
-      "contaContabilDebito": "13101 - CLIENTES ",
-      "classificacoesContabeis": [
-          {
-            "porcentagemApropriada": 71.42,
-            "contaContabil": "41301 - VENDAS DE MERCADORIAS"
-          },
-          {
-            "porcentagemApropriada": 28.57,
-            "contaContabil": "14201 - MERCADORIAS"
-          }
-      ],
-      "juros": 0.0,
-      "multa": 0.0,
-      "diasCarenciaJuros": 0,
-      "diasCarenciaMulta": 0,
-      "carenciaCalculo": false,
-      "idRenegociacao": 0,
-      "idContaContabilDebito": 19,
-      "descontoMaxParcela": 0.0,
-      "aliqDescontoDiario": 0.0
-      "idOperacaoFinanceira": 0,
-      "valorTotalParcelas": 2577,
-      "valorTotalRetencoes": 0,
-      "totalParcelas": 1,
-      "idEntidade": 7,
-      "idTerceiro": 1,
-      "tipoDocumento": "CUPOM FISCAL",
-      "dataVencimento": "04-04-2013",
-      "dataEmissao": "04-04-2013",
-      "valorBaixado": 2577,
-      "numeroDocumento": "0003-0000040",
-      "numeroParcela": 0,
-      "dataBaixa": "04-04-2013",
-      "baixada": true,
-      "composicaoValorBaixado": {
-        "valorTotal": 2577,
-        "dinheiro": 0,
-        "cartoes": [
+      "id":291273,
+      "autorizado":false,
+      "idTerceiro":11615,
+      "idEntidade":7,
+      "valor":570.3,
+      "numeroParcela":1,
+      "idControle":21414,
+      "baixada":true,
+      "idProvisao":143484,
+      "dataVencimento":"23-10-2018",
+      "juros":0.0,
+      "documentoTerceiro":"36428540010",
+      "numeroDocumento":"1309/1",
+      "dataBaixa":"23-10-2018",
+      "descontoMaxParcela":0.0,
+      "carenciaCalculo":false,
+      "aliqDescontoDiario":0.0,
+      "dataEmissao":"23-10-2018",
+      "tipoDocumento":"CUPOM FISCAL",
+      "nomeTerceiro":"ELANIA DE FATIMA GRANEL FILIPIM",
+      "dataAlteracao":"23-10-2018 11:09:58",
+      "historico":"Parcela 1 de 1.",
+      "multa":0.0,
+      "totalParcelas":1,
+      "diasCarenciaMulta":0,
+      "diasCarenciaJuros":0,
+      "idRenegociacao":0,
+      "composicaoValorBaixado":{
+         "dinheiro":0,
+         "cartoes":[
             {
-                "valor": 2577,
-                "idNegociacao": 8,
-                "nsu": "teste"
+               "valor":130.9,
+               "nsu":"000230002",
+               "idNegociacao":30,
+               "codAutorizacao":"833204",
+               "numParcelas":1,
+               "idsParcelasOperadoraCartao":[
+                  291274
+               ],
+               "recebimentoOperadoraCartao":[
+                  {
+                     "autorizacao":"833204",
+                     "nsu":"000230002",
+                     "valorBruto":130.9,
+                     "numeroParcela":1,
+                     "valorLiquido":129.19,
+                     "dataVencimento":"24-10-2018",
+                     "idParcelaOperadoraCartao":291274
+                  }
+               ]
             }
-        ],
-          "renegociacao":0,
-          "saldoDevedor":0,
-          "baixaContabil":0,
-          "adiantamentoRecebido":0
-    }
-  }
+         ],
+         "valorTotal":570.3,
+         "baixaContabil":439.4,
+         "renegociacao":0,
+         "adiantamentoRecebido":0,
+         "outros":439.4,
+         "saldoDevedor":0
+      },
+      "enderecoTerceiro":"/SC",
+      "idOperacaoFinanceira":0,
+      "valorTotalParcelas":570.299999999999954525264911353588104248046875,
+      "classificacoesContabeis":[
+         {
+            "contaContabil":"41301 - VENDAS DE MERCADORIAS",
+            "porcentagemApropriada":72.78
+         },
+         {
+            "contaContabil":"14201 - MERCADORIAS",
+            "porcentagemApropriada":27.21
+         }
+      ],
+      "valorBaixado":570.3,
+      "valorTotalRetencoes":0,
+      "contaContabilDebito":"13101 - CLIENTES ",
+      "idContaContabilDebito":19
+   }
 ]
 ```
