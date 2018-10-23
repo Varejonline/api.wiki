@@ -51,9 +51,16 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
      * **banco:** número do banco (string)
   * **cartoes:** detalhes do pagamento em cartão
      * **valor:** valor pago com cartão (decimal)
-     * **idNegociacao:** id da negociação do cartã (long)
-     * **nsu:** NSU do pagamento com cartão (string)
+     * **idNegociacao:** id da [negociação](https://github.com/Varejonline/api/wiki/GET-negociacoes-cartao) do cartão (long)
      * **numParcelas:** número de parcelas utilizada na transação do cartão com a operadora (long)
+     * **recebimentoOperadoraCartao:** Lista de parcelas geradas no pagamento (parcelas à receber contra a operadora de cartão
+         * **autorizacao:** Autorização do pagamento com cartão (string)
+         * **nsu:** NSU do pagamento com cartão (string)
+         * **valorBruto:** valor bruto da parcela (decimal)
+         * **valorLiquido:** valor líquido da parcela (Bruto - Tarifas) (decimal)
+         * **numeroParcela:** número sequencial da parcela no pagamento (inteiro)
+         * **dataVencimento:** data prevista de pagamento pela operadora (string dd-mm-yyyy)
+         * **idParcelaOperadoraCartao:** id da [parcela](https://github.com/Varejonline/api/wiki/GET-Contas-receber) gerada para recebimento da operadora (long)
   * **renegociacao:** valor baixado com renegociação(decimal) 
   * **saldoDevedor:** valor de saldo devedor(decimal) 
   * **baixaContabil:** valor baixado como baixa contábil(decimal) 
