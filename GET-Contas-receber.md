@@ -25,6 +25,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
 * **idProvisao:** id da provisão associadas as parcelas
 * **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) a quem a conta será paga (long)
 * **documentoTerceiro:** número do documento do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) (string)
+* **nomeTerceiro:** nome do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) (string)
 * **valor:** valor da conta (decimal)
 * **dataVencimento:** data de vencimento da conta (string)
 * **dataEmissao:** data de emissão da conta a receber (string)
@@ -37,7 +38,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
 * **valorTotalRetencoes:** valor total das retenções (decimal) 
 * **idOperacaoFinanceira:** número da operação financeira (long)
 * **numeroDocumento:** número de documento da conta (string)
-* **tipoDocumento:** tipo de documento da conta (string)
+* **tipoDocumento:** [tipo de documento](https://github.com/Varejonline/api/wiki/Tipos-de-Documentos-Financeiros) da conta (string)
 * **baixada:** indica se já foi dada a baixa da conta (boolean)
 * **valorBaixado:** valor pago ao [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros), caso a conta esteja baixada (decimal)
 * **dataBaixa:** data em que foi dada a baixa da conta (string)
@@ -92,6 +93,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
       "idProvisao":33769,
       "idTerceiro":12,
       "documentoTerceiro":"00077343000100",
+      "nomeTerceiro":"ANA MARIA FORNECEDORA",
       "valor":5734.72,
       "dataVencimento":"06-07-2012",
       "dataEmissao":"06-06-2012",
@@ -154,6 +156,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
       "idProvisao":33769,
       "idTerceiro":12,
       "documentoTerceiro":"00077343000100",
+      "nomeTerceiro":"ANA MARIA FORNECEDORA",
       "valor":100.0,
       "dataVencimento":"06-08-2012",
       "dataEmissao":"01-01-2012",
