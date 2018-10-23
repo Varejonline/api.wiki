@@ -24,6 +24,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) que será paga (long)
 * **idProvisao:** id da provisão associadas as parcelas
 * **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) a quem a conta será paga (long)
+* **documentoTerceiro:** número do documento do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) (string)
 * **valor:** valor da conta (decimal)
 * **dataVencimento:** data de vencimento da conta (string)
 * **dataEmissao:** data de emissão da conta a receber (string)
@@ -90,6 +91,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
       "idEntidade":2,
       "idProvisao":33769,
       "idTerceiro":12,
+      "documentoTerceiro":"00077343000100",
       "valor":5734.72,
       "dataVencimento":"06-07-2012",
       "dataEmissao":"06-06-2012",
@@ -151,6 +153,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
       "idEntidade":2,
       "idProvisao":33769,
       "idTerceiro":12,
+      "documentoTerceiro":"00077343000100",
       "valor":100.0,
       "dataVencimento":"06-08-2012",
       "dataEmissao":"01-01-2012",
@@ -183,14 +186,14 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
       "id":291273,
       "idTerceiro":11615,
       "idEntidade":7,
+      "documentoTerceiro":"00077343000100",
       "valor":570.3,
       "numeroParcela":1,
-      "idControle":21414,
       "baixada":true,
       "idProvisao":143484,
       "dataVencimento":"23-10-2018",
       "juros":0.0,
-      "documentoTerceiro":"36428540010",
+      "documentoTerceiro":"00028540010",
       "numeroDocumento":"1309/1",
       "dataBaixa":"23-10-2018",
       "descontoMaxParcela":0.0,
