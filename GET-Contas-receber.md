@@ -39,6 +39,8 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
 * **idOperacaoFinanceira:** número da operação financeira (long)
 * **numeroDocumento:** número de documento da conta (string)
 * **tipoDocumento:** [tipo de documento](https://github.com/Varejonline/api/wiki/Tipos-de-Documentos-Financeiros) da conta (string)
+* **dataAlteracao:** Última manipulação da parcela no sistema (string dd-mm-yyyy h:mm:ss).
+* **historico:** Histórico atribuída à parcela (String).
 * **baixada:** indica se já foi dada a baixa da conta (boolean)
 * **valorBaixado:** valor pago ao [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros), caso a conta esteja baixada (decimal)
 * **dataBaixa:** data em que foi dada a baixa da conta (string)
@@ -104,6 +106,8 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
       "idOperacaoFinanceira":39,
       "numeroDocumento":"00332187300000002940",
       "tipoDocumento":"BOLETO",
+      "dataAlteracao":"23-10-2018 11:09:58",
+      "historico":"Parcela 1 de 1.",
       "baixada":true,
       "valorBaixado":5834.72,
       "dataBaixa":"05-07-2012",
@@ -167,6 +171,8 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
       "idOperacaoFinanceira":39,
       "numeroDocumento":"248",
       "tipoDocumento":"NOTA FISCAL",
+      "dataAlteracao":"23-10-2018 11:09:58",
+      "historico":"Parcela 1 de 1.",
       "baixada":false,
       "contaContabilCredito":"22601 - CONTAS A PAGAR DIVERSAS",
       "classificacoesContabeis":[
@@ -190,6 +196,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
       "idTerceiro":11615,
       "idEntidade":7,
       "documentoTerceiro":"00077343000100",
+      "nomeTerceiro":"ANA MARIA BRAGA",
       "valor":570.3,
       "numeroParcela":1,
       "baixada":true,
@@ -204,7 +211,6 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
       "aliqDescontoDiario":0.0,
       "dataEmissao":"23-10-2018",
       "tipoDocumento":"CUPOM FISCAL",
-      "nomeTerceiro":"ANA MARIA BRAGA",
       "dataAlteracao":"23-10-2018 11:09:58",
       "historico":"Parcela 1 de 1.",
       "multa":0.0,
@@ -244,7 +250,6 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
          "outros":439.4,
          "saldoDevedor":0
       },
-      "enderecoTerceiro":"/SC",
       "idOperacaoFinanceira":0,
       "valorTotalParcelas":570.3,
       "classificacoesContabeis":[
