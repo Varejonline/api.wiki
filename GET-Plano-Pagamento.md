@@ -42,23 +42,80 @@
 
 ```javascript
 [
-   {
-      "id":1,
-      "descricao":"A VISTA",
-      "dataAlteracao":"21-01-2013 15:28:05",
-      "juros": 0.0,
-      "acrescimo": 0.0,
-      "multa":0.0,
-      "ativo":true
-   },
-   {
-      "id":2,
-      "descricao":"3x SEM JUROS",
-      "dataAlteracao":"11-01-2013 14:44:32",
-      "juros": 1.50,
-      "acrescimo": 3.70,
-      "multa":2.30,
-      "ativo":false
-   }
+    {
+        "id": 1,
+        "ativo": true,
+        "descricao": "A VISTA",
+        "numeroParcelas": 1,
+        "multa": 0,
+        "parcelas": [],
+        "acrescimo": 0,
+        "juros": 0,
+        "dataAlteracao": "31-05-2018 15:57:21",
+        "tipoVencimentos": "AVISTA",
+        "valorMinimoParcela": 0
+    },
+    {
+        "id": 2,
+        "ativo": true,
+        "descricao": "AVULSO",
+        "numeroParcelas": 1,
+        "multa": 0,
+        "parcelas": [],
+        "acrescimo": 0,
+        "juros": 0,
+        "dataAlteracao": "21-03-2012 08:55:28",
+        "tipoVencimentos": "AVISTA",
+        "valorMinimoParcela": 0
+    },
+    {
+        "id": 100,
+        "ativo": true,
+        "descricao": "2X SEM JUROS - DIA 10",
+        "numeroParcelas": 2,
+        "multa": 0,
+        "parcelas": [
+            {
+                "dia": 10,
+                "porcentagem": 50
+            },
+            {
+                "dia": 10,
+                "porcentagem": 50
+            }
+        ],
+        "acrescimo": 0,
+        "juros": 0,
+        "dataAlteracao": "24-10-2018 14:47:40",
+        "tipoVencimentos": "FIXO",
+        "periodoEntreVencimentos": "MENSAL",
+        "valorMinimoParcela": 300
+    },
+    {
+        "id": 101,
+        "ativo": true,
+        "descricao": "30 60  90",
+        "numeroParcelas": 3,
+        "multa": 0,
+        "parcelas": [
+            {
+                "dia": 30,
+                "porcentagem": 33.34
+            },
+            {
+                "dia": 60,
+                "porcentagem": 33.33
+            },
+            {
+                "dia": 90,
+                "porcentagem": 33.33
+            }
+        ],
+        "acrescimo": 0,
+        "juros": 0,
+        "dataAlteracao": "24-10-2018 14:48:18",
+        "tipoVencimentos": "VARIAVEL",
+        "valorMinimoParcela": 0
+    }
 ]
 ```
