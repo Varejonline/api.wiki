@@ -22,6 +22,7 @@
 * **acrescimo:** indica a porcentagem de acréscimo a ser adicionado em um pedido de venda quando o plano de pagamento é utilizado (decimal)
 * **multa:** indica a porcentagem de multa a ser cobrada pelo plano depagamento, em caso de atraso de pagamento(decimal)
 * **ativo:** indica o se o plano de pagamento está ativo ou inativo (booleano)
+* **valorMinimoParcela:** Valor mínimo por parcela permitido (decimal)
 * **periodoEntreVencimentos:** indica o período entre cada parcela (string)
     * O período define o prazo entre uma parcela e a próxima
     * Os períodos possíveis são: ANUAL, BIMESTRAL, MENSAL, TRIMESTRAL
