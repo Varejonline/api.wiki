@@ -66,3 +66,6 @@ _Terceiros_
 
 _Planos de Pagamento_
 * **401:** Plano de pagamento não encontrado.
+
+_Representantes_
+* **500:** Representante não encontrado.
