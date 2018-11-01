@@ -6,6 +6,7 @@ _Erros Comuns_
 * **1:** Erro genérico.
 * **3:** Objeto nulo.
 * **42:** Objeto já existe.
+* **120:** Parâmetro de consulta inválido.
 
 _Produto_
 * **10:** Produto sem descrição.
@@ -59,3 +60,9 @@ _Boleto_
 
 _Estoque_
 * **200:** Saldo da mercadoria insuficiente para executar a operação.
+
+_Terceiros_
+* **300:** Terceiro não encontrado.
+
+_Planos de Pagamento_
+* **401:** Plano de pagamento não encontrado.
