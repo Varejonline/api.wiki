@@ -44,6 +44,10 @@ A data da devolução (atributo "data" retornado pelo endpoint) representa o dia
 
 O valor devolvido representa o preço de venda aplicado no item que está sendo devolvido na época da venda. Ao buscar a entrada gerada na devolução, os valores dos itens na entrada representam o custo médio dos produtos na época da venda. 
 
+**O GET de devolução por ID, retorna sempre as devoluções OFFLINE (trocas). Para obter uma devolução ONLINE, informe na consulta o parâmetro online=true**
+
+> GET https://integrador.varejonline.com.br/apps/api/devolucoes/:id?online=true
+
 ### Exemplo
 
 > GET https://integrador.varejonline.com.br/apps/api/devolucoes
