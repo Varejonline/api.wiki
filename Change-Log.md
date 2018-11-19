@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
+# 20/11/2018
+## [GET Devolucao](https://github.com/Varejonline/api/wiki/GET-devolucoes)
+Ajuste da documentação para orientação sobre como buscar devoluções por ID.
+
 # 23/10/2018
 ## [GET Contas Receber](https://github.com/Varejonline/api/wiki/GET-contas-receber)
 Atualização da documentação incluindo os atributos associados aos pagamentos via cartão.
