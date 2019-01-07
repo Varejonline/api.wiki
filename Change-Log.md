@@ -13,7 +13,7 @@ Inclusão da tabela de preço aplicada em cada produto do orçamento.
 ## [POST Orçamentos](https://github.com/Varejonline/api/wiki/POST-orcamentos)
 Inclusão da tabela de preço aplicada em cada produto do orçamento.
 
-## [GET e POST Pedidos](https://github.com/Varejonline/api/wiki/GET-Pedidos)
+## [GET Pedidos](https://github.com/Varejonline/api/wiki/GET-Pedidos)
 Inclusão da tabela de preço aplicada em cada produto da saída.
 
 # 20/11/2018
