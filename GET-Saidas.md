@@ -42,6 +42,7 @@
 	* **valorTotal:** valor total do item (decimal)
 	* **valorCusto:** custo da mercadoria vendida (decimal)
 	* **idRepresentante:** [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) associado ao item vendido (long)
+	* **tabelaPrecoId:** [tabela de preço](https://github.com/Varejonline/api/wiki/GET-tabelas-preco) aplicada na venda do item (long)
 	* **valorTotalDesconto:** valor total do desconto do item (decimal)
 	* **valorDescontoItem:** valor do desconto concedido no item (decimal)
 	* **valorDescontoRateado:** valor do desconto total da venda rateado no item (decimal)
