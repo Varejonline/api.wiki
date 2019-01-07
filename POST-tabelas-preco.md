@@ -12,6 +12,21 @@ Envie um JSON no corpo da requisição, contendo:
 * **permanente:** Informa se é uma tabela permanente. Ex.: false para não permanente e true para permanente.
 * **inicio:** Início da vigência da tabela. Ex.: 01/01/2015 13:00:00
 * **fim:** Fim da vigência da tabela. Ex.: 10/06/2015 11:00:00
+* **permanente:** Indica se a tabela é permanente ou possui vigência (Boolean)
+* **promocao:** Indica se a tabela é promocional ou não (Boolean)
+* **peso:** indica o peso para que a tabela seja aplicada, quando não informado, é usado o seguinte critério:
+    * Tabela padrão: Peso 0
+    * Tabela permanente não promocional sem classificação de cliente: Peso 1
+    * Tabela permanente não promocional com classificação de cliente: Peso 2
+    * Tabela com vigência não promocional sem classificação de cliente: Peso 3
+    * Tabela com vigência não promocional com classificação de cliente: Peso 4
+    * Tabela permanente promocional sem classificação de cliente: Peso 5
+    * Tabela permanente promocional com classificação de cliente: Peso 6
+    * Tabela com vigência promocional sem classificação de cliente: Peso 7
+    * Tabela com vigência promocional com classificação de cliente: Peso 8
+
+    * O maior peso define o preço que será aplicado na venda do item.
+    * Deve ser informado um valor maior que 8 para que o peso informado tenha efeito.
 
 ### Retorno
 
@@ -28,6 +43,8 @@ Retorna o id da nova tabela de preço.
       "disponivel": true,
       "idsClassificacoesClientes":[1,2],
       "permanente": false,	
+      "promocao": true,		
+      "peso": 200,	
       "inicio":"01/01/2015 13:00:00",
       "fim":"10/06/2015 11:00:00"
    }
