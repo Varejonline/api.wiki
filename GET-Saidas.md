@@ -110,6 +110,7 @@
                 "valorCusto": 8.14,
                 "unidade": "UN",
                 "idRepresentante": 9,
+                "tabelaPrecoId": 1,
                 "valorTotalDesconto": 0,
                 "valorDescontoItem": 0,
                 "valorDescontoRateado": 0,
