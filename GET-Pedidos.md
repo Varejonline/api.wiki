@@ -44,6 +44,7 @@
         * **codigoBarras:** Código de Barras da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
     * **unidade:** unidade utilizada na venda (string)
     * **quantidade:** quantidade vendida do produto na unidade informada (decimal)
+    * **tabelaPrecoId:** [tabela de preço](https://github.com/Varejonline/api/wiki/GET-tabelas-preco) aplicada na venda do item (long)
     * **valorTotal:** valor total do item (decimal)
     * **valorDesconto:** valor de desconto total do item (decimal)
     * **valorDescontoItem:** valor de desconto oferecido no item (decimal)
@@ -129,6 +130,7 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
             },
             "unidade":"pote",
             "quantidade":7,
+            "tabelaPrecoId": 1,
             "valorTotal":28,
             "valorDesconto":10,
             "valorDescontoItem":5,
@@ -151,6 +153,7 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
             "descricao":"AVEIA 180G",
             "unidade":"pote",
             "quantidade":3,
+            "tabelaPrecoId": 1,
             "valorTotal":12.50,
             "valorDesconto":0.08,
             "valorDescontoItem":0,
@@ -173,6 +176,7 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
             },
             "unidade":"barra",
             "quantidade":5,
+            "tabelaPrecoId": 1,
             "valorTotal":10,
             "valorDesconto":15,
             "valorDescontoItem":10,
