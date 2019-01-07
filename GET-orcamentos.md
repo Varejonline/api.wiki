@@ -33,6 +33,7 @@
      * **codigoBarras:** código de barras do produto.
      * **descricao:** descrição do produto.
    * **quantidade:** quantidade orçada do produto (decimal)
+   * **tabelaPrecoId:** [tabela de preço](https://github.com/Varejonline/api/wiki/GET-tabelas-preco) aplicada no orçamento do item (long)
    * **valorUnitario:** valor unitário do produto (decimal)
    * **valorDesconto:** valor do desconto concedido no produto (decimal)
    * **ordem:** ordem do item no orçamento (inteiro)
@@ -82,6 +83,7 @@
                  "codigoBarras":""
             },
             "quantidade" : 8,
+            "tabelaPrecoId": 1,
             "valorUnitario" : 10,
             "valorDesconto" : 1,
             "ordem" : 1,
