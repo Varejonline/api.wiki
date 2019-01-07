@@ -1,5 +1,21 @@
 Veja abaixo as últimas alteração da API:
 
+# 01/01/2019
+## [GET Saídas](https://github.com/Varejonline/api/wiki/GET-Saidas)
+Inclusão da tabela de preço aplicada em cada produto da venda.
+
+## [GET Orçamentos](https://github.com/Varejonline/api/wiki/GET-orcamentos)
+Inclusão da tabela de preço aplicada em cada produto do orçamento.
+
+## [PUT Orçamentos](https://github.com/Varejonline/api/wiki/PUT-Orcamentos)
+Inclusão da tabela de preço aplicada em cada produto do orçamento.
+
+## [POST Orçamentos](https://github.com/Varejonline/api/wiki/POST-orcamentos)
+Inclusão da tabela de preço aplicada em cada produto do orçamento.
+
+## [GET e POST Pedidos](https://github.com/Varejonline/api/wiki/GET-Pedidos)
+Inclusão da tabela de preço aplicada em cada produto da saída.
+
 # 20/11/2018
 ## [GET Devolucoes](https://github.com/Varejonline/api/wiki/GET-devolucoes)
 Ajuste da documentação para orientação sobre como buscar devoluções por ID.
