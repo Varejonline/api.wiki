@@ -16,7 +16,6 @@ Envie um JSON no corpo da requisição, contendo:
        * **codigoSistema:** código de sistema do produto.
    * **quantidade:** quantidade do item (decimal obrigatório se existir itens)
    * **valorUnitario:** valor unitário do item do orçamento (decimal obrigatório se existir itens)
-   * **tabelaPrecoId:** [tabela de preço](https://github.com/Varejonline/api/wiki/GET-tabelas-preco) aplicada no orçamento do item (long)
 * **servicos:** lista de serviços do orçamento, contendo:
    * **idServico:** id do serviço (long obrigatório se existir serviços)
    * **quantidade:** quantidade do serviço (decimal obrigatório se existir serviços)
@@ -56,8 +55,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
              "codigoSistema" : "0001.0001" 
          },
          "quantidade":8, 
-         "valorUnitario":10, 
-         "tabelaPrecoId":1
+         "valorUnitario":10
       }
    ],
    "servicos":[
