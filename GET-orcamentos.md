@@ -37,7 +37,6 @@
    * **valorUnitario:** valor unitário do produto (decimal)
    * **valorDesconto:** valor do desconto concedido no produto (decimal)
    * **ordem:** ordem do item no orçamento (inteiro)
-   * **tabelaPrecoId:** id da tabela de preço aplicada no item (long)
 * **servicos:** lista de serviços do orçamento, cada um contendo:
    * **id:** id do item no orçamento
    * **idServico:** id do serviço (long)
@@ -45,7 +44,7 @@
    * **valorUnitario:** valor unitário do serviço (decimal)
    * **valorDesconto:** valor do desconto concedido no produto (decimal)
    * **ordem:** ordem do item no orçamento (inteiro)
-   * **tabelaPrecoId:** id da tabela de preço aplicada no item (long)
+   * **tabelaPrecoId:** [tabela de preço](https://github.com/Varejonline/api/wiki/GET-tabelas-preco) aplicada no orçamento do item (long)
 * **numeroOrcamento:** número do orçamento no sistema (string)
 * **numeroPedidoCliente:** Número do pedido que originou o orçamento (string)
 * **observacao:** observações incluídas no pedido (string)
@@ -86,8 +85,7 @@
             "tabelaPrecoId": 1,
             "valorUnitario" : 10,
             "valorDesconto" : 1,
-            "ordem" : 1,
-            "tabelaPrecoId" : 1
+            "ordem" : 1
           } 
       ],
       "servicos" : [ 
