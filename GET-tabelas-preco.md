@@ -28,12 +28,12 @@ Quando vazio, significa que a tabela é válida para todas as entidades.
 * **peso:** indica o peso para que a tabela seja aplicada, quando não informado, é usado o seguinte critério:
     * Tabela padrão: Peso 0
     * Tabela permanente não promocional sem classificação de cliente: Peso 1
-    * Tabela permanente não promocional com classificação de cliente: Peso 2
-    * Tabela com vigência não promocional sem classificação de cliente: Peso 3
+    * Tabela com vigência não promocional sem classificação de cliente: Peso 2
+    * Tabela permanente não promocional com classificação de cliente: Peso 3
     * Tabela com vigência não promocional com classificação de cliente: Peso 4
     * Tabela permanente promocional sem classificação de cliente: Peso 5
-    * Tabela permanente promocional com classificação de cliente: Peso 6
-    * Tabela com vigência promocional sem classificação de cliente: Peso 7
+    * Tabela com vigência promocional sem classificação de cliente: Peso 6
+    * Tabela permanente promocional com classificação de cliente: Peso 7
     * Tabela com vigência promocional com classificação de cliente: Peso 8
 
     * O maior peso define o preço que será aplicado na venda do item.
