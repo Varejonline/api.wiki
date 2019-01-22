@@ -12,6 +12,7 @@
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 * **tipo:** Filtra as notas por tipo: ENTRADA, SAIDA (string)
 * **naoEscrituradas:** Indica se devem ser retornadas notas não escrituradas na consulta (boolean)
+* **numeroNotaFiscal:** Permite que seja filtrado as notas com o número informado (Integer)
 
 ### Retorno
 
