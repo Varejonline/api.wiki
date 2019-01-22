@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
+# 22/01/2019
+## [GET Notas Mercadoria](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria)
+Inclusão de opção de filtragem por número de nota.
+
 # 01/01/2019
 ## [GET Saídas](https://github.com/Varejonline/api/wiki/GET-Saidas)
 Inclusão da tabela de preço aplicada em cada produto da venda.
