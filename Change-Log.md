@@ -1,6 +1,10 @@
 Veja abaixo as últimas alteração da API:
 
 # 14/02/2019
+## [Endpoints de Produtos](https://github.com/Varejonline/api/wiki/Endpoints-Produtos)
+Inclusão do controle de tags de pesquisa
+
+# 14/02/2019
 ## [POST Pedido](https://github.com/Varejonline/api/wiki/POST-pedidos)
 Possibilidade de informar vendedor e plano de pagamento pelo nome.
 
