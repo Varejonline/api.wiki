@@ -1,5 +1,19 @@
 Veja abaixo as últimas alteração da API:
 
+# 14/02/2019
+## [POST Pedido](https://github.com/Varejonline/api/wiki/POST-pedidos)
+Possibilidade de informar vendedor e plano de pagamento pelo nome.
+
+Possibilidade de informar o produto pelo seu código sistema.
+
+# 14/02/2019
+## [POST Orcamento](https://github.com/Varejonline/api/wiki/POST-orcamentos)
+Possibilidade de informar vendedor e plano de pagamento pelo nome.
+
+# 14/02/2019
+## [PUT Orcamento](https://github.com/Varejonline/api/wiki/PUT-orcamentos)
+Possibilidade de informar vendedor e plano de pagamento pelo nome.
+
 # 22/01/2019
 ## [GET Notas Mercadoria](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria)
 Inclusão de opção de filtragem por número de nota.
