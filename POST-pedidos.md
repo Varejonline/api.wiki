@@ -10,8 +10,12 @@ Envie um JSON no corpo da requisição, contendo:
 * **data:** data de criação do pedido (string)
 * **horario:** horário de criação do pedido, no formato hh:mm:ss (string)
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utlizada (long)
-* **idPlanoPagamento:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET%20planos-pagamento) utilizado (long).
-* **idRepresentante:** id to [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) utilizado (long)
+* **plano:** (Informar o id e/ou descrição do plano) 
+  * **id** do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET%20planos-pagamento) utilizado (long).
+  * **descricao** do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET%20planos-pagamento) utilizado (string).
+* **representante:** (Informar o id e/ou nome do vendedor)
+  * **id** do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) utilizado (long)
+  * **nome** do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) utilizado (string)
 * **idTerceiro:** id to [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (long)
 * **observacao:** observações do pedido (string) (opcional)
 * **valorFrete:** valor de frete do pedido (decimal)
@@ -19,7 +23,9 @@ Envie um JSON no corpo da requisição, contendo:
 * **valorSeguro:** valor de seguro do pedido (decimal)
 * **vendaConsumidorFinal:** indica se a venda é para consumidor final. Se não informado, será considerado true. (boolean) (opcional)
 * **itens:** lista de itens do pedido, contendo:
-  * **idProduto:** id do produto (long)
+  * **produto:** (obrigatório se existir itens, informar o id e/ou código sistema do item)
+       * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
+       * **codigoSistema:** código de sistema do produto.
   * **quantidade:** quantidade do item (long)
   * **valorDesconto:** valor de desconto do item (decimal)
   * **valorUnitario:** valor unitário do item antes de ser aplicado desconto (decimal)
@@ -51,8 +57,14 @@ Requisição inválida:
   "horario":"15:28:05",
   "idEntidade":2,
   "idTerceiro":475,
-  "idRepresentante":32,
-  "idPlanoPagamento":1,
+  "representante": {
+      "nome": "NOME DO VENDEDOR",
+      "id": 1
+  },
+  "plano" : {
+      "descricao": "CREDIÁRIO 1X",
+      "id": 12
+  },
   "observacao":"Novo pedido",
   "valorFrete":23.80,
   "valorOutros":10,
@@ -60,13 +72,17 @@ Requisição inválida:
   "vendaConsumidorFinal":true,
   "itens":[
     {
-      "idProduto":264,
+      "produto": {
+         "id" : 245
+      },
       "quantidade":1,
       "valorUnitario":10.90,
       "valorDesconto":0.90
     },
     {
-      "idProduto":435,
+      "produto": {
+         "codigoSistema" : "0001.0002" 
+      },
       "quantidade":3,
       "valorUnitario":34.05,
       "valorDesconto":0
