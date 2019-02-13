@@ -9,7 +9,6 @@ Envie um JSON no corpo da requisição, contendo:
 * **validade:** dias de validade para o vencimento do orçamento (long obrigatório)
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long obrigatório)
 * **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (long obrigatório)
-* **idRepresentante:** id do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) utilizado (long obrigatório)
 * **itens:** lista de itens do orçamento, contendo:
    * **produto:** (obrigatório se existir itens)
        * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
@@ -24,8 +23,12 @@ Envie um JSON no corpo da requisição, contendo:
 * **valorSeguro:** valor de seguro do orçamento (decimal opcional)
 * **valorOutros:** valor de outros do orçamento (decimal opcional)
 * **numeroPedidoCliente:** Número do pedido que originou o orçamento (string opcional)
-* **idPlanoPagamento:** id do plano de pagamento utilizado (long obrigatório).
-   Utilizar a API https://github.com/Varejonline/api/wiki/GET%20planos-pagamento para obter o id do Plano de Pagamentos.
+* **plano:** (Informar o id e/ou descrição do plano) 
+  * **id** do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET%20planos-pagamento) utilizado (long).
+  * **descricao** do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET%20planos-pagamento) utilizado (string).
+* **representante:** (Informar o id e/ou nome do vendedor)
+  * **id** do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) utilizado (long)
+  * **nome** do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) utilizado (string)
 * **observacao:** observações do orçamento (string opcional)
 * **vendaConsumidorFinal:** indica se o orçamento é para consumidor final (boolean obrigatório)
 * **reservarEstoque:** indica se deverá ser criado uma reserva de estoque para os itens do orçamento (boolean opcional).
@@ -47,7 +50,14 @@ Retorna um Json com informações do resultado da operação realizada, contendo
    "validade":15,
    "idEntidade":1,
    "idTerceiro":2,
-   "idRepresentante":3,
+   "representante": {
+      "nome": "NOME DO VENDEDOR",
+      "id": 1
+   },
+   "plano" : {
+      "descricao": "CREDIÁRIO 1X",
+      "id": 12
+   },
    "itens":[
       {
          "produto": {
@@ -69,7 +79,6 @@ Retorna um Json com informações do resultado da operação realizada, contendo
    "valorSeguro":6,
    "valorOutros":4,
    "numeroPedidoCliente" : "111-12",
-   "idPlanoPagamento":1,
    "observacao":"Ref. 007",
    "vendaConsumidorFinal":true,
    "reservarEstoque":true
