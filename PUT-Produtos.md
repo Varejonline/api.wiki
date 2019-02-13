@@ -25,6 +25,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **especificacao:** texto contendo uma especificação para o produto (string) _(opcional)_
 * **codigoBarras:** código de barras do produto (string) _(opcional)_
 * **codigoInterno:** código interno do produto na empresa (string) _(opcional)_
+* **tags:** Strings concatenadas por vírgula que permitem consulta de produtos no sistema (string) _(opcional)_
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal) _(opcional)_
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal) _(opcional)_
 * **dadosPorEntidade:** Lista de Configurações por Entidade do Produto _(opcional)_
@@ -81,6 +82,7 @@ Atualização de um produto simples ou base de grade. No caso de um produto base
       "codigoCest":"22.001.00",
       "codigoBarras":"6445662344598",
       "codigoInterno":"12322",
+      "tags":"000192,camisalarga,ponta de estoque",
       "codigoSistema":"0001",
       "unidade":"UNIDADE",
       "classificacao":"CONSUMO",
