@@ -32,6 +32,7 @@
 * **codigoBarras:** código de barras do produto (string)
 * **codigoInterno:** código interno do produto na empresa (string)
 * **codigoSistema:** código do sistema gerado para o produto (string)
+* **tags:** Strings concatenadas por vírgula que permitem consulta de produtos no sistema (string)
 * **unidade:** sigla da unidade do produto (string)
 * **unidadesProporcao:** Lista de Unidades Proporcionais da Mercadoria
   * **unidade:** Sigla da unidade proporcional (string)
@@ -90,6 +91,7 @@
       "codigoBarras":"6445662344598",
       "codigoInterno":"12322",
       "codigoSistema":"0001",
+      "tags":"000192,camisalarga,ponta de estoque",
       "unidade":"UN",
       "unidadesProporcao": [
           {
@@ -162,6 +164,7 @@
       "codigoBarras":"6465464654567",
       "codigoInterno":"12002",
       "codigoSistema":"0002.0001",
+      "tags":"000192,camisalarga,ponta de estoque",
       "unidade":"UN",
       "classificacao":"REVENDA",
       "origem":0,
