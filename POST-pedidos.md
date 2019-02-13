@@ -38,9 +38,13 @@ Envie um JSON no corpo da requisição, contendo:
 
 ### Retorno
 
-Sucesso:
-* HTTP STATUS 201 – CREATED
-* Body: id do pedido gerado
+Sucesso HTTP 201 CREATED:
+
+Retorna um Json com informações do resultado da operação realizada, contendo:
+
+* **idRecurso:** id do pedido gerado.
+* **codigoMensagem:** Código de identificação da operação realizada. [veja a lista de Códigos](https://github.com/Varejonline/api/wiki/Retorno-API)
+* **mensagem:** Mensagem da operação realizada
 
 Requisição inválida: 
 * HTTP STATUS 400 – BAD REQUEST
