@@ -27,6 +27,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **codigoBarras:** código de barras do produto (string) _(opcional)_
 * **codigoInterno:** código interno do produto na empresa (string) _(opcional)_
 * **codigoSistema:** Deve ser informado quando a empresa utiliza geração de código manual (string) _(opcional)_
+* **tags:** Strings concatenadas por vírgula que permitem consulta de produtos no sistema (string) _(opcional)_
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal) _(opcional)_
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal) _(opcional)_
 * **custoUnitarioRoyalties:** custo unitário em royalties do produto (decimal) _(opcional)_
@@ -78,6 +79,7 @@ Criação de um produto simples ou base de grade:
       "codigoBarras":"6445662344598",
       "codigoInterno":"12322",
       "codigoSistema":"0001",
+      "tags":"000192,camisalarga,ponta de estoque",
       "unidade":"UNIDADE",
       "classificacao":"CONSUMO",
       "custoReferencial":30,
@@ -127,6 +129,7 @@ Criação de um item de grade. Nesse caso, caso exista no sistema um produto bas
       "codigoBarras":"6465464654567",
       "codigoInterno":"12002",
       "codigoSistema":"0002.0001",
+      "tags":"000192,camisalarga,ponta de estoque",
       "unidade":"UNIDADE",
       "classificacao":"REVENDA",
       "custoReferencial":28.20,
