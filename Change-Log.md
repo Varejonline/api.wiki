@@ -1,20 +1,24 @@
 Veja abaixo as últimas alteração da API:
 
-# 14/02/2019
+# 18/02/2019
+## [Webhook](https://github.com/Varejonline/api/wiki/Entenda-o-Webhook)
+Inclusão de dois novos tipos de webhook: Pedidos de vendas e Notas fiscais de mercadoria.
+
+# 18/02/2019
 ## [Endpoints de Produtos](https://github.com/Varejonline/api/wiki/Endpoints-Produtos)
 Inclusão do controle de tags de pesquisa
 
-# 14/02/2019
+# 18/02/2019
 ## [POST Pedido](https://github.com/Varejonline/api/wiki/POST-pedidos)
 Possibilidade de informar vendedor e plano de pagamento pelo nome.
 
 Possibilidade de informar o produto pelo seu código sistema.
 
-# 14/02/2019
+# 18/02/2019
 ## [POST Orcamento](https://github.com/Varejonline/api/wiki/POST-orcamentos)
 Possibilidade de informar vendedor e plano de pagamento pelo nome.
 
-# 14/02/2019
+# 18/02/2019
 ## [PUT Orcamento](https://github.com/Varejonline/api/wiki/PUT-orcamentos)
 Possibilidade de informar vendedor e plano de pagamento pelo nome.
 
