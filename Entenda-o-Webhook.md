@@ -36,6 +36,14 @@ Deve ser utilizado o mesmo procedimento para consumo de qualquer _endpoint_ da A
 <td>ORCAMENTO</td>
 <td>POST, PUT</td>
 </tr>
+<tr>
+<td>PEDIDO</td>
+<td>POST</td>
+</tr>
+<tr>
+<td>NOTAFISCAL</td>
+<td>POST</td>
+</tr>
 </table>
 
 **Tipos de Notificação:**
