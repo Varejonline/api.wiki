@@ -53,14 +53,27 @@ Envie um JSON no corpo da requisição, contendo:
         * **value:** valor do campo customizado (object - varia conforme tipagem do campo)
         * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string)
 
-### Retorno
-Sucesso:
-* HTTP STATUS 200 – OK
-* Body: id do terceiro atualizado
+_Sucesso:_
+* HTTP STATUS 201 – CREATED
+* Body:
+```javascript
+{
+      "idRecurso": 1,
+      "codigoMensagem": 0,
+      "mensagem": "Operação realizada com sucesso."
+}
+```
 
-Requisição inválida: 
+_Requisição inválida:_
 * HTTP STATUS 400 – BAD REQUEST
-* Body: mensagem de erro
+* Body: 
+```javascript
+{
+      "idRecurso": 0,
+      "codigoMensagem": 1,
+      "mensagem": "Terceiro com documento inválido"
+}
+```
 
 ### Exemplo
 
