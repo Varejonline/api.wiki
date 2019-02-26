@@ -21,6 +21,11 @@
 * **idNivelCategoriaProdutoPai:** id do nivel pai da categoria pesquisada
 
 
+### Observações
+
+Categorias inativas tem o nível = -1 (Pois não são consideradas na estrutura mercadológica dos produtos)
+
+
 ### Exemplo
 
 > GET https://integrador.varejonline.com.br/apps/api/niveis-categoria-produto
