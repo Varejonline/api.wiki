@@ -43,7 +43,6 @@ Envie um JSON no corpo da requisição, contendo:
   * **nome:** nome do atributo da grade (string) _(obrigatório)_
   * **valor:** valor do atributo para este produto (string) _(obrigatório)_
   * **codigo:** código do valor do atributo (string) _(opcional)_
-* **ativo:** indica se o produto está ativo ou não (boolean) (caso não informado assume valor "true")
 * **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto. Deve ser informada uma categoria para cada nível de categoria cadastrado [nível de categoria cadastrado](https://github.com/Varejonline/api/wiki/GET-niveis-categoria).
   * **nome:** Nome da Categoria (string) _(obrigatório)_
   * **nivel:** **Nome** do [nível](https://github.com/Varejonline/api/wiki/GET-niveis-categoria) onde está localizada a categoria (string) _(obrigatório)_
@@ -99,7 +98,6 @@ Criação de um produto simples ou base de grade:
       "comissao":0,
       "estoqueMaximo":700,
       "estoqueMinimo":100,
-      "ativo":true,
       "categorias": [
          {
              "nome":"Natural",
@@ -175,8 +173,7 @@ Criação de um item de grade. Nesse caso, caso exista no sistema um produto bas
              "nome":"Esporte Fino",
              "nivel":"SETOR",
          }
-      ],
-      "ativo":true
+      ]
    }
 ```
 
