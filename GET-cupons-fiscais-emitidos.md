@@ -27,6 +27,12 @@ Lista todos os cupons fiscais emitidos pela empresa.
 * **numeroSerieECF:** número de série da ECF (string)
 * **itens:** lista de itens do cupom fiscal
   * **idProduto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
+  * **produto:** dados do produto (objeto complexo)
+      * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+      * **descricao:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+      * **codigoSistema:** Código Sistema da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+      * **codigoInterno:** Código Interno da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+      * **codigoBarras:** Código de Barras da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos) 
   * **cfop:** código CFOP da operação (integer)
   * **quantidade:** quantidade do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (decimal)
   * **valorUnitario:** valor unitário do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) na venda (decimal)
@@ -68,7 +74,14 @@ Estrutura comum para tributos:
       "numeroSerieECF":9812,
       "itens":[
          {
-            "idProduto":69,
+            "idProduto": 9342,
+            "produto": {
+                "id":9342,
+                "descricao":"BLUSA MALHA PRETA GG",
+                "codigoSistema":"0001.0001",
+                "codigoInterno":"",
+                "codigoBarras":""
+            },
             "cfop":5102,
             "quantidade":1,
             "valorUnitario":1000.0000,
