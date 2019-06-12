@@ -71,6 +71,7 @@
   * **nome:** Nome do produto pai (string)
 * **urlsFotosProduto:** Lista com os endereços (https) das imagens associadas a mercadoria (Array String)
 * **custoUnitarioRoyalties:** custo unitário em royalties do produto (decimal)
+* **precoVariavel:** Define se o preço de venda do produto é definido somente no momento da venda (boolean)
 
 ### Exemplo
 
@@ -107,6 +108,7 @@
       "codigoNCM":"9999.99.99",
       "permiteVenda":false,
       "preco":65,
+      "precoVariavel":false,
       "descontoMaximo":10.0,
       "comissao":0,
       "margemLucro":30.0,
@@ -171,7 +173,8 @@
       "metodoControle":"ESTOCAVEL",
       "codigoNCM":"9999.99.99",
       "permiteVenda":true,
-      "preco":40.50,
+      "preco":0,
+      "precoVariavel":true,
       "descontoMaximo":0,
       "comissao":5.0,
       "codigoCest":"22.001.00",
