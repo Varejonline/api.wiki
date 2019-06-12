@@ -1,5 +1,13 @@
 Veja abaixo as últimas alteração da API:
 
+# 12/06/2019
+## [Endpoints de Produtos](https://github.com/Varejonline/api/wiki/Endpoints-Produtos)
+Inclusão do atributo que define se o produto tem preço variável: preço de venda definido apenas durante a venda da mercadoria.
+
+# 11/06/2019
+## [GET Cupons Fiscais Emitidos](https://github.com/Varejonline/api/wiki/GET-cupons-fiscais-emitidos)
+Inclusão dos atributos do produto junto aos itens do cupom.
+
 # 18/02/2019
 ## [Webhook](https://github.com/Varejonline/api/wiki/Entenda-o-Webhook)
 Inclusão de dois novos tipos de webhook: Pedidos de vendas e Notas fiscais de mercadoria.
