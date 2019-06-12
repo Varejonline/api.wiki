@@ -26,7 +26,6 @@ Lista todos os cupons fiscais emitidos pela empresa.
 * **cancelado:** indica se o cupom foi cancelado (boolean)
 * **numeroSerieECF:** número de série da ECF (string)
 * **itens:** lista de itens do cupom fiscal
-  * **idProduto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
   * **produto:** dados do produto (objeto complexo)
       * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
       * **descricao:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
@@ -74,7 +73,6 @@ Estrutura comum para tributos:
       "numeroSerieECF":9812,
       "itens":[
          {
-            "idProduto": 9342,
             "produto": {
                 "id":9342,
                 "descricao":"BLUSA MALHA PRETA GG",
