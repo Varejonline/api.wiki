@@ -26,7 +26,7 @@
 * **dataEmissao:** data de emissão do documento de saídano formato dd-mm-aaaa hh:mi:ss (string)
 * **numeroDocumento:** número do documento associado à saída (string)
 * **valorTotal:** valor total da saida(decimal)
-* **idPedido:** id do pedido de venda associado à saída (long)
+* **idPedido:** [id do pedido](https://github.com/Varejonline/api/wiki/GET-pedidos) de venda associado à saída (long)
 * **idProvisao:** id da [provisão](https://github.com/Varejonline/api/wiki/GET-contas-receber) a receber associada a saída (long)
 * **idEntradaDevolvida:** id da [entrada](https://github.com/Varejonline/api/wiki/GET-entradas) original que está sendo devolvida quando **tipoSaida** for "DEVOLUCAO_COMPRA"
 * **mercadorias:** lista de itens disponíveis da saida, cada um contendo:
