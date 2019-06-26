@@ -14,6 +14,12 @@
 ### Retorno
 
 * **idProduto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
+* **produto:** dados do produto devolvido (objeto complexo)
+    * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+    * **descricao:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+    * **codigoSistema:** Código Sistema da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+    * **codigoInterno:** Código Interno da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+    * **codigoBarras:** Código de Barras da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
 * **preco:** preço do produto na tabela de preços (decimal)
 * **ativo:** indica se o preço do produto está ativo (boolean)
 * **dataAlteracao:** última data de alteração da tabela de preço, no formato dd-mm-aaaa hh:mi:ss (string)
@@ -43,6 +49,13 @@
       ],
       "ativo":true,
       "idProduto":245,
+      "produto": {
+            "id":245,
+            "descricao":"BLUSA MALHA PRETA GG",
+            "codigoSistema":"0001.0001",
+            "codigoInterno":"",
+            "codigoBarras":""
+      },
       "nomeTabelaPreco":"PADRÃO",
       "isFromESB":false,
       "idTabelaPreco":1
@@ -66,6 +79,13 @@
       ],
       "ativo":true,
       "idProduto":243,
+      "produto": {
+            "id":243,
+            "descricao":"BLUSA MALHA PRETA P",
+            "codigoSistema":"0001.0002",
+            "codigoInterno":"",
+            "codigoBarras":""
+      },
       "nomeTabelaPreco":"PADRÃO",
       "isFromESB":false,
       "idTabelaPreco":1
@@ -80,6 +100,13 @@
 [
    {
       "idProduto":19,
+      "produto": {
+            "id": 19,
+            "descricao":"BLUSA MALHA PRETA M",
+            "codigoSistema":"0001.0001",
+            "codigoInterno":"",
+            "codigoBarras":""
+      },
       "preco":926.5,
       "ativo":true,
       "dataAlteracao":"09-10-2013 19:13:16"
