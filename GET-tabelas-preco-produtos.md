@@ -103,7 +103,7 @@
       "produto": {
             "id": 19,
             "descricao":"BLUSA MALHA PRETA M",
-            "codigoSistema":"0001.0001",
+            "codigoSistema":"0001.0004",
             "codigoInterno":"",
             "codigoBarras":""
       },
