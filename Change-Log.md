@@ -1,5 +1,14 @@
 Veja abaixo as últimas alteração da API:
 
+# 29/07/2019
+## [Endpoints de Cupons](https://github.com/Varejonline/api/wiki/GET-cupons-fiscais-emitidos)
+Inclusão das opções de filtragem por data de início e fim de emissão dos cupons
+
+Inclusão dos atributos de vale trocas gerado e consumidos na venda.
+
+Inclusão do objeto complexo para retornar o plano de pagamento usado no cupom.
+
+
 # 12/06/2019
 ## [Endpoints de Produtos](https://github.com/Varejonline/api/wiki/Endpoints-Produtos)
 Inclusão do atributo que define se o produto tem preço variável: preço de venda definido apenas durante a venda da mercadoria.
