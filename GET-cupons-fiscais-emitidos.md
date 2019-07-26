@@ -8,6 +8,8 @@ Lista todos os cupons fiscais emitidos pela empresa.
 
 ### Parâmetros
 
+* **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
+* **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 * **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
@@ -20,7 +22,9 @@ Lista todos os cupons fiscais emitidos pela empresa.
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o cupom pertence (long)
 * **idRepresentante:** id do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) da empresa na venda (long)
 * **idTerceiroCliente:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) que foi o cliente na venda (long)
-* **planoPagamento:** plano de pagamento utilizado na venda (string)
+* **plano:** Dados do plano de pagamento utilizado
+  * **id:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento) utilizado na venda (string)
+  * **descricao:** nome do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento) utilizado na venda (string)
 * **coo:** número COO do cupom fiscal (long)
 * **valorTotal:** valor total do cupom fiscal (decimal)
 * **cancelado:** indica se o cupom foi cancelado (boolean)
@@ -46,6 +50,15 @@ Lista todos os cupons fiscais emitidos pela empresa.
   * **icmssn:** dados do ICMSSN aplicado ao item (segue a estrutura comum abaixo)
   * **icmsst:** dados do ICMSST aplicado ao item (segue a estrutura comum abaixo)
 * **nomeTerminal:** nome do terminal
+* **parcelas:** lista das parcelas do pedido, cada uma contendo:
+  * **id:** id da [parcela](https://github.com/Varejonline/api/wiki/GET-contas-receber) (long)
+  * **dataVencimento:** data de vencimento da parcela (string)
+  * **valor:** valor total da parcela (decimal)
+* **valeTrocaGerado:** Vale trocas gerados durante a venda (Venda com troca de mercadorias)
+  * **numeroValeTroca:** numero do vale troca gerado na troca de mercadorias (string)
+  * **idDevolucaoGerada:** id da [devolução de venda](https://github.com/Varejonline/api/wiki/GET-devolucoes) gerada na troca (decimal)
+* **valeTrocasUtilizados:** lista de valores de vale trocas utilizados no pagamento do pedido
+  * **valorUtilizado:** valor utilizado no pagamento (decimal)
 
 Estrutura comum para tributos:
    * **base:** valor da base de cálculo do tributo (decimal)
@@ -66,7 +79,10 @@ Estrutura comum para tributos:
       "idEntidade":90,
       "idRepresentante":1,
       "idTerceiroCliente":1,
-      "planoPagamento":"A VISTA",
+      "plano": {
+            "id": 1,
+            "descricao": "A VISTA"
+      },
       "coo":4794,
       "valorTotal":1120,
       "cancelado":true,
@@ -119,6 +135,22 @@ Estrutura comum para tributos:
                "cst":"00"
             }
          }
+      ],
+      "parcelas":[
+         {
+            "id":6,
+            "valor":28,
+            "dataVencimento":"19-06-2012"
+         }
+      ],
+      "valeTrocaGerado": {
+            "numeroValeTroca": "7-6448",
+            "idDevolucaoGerada": 6478
+      },
+      "valeTrocasUtilizados": [
+            {
+                "valorUtilizado": 43
+            }
       ]
    }
 ]
