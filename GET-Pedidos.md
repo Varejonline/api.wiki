@@ -28,7 +28,9 @@
 * **idTerceiroCliente:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) que foi o cliente na venda (long)
 * **documentoTerceiro:** CPF ou CNPJ formatado do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) que foi o cliente na venda (string)
 * **statusConferencia:** status da conferência de caixa: 'NAO_CONFERIDO', 'CONFERIDO', 'CONFIRMADO', 'PROCESSANDO', 'CONCLUIDO', 'CONFERIDO_AUTOMATICAMENTE' e 'ERRO'  (string)
-* **planoPagamento:** [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento) utilizado na venda (string)
+* **plano:** Dados do plano de pagamento utilizado
+  * **id:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento) utilizado na venda (string)
+  * **descricao:** nome do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento) utilizado na venda (string)
 * **valorTotal:** valor total do pedido (decimal)
 * **valorLiquido:** valor líquido do pedido de vendas (valor do pedido - valor trocas) (decimal)
 * **valorFrete:** valor de frete do pedido (decimal)
@@ -80,8 +82,10 @@
 * **notasFiscais:**  lista de notas fiscais do pedido, cada uma contendo:
   * **idNotaFiscal:** id da [nota fiscal](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria) (long)
   * **tipoNotaFiscal:** tipo da nota fiscal (string)
-* **valeTrocasUtilizados:** lista de vale trocas utilizados no pagamento do pedido
-  * **numeroValeTroca:** numero do vale troca utilizado (string)
+* **valeTrocaGerado:** Vale trocas gerados durante a venda (Venda com troca de mercadorias)
+  * **numeroValeTroca:** numero do vale troca gerado na troca de mercadorias (string)
+  * **idDevolucaoGerada:** id da [devolução de venda](https://github.com/Varejonline/api/wiki/GET-devolucoes) gerada na troca (decimal)
+* **valeTrocasUtilizados:** lista de valores de vale trocas utilizados no pagamento do pedido
   * **valorUtilizado:** valor utilizado no pagamento (decimal)
 
 ### Observações Importantes
@@ -106,18 +110,24 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
       "idRepresentante":144,
       "documentoTerceiro":"12.123.123/0001-12",
       "idTerceiroCliente":137,
-      "planoPagamento":"A VISTA",
+      "plano": {
+            "id": 1,
+            "descricao": "A VISTA"
+      },
       "valorTotal":28,
       "valorLiquido":28,
       "valorFrete":0,
       "valorSeguro":0,
       "valorOutros":0,
       "observacao":"cliente do grupo x",
-      "valeTrocasUtilizados":[
-         {
-            "numeroValeTroca":"121212",
-            "valorUtilizado":23.0
-         }
+      "valeTrocaGerado": {
+            "numeroValeTroca": "7-6448",
+            "idDevolucaoGerada": 6478
+      },
+      "valeTrocasUtilizados": [
+            {
+                "valorUtilizado": 43
+            }
       ],
       "itens":[
          {
