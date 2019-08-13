@@ -17,7 +17,7 @@
 
 ### Exemplo
 
-> GET https://integrador.varejonline.com.br/apps/api/classificacao-clientes
+> GET https://integrador.varejonline.com.br/apps/api/classificacoes-clientes
 
 ```javascript
 [
