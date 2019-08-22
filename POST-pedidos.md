@@ -9,7 +9,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **numeroPedidoCliente:** número do referência do pedido de venda utilizado pelo cliente (string) (opcional)
 * **data:** data de criação do pedido (string)
 * **horario:** horário de criação do pedido, no formato hh:mm:ss (string)
-* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utlizada (long)
+* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long)
 * **plano:** (Informar o id e/ou descrição do plano) 
   * **id** do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET%20planos-pagamento) utilizado (long).
   * **descricao** do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET%20planos-pagamento) utilizado (string).
@@ -24,8 +24,8 @@ Envie um JSON no corpo da requisição, contendo:
 * **vendaConsumidorFinal:** indica se a venda é para consumidor final. Se não informado, será considerado true. (boolean) (opcional)
 * **itens:** lista de itens do pedido, contendo:
   * **produto:** (obrigatório se existir itens, informar o id e/ou código sistema do item)
-       * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
-       * **codigoSistema:** código de sistema do produto.
+       * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
+       * **codigoSistema:** código de sistema do produto. (string)
   * **quantidade:** quantidade do item (long)
   * **valorDesconto:** valor de desconto do item (decimal)
   * **valorUnitario:** valor unitário do item antes de ser aplicado desconto (decimal)
