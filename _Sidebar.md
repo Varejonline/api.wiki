@@ -113,6 +113,7 @@ Operacional
  * [GET unidades](/Varejonline/api/wiki/GET-unidades)
  * [POST unidades](/Varejonline/api/wiki/POST-unidades)
  * [PUT unidades](/Varejonline/api/wiki/PUT-unidades)
+ * [POST transferencia](/Varejonline/api/wiki/POST-Transferencia)
 
 ### Dicas Gerais
 
