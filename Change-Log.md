@@ -1,5 +1,11 @@
 Veja abaixo as últimas alteração da API:
 
+# 23/09/2019
+## [GET Pedidos](https://github.com/Varejonline/api/wiki/GET-pedidos)
+Inclusão da composição dos pagamentos dos pedidos.
+
+Mudança no retorno da entidade, cliente, plano de pagamento e vendedores.
+
 # 29/07/2019
 ## [Endpoints de Cupons](https://github.com/Varejonline/api/wiki/GET-cupons-fiscais-emitidos)
 Inclusão das opções de filtragem por data de início e fim de emissão dos cupons
