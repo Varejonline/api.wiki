@@ -13,6 +13,7 @@
 * **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 * **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 * **terceiro:** [Veja o filtro de Terceiro](https://github.com/Varejonline/api/wiki/Filtro-de-Terceiro)
+* **carregarPagamentos:** indica se "composicaoPagamento" deve ser carregado (boolean)
 
 ### Retorno
     
@@ -24,13 +25,40 @@
 * **dataAlteracao:** última data de alteração do pedido, no formato dd-mm-aaaa hh:mi:ss (string)
 * **cancelado:** informa se o pedido está cancelado (boolean)
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o pedido pertence (long)
-* **idRepresentante:** id do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) da empresa na venda (long)
-* **idTerceiroCliente:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) que foi o cliente na venda (long)
-* **documentoTerceiro:** CPF ou CNPJ formatado do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) que foi o cliente na venda (string)
-* **statusConferencia:** status da conferência de caixa: 'NAO_CONFERIDO', 'CONFERIDO', 'CONFIRMADO', 'PROCESSANDO', 'CONCLUIDO', 'CONFERIDO_AUTOMATICAMENTE' e 'ERRO'  (string)
-* **plano:** Dados do plano de pagamento utilizado
-  * **id:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento) utilizado na venda (string)
-  * **descricao:** nome do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento) utilizado na venda (string)
+* **entidade:** dados da entidade onde foi realizado o pedido
+  * **id:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades)(long)
+  * **nome:** nome da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades)(string)
+  * **documento:** CNPJ formatado da loja associada a [entidade](https://github.com/Varejonline/api/wiki/GET-entidades)(string)
+* **representante:** dados do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) principal da venda
+  * **id:** id do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes)(long)
+  * **nome:** nome do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes)(string)
+  * **documento:** CPF formato do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes)(string)
+* **cliente:** dados do [cliente](https://github.com/Varejonline/api/wiki/GET-terceiros) associado à venda
+    * **id:** id do [cliente](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
+    * **nome:** nome do [cliente](https://github.com/Varejonline/api/wiki/GET-terceiros) (string)
+    * **documento:** CNPJ/CPF formatado do [cliente](https://github.com/Varejonline/api/wiki/GET-terceiros) (string)
+* **idProvisao:** id da [provisão](https://github.com/Varejonline/api/wiki/GET-contas-receber) gerada pelo pedido no contas a receber. Use o parâmetro idProvisao no GET Contas Receber (long)
+* **parcelas:** lista das [parcelas](https://github.com/Varejonline/api/wiki/GET-contas-receber) do pedido, cada uma contendo:
+  * **id:** id da [parcela](https://github.com/Varejonline/api/wiki/GET-contas-receber) (long)
+  * **dataVencimento:** data de vencimento da parcela (string)
+  * **valor:** valor total da parcela (decimal)
+* **composicaoPagamento:** Dados do pagamento aplicado na venda
+  * **saidaId:** id da [saida](https://github.com/Varejonline/api/wiki/GET-saidas) associada ao pedido (long)
+  * **valorChequeVista:** valor pago em cheque a vista (decimal)
+  * **valorChequePrazo:** valor pago em cheque a prazo (decimal)
+  * **valorDinheiro:** valor pago em dinheiro (decimal)
+  * **valorCrediario:** valor gerado no crediário (decimal)
+  * **valorTroca:** valor pago com troca (decimal)
+  * **valorAdiantamento:** valor pago utilizando adiantamentos (decimal)
+  * **valoresCartao:** Lista de pagamentos em cartão
+    * **valor:** valor do cartão (decimal)
+    * **bandeira:** bandeira do cartão (string)
+    * **tipoCartao:** tipo do cartão (string CREDITO, DEBITO ou OUTROS)
+    * **operadora:** adquirente do cartão (string)
+    * **numeroParcelas:** número de parcelas aplicadas no cartão (inteiro)
+  * **plano:** Dados do plano de pagamento utilizado na venda
+    * **id:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento)(long)
+    * **descricao:** nome do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento)(long)
 * **valorTotal:** valor total do pedido (decimal)
 * **valorLiquido:** valor líquido do pedido de vendas (valor do pedido - valor trocas) (decimal)
 * **valorFrete:** valor de frete do pedido (decimal)
@@ -66,6 +94,10 @@
         * **id:** id da série (long)
         * **numero:** número de série do produto (string)
         * **dataFabricacao:** data de fabricação do produto (string)
+    * **representante:** dados do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) do item
+      * **id:** id do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes)(long)
+      * **nome:** nome do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes)(string)
+      * **documento:** CPF formato do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes)(string)
 * **servicos:** lista de servicos vendidos no pedido, cada um contendo:
     * **idServico:** id do [serviço](https://github.com/Varejonline/api/wiki/GET-servicos)(long)
     * **unidade:** unidade utilizada na venda (string)
@@ -75,10 +107,12 @@
     * **valorPIS:** valor do PIS aplicado ao serviço (decimal)
     * **valorCOFINS:** valor do CONFINS aplicado ao serviço(decimal)
     * **valorISS:** valor do ISS aplicado ao serviço(decimal)
-* **parcelas:** lista das parcelas do pedido, cada uma contendo:
-  * **id:** id da [parcela](https://github.com/Varejonline/api/wiki/GET-contas-receber) (long)
-  * **dataVencimento:** data de vencimento da parcela (string)
-  * **valor:** valor total da parcela (decimal)
+    * **representante:** dados do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) do item
+      * **id:** id do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes)(long)
+      * **nome:** nome do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes)(string)
+      * **documento:** CPF formato do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes)
+* **statusConferencia:** status da conferência de caixa: 'NAO_CONFERIDO', 'CONFERIDO', 'CONFIRMADO', 'PROCESSANDO', 'CONCLUIDO', 'CONFERIDO_AUTOMATICAMENTE' e 'ERRO'  (string)
+* **nomeTerminal:** nome do terminal onde foi realizada a venda na loja (string)
 * **notasFiscais:**  lista de notas fiscais do pedido, cada uma contendo:
   * **idNotaFiscal:** id da [nota fiscal](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria) (long)
   * **tipoNotaFiscal:** tipo da nota fiscal (string)
@@ -97,146 +131,107 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
 > GET https://integrador.varejonline.com.br/apps/api/pedidos
 
 ```javascript
-[
-   {
-      "id":4,
-      "numero":"0001-0000005",
-      "numeroPedidoCliente":"500250001",
-      "data":"19-06-2012",
-      "horario":"15:28:05",
-      "dataAlteracao":"19-06-2012 15:28:05",
-      "cancelado":"false",
-      "idEntidade":3,
-      "idRepresentante":144,
-      "documentoTerceiro":"12.123.123/0001-12",
-      "idTerceiroCliente":137,
-      "plano": {
-            "id": 1,
-            "descricao": "A VISTA"
-      },
-      "valorTotal":28,
-      "valorLiquido":28,
-      "valorFrete":0,
-      "valorSeguro":0,
-      "valorOutros":0,
-      "observacao":"cliente do grupo x",
-      "valeTrocaGerado": {
-            "numeroValeTroca": "7-6448",
-            "idDevolucaoGerada": 6478
-      },
-      "valeTrocasUtilizados": [
-            {
-                "valorUtilizado": 43
-            }
-      ],
-      "itens":[
-         {
-            "produto": {
-                "id":112,
-                "descricao":"BLUSA MALHA PRETA GG",
-                "codigoSistema":"0001.0001",
-                "codigoInterno":"",
-                "codigoBarras":""
-            },
-            "unidade":"pote",
-            "quantidade":7,
-            "tabelaPrecoId": 1,
-            "valorTotal":28,
-            "valorDesconto":10,
-            "valorDescontoItem":5,
-            "valorDescontoRateado":5,
-            "valorPIS": 0,
-            "valorICMS": 0,
-            "valorCOFINS": 0,
-            "valorICMSST":3.00,
-            "valorIPI":1.30,
-            "valorCusto":22.56
+{  
+   "id":60378,
+   "data":"13-07-2019",
+   "valorFrete":0,
+   "valorSeguro":0,
+   "valorOutros":0,
+   "cancelado":false,
+   "valorTotal":86.5,
+   "valorLiquido":86.5,
+   "statusConferencia":"CONCLUIDO",
+   "numero":"4-38712",
+   "dataAlteracao":"06-09-2019 19:43:51",
+   "horario":"13:36:58",
+   "vendaConsumidorFinal":false,
+   "cliente":{  
+      "id":1,
+      "nome":"DIVERSOS",
+      "documento":""
+   },
+   "entidade":{  
+      "id":1,
+      "nome":"NOME DA ENTIDADE",
+      "documento":"21.097.764/0001-45"
+   },
+   "representante":{  
+      "id":30,
+      "nome":"VENDEDOR PRINCIPAL",
+      "documento":"069.345.876-31"
+   },
+   "nomeTerminal":"PDV2",
+   "notasFiscais":[  
+      {  
+         "idNotaFiscal":193306,
+         "tipoNotaFiscal":"MERCADORIA"
+      }
+   ],
+   "servicos":[  
+
+   ],
+   "itens":[  
+      {  
+         "quantidade":1,
+         "valorDescontoRateado":0.00,
+         "representante":{  
+            "id":30,
+            "nome":"VENDEDOR DO ITEM",
+            "documento":"087.345.000-02"
          },
-         {
-            "produto": {
-                "id":123,
-                "descricao":"BLUSA MALHA PRETA GG",
-                "codigoSistema":"0001.0001",
-                "codigoInterno":"",
-                "codigoBarras":""
-            },
-            "descricao":"AVEIA 180G",
-            "unidade":"pote",
-            "quantidade":3,
-            "tabelaPrecoId": 1,
-            "valorTotal":12.50,
-            "valorDesconto":0.08,
-            "valorDescontoItem":0,
-            "valorDescontoRateado":0.08,
-            "valorCusto":8.98,
-            "lote": {
-                "id":1430,
-                "codigo":"1234567890",
-                "dataFabricacao":"25-03-2012",
-                "dataVencimento":"25-06-2012"
-            }
+         "reservarEstoque":false,
+         "valorCOFINS":0,
+         "valorICMS":0,
+         "valorICMSST":0,
+         "valorIPI":0,
+         "valorCusto":47.79,
+         "idProduto":5299,
+         "idRepresentante":30,
+         "valorTotal":86.5,
+         "valorDesconto":0.00,
+         "valorPIS":0,
+         "unidade":"UN",
+         "tabelaPrecoId":1,
+         "produto":{  
+            "id":5299,
+            "descricao":"PRODUTO DO ITEM UM",
+            "codigoBarras":"78970859143465",
+            "codigoInterno":"",
+            "codigoSistema":"0001"
          },
-         {
-            "produto": {
-                "id":321,
-                "descricao":"BLUSA MALHA PRETA GG",
-                "codigoSistema":"0001.0001",
-                "codigoInterno":"",
-                "codigoBarras":""
-            },
-            "unidade":"barra",
-            "quantidade":5,
-            "tabelaPrecoId": 1,
-            "valorTotal":10,
-            "valorDesconto":15,
-            "valorDescontoItem":10,
-            "valorDescontoRateado":5,
-            "valorCusto":5.34,
-            "series":[
-                {
-                   "id":1430,
-                   "numero":"1234567890",
-                   "dataFabricacao":"25-03-2012"
-                }
-            ]
+         "valorDescontoItem":0.00
+      }
+   ],
+   "idProvisao":114016,
+   "parcelas":[  
+      {  
+         "id":118755,
+         "valor":86.5,
+         "dataVencimento":"13-07-2019"
+      }
+   ],
+   "composicaoPagamento":{  
+      "saidaId":61269,
+      "valorChequeVista":0,
+      "valorChequePrazo":0,
+      "idPlanoCrediario":1,
+      "valorDinheiro":0,
+      "valorCrediario":0,
+      "valorTroca":0,
+      "valorAdiantamento":0,
+      "valoresCartao":[  
+         {  
+            "valor":86.5,
+            "bandeira":"OUTROS",
+            "tipoCartao":"DEBITO",
+            "operadora":"GETNET",
+            "numeroParcelas":1
          }
       ],
-      "servicos":
-      [
-         {
-            "idServico":165,
-            "unidade":"HR",     
-            "quantidade":2.5,  
-            "valorTotal":600,  
-            "valorDesconto":100,  
-            "valorPIS":39.76,  
-            "valorCOFINS":18.52,  
-            "valorISS":42.5  
-         },
-         {
-            "idServico":455,
-            "unidade":"APLIC",     
-            "quantidade":1,  
-            "valorTotal":250,  
-            "valorDesconto":0,  
-            "valorPIS":15.77,  
-            "valorCOFINS":6.58,  
-            "valorISS":42.68  
-         }
-      ],
-      "parcelas":[
-         {
-            "id":6,
-            "valor":28,
-            "dataVencimento":"19-06-2012"
-         }
-      ]
-      "notasFiscais":[
-         {
-            "idNotaFiscal":1452,
-            "tipoNotaFiscal":"SERVICO",
-         }
-      ]
+      "plano":{  
+         "id":1,
+         "descricao":"A VISTA"
+      }
    }
-]
+}
 ```
