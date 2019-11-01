@@ -59,8 +59,8 @@
   * **plano:** Dados do plano de pagamento utilizado na venda
     * **id:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento)(long)
     * **descricao:** nome do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento)(long)
-* **valorTotal:** valor total do pedido (decimal)
-* **valorLiquido:** valor líquido do pedido de vendas (valor do pedido - valor trocas) (decimal)
+* **valorTotal:** valor do pedido (Com abatimentos dos descontos concedidos [bruto - descontos]) (decimal)
+* **valorLiquido:** valor líquido do pedido (valorTotal - pagamento com vale trocas [valeTrocasUtilizados]) (decimal)
 * **valorFrete:** valor de frete do pedido (decimal)
 * **valorSeguro:** valor de seguro do pedido (decimal)
 * **valorOutros:** outros valores do pedido (decimal)
