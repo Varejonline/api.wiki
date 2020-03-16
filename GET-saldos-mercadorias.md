@@ -15,7 +15,7 @@ O saldo de uma mercadoria representa a quantidade disponível em estoque de um p
 
 **Observações**
 
-Parâmetros **alteradoApos** e **data** são mutuamente exclusivos, ou seja, usando um deles o outro não será utilizado. Por regra de precedência, caso os dois sejam informados, será criada uma consulta por data de alteração.
+Os parâmetros **alteradoApos** e **data** são mutuamente exclusivos, ou seja, usando um deles o outro não será utilizado. Por regra de precedência, caso os dois sejam informados, será criada uma consulta por data de alteração.
 
 Quando não informado o parâmetro **alteradoApos**, a API retorna os saldos consolidados do produto por entidade. Esse é o mesmo comportamento da busca utilizando o parâmetro **data**. Será retornado apenas um registro de saldo por entidade onde o saldo retornado será o total disponível da mercadoria naquela loja.
 
