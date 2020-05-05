@@ -30,6 +30,7 @@ Envie um JSON no corpo da requisição, contendo:
    * **valorDesconto:** valor de desconto no produto (decimal)
    * **valorUnitario:** valor unitário do produto (decimal)
    * **idOperacao:** valor que indica o id da [operação](/Varejonline/api/wiki/Operações-de-Compra) de compra do produto.
+* **dataPrevisaoEntrega:** data de previsão de entrega do pedido de compra (string) (opcional)
 
 ### Retorno
 
@@ -78,6 +79,7 @@ Requisição inválida:
          "valorUnitario":5,
          "idOperacao":20
       }
-   ]
+   ],
+   "dataPrevisaoEntrega":"07-05-2014",
 }
 ```
