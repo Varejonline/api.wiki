@@ -1,5 +1,11 @@
 Veja abaixo as últimas alteração da API:
 
+# 05/05/2020
+## [POST Pedidos compra](https://github.com/Varejonline/api/wiki/POST-pedidos-compra)
+Inclusão do campo dataPrevisaoEntrega.
+## [PUT Pedidos compra](https://github.com/Varejonline/api/wiki/PUT-pedidos-compra)
+Inclusão do campo dataPrevisaoEntrega.
+
 # 23/09/2019
 ## [GET Pedidos](https://github.com/Varejonline/api/wiki/GET-pedidos)
 Inclusão da composição dos pagamentos dos pedidos.
