@@ -25,7 +25,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **classificacao:** classificação do serviço (ISS/ICMS) (string)
 * **especificacao:** detalhamento do serviço (string)
 * **precoVariavel:** define se possui preço de tabela (false) ou é escolhido no momento da venda (true) (boolean)
-* **categoria:** [categoria](https://github.com/Varejonline/api/wiki/GET-categorias-servico) do serviço (obrigatório)
+* **categorias:** [categorias](https://github.com/Varejonline/api/wiki/GET-categorias-servico) do serviço, lista de: (obrigatório)
     * **id:** id da categoria (long)
     * **codigoSistema:** código da categoria (long) (obrigatório)
     * **nome:** nome da categoria (long) (obrigatório)
@@ -67,11 +67,18 @@ Requisição inválida:
         "classificacao": "SERVICO_ISS",
         "especificacao": "BANHO INTEGRADO VIA BARRAMENTO",
         "precoVariavel": false,
-        "categoria": {
-            "id": 1,
-            "codigoSistema": 251,
-            "nome": "BANHO"
+        "categorias": [{
+            "id": 14,
+            "nivel": 1,
+            "nome": "BANHO E TOSA",
+            "codigoSistema": 2985
         },
+        {
+            "id": 17,
+            "nivel": 2,
+            "nome": "BANHO CAO",
+            "codigoSistema": 2988
+        }],
         "precoVenda": 100
     }
 ```
