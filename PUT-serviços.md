@@ -69,11 +69,18 @@ Requisição inválida:
         "classificacao": "SERVICO_ISS",
         "especificacao": "BANHO INTEGRADO VIA BARRAMENTO",
         "precoVariavel": false,
-        "categoria": {
-            "id": 1,
-            "codigoSistema": 251,
-            "nome": "BANHO"
+        "categoria": [{
+            "id": 14,
+            "nivel": 1,
+            "nome": "BANHO E TOSA",
+            "codigoSistema": 2985
         },
+        {
+            "id": 17,
+            "nivel": 2,
+            "nome": "BANHO CAO",
+            "codigoSistema": 2988
+        }],
         "precoVenda": 100
     }
 ```
