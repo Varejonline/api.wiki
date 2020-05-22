@@ -31,8 +31,9 @@
 * **classificacao:** classificação do serviço (ISS/ICMS) (string)
 * **especificacao:** detalhamento do serviço (string)
 * **precoVariavel:** define se possui preço de tabela (false) ou é escolhido no momento da venda (true) (boolean)
-* **categoria:** [categoria](https://github.com/Varejonline/api/wiki/GET-categorias-servico) do serviço
+* **categorias:** [categorias](https://github.com/Varejonline/api/wiki/GET-categorias-servico) do serviço, lista de:
     * **id:** id da categoria (long)
+    * **nivel:** nível da categoria (long)
     * **codigoSistema:** código da categoria (string)
     * **nome:** nome da categoria (long)
 * **precoVenda:** valor de venda (decimal)
@@ -42,35 +43,49 @@
 > GET https://integrador.varejonline.com.br/apps/api/servicos
 
 ```javascript[
-    {
-        "id": 70,
-        "descricao": "BANHO INTEGRADO T2",
-        "codigoInterno": "9999.0001",
-        "descontoMaximo": 99,
-        "comissaoVenda": 99,
-        "tempoExecucaoMinimo": 30,
-        "tipoServicoJson": {
-            "id": 55,
-            "descricao": "Banhos, duchas, sauna, massagens e congêneres.",
-            "codigo": "6.03"
+{
+    "id": 42,
+    "tipoServicoMunicipioJson": {
+        "id": 478,
+        "codigo": 8648,
+        "descricao": "Guarda, tratamento, amestramento, embelezamento, alojamento e congêneres, relativos a animais."
+    },
+    "tipoServicoJson": {
+        "id": 50,
+        "codigo": "5.08",
+        "descricao": "Guarda, tratamento, amestramento, embelezamento, alojamento e congêneres."
+    },
+    "codigoInterno": "10014",
+    "ativo": true,
+    "precoVariavel": false,
+    "categorias": [
+        {
+            "id": 14,
+            "nivel": 1,
+            "nome": "BANHO E TOSA",
+            "codigoSistema": 2985
         },
-        "tipoServicoMunicipioJson": {
-            "id": 472,
-            "descricao": "Banhos, duchas, sauna, massagens e congêneres.",
-            "codigo": 8532
-        },
-        "ativo": true,
-        "unidade": "SV",
-        "codigoSistema": "251.0054",
-        "classificacao": "SERVICO_ISS",
-        "especificacao": "BANHO INTEGRADO VIA BARRAMENTO",
-        "precoVariavel": false,
-        "categoria": {
-            "id": 1,
-            "codigoSistema": 251,
-            "nome": "BANHO"
-        },
-        "precoVenda": 100
-    }
+        {
+            "id": 17,
+            "nivel": 2,
+            "nome": "BANHO CAO",
+            "codigoSistema": 2988
+        }
+    ],
+    "descricao": "BANHO PORTE MEDIO PELO LONGO",
+    "categoria": {
+        "id": 17,
+        "nivel": null,
+        "nome": "BANHO CAO",
+        "codigoSistema": 2988
+    },
+    "classificacao": "SERVICO_ISS",
+    "codigoSistema": "251.0015",
+    "comissaoVenda": 99.99,
+    "unidade": "SV",
+    "isFromESB": false,
+    "descontoMaximo": 90,
+    "precoVenda": 0.01
+}
 ]
 ```
