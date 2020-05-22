@@ -69,7 +69,7 @@ Requisição inválida:
         "classificacao": "SERVICO_ISS",
         "especificacao": "BANHO INTEGRADO VIA BARRAMENTO",
         "precoVariavel": false,
-        "categoria": [{
+        "categorias": [{
             "id": 14,
             "nivel": 1,
             "nome": "BANHO E TOSA",
