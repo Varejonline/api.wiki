@@ -6,6 +6,7 @@
 
 ### Parâmetros
 
+* **entidades:** [Veja como Funciona este Filtro](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
 * **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
@@ -16,6 +17,8 @@
 
 Sucesso:
 * **id:** id da redução z(long)
+* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) onde a impressora emitiu cupons (long)
+* **cnpj:** CNPJ sem formatacão da [empresa](https://github.com/Varejonline/api/wiki/GET-empresas) onde a impressora emitiu cupons (string)
 * **ativo:** indica se a redução z é válida(boolean)
 * **dataAlteracao:** última data de alteração da redução z, no formato dd-mm-aaaa hh:mi:ss (string)
 * **dataCriacao:** data de criação da redução z, no formato dd-mm-aaaa hh:mi:ss 
@@ -49,36 +52,60 @@ Falha:
 
 ```javascript
 [
-   {
-      "id":1,
-      "ativo":true,
-      "dataCriacao":"09-10-2013 19:13:16",
-      "dataEmissao":"09-10-2013 00:00:00",
-      "coo":"177676",
-      "crz":"154353",
-      "cro":"254356"
-      "dataMovimento":"09-10-2013 00:00:00",
-      "horaEmissao":"12:00",
-      "totalizadorGeral": "30482.99",
-      "descontoICMS":0,
-      "cancelamentoICMS":0,
-      "descontoICMS":0,
-      "acrescimoICMS ":0,
-      "totalISS":0,
-      "cancelamentoISS":0,
-      "descontoISS":0,
-      "acrescimoISS ":0,
-      "vendaBrutaDiaria":10,
-      "dataReducaoZ":"09-10-2013 19:13:16",
-      "numeroSerieECF":"123",
-      "totalizadores":[
-         {
-            "codigo":"N1",
-            "valorAcumulado":100
-         }
-      ],
-      "dataAlteracao":"09-10-2013 19:13:16",
-      "numeroSequencialECF": "123456789" 
-   }
+    {
+        "ativo": true,
+        "id": 1,
+        "dataEmissao": "06-03-2020 00:00:00",
+        "coo": "000033",
+        "crz": "0002",
+        "dataMovimento": "06-03-2020 00:00:00",
+        "horaEmissao": "183154",
+        "vendaBrutaDiaria": 1170.68,
+        "dataReducaoZ": "06-03-2020 18:31:40",
+        "numeroSerieECF": "BE112910111110043092",
+        "totalizadores": [
+            {
+                "valorAcumulado": 629.79,
+                "codigo": "01T1700"
+            },
+            {
+                "valorAcumulado": 0,
+                "codigo": "F1"
+            },
+            {
+                "valorAcumulado": 0,
+                "codigo": "I1"
+            },
+            {
+                "valorAcumulado": 0,
+                "codigo": "N1"
+            },
+            {
+                "valorAcumulado": 0,
+                "codigo": "FS1"
+            },
+            {
+                "valorAcumulado": 0,
+                "codigo": "IS1"
+            },
+            {
+                "valorAcumulado": 0,
+                "codigo": "NS1"
+            }
+        ],
+        "cro": "0001",
+        "numeroSequencialECF": "001",
+        "totalizadorGeral": 1181.68,
+        "cancelamentoICMS": 189.96,
+        "descontoICMS": 350.93,
+        "acrescimoICMS": 0,
+        "cancelamentoISS": 0,
+        "descontoISS": 0,
+        "acrescimoISS": 0,
+        "idEntidade": 5,
+        "cnpj":"81365875000110",
+        "dataCriacao": "07-03-2020 08:31:43",
+        "dataAlteracao": "07-03-2020 08:31:43"
+    }
 ]
 ```
