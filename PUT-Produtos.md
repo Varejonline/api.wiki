@@ -3,6 +3,7 @@
 > PUT https://integrador.varejonline.com.br/apps/api/produtos/:id_produto
 
 ### Parâmetros
+
 Envie um JSON no corpo da requisição, contendo:
 
 * **descricao:** descrição do produto (string) _(obrigatório)_
@@ -53,6 +54,10 @@ Caso não seja, os mesmos não devem ser preenchidos com qualquer valor diferent
 * **comissao:** comissão percentual recebida pelo [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) na venda do produto (decimal) OPCIONAL
 * **preco:** preço padrão do produto (decimal) OPCIONAL
 * **precoVariavel:** Define se o preço de venda do produto é definido somente no momento da venda (boolean) _(obrigatório)_
+
+**Ajuste de preço da grade em lote:**
+
+_Nos casos onde for necessário atualizar o preço de toda uma grade de produtos para um valor padrão, ao realizar o PUT de um **produto base**, é possível informar o parâmetro "replicarPrecoGrade", com os valores **true** ou **false**, sendo true para replicar para toda a grade o preço informado no produto base e false para não replicar (Default quando o parâmetro não é informado)_
 
 ### Retorno
 
