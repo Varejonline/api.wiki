@@ -57,10 +57,7 @@ Caso não seja, os mesmos não devem ser preenchidos com qualquer valor diferent
 
 **Ajuste de preço da grade em lote:**
 
-_Nos casos onde for necessário atualizar o preço de toda uma grade de produtos para um valor padrão, ao realizar o PUT de um **produto base**, é possível informar o parâmetro "replicarPrecoGrade" **na url**, com os valores **true** ou **false**, sendo true para replicar para toda a grade o preço informado no produto base e false para não replicar (Default quando o parâmetro não é informado)_
-
-Exemplo de uso: PUT https://integrador.varejonline.com.br/apps/api/produtos/:id_produto?replicarPrecoGrade=true
-
+_Nos casos onde for necessário atualizar o preço de toda uma grade de produtos para um valor padrão, ao realizar o PUT de um **produto base**, é possível informar o atributo "replicarPrecoGrade", com os valores **true** ou **false**, sendo true para replicar para toda a grade o preço informado no produto base e false para não replicar (Default quando o parâmetro não é informado)_
 ### Retorno
 
 Retorna um Json com informações do resultado da operação realizada, contendo:
