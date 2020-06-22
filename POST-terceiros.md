@@ -11,6 +11,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **documento:** cpf ou cnpj do terceiro formatado (string) _(obrigatório)_
 * **emails:** lista de emails do terceiro (string)
 * **rg:** número do RG do terceiro. Apenas para terceiro com documento de Pessoa Física (string)
+* **tipoPessoa:** Define se a Pessoa é Física (PF), Jurídica (PJ), Física Estrangeiro (PF_ESTRANGEIRO) ou Jurídica Estrangeiro (PJ_ESTRANGEIRO)
 * **dataNascimento:** data de nascimento do terceiro quando Pessoa Física (dd-mm-aaaa)
 * **ie:** número da Inscrição Estadual do terceiro. Apenas para terceiro com documento de Pessoa Jurídica (string)
 * **enderecos:** lista de endereços do terceiro, contendo:
