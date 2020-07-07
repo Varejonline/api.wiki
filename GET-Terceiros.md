@@ -40,7 +40,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
   * **cep:** CEP do endereço (string)
   * **cidade:** cidade do endereço (string)
   * **siglaEstado:** UF do endereço (string)
-  * **pais:** país do endereço (string)
+  * **pais:** [País do Endereço](https://github.com/Varejonline/api/wiki/Paises) (string).
   * **tipoEndereco:** [Tipo do Endereço](https://github.com/Varejonline/api/wiki/Tipos-de-endereço) (string)
   * **codigoIBGECidade:** Código da cidade conforme tabela IBGE (String).
 * **telefones:** lista de telefones do terceiro, contendo:
