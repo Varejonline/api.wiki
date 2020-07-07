@@ -21,7 +21,7 @@ Envie um JSON no corpo da requisição, contendo:
    * **cep:** CEP do endereco sem máscara (string)
    * **codigoIBGECidade:** código do IBGE da cidade (string) (Não incluir o atributo quando seu conteúdo for vazio)
    * **tipoEndereco:** [Tipo do Endereço](https://github.com/Varejonline/api/wiki/Tipos-de-endereço) (string).
-   * **pais:** país do endereço (string)
+   * **pais:** [País do Endereço](https://github.com/Varejonline/api/wiki/Paises) (string).
 * **telefones:** lista de telefones do terceiro, contendo:
    * **ddd:** Código do DDD (string)
    * **ddi:** Código do DDI (string)
