@@ -182,7 +182,7 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
             "documento":"087.345.000-02"
          },
          "reservarEstoque":true,
-         "dataEntrega":"01/02/2021",
+         "dataEntrega":"01-02-2021",
          "valorCOFINS":0,
          "valorICMS":0,
          "valorICMSST":0,
