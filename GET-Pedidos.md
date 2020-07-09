@@ -75,6 +75,8 @@
     * **unidade:** unidade utilizada na venda (string)
     * **quantidade:** quantidade vendida do produto na unidade informada (decimal)
     * **tabelaPrecoId:** [tabela de preço](https://github.com/Varejonline/api/wiki/GET-tabelas-preco) aplicada na venda do item (long)
+    * **reservarEstoque:** indica se foi criada uma reserva de estoque para o item (boolean opcional).
+    * **dataEntrega:** indica a data em que será entregue o item ao cliente (Apenas para operação de simples faturamento, formato dd-MM-yyyy)
     * **valorTotal:** valor total do item (decimal)
     * **valorDesconto:** valor de desconto total do item (decimal)
     * **valorDescontoItem:** valor de desconto oferecido no item (decimal)
