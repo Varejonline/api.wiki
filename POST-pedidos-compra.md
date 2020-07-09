@@ -7,9 +7,9 @@
 Envie um JSON no corpo da requisição, contendo:
 * **dataCompra:** data do pedido de compra (string)
 * **dataLimiteEntrega:** data de limite de entrga do pedido de compra (string)
-* **idEntidade:** id da entidade utlizada (long)
-* **idFornecedor:** id to fornecedor utilizado (long)
-* **referenciaPedidoFornecedor:** número do referência do pedido do fornecedor (string)
+* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utlizada (long)
+* **idFornecedor:** id do [fornecedor](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (long)
+* **referenciaPedidoFornecedor:** número do referência do pedido no fornecedor (string)
 * **valorSeguro:** valor de seguro do pedido de compra (decimal)
 * **valorFrete:** valor de frete do pedido de compra (decimal)
 * **valorOutros:** valor de outros do pedido de compra (decimal)
@@ -21,7 +21,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **produtos:** lista de produtos do pedido de compra, contendo:
    * **produto:**
       * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
-      * **codigoSistema:** código de sistema do produto.
+      * **codigoSistema:** código de sistema do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos).
    * **quantidade:** quantidade de produtos (decimal)
    * **valorDesconto:** valor de desconto no produto (decimal)
    * **valorUnitario:** valor unitário do produto (decimal)
