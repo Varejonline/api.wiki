@@ -7,7 +7,7 @@
 Envie um JSON no corpo da requisição, contendo:
 
 * **numeroPedidoCliente:** número do referência do pedido de venda utilizado pelo cliente (string) (opcional)
-* **data:** data de criação do pedido (string)
+* **data:** data de criação do pedido (string dd-MM-yyyy)
 * **horario:** horário de criação do pedido, no formato hh:mm:ss (string)
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long)
 * **plano:** (Informar o id e/ou descrição do plano) 
@@ -29,6 +29,9 @@ Envie um JSON no corpo da requisição, contendo:
   * **quantidade:** quantidade do item (long)
   * **valorDesconto:** valor de desconto do item (decimal)
   * **valorUnitario:** valor unitário do item antes de ser aplicado desconto (decimal)
+  * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) utilizada para o item (long)
+  * **reservarEstoque:** indica se deverá ser criada uma reserva de estoque para o item do orçamento (boolean opcional).
+  * **dataEntrega:** indica a data em que será entregue o item ao cliente (Apenas para operação de simples faturamento, formato dd-MM-yyyy)
 * **servicos:** lista de serviços do pedido, contendo:
   * **idServico:** id do serviço (long)
   * **quantidade:** quantidade do serviço (long)
@@ -81,7 +84,10 @@ Requisição inválida:
       },
       "quantidade":1,
       "valorUnitario":10.90,
-      "valorDesconto":0.90
+      "valorDesconto":0.90,
+      "dataEntrega":"30-06-2020",
+      "operacao":1093,
+      "reservarEstoque":true
     },
     {
       "produto": {
@@ -89,7 +95,8 @@ Requisição inválida:
       },
       "quantidade":3,
       "valorUnitario":34.05,
-      "valorDesconto":0
+      "valorDesconto":0,
+      "operacao":1
     }
   ],
   "servicos":[
