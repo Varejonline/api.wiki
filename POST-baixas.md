@@ -50,7 +50,7 @@ Requisição inválida:
 {
    "idContaBaixar":6,
    "codigoContaDisponibilidade":"947-1",
-   "data":"30/08/13",
+   "data":"30-08-2013",
    "formaPagamento":{
       "dinheiro":{
          "valor":5
@@ -59,7 +59,7 @@ Requisição inválida:
          {
             "idTerceiroTitular":8395,
             "codigoCheque":"121324878946587",
-            "dataVencimento":"31/08/2013",
+            "dataVencimento":"31-08-2013",
             "valor":10
          },
          {
@@ -68,7 +68,7 @@ Requisição inválida:
             "nroBanco":"57894",
             "numeroCheque":1,
             "contaCorrente":"546878",
-            "dataVencimento":"31/08/2013",
+            "dataVencimento":"31-08-2013",
             "valor":10
          }
       ],
