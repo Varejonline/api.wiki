@@ -44,6 +44,14 @@ Deve ser utilizado o mesmo procedimento para consumo de qualquer _endpoint_ da A
 <td>NOTAFISCAL</td>
 <td>POST</td>
 </tr>
+<tr>
+<td>BAIXAPARCELAPAGAR</td>
+<td>PUT</td>
+</tr>
+<tr>
+<td>BAIXAPARCELARECEBER</td>
+<td>PUT</td>
+</tr>
 </table>
 
 **Tipos de Notificação:**
