@@ -18,6 +18,12 @@ Inclusão do atributo que indica se o orçamento possui ou não reservas de esto
 
 Inclusão do atributo que indica o pedido no qual o orçamento virou venda
 
+
+## [GET Saidas](https://github.com/Varejonline/api/wiki/GET-Saidas)
+
+Inclusão do atributo que indica se a saída possui ou não reservas de estoque
+
+
 # 05/05/2020
 ## [POST Pedidos compra](https://github.com/Varejonline/api/wiki/POST-pedidos-compra)
 Inclusão do campo dataPrevisaoEntrega.
