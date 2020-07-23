@@ -18,8 +18,8 @@
 * **ativa:** indica se a entidade está ativa (boolean)
 * **idEmpresa:** id da empresa à qual a entidade pertence (long)
 * **permiteVendaEstoqueNegativo: ** boolean que indica se a entidade permite (true) ou não (false) a venda de produtos sem estoque
-* ** grupoEntidade: ** nome do grupo em que está a entidade (string)
-* ** idGrupoEntidade: ** id do grupo em que está a entidade (long)
+* **grupoEntidade: ** nome do grupo em que está a entidade (string)
+* **idGrupoEntidade: ** id do grupo em que está a entidade (long)
 
 ### Exemplo
 
