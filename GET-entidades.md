@@ -61,6 +61,7 @@
       "modalidadeTributacao":"LUCRO_PRESUMIDO",
       "ativa": true,
       "idEmpresa":8,
+      "permiteVendaEstoqueNegativo":true,
       "grupoEntidade":"GE2",
       "idGrupoEntidade":2
   },
