@@ -33,6 +33,10 @@ Inclusão do atributo que define a entidade da baixa e o tipo do documento.
 
 Ajustada a documentação sobre itens obrigatórios.
 
+** [POST Estorno Baixa](https://github.com/Varejonline/api/wiki/POST-Estorno-Baixa)
+
+Nova API para realização de estorno de baixas
+
 # 05/05/2020
 ## [POST Pedidos compra](https://github.com/Varejonline/api/wiki/POST-pedidos-compra)
 Inclusão do campo dataPrevisaoEntrega.
