@@ -6,8 +6,10 @@
 
 Envie um JSON no corpo da requisição, contendo:
 * **idContaBaixar:** id da conta a pagar ou a receber que será alvo da baixa (long) _(obrigatório)_
-* **codigoContaDisponibilidade:** código da conta disponibilidade na qual será efetuada a baixa (string)  _(obrigatório)_.
+* **codigoContaDisponibilidade:** código da conta disponibilidade na qual será efetuada a baixa (string)  _(obrigatório para pagamentos em dinheiro)_.
+* **idEntidade:** id da entidade onde será realizada a baixa (long) _(obrigatório quando não informado a conta disponibilidade)_
 * **data:**  data da baixa (string) _(obrigatório)_
+* **tipoDoc:** tipo do documento da baixa
 * **formaPagamento:** indica como o pagamento será dividido entre cartão, cheque, dinheiro ou adiantamento
     * **dinheiro:** forma de pagamento em dinheiro 
         * **valor:** valor da baixa em dinheiro (decimal)
