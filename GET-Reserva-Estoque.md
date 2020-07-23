@@ -1,10 +1,22 @@
 ### Descrição
 
-É possível criar reservas de estoque para orçamentos de venda realizados no sistema. Durante a operação do sistema, o saldo reservado ficará bloqueado para venda até que o orçamento seja convertido em pedido ou seja cancelado.
+É possível criar reservas de estoque para orçamentos de venda realizados no sistema ou vendas com faturamento antecipado. 
+
+Durante a operação do sistema, o saldo reservado ficará bloqueado para venda até que o orçamento seja convertido em pedido ou seja cancelado ou até que a entrega do faturamento antecipado, seja realizada.
 
 ### URLs
 
 > GET https://integrador.varejonline.com.br/apps/api/reserva-estoque
+
+    Busca todas as reservas de estoque com retorno paginado
+
+> GET https://integrador.varejonline.com.br/apps/api/reserva-estoque/orcamento/:id_orcamento
+
+    Busca as reservas de estoque de um orçamento de venda
+
+> GET https://integrador.varejonline.com.br/apps/api/reserva-estoque/saida/:id_saida
+
+    Busca as reservas de estoque de um faturamento antecipado
 
 ### Parâmetros
 
@@ -23,12 +35,13 @@
     * **codigoSistema:** Código Sistema da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
     * **codigoInterno:** Código Interno da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
     * **codigoBarras:** Código de Barras da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
-* **idOrcamentoItem:** Id do item de orçamento reservado (long)
-* **idOrcamento:** Id do [orçamento](https://github.com/Varejonline/api/wiki/GET-Orcamentos) para o qual foi realizada a reserva (long)
 * **dataAlteracao:** Última data de alteração da reserva de estoque, no formato dd-mm-aaaa hh:mi:ss
 * **dataValidade:** Data de validade da reserva de estoque, no formato dd-mm-aaaa hh:mi:ss
 * **ativo**: Indica se a reserva está ativa ou não (boolean)
 * **deletado**: Indica se a reserva está deletada ou não (boolean)
+* **tipoDocumento**: Define se a reserva é de um ORCAMENTO ou PEDIDO_VENDA
+* **idDocumento**: número do documento vinculado (id [orçamento](https://github.com/Varejonline/api/wiki/GET-Orcamentos) ou da [saída](https://github.com/Varejonline/api/wiki/GET-saidas))
+* **idDocumentoItem**: id do item dentro do orçamento ou da saída
 
 ### Exemplo
 
@@ -46,12 +59,13 @@
           "codigoInterno":"",
           "codigoBarras":""
       },
-      "idOrcamentoItem": 22345,
-      "idOrcamento": 1200,
+      "idDocumentoItem": 22345,
+      "idDocumento": 1200,
       "dataAlteracao":"21-09-2018 15:28:05",
       "dataValidade":"21-10-2018 15:28:05",
       "ativo":true,
-      "deletado":false
+      "deletado":false,
+      "tipoDocumento": "ORCAMENTO"
    }
 ]
 ```
