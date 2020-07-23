@@ -6,7 +6,15 @@ Vendedores cadastrados no Varejonline.
 
 > GET https://integrador.varejonline.com.br/apps/api/representantes
 
+    Obtém todos os vendedores com retorno paginado
+
 > GET https://integrador.varejonline.com.br/apps/api/representantes/:id
+
+    Obtém o vendedor pelo seu id
+
+> GET https://integrador.varejonline.com.br/apps/api/representantes/do-usuario/:id_usuario
+
+    Obtém o vendedor associado ao cadastro de um usuário do sistema
 
 ### Parâmetros
 
@@ -23,6 +31,8 @@ Vendedores cadastrados no Varejonline.
 * **ativo:** indica se o vendedor está ativo sim ou não (booleano)
 * **perfilVendedor:** define o perfil do vendedor, representando seu nível de acesso. Tipos: VENDEDOR, GERENTE, CAIXA (String)
 * **terceiroId:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) vinculado ao usuário associado ao vendedor.
+* **maximoDesconto:** % de desconto máximo que o vendedor pode conceder (decimal)
+* **permiteVender:** boolean que indica se o vendedor está liberado para realizar vendas
 
 ### Exemplo
 
@@ -37,7 +47,9 @@ Vendedores cadastrados no Varejonline.
       "nome":"Primeiro Representate da Silva",
       "dataAlteracao":"20-01-2013 11:44:45",
       "perfilVendedor":"GERENTE",
-      "terceiroId":102
+      "terceiroId":102,
+      "maximoDesconto":99.99,
+      "permiteVender":true
    },
    {
       "id":2,
@@ -46,7 +58,9 @@ Vendedores cadastrados no Varejonline.
       "nome":"Segundo da Silva",
       "dataAlteracao":"20-01-2013 18:36:22",
       "perfilVendedor":"CAIXA",
-      "terceiroId":102
+      "terceiroId":102,
+      "maximoDesconto":10,
+      "permiteVender":true
    }
 ]
 ```
