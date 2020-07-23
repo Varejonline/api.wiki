@@ -11,16 +11,16 @@ Baixas de PDV não são permitidas porque envolvem fechamentos de caixa.
 
 
 ### Retorno
-Sucesso:
+**Sucesso:**
 * HTTP STATUS 200 – OK
-* Body: Retorna um Json com informações do resultado da operação realizada, contendo:
- * **idRecurso:** id do baixa que foi estornada.
- * **codigoMensagem:** Código de identificação da operação realizada. [veja a lista de Códigos](https://github.com/Varejonline/api/wiki/Retorno-API)
- * **mensagem:** Mensagem da operação realizada
+* Body: Retorna um JSON com informações do resultado da operação realizada, contendo:
+   * **idRecurso:** id do baixa que foi estornada.
+   * **codigoMensagem:** Código de identificação da operação realizada. [veja a lista de Códigos](https://github.com/Varejonline/api/wiki/Retorno-API)
+   * **mensagem:** Mensagem da operação realizada
 
-Requisição inválida: 
+**Requisição inválida:**
 * HTTP STATUS 400 – BAD REQUEST
 * Body: Retorna um JSON com o erro
- * **idRecurso:** id do baixa que foi estornada.
- * **codigoMensagem:** Código de identificação do erro. [veja a lista de Códigos](https://github.com/Varejonline/api/wiki/Retorno-API)
- * **mensagem:** Mensagem de erro
+   * **idRecurso:** id do baixa que foi estornada.
+   * **codigoMensagem:** Código de identificação do erro. [veja a lista de Códigos](https://github.com/Varejonline/api/wiki/Retorno-API)
+   * **mensagem:** Mensagem de erro
