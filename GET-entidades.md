@@ -60,7 +60,9 @@
       "nome": "Varejonline (LUCRO PRESUMIDO)",
       "modalidadeTributacao":"LUCRO_PRESUMIDO",
       "ativa": true,
-      "idEmpresa":8
+      "idEmpresa":8,
+      "grupoEntidade":"GE2",
+      "idGrupoEntidade":2
   },
 ]
 ```
