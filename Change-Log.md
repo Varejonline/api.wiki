@@ -27,6 +27,11 @@ Inclusão do atributo que indica se a saída possui ou não reservas de estoque
 
 Inclusão dos atributo permiteVendaEstoqueNegativo, grupoEntidade e idGrupoEntidade
 
+## [POST Baixas](https://github.com/Varejonline/api/wiki/POST-baixas)
+
+Inclusão do atributo que define a entidade da baixa e o tipo do documento.
+
+Ajustada a documentação sobre itens obrigatórios.
 
 # 05/05/2020
 ## [POST Pedidos compra](https://github.com/Varejonline/api/wiki/POST-pedidos-compra)
