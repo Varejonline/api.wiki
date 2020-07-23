@@ -17,9 +17,9 @@
 * **modalidadeTributacao:** modalidade de tributação da empresa. Pode assumir os seguintes valores: SIMPLES_NACIONAL, LUCRO_PRESUMIDO, LUCRO_REAL, LUCRO_ARBITRADO, IMUNE, PESSOA_FISICA, ISENTO, PESSOA_FISICA (string)
 * **ativa:** indica se a entidade está ativa (boolean)
 * **idEmpresa:** id da empresa à qual a entidade pertence (long)
-* **permiteVendaEstoqueNegativo: ** boolean que indica se a entidade permite (true) ou não (false) a venda de produtos sem estoque
-* **grupoEntidade: ** nome do grupo em que está a entidade (string)
-* **idGrupoEntidade: ** id do grupo em que está a entidade (long)
+* **permiteVendaEstoqueNegativo:** boolean que indica se a entidade permite (true) ou não (false) a venda de produtos sem estoque
+* **grupoEntidade:** nome do grupo em que está a entidade (string)
+* **idGrupoEntidade:** id do grupo em que está a entidade (long)
 
 ### Exemplo
 
