@@ -1,5 +1,10 @@
 Veja abaixo as últimas alteração da API:
 
+# 23/07/2020
+## [GET representantes](https://github.com/Varejonline/api/wiki/GET-representantes)
+Inclusão da pesquisa de vendedor pelo seu id de usuário
+Inclusão dos atributos permiteVender e maximoDesconto
+
 # 05/05/2020
 ## [POST Pedidos compra](https://github.com/Varejonline/api/wiki/POST-pedidos-compra)
 Inclusão do campo dataPrevisaoEntrega.
