@@ -9,6 +9,11 @@ Inclusão dos atributos permiteVender e maximoDesconto
 Inclusão da pesquisa de reservas por orçamento ou faturamento antecipado
 Inclusão do atributo tipoDocumento, idDocumento e idDocumentoItem
 
+## [GET orcamentos](https://github.com/Varejonline/api/wiki/GET-orcamentos)
+Mudança do plano de pagamento e representante para objetos complexos
+Inclusão do atributo que indica se o orçamento possui ou não reservas de estoque
+Inclusão do atributo que indica o pedido no qual o orçamento virou venda
+
 # 05/05/2020
 ## [POST Pedidos compra](https://github.com/Varejonline/api/wiki/POST-pedidos-compra)
 Inclusão do campo dataPrevisaoEntrega.
