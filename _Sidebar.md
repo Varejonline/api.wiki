@@ -38,6 +38,7 @@ Financeiro
  * [GET adiantamento-receb.](/Varejonline/api/wiki/GET-adiantamentos-recebidos)
  * [POST adiantamento-receb.](/Varejonline/api/wiki/POST-adiantamentos-recebidos)
  * [POST baixas](/Varejonline/api/wiki/POST-baixas)
+ * [POST estorno baixa](/Varejonline/api/wiki/POST-Estorno-Baixa)
  * [GET boletos](/Varejonline/api/wiki/GET-boletos)
  * [POST boletos](/Varejonline/api/wiki/POST-boletos)
  * [GET Impressao boletos](/Varejonline/api/wiki/GET-impressao)
