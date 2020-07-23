@@ -5,6 +5,10 @@ Veja abaixo as últimas alteração da API:
 Inclusão da pesquisa de vendedor pelo seu id de usuário
 Inclusão dos atributos permiteVender e maximoDesconto
 
+## [GET Reserva Estoque](https://github.com/Varejonline/api/wiki/GET-Reserva-Estoque)
+Inclusão da pesquisa de reservas por orçamento ou faturamento antecipado
+Inclusão do atributo tipoDocumento, idDocumento e idDocumentoItem
+
 # 05/05/2020
 ## [POST Pedidos compra](https://github.com/Varejonline/api/wiki/POST-pedidos-compra)
 Inclusão do campo dataPrevisaoEntrega.
