@@ -19,9 +19,15 @@
 * **dataValidade:** data de validade do orçamento (string)  
 * **status:** Status do Orçamento (string) APROVADO, AGUARDANDO_APROVACAO, NEGADO, VIROU_PEDIDO
 * **idSaida:** Id da [saída](https://github.com/Varejonline/api/wiki/GET-saidas) gerada na efetivação da venda dos itens do orçamento.
+* **idPedido:** Id do [pedido](https://github.com/Varejonline/api/wiki/GET-pedidos) gerado na efetivação da venda dos itens do orçamento.
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o orçamento pertence (long)
-* **idPlanoPagamento:** plano de pagamento utilizado no orçamento (string)
-* **idRepresentante:** id do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) da empresa no orçamento (long)
+* **plano:** [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento) utilizado no orçamento (string)
+   * **id:** id do plano de pagamento
+   * **descricao:** nome do plano de pagamento
+* **representante:** [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) associado ao orçamento (string)
+   * **id:** id do vendedor
+   * **nome:** nome do vendedor
+   * **documento:** CPF do vendedor
 * **idTerceiro:** id do [cliente](https://github.com/Varejonline/api/wiki/GET-terceiros) associado ao orçamento (long)
 * **documentoTerceiro:** documento do cliente associado ao orçamento (string)
 * **itens:** lista de itens do orçamento, cada um contendo:
@@ -52,6 +58,7 @@
 * **valorSeguro:** valor de seguro do orçamento (decimal)
 * **valorOutros:** outros valores do orçamento (decimal)
 * **vendaConsumidorFinal:** indicador de orçamento para cliente final (boolean)
+* **reservarEstoque:** boolean indicando se o orçamento possui [reservas de estoque](https://github.com/Varejonline/api/wiki/GET-Reserva-Estoque)
 
 ### Exemplo
 
@@ -67,8 +74,15 @@
       "status" : "VIROU_PEDIDO",
       "idSaida" : 79,
       "idEntidade" : 1,
-      "idPlanoPagamento" : 1,
-      "idRepresentante" : 3,
+      "plano" : { 
+          "id": 1,
+          "descricao": "A VISTA" 
+      },
+      "representante" : { 
+          "id": 1,
+          "nome": "ANA MARIA",
+          "documento": "051.265.098-34" 
+      },
       "idTerceiro" : 2,
       "documentoTerceiro" : "88.559.252/0001-04",
       "itens" : [ 
@@ -105,7 +119,8 @@
       "valorFrete" : 2,
       "valorOutros" : 4,
       "valorSeguro" : 6,
-      "vendaConsumidorFinal" : true
+      "vendaConsumidorFinal" : true,
+      "reservarEstoque":false
    }
 ]
 ```
