@@ -73,6 +73,7 @@
       "id" : 192,
       "status" : "VIROU_PEDIDO",
       "idSaida" : 79,
+      "idPedido":464,
       "idEntidade" : 1,
       "plano" : { 
           "id": 1,
