@@ -23,6 +23,10 @@ Inclusão do atributo que indica o pedido no qual o orçamento virou venda
 
 Inclusão do atributo que indica se a saída possui ou não reservas de estoque
 
+## [GET entidades](https://github.com/Varejonline/api/wiki/GET-entidades)
+
+Inclusão dos atributo permiteVendaEstoqueNegativo, grupoEntidade e idGrupoEntidade
+
 
 # 05/05/2020
 ## [POST Pedidos compra](https://github.com/Varejonline/api/wiki/POST-pedidos-compra)
