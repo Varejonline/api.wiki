@@ -74,6 +74,7 @@
 	* **operacao:** Operação do movimento (long)
 	    * **descricao:** descrição da operação (string)
 	    * **idOperacao:** id da operação (long)
+* **reservarEstoque:** boolean indicando se a saída possui [reservas de estoque](https://github.com/Varejonline/api/wiki/GET-Reserva-Estoque)
 
 ### Exemplo
 
@@ -148,7 +149,8 @@
                 },
                 "valorTotalRetencao": 0
             }
-        ]
+        ],
+        "reservarEstoque":false
     }
 ]
 ```
