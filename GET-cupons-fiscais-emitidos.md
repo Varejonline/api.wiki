@@ -16,7 +16,7 @@ Lista todos os cupons fiscais emitidos pela empresa.
 
 ### Retorno
 
-* **id:** id do cupom fiscal (long)
+* **id:** id do cupom fiscal. É o mesmo id do [pedido de venda](https://github.com/Varejonline/api/wiki/GET-pedidos) (long)
 * **modelo:** modelo do cupom fiscal (string). Os modelos existentes são: 2B, 2C e 2D.
 * **data:** data de emissão do cupom (string)
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o cupom pertence (long)
