@@ -61,7 +61,7 @@ Fiscal
 
  * [GET classificao-produtos](/Varejonline/api/wiki/GET-classificacoes-fiscais-produtos)
  * [GET conhecim. transporte](/Varejonline/api/wiki/GET-conhecimentos-transporte)
- * [GET cupons-fiscais-emitidos](/Varejonline/api/wiki/GET-cupons-fiscais-emitidos)
+ * [GET cupons fiscais](/Varejonline/api/wiki/GET-cupons-fiscais-emitidos)
  * [GET notas-consumo](/Varejonline/api/wiki/GET-notas-consumo)
  * [GET notas-mercadoria](/Varejonline/api/wiki/GET-notas-mercadoria)
  * [GET notas-servico](/Varejonline/api/wiki/GET-notas-servico)
@@ -69,9 +69,9 @@ Fiscal
 
 Contábil
 
- * [GET lancamentos-contabeis](https://github.com/Varejonline/api/wiki/GET-Lançamentos-Contábeis)
- * [POST lancamentos-contabeis](https://github.com/Varejonline/api/wiki/POST-Lançamentos-Contábeis)
- * [GET conta-contabil](https://github.com/Varejonline/api/wiki/GET-Contas-Contábeis)
+ * [GET lancamentos](https://github.com/Varejonline/api/wiki/GET-Lançamentos-Contábeis)
+ * [POST lancamentos](https://github.com/Varejonline/api/wiki/POST-Lançamentos-Contábeis)
+ * [GET contas](https://github.com/Varejonline/api/wiki/GET-Contas-Contábeis)
 
 Operacional
 
