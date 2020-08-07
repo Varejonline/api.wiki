@@ -53,8 +53,8 @@ Financeiro
  * [GET previsoes](/Varejonline/api/wiki/GET-previsoes)
  * [POST provisoes](/Varejonline/api/wiki/POST-provisoes)
  * [DELETE Provisão](https://github.com/Varejonline/api/wiki/DELETE-Provisão)
- * [POST renegociacao-receber](/Varejonline/api/wiki/Renegociação-Contas-Receber)
- * [POST renegociacao-pagar](https://github.com/Varejonline/api/wiki/Renegociação-Contas-Pagar)
+ * [POST reneg. receber](/Varejonline/api/wiki/Renegociação-Contas-Receber)
+ * [POST reneg. pagar](https://github.com/Varejonline/api/wiki/Renegociação-Contas-Pagar)
  * [PUT transacao-cartao](https://github.com/Varejonline/api/wiki/PUT-Ajuste-Transações-de-Cartão)
 
 Fiscal
