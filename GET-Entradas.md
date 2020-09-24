@@ -29,6 +29,7 @@
     * **descricao:** descrição da operação
     * **idOperacao:** id da operação
 * **itensDisponiveis:** lista de itens disponíveis da entrada, cada um contendo:
+    * **id:** identificador do item disponível na entrada (long)
     * **produto:** dados do produto devolvido (objeto complexo)
         * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
         * **descricao:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
@@ -46,6 +47,7 @@
     * **valorTotalIcmsSt:** quantidade vendida do produto na unidade informada (decimal)
     * **valorTotalDesconto:** quantidade vendida do produto na unidade informada (decimal)
 * **itensIndisponiveis:** lista de itens disponíveis da entrada, cada um contendo:
+    * **id:** identificador do item indisponível na entrada (long)
     * **produto:** dados do produto devolvido (objeto complexo)
         * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
         * **descricao:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
@@ -63,6 +65,7 @@
     * **valorTotalIcmsSt:** quantidade vendida do produto na unidade informada (decimal)
     * **valorTotalDesconto:** quantidade vendida do produto na unidade informada (decimal)
 * **itensNaoEstocaveis:** lista de itens disponíveis da entrada, cada um contendo:
+    * **id:** identificador do item não estocável na entrada (long)
     * **produto:** dados do produto devolvido (objeto complexo)
         * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
         * **descricao:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
@@ -101,6 +104,7 @@
             "idOperacao": 20
       },
       "itensDisponiveis":[{
+            "id":1,
             "produto": {
                 "id":9342,
                 "descricao":"BLUSA MALHA PRETA GG",
@@ -120,6 +124,7 @@
             "valorTotalDesconto":0.00
       }],
       "itensIndisponiveis":[{
+            "id":1,
             "produto": {
                 "id":9342,
                 "descricao":"BLUSA MALHA PRETA GG",
@@ -139,6 +144,7 @@
             "valorTotalDesconto":0.00
       }],
       "itensNaoEstocaveis":[{
+            "id":1,
             "produto": {
                 "id":9342,
                 "descricao":"BLUSA MALHA PRETA GG",
@@ -173,6 +179,7 @@
             "idOperacao": 20
       },
       "itensDisponiveis":[{
+            "id":3,
             "produto": {
                 "id":9342,
                 "descricao":"BLUSA MALHA PRETA GG",
@@ -192,6 +199,7 @@
             "valorTotalDesconto":0.00
       }],
       "itensIndisponiveis":[{
+            "id":3,
             "produto": {
                 "id":9342,
                 "descricao":"BLUSA MALHA PRETA GG",
@@ -211,6 +219,7 @@
             "valorTotalDesconto":0.00
       }],
       "itensNaoEstocaveis":[{
+            "id":3,
             "produto": {
                 "id":9342,
                 "descricao":"BLUSA MALHA PRETA GG",
