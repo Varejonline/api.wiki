@@ -28,7 +28,7 @@
 * **valorTotal:** valor total da saida(decimal)
 * **idPedido:** [id do pedido](https://github.com/Varejonline/api/wiki/GET-pedidos) de venda associado à saída (long)
 * **idProvisao:** id da [provisão](https://github.com/Varejonline/api/wiki/GET-contas-receber) a receber associada a saída (long)
-* **idEntradaDevolvida:** id da [entrada](https://github.com/Varejonline/api/wiki/GET-entradas) original que está sendo devolvida quando **tipoSaida** for "DEVOLUCAO_COMPRA"
+**tipoSaida** for "DEVOLUCAO_COMPRA"
 * **mercadorias:** lista de itens disponíveis da saida, cada um contendo:
 	* **id:** id único do item vendido (long)
 	* **produto:** dados do produto devolvido (objeto complexo)
@@ -55,6 +55,10 @@
 	* **valorTotalIcmsSt:** valor icms st (decimal)
 	* **valorTotalIcms:** valor icms (decimal)
 	* **valorTotalIpi:** valor ipi (decimal)
+	* **itemDevolucao:** dados do item na entrada que foi devolvida, quando tipoSaida for "DEVOLUCAO_COMPRA"
+	    * **idEntradaDevolvida:** id da [entrada](https://github.com/Varejonline/api/wiki/GET-entradas) onde consta o item devolvido (long)
+	    * **idItemDisponivelDevolvido:** id do item devolvido (long)
+	    * **idItemNaoEstocavelDevolvido:** id do item devolvido (long)
 	* **operacao:** Operação do movimento (long)
 	    * **descricao:** descrição da operação (string)
 	    * **idOperacao:** id da operação (long)
