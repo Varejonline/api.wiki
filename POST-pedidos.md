@@ -26,7 +26,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **produto:** (obrigatório se existir itens, informar o id e/ou código sistema do item)
        * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
        * **codigoSistema:** código de sistema do produto. (string)
-  * **quantidade:** quantidade do item (long)
+  * **quantidade:** quantidade do item (decimal)
   * **valorDesconto:** valor de desconto do item (decimal)
   * **valorUnitario:** valor unitário do item antes de ser aplicado desconto (decimal)
   * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) utilizada para o item (long)
