@@ -16,6 +16,7 @@ Administrativo
  * [GET terceiros](/Varejonline/api/wiki/GET-terceiros)
  * [POST terceiros](/Varejonline/api/wiki/POST-terceiros)
  * [PUT terceiros](/Varejonline/api/wiki/PUT-terceiros)
+ * [GET classificacoes-clientes](/Varejonline/api/wiki/GET-classificacoes-clientes)
 
 Comercial
 
@@ -77,7 +78,6 @@ Operacional
 
  * [GET balancos-estoque](/Varejonline/api/wiki/GET-balancos-estoque)
  * [POST balancos-estoque](/Varejonline/api/wiki/POST-balancos-estoque)
- * [GET classificacoes-clientes](/Varejonline/api/wiki/GET-classificacoes-clientes)
  * [GET categorias-produto](/Varejonline/api/wiki/GET-categorias-produto)
  * [POST categorias-produto](/Varejonline/api/wiki/POST-categorias-produto)
  * [PUT categorias-produto](/Varejonline/api/wiki/PUT-categorias-produto)
