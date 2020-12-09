@@ -71,8 +71,8 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
   * **adiantamentoRecebido:** valor baixado com adiantamentos(decimal)
 * **contaContabilCredito:** conta contabil que indica o pagamento da conta no passivo da empresa
 * **classificacoesContabeis:** classificações contábeis que indicam como a conta a pagar está distribuida nas despesas ou custos da empresa.
- * **contaContabil:** conta contabil onde foi lançado a despesa/custo(string)
- * **porcentagemApropriada:** porcentagem da conta a pagar a ser apropriado na conta contábil(string)
+   * **contaContabil:** conta contabil onde foi lançado a despesa/custo(string)
+   * **porcentagemApropriada:** porcentagem da conta a pagar a ser apropriado na conta contábil(string)
 * **juros:** porcentagem dos juros que será calculado com base nos dias de atraso do pagamento da parcela
 * **multa:** porcentagem da multa que será calculada com base nos dias de atraso do pagamento da parcela
 * **diasCarenciaJuros:** quantidade de dias de tolerância para aplicar os juros
