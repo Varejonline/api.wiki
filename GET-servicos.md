@@ -43,8 +43,8 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/servicos
 
-```javascript[
-{
+```javascript
+[{
     "id": 42,
     "tipoServicoMunicipioJson": {
         "id": 478,
@@ -87,6 +87,5 @@
     "isFromESB": false,
     "descontoMaximo": 90,
     "precoVenda": 0.01
-}
-]
+}]
 ```
