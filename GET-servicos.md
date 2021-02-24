@@ -8,6 +8,7 @@
 
 * **categoria:** id da [categoria](https://github.com/Varejonline/api/wiki/GET-categorias-servico) de serviço
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
+* **codigoSistema:** Busca o serviço vinculado ao código sistema informado.
 
 ### Retorno 
 
