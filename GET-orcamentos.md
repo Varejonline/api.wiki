@@ -47,7 +47,10 @@
    * **ordem:** ordem do item no orçamento (inteiro)
 * **servicos:** lista de serviços do orçamento, cada um contendo:
    * **id:** id do item no orçamento
-   * **idServico:** id do serviço (long)
+   * **servico:**
+     * **id:** id do serviço (long)
+     * **codigoSistema:** código de sistema do serviço (string)
+     * **descricao:** descrição do serviço (string)
    * **quantidade:** quantidade orçada do serviço (decimal)
    * **valorUnitario:** valor unitário do serviço (decimal)
    * **valorDesconto:** valor do desconto concedido no produto (decimal)
@@ -108,7 +111,11 @@
       "servicos" : [ 
           { 
             "id" : 1003,
-            "idServico" : 10,
+            "serviço": {
+                 "id" : 15,
+                 "descricao":"Limpeza de artefatos",
+                 "codigoSistema":"S099.0003"
+            },
             "quantidade" : 1,
             "valorUnitario" : 5,
             "valorDesconto" : 0,
