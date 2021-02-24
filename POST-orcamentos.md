@@ -72,7 +72,10 @@ Retorna um Json com informações do resultado da operação realizada, contendo
    ],
    "servicos":[
       {
-         "idServico":9,
+         "serviço": {
+             "id" : 245,
+             "codigoSistema" : "S001.0099" 
+         },
          "quantidade":1, 
          "valorUnitario":20
       }
