@@ -17,7 +17,7 @@ Envie um JSON no corpo da requisição, contendo:
    * **valorUnitario:** valor unitário do item do orçamento (decimal obrigatório se existir itens)
 * **servicos:** lista de serviços do orçamento, contendo:
    * **servico:** (obrigatório se existir itens)
-       * **id:** id do [serviço](https://github.com/Varejonline/api/wiki/GET-Produtos)
+       * **id:** id do [serviço](https://github.com/Varejonline/api/wiki/GET-servicos)
        * **codigoSistema:** código de sistema do serviço.
    * **quantidade:** quantidade do serviço (decimal obrigatório se existir serviços)
    * **valorUnitario:** valor unitário do serviço do orçamento (decimal obrigatório se existir serviços)
