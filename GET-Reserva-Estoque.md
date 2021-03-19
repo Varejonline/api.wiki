@@ -8,7 +8,7 @@ Durante a operação do sistema, o saldo reservado ficará bloqueado para venda 
 
 > GET https://integrador.varejonline.com.br/apps/api/reserva-estoque
 
-    Busca todas as reservas de estoque com retorno paginado
+    Busca todas as reservas de estoque com retorno paginado (1)
 
 > GET https://integrador.varejonline.com.br/apps/api/reserva-estoque/orcamento/:id_orcamento
 
@@ -24,6 +24,7 @@ Durante a operação do sistema, o saldo reservado ficará bloqueado para venda 
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 * **somenteAtivas:** Permite filtrar somente reservas ativas (true) ou todas (false) (Boolean Opcional)
+* **produtos:** lista de ids dos produtos cujos saldos se deseja obter, separados por vírgula. Funciona somente no GET de **busca paginada (1)**.
 
 ### Retorno
 
