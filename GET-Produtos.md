@@ -72,6 +72,22 @@
 * **urlsFotosProduto:** Lista com os endereços (https) das imagens associadas a mercadoria (Array String)
 * **custoUnitarioRoyalties:** custo unitário em royalties do produto (decimal)
 * **precoVariavel:** Define se o preço de venda do produto é definido somente no momento da venda (boolean)
+* **componentes:** Dados dos itens que compõem a ficha técnica do produto
+  * **produto:** Produto presente na ficha técnica
+    * **id:** id do produto (long)
+    * **descricao:** Descricao do produto (string)
+    * **codigoBarras:** Código de barras do produto (string)
+    * **codigoInterno:** Código interno do produto (string)
+    * **codigoSistema:** Código sistema do produto (string)
+  * **quantidade:** Quantidade de peças do item na ficha técnica (decimal)
+  * **unidade:** Sigla da unidade de medida que representa a quantidade (string)
+* **descontoProgressivo:** Valores da configuração do desconto progressivo do produto
+  * **qtde:** Quantidade de peças que ativa o desconto unitário (decimal)
+  * **tipo:** Tipo do desconto. Pode ser PERCENTUAL ou VALOR_UNITARIO (string)
+  * **desconto:** Valor do desconto a ser aplicado (string)
+  * **ativo:** Indica se o desconto progressivo está ou não ativo (string)
+
+
 
 ### Exemplo
 
