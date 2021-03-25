@@ -39,10 +39,16 @@ Envie um JSON no corpo da requisição, contendo:
   * **id:** id do produto pai (Long) _(opcional)_
   * **codigoSistema:** Código do sistema para o produto pai (string)
   * **nome:** Nome do produto pai (string) _(obrigatório)_
-* **valorAtributos:** combinação de atributos da grade que geraram este produto. Obrigatório para itens de grade.
+* **valorAtributos:** combinação de atributos da grade que geraram este produto. Obrigatório para itens de grade. _(opcional)_
   * **nome:** nome do atributo da grade (string) _(obrigatório)_
   * **valor:** valor do atributo para este produto (string) _(obrigatório)_
   * **codigo:** código do valor do atributo (string) _(opcional)_
+* **componentes:** Dados dos itens que compõem a ficha técnica do produto _(opcional)_
+  * **produto:** Produto presente na ficha técnica _(obrigatório)_
+    * **id:** id do produto (long) _(opcional se codigoSistema for informado)_
+    * **codigoSistema:** Código sistema do produto (string) _(opcional se id for informado)_
+  * **quantidade:** Quantidade de peças do item na ficha técnica (decimal) _(obrigatório)_
+  * **unidade:** Sigla da unidade de medida que representa a quantidade (string) _(obrigatório)_
 * **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto. Deve ser informada uma categoria para cada nível de categoria cadastrado [nível de categoria cadastrado](https://github.com/Varejonline/api/wiki/GET-niveis-categoria).
   * **nome:** Nome da Categoria (string) _(obrigatório)_
   * **nivel:** **Nome** do [nível](https://github.com/Varejonline/api/wiki/GET-niveis-categoria) onde está localizada a categoria (string) _(obrigatório)_
