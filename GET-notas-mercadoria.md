@@ -54,6 +54,7 @@
    * **ipi:** dados do IPI aplicado ao item (segue a estrutura comum abaixo)
    * **icmssn:** dados do ICMSSN aplicado ao item (segue a estrutura comum abaixo)
    * **icmsst:** dados do ICMSST aplicado ao item (segue a estrutura comum abaixo)
+   * **sequencia:** número de sequência do item na nota
  * **entradas:** lista com os [ids das entradas](https://github.com/Varejonline/api/wiki/GET-entradas) associadas à nota emitida.
  * **saidas:** lista com os [ids das saídas](https://github.com/Varejonline/api/wiki/GET-saidas) associadas à nota emitida.
 
@@ -105,6 +106,7 @@ Estrutura comum para tributos:
             "valorFrete":0,
             "valorOutros":0,
             "valorSeguro":0,
+            "sequencia":1,
             "valorTotal":14000,
             "valorDesconto":0,
             "icms":{
