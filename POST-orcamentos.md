@@ -14,13 +14,15 @@ Envie um JSON no corpo da requisição, contendo:
        * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
        * **codigoSistema:** código de sistema do produto.
    * **quantidade:** quantidade do item (decimal obrigatório se existir itens)
-   * **valorUnitario:** valor unitário do item do orçamento (decimal obrigatório se existir itens)
+   * **valorUnitario:** valor unitário bruto do item do orçamento (decimal obrigatório se existir itens)
+   * **valorDesconto:** valor do desconto total do item no orçamento (decimal opcional)
 * **servicos:** lista de serviços do orçamento, contendo:
    * **servico:** (obrigatório se existir itens)
        * **id:** id do [serviço](https://github.com/Varejonline/api/wiki/GET-servicos)
        * **codigoSistema:** código de sistema do serviço.
    * **quantidade:** quantidade do serviço (decimal obrigatório se existir serviços)
-   * **valorUnitario:** valor unitário do serviço do orçamento (decimal obrigatório se existir serviços)
+   * **valorUnitario:** valor unitário bruto do serviço do orçamento (decimal obrigatório se existir serviços)
+   * **valorDesconto:** valor do desconto total do serviço no orçamento (decimal opcional)
 * **valorFrete:** valor de frete do orçamento (decimal opcional)
 * **valorSeguro:** valor de seguro do orçamento (decimal opcional)
 * **valorOutros:** valor de outros do orçamento (decimal opcional)
