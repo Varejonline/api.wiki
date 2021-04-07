@@ -9,21 +9,21 @@ Envie um JSON no corpo da requisição, contendo:
 * **dataLimiteEntrega:** data de limite de entrga do pedido de compra (string)
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utlizada (long)
 * **idFornecedor:** id do [fornecedor](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (long)
-* **referenciaPedidoFornecedor:** número do referência do pedido no fornecedor (string)
-* **valorSeguro:** valor de seguro do pedido de compra (decimal)
-* **valorFrete:** valor de frete do pedido de compra (decimal)
-* **valorOutros:** valor de outros do pedido de compra (decimal)
+* **referenciaPedidoFornecedor:** número do referência do pedido no fornecedor (string) (opcional)
+* **valorSeguro:** valor de seguro do pedido de compra (decimal) (opcional)
+* **valorFrete:** valor de frete do pedido de compra (decimal) (opcional)
+* **valorOutros:** valor de outros do pedido de compra (decimal) (opcional)
 * **parcelas:** lista de parcelas do pedido de compra, contendo:
    * **dataVencimento:** data de vencimento da parcela (string)
    * **valor:** valor da parcela (decimal)
-* **observacao:** observações do pedido de compra (string)
-* **tipoPlanoPagamento:**  id do plano de pagamento (long)
+* **observacao:** observações do pedido de compra (string) (opcional)
+* **tipoPlanoPagamento:**  id do plano de pagamento (long) (opcional)
 * **produtos:** lista de produtos do pedido de compra, contendo:
-   * **produto:**
+   * **produto:** (obrigatório informar o id e/ou código sistema do item)
       * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
       * **codigoSistema:** código de sistema do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos).
    * **quantidade:** quantidade de produtos (decimal)
-   * **valorDesconto:** valor de desconto no produto (decimal)
+   * **valorDesconto:** valor de desconto no produto (decimal) (opcional)
    * **valorUnitario:** valor unitário do produto (decimal)
    * **idOperacao:** valor que indica o id da [operação](/Varejonline/api/wiki/Operações-de-Compra) de compra do produto.
 * **dataPrevisaoEntrega:** data de previsão de entrega do pedido de compra (string) (opcional)
