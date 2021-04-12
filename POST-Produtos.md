@@ -12,6 +12,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **origem:** número de 0 a 7 que representa a [origem](https://github.com/Varejonline/api/wiki/Origens-de-Mercadoria) a ser sugerida aos produtos da categoria, segundo a tabela da receita federal (long) _(obrigatório)_
 * **fci:**  número de controle da Ficha de Conteúdo de Importação (string) _(obrigatório para origens 3, 5 e 8)_
 * **codigoCest:** Código Especificador da Substituição Tributária. (String) _(opcional)_
+* **urlsFotosProduto:** lista com as URLs das fotos do produto (lista - string) (opcional)
 * **codigoNcm:** código do NCM( Nomenclatura Comum Mercosul) que identifica a natureza do produto (string) _(obrigatório)_
 * **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (string) _(obrigatório)_
 * **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string) _(obrigatório)_
