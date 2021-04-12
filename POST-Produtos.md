@@ -20,8 +20,8 @@ Envie um JSON no corpo da requisição, contendo:
   * **proporcao:** Proporção da unidade sobre a unidade principal (decimal)
 * **custoReferencial:** valor referencial de qual é o custo do produto (decimal) _(obrigatório)_
 * **listCustoReferencial:** Lista de preço de Custo por Entidade
-  * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long) _(obrigatório)_
-  * **precoCusto:** Custo do produto na [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (decimal) _(obrigatório)_
+  * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long) _(obrigatório quando a base usa custo por entidade)_
+  * **precoCusto:** Custo do produto na [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (decimal) _(obrigatório quando a base usa custo por entidade)_
 * **cnpjFornecedores:** lista com o CNPJ dos [terceiros](https://github.com/Varejonline/api/wiki/GET-terceiros) que são fornecedores do produto  (lista - String) _(opcional)_ - O fornecedor deve estar previamente cadastrado no sistema.
 * **especificacao:** texto contendo uma especificação para o produto (string) _(opcional)_
 * **codigoBarras:** código de barras do produto (string) _(opcional)_
