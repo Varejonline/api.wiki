@@ -10,19 +10,21 @@ Envie um JSON no corpo da requisição, contendo:
 * **descricao:** descrição do produto (string) _(obrigatório)_
 * **classificacao:** classificação que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string) _(obrigatório)_
 * **origem:** número de 0 a 7 que representa a [origem](https://github.com/Varejonline/api/wiki/Origens-de-Mercadoria) a ser sugerida aos produtos da categoria, segundo a tabela da receita federal (long) _(obrigatório)_
-* **fci:**  número de controle da Ficha de Conteúdo de Importação, utilizado para origens 3, 5 e 8. (string)
-* **codigoCest:** Código Especificador da Substituição Tributária. (String)
+* **fci:**  número de controle da Ficha de Conteúdo de Importação (string) _(obrigatório para origens 3, 5 e 8)_
+* **codigoCest:** Código Especificador da Substituição Tributária. (String) _(opcional)_
 * **codigoNcm:** código do NCM( Nomenclatura Comum Mercosul) que identifica a natureza do produto (string) _(obrigatório)_
 * **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (string) _(obrigatório)_
 * **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string) _(obrigatório)_
 * **unidadesProporcao:** Lista de Unidades Proporcionais da Mercadoria _(opcional)_
-  * **unidade:** Sigla da unidade proporcional (string)
-  * **proporcao:** Proporção da unidade sobre a unidade principal (decimal)
+  * **unidade:** Sigla da unidade proporcional (string) _(obrigatório)_
+  * **proporcao:** Proporção da unidade sobre a unidade principal (decimal) _(obrigatório)_
 * **custoReferencial:** valor referencial de qual é o custo do produto (decimal) _(obrigatório)_
-* **listCustoReferencial:** Lista de preço de Custo por Entidade
-  * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long) _(obrigatório quando a base usa custo por entidade)_
-  * **precoCusto:** Custo do produto na [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (decimal) _(obrigatório quando a base usa custo por entidade)_
-* **cnpjFornecedores:** lista com o CNPJ dos [terceiros](https://github.com/Varejonline/api/wiki/GET-terceiros) que são fornecedores do produto  (lista - String) _(opcional)_ - O fornecedor deve estar previamente cadastrado no sistema.
+* **listCustoReferencial:** Lista de preço de Custo por Entidade _(opcional)_
+  * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long) _(obrigatório)_
+  * **precoCusto:** Custo do produto na [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (decimal) _(obrigatório)_
+* **cnpjFornecedores:** lista com o CNPJ dos [terceiros](https://github.com/Varejonline/api/wiki/GET-terceiros) que são fornecedores do produto  (lista de string) _(opcional)_
+        
+      O fornecedor deve estar previamente cadastrado no sistema.
 * **especificacao:** texto contendo uma especificação para o produto (string) _(opcional)_
 * **codigoBarras:** código de barras do produto (string) _(opcional)_
 * **codigoInterno:** código interno do produto na empresa (string) _(opcional)_
@@ -32,12 +34,12 @@ Envie um JSON no corpo da requisição, contendo:
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal) _(opcional)_
 * **custoUnitarioRoyalties:** custo unitário em royalties do produto (decimal) _(opcional)_
 * **dadosPorEntidade:** Lista de Configurações por Entidade do Produto _(opcional)_
-  * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long)
-  * **estoqueMinimo:** Estoque mínimo referencial do produto na entidade (decimal)
-  * **estoqueMaximo:** Estoque máximo referencial do produto na entidade (decimal)
-* **produtoBase:** Dados do produto pai do SKU que será criado. Obrigatório para itens de grade.
-  * **id:** id do produto pai (Long) _(opcional)_
-  * **codigoSistema:** Código do sistema para o produto pai (string)
+  * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long) _(obrigatório)_
+  * **estoqueMinimo:** Estoque mínimo referencial do produto na entidade (decimal) _(obrigatório)_
+  * **estoqueMaximo:** Estoque máximo referencial do produto na entidade (decimal) _(obrigatório)_
+* **produtoBase:** Dados do produto pai do SKU que será criado. _(Obrigatório para itens de grade.)_
+  * **id:** id do produto pai (Long) _(opcional se codigoSistema for informado)_
+  * **codigoSistema:** Código do sistema para o produto pai (string)_(opcional se id for informado)_
   * **nome:** Nome do produto pai (string) _(obrigatório)_
 * **valorAtributos:** combinação de atributos da grade que geraram este produto. Obrigatório para itens de grade. _(opcional)_
   * **nome:** nome do atributo da grade (string) _(obrigatório)_
@@ -49,9 +51,11 @@ Envie um JSON no corpo da requisição, contendo:
     * **codigoSistema:** Código sistema do produto (string) _(opcional se id for informado)_
   * **quantidade:** Quantidade de peças do item na ficha técnica (decimal) _(obrigatório)_
   * **unidade:** Sigla da unidade de medida que representa a quantidade (string) _(obrigatório)_
-* **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto. Deve ser informada uma categoria para cada nível de categoria cadastrado [nível de categoria cadastrado](https://github.com/Varejonline/api/wiki/GET-niveis-categoria).
-  * **nome:** Nome da Categoria (string) _(obrigatório)_
+* **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto. _(obrigatório)_
   * **nivel:** **Nome** do [nível](https://github.com/Varejonline/api/wiki/GET-niveis-categoria) onde está localizada a categoria (string) _(obrigatório)_
+  * **nome:** Nome da Categoria no nível (string) _(obrigatório)_
+
+    Deve ser informada uma categoria para cada nível de categoria cadastrado [nível de categoria cadastrado](https://github.com/Varejonline/api/wiki/GET-niveis-categoria).
 
 Caso a classificação do produto seja INDUSTRIALIZACAO_PROPRIA ou COMERCIALIZACAO_REVENDA, os campos abaixo podem ser preenchidos. 
 Caso não seja, os mesmos não devem ser preenchidos com qualquer valor diferente de zero. 
