@@ -26,7 +26,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **especificacao:** texto contendo uma especificação para o produto (string) _(opcional)_
 * **codigoBarras:** código de barras do produto (string) _(opcional)_
 * **codigoInterno:** código interno do produto na empresa (string) _(opcional)_
-* **codigoSistema:** Deve ser informado quando a empresa utiliza geração de código manual (string) _(opcional)_
+* **codigoSistema:** Deve ser informado quando a empresa utiliza geração de código manual (string) _(obrigatório apenas em bases com geração de código manual)_
 * **tags:** Strings concatenadas por vírgula que permitem consulta de produtos no sistema (string) _(opcional)_
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal) _(opcional)_
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal) _(opcional)_
