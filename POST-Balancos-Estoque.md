@@ -15,7 +15,7 @@ Balanço de estoque é o aferimento da quantidade em estoque físico real com a 
 
 Sucesso:
 * HTTP STATUS 201 – CREATED
-* Body: id da adiantamento gerado
+* Body: id do balanço gerado
 
 Requisição inválida: 
 * HTTP STATUS 400 – BAD REQUEST
