@@ -1,0 +1,56 @@
+Ajuste de estoque é o endpoint utilizado para corrigir o saldo de um produto no sistema que esteja desencaixado com o estoque físico da operação.
+
+### URLs
+
+> POST https://integrador.varejonline.com.br/apps/api/ajuste-estoque
+
+### Parâmetros
+
+    Todos os campos são obrigatórios
+
+* **data:** Data em que será aplicado o ajuste de saldo (string dd/mm/yyyy hh:mm:ss)
+* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) para a qual o saldo será aplicado (long)
+* **descricao:** nome do ajuste (string)
+* **contagens:** lista de produtos relacionados ao balanço de estoque, contendo:
+    * **produto:** Utilize o id ou o código sistema para identificar o produto
+       * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
+       * **codigoSistema:** código de sistema do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos).
+    * **quantidade:** quantidade a ser aplicada para a mercadoria na data e entidade informada (decimal)
+
+### Retorno
+
+Sucesso:
+* HTTP STATUS 201 – CREATED
+* Body: id do ajuste gerado
+
+Requisição inválida: 
+* HTTP STATUS 400 – BAD REQUEST
+* Body: mensagem de erro
+
+
+### Exemplo
+
+> POST https://integrador.varejonline.com.br/apps/api/ajuste-estoque
+
+```javascript
+{
+    "data": "26/04/2021 00:00:00",
+    "idEntidade": 2,
+    "descricao": "Ajuste teste A",
+    "contagens": [
+        {
+            "quantidade": 20,
+            "produto": {
+                "codigoSistema": "2.70.55.0020"
+            }
+        },
+        {
+            "quantidade": 10,
+            "produto": {
+                "codigoSistema": "1.3.6.0008"
+            }
+        }
+    ]
+}
+
+```
