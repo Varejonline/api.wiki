@@ -78,6 +78,7 @@ Operacional
 
  * [GET balancos-estoque](/Varejonline/api/wiki/GET-balancos-estoque)
  * [POST balancos-estoque](/Varejonline/api/wiki/POST-balancos-estoque)
+ * [POST ajuste-estoque](/Varejonline/api/wiki/POST-Ajuste-de-estoque)
  * [GET categorias-produto](/Varejonline/api/wiki/GET-categorias-produto)
  * [POST categorias-produto](/Varejonline/api/wiki/POST-categorias-produto)
  * [PUT categorias-produto](/Varejonline/api/wiki/PUT-categorias-produto)
