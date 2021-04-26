@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
+# 29/04/2021
+** [POST ajuste-estoque](https://github.com/Varejonline/api/wiki/POST-Ajuste-de-estoque)
+Criação de uma nova API de ajuste de estoque
+
 # 23/07/2020
 ## [GET representantes](https://github.com/Varejonline/api/wiki/GET-representantes)
 Inclusão da pesquisa de vendedor pelo seu id de usuário
