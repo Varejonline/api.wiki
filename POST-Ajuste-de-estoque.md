@@ -11,11 +11,17 @@ Ajuste de estoque é o endpoint utilizado para corrigir o saldo de um produto no
 * **data:** Data em que será aplicado o ajuste de saldo (string dd/mm/yyyy hh:mm:ss)
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) para a qual o saldo será aplicado (long)
 * **descricao:** nome do ajuste (string)
-* **contagens:** lista de produtos relacionados ao balanço de estoque, contendo:
+* **contagens:** lista de produtos que serão ajustados, contendo para cada um:
     * **produto:** Utilize o id ou o código sistema para identificar o produto
        * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
        * **codigoSistema:** código de sistema do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos).
     * **quantidade:** quantidade a ser aplicada para a mercadoria na data e entidade informada (decimal)
+
+
+### Observações
+
+* Todos os ajustes serão realizados utilizando a unidade de medida padrão do cadastro dos produtos.
+* Não é possível realizar ajuste de estoque de produtos com método de controle diferente de estocável.
 
 ### Retorno
 
