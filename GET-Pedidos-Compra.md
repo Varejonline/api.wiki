@@ -16,6 +16,7 @@
 * **numeroPedido:** informar o número do pedido de compra que deseja buscar
 * **usuarios:** informar o id do usuário do pedido de compra que deseja buscar, se for vários usuários informar os ids separado por vírgula.
 * **fornecedor:** informar o id do fornecedor do pedido de compra que deseja buscar
+* **fornecedor:** informar o id do fornecedor do pedido de compra que deseja buscar
 
 ### Retorno
     
@@ -28,9 +29,10 @@
 * **limiteEntrega:** data de limite de entrega do pedido, no formato dd-mm-aaaa (string)
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o pedido pertence (long)
 * **nomeEntidade:** nome da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) do pedido de compra (string)
-* **idFornecedor:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) fornecedor do pedido de compra (long)
-* **cnpjFornecedor:** documento do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) fornecedor do pedido de compra (string)
-* **nomeFornecedor:** nome do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) fornecedor do pedido de compra (string)
+* **fornecedor:** fornecedor do pedido 
+  * **id:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) fornecedor do pedido de compra (long)
+  * **documento:** documento do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) fornecedor do pedido de compra (string)
+  * **nome:** nome do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) fornecedor do pedido de compra (string)
 * **idUsuario:** id do usuário do pedido de compra (long)
 * **nomeUsuario:** nome do usuário do pedido de compra (string)
 * **observacao:** observações incluídas no pedido de compra (string)
@@ -67,60 +69,68 @@
 
 ```javascript
 [
-   {
-      "id":4,
-      "numeroPedidoCompra":"0001-0000005",
-      "dataPedidoCompra":"19-06-2012 15:28:05",
-      "dataAlteracao":"19-06-2012 15:28:05",
-      "status":"ABERTO",
-      "previsaoEntrega":"19-07-2012 15:28:05",
-      "limiteEntrega":"20-07-2012 15:28:05",
-      "idEntidade":3,
-      "nomeEntidade":"Loja do Centro",
-      "idFornecedor":144,
-      "cnpjFornecedor" : "16.885.121/0001-06",
-      "nomeFornecedor":"XPTO LTDA",
-      "idUsuario":10,
-      "nomeUsuario":"João da Silva",
-      "observacao":"Pedido de compras de notebooks para novos colaboradores",
-      "valorSeguro":20.00,
-      "valorFrete":10.00,
-      "valorOutros":5.00,
-      "valorTotal":23635.00,
-      "itens":[
-         {
-            "codigo":"4457.5417",
-            "produto": {
-                "id" : 245,
-                "descricao" : "Notebook Ultra Preto 2GB HD 500GB 14'",
-                "codigoSistema" : "4457.5417" 
+    {
+        "id": 141,
+        "numeroPedidoCompra": "9-21/1",
+        "status": "ABERTO",
+        "fornecedor": {
+            "id": 175,
+            "nome": "MEGATRONIC MARCIA S N ELETRONICOS",
+            "documento": "06023838000187"
+        },
+        "idEntidade": 1,
+        "nomeEntidade": "ENTIDADE SIMPLES NACIONAL",
+        "idUsuario": 1,
+        "nomeUsuario": "EQUIPE QA",
+        "valorTotal": 50,
+        "valorSeguro": 0,
+        "valorFrete": 0,
+        "valorOutros": 0,
+        "observacao": "Detalhe adicional",
+        "dataAlteracao": "07-05-2021 16:16:46",
+        "dataPedidoCompra": "07-05-2021 00:00:00",
+        "previsaoEntrega": "07-06-2021",
+        "limiteEntrega": "07-07-2021",
+        "itens": [
+            {
+                "idProduto": 43,
+                "codigo": "2541.004",
+                "descricao": "REGATA CETIM BASICA CINZA 42",
+                "quantidade": 10,
+                "quantidadeRecebida": 0,
+                "unidade": "UN",
+                "produto": {
+                    "id": 43,
+                    "codigoSistema": "0082.0005",
+                    "descricao": "REGATA CETIM BASICA CINZA 42"
+                },
+                "idOperacao": 20,
+                "valorUnitario": 5,
+                "valorDesconto": 0,
+                "valorProdutos": 50,
+                "valorIPI": 0,
+                "valorICMSST": 0,
+                "valorICMS": 6,
+                "valorPis": 0,
+                "valorCofins": 0,
+                "valorCusto": 50
+            }
+        ],
+        "parcelas": [
+            {
+                "numeroParcela": 1,
+                "valor": 25,
+                "dataVencimento": "07-06-2021 00:00:00"
             },
-            "quantidade":20,
-            "unidade":"UN",
-            "valorUnitario":1000.00,
-            "valorDesconto":0.00,
-            "valorProdutos":20000.00,
-            "valorIPI":3600.00,
-            "valorICMS":2600.00,
-            "valorICMSST":0.00,
-            "valorPis":800.00,
-            "valorCofins":1200.00,
-            "idOperacao":1,
-            "quantidadeRecebida":20
-         }
-      ],
-      "parcelas":[
-         {
-            "numeroParcela":1,
-            "dataVencimento":"19-06-2013",
-            "valor":11817.50
-         },
-         {
-            "numeroParcela":2,
-            "dataVencimento":"19-07-2013",
-            "valor":11817.50
-         }
-      ]
-   }
+            {
+                "numeroParcela": 2,
+                "valor": 25,
+                "dataVencimento": "07-07-2021 00:00:00"
+            }
+        ],
+        "idPlanoPagamento": 2,
+        "referenciaPedidoFornecedor": "REF. PEDIDO 1",
+        "geradoEntregaFutura": false
+    }
 ]
 ```
