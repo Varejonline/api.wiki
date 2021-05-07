@@ -23,7 +23,7 @@ Envie um JSON no corpo da requisição, contendo:
    * **dataVencimento:** data de vencimento da parcela (string) (obrigatório)
    * **valor:** valor da parcela (decimal) (obrigatório)
 * **observacao:** observações do pedido de compra (string) (opcional)
-* **tipoPlanoPagamento:**  id do plano de pagamento (long) (opcional)
+* **tipoPlanoPagamento:**  id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento-compras) (long) (opcional)
 * **produtos:** lista de produtos do pedido de compra (obrigatório)
    * **produto:**
       * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (opcional)
