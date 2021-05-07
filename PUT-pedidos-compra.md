@@ -53,7 +53,9 @@ Requisição inválida:
    "dataCompra":"07-04-2014",
    "dataLimiteEntrega":"07-05-2014",
    "idEntidade":1,
-   "idFornecedor":84,
+   "fornecedor": {
+       "documento" : "06.023.838/0001-87"
+   },
    "referenciaPedidoFornecedor":"REF. PEDIDO 1",
    "valorSeguro":1,
    "valorFrete":2,
@@ -73,7 +75,6 @@ Requisição inválida:
    "produtos":[
       {
          "produto": {
-             "id" : 245,
              "codigoSistema" : "0001.0001" 
          },
          "quantidade":10,
