@@ -16,7 +16,7 @@
 * **numeroPedido:** informar o número do pedido de compra que deseja buscar
 * **usuarios:** informar o id do usuário do pedido de compra que deseja buscar, se for vários usuários informar os ids separado por vírgula.
 * **fornecedor:** informar o id do fornecedor do pedido de compra que deseja buscar
-* **fornecedor:** informar o id do fornecedor do pedido de compra que deseja buscar
+* ** cnpjFornecedor:** informar o cnpj do fornecedor do pedido de compra que deseja buscar
 
 ### Retorno
     
