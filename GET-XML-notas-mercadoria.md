@@ -2,6 +2,10 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/notas-mercadoria/xml/:id
 
+### Parâmetro 
+* **id:** id da [nota de mercadoria](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria)
+
+
 ### Retorno
 * **xml:** XML da nota (string)
 
