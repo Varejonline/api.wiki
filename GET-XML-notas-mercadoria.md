@@ -1,0 +1,11 @@
+### URL
+
+> GET https://integrador.varejonline.com.br/apps/api/notas-mercadoria/xml/:id
+
+### Retorno
+* **xml:** XML da nota (string)
+
+**Observações:**
+* Só é possível obter o XML de notas modelo 55.
+* Só é possível obter o XML de notas que foram emitidas pelo próprio sistema (Varejonline).
+* Só é possível obter o XML de notas autorizadas ou canceladas.
