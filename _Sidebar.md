@@ -65,6 +65,7 @@ Fiscal
  * [GET cupons fiscais](/Varejonline/api/wiki/GET-cupons-fiscais-emitidos)
  * [GET notas-consumo](/Varejonline/api/wiki/GET-notas-consumo)
  * [GET notas-mercadoria](/Varejonline/api/wiki/GET-notas-mercadoria)
+ * [GET XML notas-mercadorias](/Varejonline/api/wiki/GET-XML-notas-mercadoria)
  * [GET notas-servico](/Varejonline/api/wiki/GET-notas-servico)
  * [GET reducoes-z](/Varejonline/api/wiki/GET-reducoes-z)
 
