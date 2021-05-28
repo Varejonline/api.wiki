@@ -33,7 +33,7 @@ Na primeira sincronização, irá consultar com a seguinte composição de parâ
 
 * **Página 3**
    * dataAlteracao = 01/01/1900 00:00:00
-   * inicio = 300
+   * inicio = 200
    * quantidade = 100
 
 e assim por diante até finalizar às 02:00, quando o total de registros retornados na página for menor que a quantidade solicitada no parâmetro quantidade (critério de parada).
