@@ -179,7 +179,9 @@
       "urlsFotosProduto":[
          "https://uploader-vpsa-store.s3.amazonaws.com/df9b08f3-d441-44af-8684-a37813f18ee0.png",
          "https://uploader-vpsa-store.s3.amazonaws.com/b5afee84-ba5f-44d1-be4f-48856d7a65a7.png"
-      ]
+      ],
+      "disponivelEcommerce": true,
+      "disponivelMarketplace": true
    },
    {
       "id":242,
@@ -265,7 +267,9 @@
       "urlsFotosProduto":[
          "https://uploader-vpsa-store.s3.amazonaws.com/df9b08f3-d441-44af-8684-a37813f18ee0.png",
          "https://uploader-vpsa-store.s3.amazonaws.com/b5afee84-ba5f-44d1-be4f-48856d7a65a7.png"
-      ]
+      ],
+      "disponivelEcommerce": false,
+      "disponivelMarketplace": true
    }
 ]
 ```
