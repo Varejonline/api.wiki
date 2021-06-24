@@ -13,6 +13,8 @@ Envie um JSON no corpo da requisição, contendo:
 * **fci:**  número de controle da Ficha de Conteúdo de Importação (string) _(obrigatório para origens 3, 5 e 8)_
 * **codigoCest:** Código Especificador da Substituição Tributária. (String) _(opcional)_
 * **urlsFotosProduto:** lista com as URLs das fotos do produto (lista - string) (opcional)
+* **disponivelEcommerce:** Define se o produto pode ser disponibilizado no ecommerce (boolean) _(opcional)_
+* **disponivelMarketplace:** Define se o produto pode ser disponibilizado no marketplace (boolean) _(opcional)_
 * **codigoNcm:** código do NCM( Nomenclatura Comum Mercosul) que identifica a natureza do produto (string) _(obrigatório)_
 * **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (string) _(obrigatório)_
 * **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string) _(obrigatório)_
@@ -33,6 +35,10 @@ Envie um JSON no corpo da requisição, contendo:
 * **tags:** Strings concatenadas por vírgula que permitem consulta de produtos no sistema (string) _(opcional)_
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal) _(opcional)_
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal) _(opcional)_
+* **peso:** peso do produto (decimal) _(opcional)_
+* **altura:** altura do produto (decimal) _(opcional)_
+* **comprimento:** comprimento do produto (decimal) _(opcional)_
+* **largura:** largura do produto (decimal) _(opcional)_
 * **custoUnitarioRoyalties:** custo unitário em royalties do produto (decimal) _(opcional)_
 * **dadosPorEntidade:** Lista de Configurações por Entidade do Produto _(opcional)_
   * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long) _(obrigatório)_
@@ -52,6 +58,7 @@ Envie um JSON no corpo da requisição, contendo:
     * **codigoSistema:** Código sistema do produto (string) _(opcional se id for informado)_
   * **quantidade:** Quantidade de peças do item na ficha técnica (decimal) _(obrigatório)_
   * **unidade:** Sigla da unidade de medida que representa a quantidade (string) _(obrigatório)_
+
 * **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto. _(obrigatório)_
   * **nivel:** **Nome** do [nível](https://github.com/Varejonline/api/wiki/GET-niveis-categoria) onde está localizada a categoria (string) _(obrigatório)_
   * **nome:** Nome da Categoria no nível (string) _(obrigatório)_
@@ -111,6 +118,12 @@ Criação de um produto simples ou base de grade:
       "comissao":0,
       "estoqueMaximo":700,
       "estoqueMinimo":100,
+      "peso":100,
+      "altura":100,
+      "comprimento":100,
+      "largura":100,
+      "disponivelEcommerce": true,
+      "disponivelMarketplace": true,
       "categorias": [
          {
              "nome":"Natural",
