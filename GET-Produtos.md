@@ -17,6 +17,9 @@
 * **codigoInterno:** Retorna o produto que utiliza esse Código Interno.
 * **codigoSistema:** Retorna o produto que utiliza esse Código Sistema.
 * **somenteAtivos:** Filtra somente produtos ativos (true) ou todos (false)
+* **somenteComFotos:** Filtra somente produtos com fotos (true) ou todos (false)
+* **somenteEcommerce:** Filtra somente produtos integráveis no ecommerce (true) ou todos (false)
+* **somenteMarketplace:** Filtra somente produtos integráveis no marketplace (true) ou todos (false)
 
 ### Retorno 
 
@@ -29,6 +32,9 @@
 * **descricao:** descrição do produto, contendo nome e sigla da unidade (string)
 * **especificacao:** especificação do produto (string)
 * **peso:** peso do produto (decimal)
+* **altura:** altura do produto (decimal)
+* **comprimento:** comprimento do produto (decimal)
+* **largura:** largura do produto (decimal)
 * **codigoBarras:** código de barras do produto (string)
 * **codigoInterno:** código interno do produto na empresa (string)
 * **codigoSistema:** código do sistema gerado para o produto (string)
@@ -70,6 +76,8 @@
   * **codigoSistema:** Código do sistema para o produto pai (string)
   * **nome:** Nome do produto pai (string)
 * **urlsFotosProduto:** Lista com os endereços (https) das imagens associadas a mercadoria (Array String)
+* **disponivelEcommerce:** Define se o produto pode ser disponibilizado no ecommerce (boolean)
+* **disponivelMarketplace:** Define se o produto pode ser disponibilizado no marketplace (boolean)
 * **custoUnitarioRoyalties:** custo unitário em royalties do produto (decimal)
 * **precoVariavel:** Define se o preço de venda do produto é definido somente no momento da venda (boolean)
 * **componentes:** Dados dos itens que compõem a ficha técnica do produto
@@ -105,6 +113,9 @@
       "descricao":"GRANOLA 20G",
       "especificacao":"GRANOLA 20G SACHE",
       "peso":65.00,
+      "altura":65.00,
+      "comprimento":65.00,
+      "largura":65.00,
       "codigoBarras":"6445662344598",
       "codigoInterno":"12322",
       "codigoSistema":"0001",
@@ -179,6 +190,9 @@
       "descricao":"CAMISETA AZUL P",
       "especificacao":"CAMISETA POLO AZUL P",
       "peso":45.00,
+      "altura":65.00,
+      "comprimento":65.00,
+      "largura":65.00,
       "codigoBarras":"6465464654567",
       "codigoInterno":"12002",
       "codigoSistema":"0002.0001",
