@@ -23,12 +23,18 @@ Envie um JSON no corpo da requisição, contendo:
   * **precoCusto:** Custo do produto na [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (decimal) _(obrigatório)_
 * **cnpjFornecedores:** lista com o CNPJ dos [terceiros](https://github.com/Varejonline/api/wiki/GET-terceiros) que são fornecedores do produto  (lista - String) _(opcional)_ - O fornecedor deve estar previamente cadastrado no sistema.
 * **urlsFotosProduto:** lista com as URLs das fotos do produto (lista - string) _(opcional)_
+* **disponivelEcommerce:** Define se o produto pode ser disponibilizado no ecommerce (boolean) _(opcional)_
+* **disponivelMarketplace:** Define se o produto pode ser disponibilizado no marketplace (boolean) _(opcional)_
 * **especificacao:** texto contendo uma especificação para o produto (string) _(opcional)_
 * **codigoBarras:** código de barras do produto (string) _(opcional)_
 * **codigoInterno:** código interno do produto na empresa (string) _(opcional)_
 * **tags:** Strings concatenadas por vírgula que permitem consulta de produtos no sistema (string) _(opcional)_
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal) _(opcional)_
 * **estoqueMinimo:** quantidade mínima de estoque do produto (decimal) _(opcional)_
+* **peso:** peso do produto (decimal) _(opcional)_
+* **altura:** altura do produto (decimal) _(opcional)_
+* **comprimento:** comprimento do produto (decimal) _(opcional)_
+* **largura:** largura do produto (decimal) _(opcional)_
 * **dadosPorEntidade:** Lista de Configurações por Entidade do Produto _(opcional)_
   * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long)
   * **estoqueMinimo:** Estoque mínimo referencial do produto na entidade (decimal)
@@ -115,6 +121,12 @@ Atualização de um produto simples ou base de grade. No caso de um produto base
       "comissao":0,
       "estoqueMaximo":700,
       "estoqueMinimo":100,
+      "peso":100,
+      "altura":100,
+      "comprimento":100,
+      "largura":100,
+      "disponivelEcommerce": true,
+      "disponivelMarketplace": true,
       "ativo":true,
       "categorias": [
          {
@@ -129,7 +141,7 @@ Atualização de um produto simples ou base de grade. No caso de um produto base
    }
 ```
 
-Atualização de um item de grade. Somente serão atualizados os campos: codigoBarras, codigoInterno, ativo, preco, codigoSistema, custoReferencial, listCustoReferencial e urlsFotosProduto. Os demais serão utilizado apenas para validação.
+Atualização de um item de grade. Somente serão atualizados os campos: codigoBarras, codigoInterno, ativo, preco, codigoSistema, custoReferencial, listCustoReferencial, peso, altura, comprimento, largura, disponivelEcommerce, disponivelMarketplace e urlsFotosProduto. Os demais serão utilizado apenas para validação.
 
 > PUT https://integrador.varejonline.com.br/apps/api/produtos/2
 
@@ -170,6 +182,12 @@ Atualização de um item de grade. Somente serão atualizados os campos: codigoB
       "comissao":5.0,
       "estoqueMaximo":100,
       "estoqueMinimo":10,
+      "peso":100,
+      "altura":100,
+      "comprimento":100,
+      "largura":100,
+      "disponivelEcommerce": true,
+      "disponivelMarketplace": true,
       "ativo":true,
       "produtoBase": {
           "id":239,
