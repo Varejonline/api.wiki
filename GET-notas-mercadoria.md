@@ -13,6 +13,7 @@
 * **tipo:** Filtra as notas por tipo: ENTRADA, SAIDA (string)
 * **naoEscrituradas:** Indica se devem ser retornadas notas não escrituradas na consulta (boolean)
 * **numeroNotaFiscal:** Permite que seja filtrado as notas com o número informado (Integer)
+* **idEntrada:** Permite buscar uma nota fiscal pelo [id da entrada](https://github.com/Varejonline/api/wiki/GET-entradas) no sistema (long)
 
 ### Retorno
 
