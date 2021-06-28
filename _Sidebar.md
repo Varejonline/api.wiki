@@ -124,6 +124,7 @@ Operacional
  * [Coleta de Alterações](/Varejonline/api/wiki/Filtro-de-Data-Alteração)
  * [Paginação de Resultados](/Varejonline/api/wiki/Paginação-de-resultados)
  * [Obter Pagamento de Vendas](/Varejonline/api/wiki/Capturar-Pagamento-de-Vendas)
+ * [Nota de Devolução de Venda](/Varejonline/api/wiki/Nota-fiscal-de-devolu%C3%A7%C3%A3o-venda)
 
 ### Filtros Padrões
 
