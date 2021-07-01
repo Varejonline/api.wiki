@@ -24,7 +24,7 @@
     * ISENTO
     * PESSOA_FISICA
 * **ativa:** indica se a entidade está ativa (boolean)
-* **idEmpresa:** id da empresa à qual a entidade pertence (long)
+* **idEmpresa:** id da [empresa](https://github.com/Varejonline/api/wiki/GET-empresas) à qual a entidade pertence (long)
 * **permiteVendaEstoqueNegativo:** boolean que indica se a entidade permite (true) ou não (false) a venda de produtos sem estoque
 * **grupoEntidade:** nome do grupo em que está a entidade (string)
 * **idGrupoEntidade:** id do grupo em que está a entidade (long)
