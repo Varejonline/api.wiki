@@ -15,6 +15,12 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 * **classes:** lista de [classes](https://github.com/Varejonline/api/wiki/Classes-de-Terceiro) de terceiro desejadas, separadas por vírgula.
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 * **documento:** [Veja este Filtro](https://github.com/Varejonline/api/wiki/Filtro-documento)
+* **orderBy:** Tipo da ordenação de resultados desejada (string)
+  * **id**  ordenação crescente pelo id dos registros (Valor padrão caso não informado)
+  * **dataAlteracao** ordenação crescente pela data de alteração dos registros
+  * **dataCriacao** ordenação crescente pela data de criação dos registros
+  * **documentoTerceiro** ordenação crescente pelo documento CPF ou CNPJ do terceiro
+  * **nome** ordenação crescente pelo nome do terceiro
 
 
 ### Retorno
