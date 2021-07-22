@@ -15,7 +15,7 @@
 * **terceiro:** [Veja o filtro de Terceiro](https://github.com/Varejonline/api/wiki/Filtro-de-Terceiro)
 * **carregarPagamentos:** indica se "composicaoPagamento" deve ser carregado (boolean)
 * **orderBy:** Tipo da ordenação de resultados desejada (string)
-  * **id**  ordenação crescente pelo id do registros (Valor padrão caso não informado)
+  * **id**  ordenação crescente pelo id dos registros (Valor padrão caso não informado)
   * **saida.dataAlteracao** ordenação crescente pela data de alteração dos registros
   * **saida.dataCriacao** ordenação crescente pela data de criação dos registros
   * **saida.dataCancelamento** ordenação crescente pela data de cancelamento
