@@ -11,6 +11,9 @@
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 * **tipo:** Filtra as notas por tipo: ENTRADA, SAIDA (string)
+* **operacaoMapa:** Filtra as notas por operação (string)
+  * **Opções disponíveis**
+    * DEVOLUCAO_VENDA: Retornará apenas notas fiscais vinculadas às operações de devolução de venda
 * **naoEscrituradas:** Indica se devem ser retornadas notas não escrituradas na consulta (boolean)
 * **numeroNotaFiscal:** Permite que seja filtrado as notas com o número informado (Integer)
 * **status:** Permite que seja filtrado as notas pelo seu [status](https://github.com/Varejonline/api/wiki/Status-Documentos-Fiscais) (string)
