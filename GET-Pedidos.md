@@ -248,3 +248,13 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
    }
 }
 ```
+
+### URL de controle de registro integrado
+
+> POST https://integrador.varejonline.com.br/apps/api/pedidos/registro/integracao/{integrador}
+
+Onde {integrador} deve ser substituído pelo nome de integrador utilizado no controle de registros integrados
+
+No corpo da mensagem, enviar um array com os ids a serem marcados como integrados pelo integrador: 
+
+`[1,2,3,4,5,.....]`
