@@ -133,6 +133,7 @@ Operacional
  * [Filtro de CPF ou CNPJ](/Varejonline/api/wiki/Filtro-documento)
  * [Filtro de Representantes](/Varejonline/api/wiki/Filtro-de-Representantes)
  * [Filtro de Terceiro](/Varejonline/api/wiki/Filtro-de-Terceiro)
+ * [Filtro de Integração](/Varejonline/api/wiki/Controle-de-registros-integrados)
 
 ### Tabelas Padrões
 
