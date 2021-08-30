@@ -27,3 +27,12 @@ Ao buscar os registros da API, devem ser informados dois parâmetros:
 Após ler os dados e integrar com o sistema desejado, os registros devem ser marcados como integrados no Varejonline. Para isso basta chamar o endpoint de registro informado em cada endpoint de coleta, enviando os ids a serem registrados e o nome do integrador utilizado.
 
 Veja que dessa forma, você pode controlar o envio do mesmo registro para diferentes sistemas, usando nomes de integradores diferentes para cada controle. Ou seja, o controle de um registro é associado ao integrador registrado.
+
+Em geral a URL de marcação de registro integrado é disponibilizada da seguinte forma:
+
+> POST https://integrador.varejonline.com.br/apps/api/{endpoint}/registro/integracao/{integrador}
+
+Onde {integrador} deve ser substituído pelo nome de integrador utilizado no controle de registros integrados
+
+No corpo da mensagem, enviar um array de ids: 
+`[1,2,3,4,5,.....]`
