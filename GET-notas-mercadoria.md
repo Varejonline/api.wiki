@@ -25,6 +25,10 @@
   * **identificacao.numeroNotaFiscal** ordenação crescente pelo número da nota fiscal
   * **identificacao.dataEmissao** ordenação crescente pela data de emissão da nota fiscal
   * **identificacao.dataSaidaEntrada** ordenação crescente pela data de saída ou entrada da nota fiscal
+* **[integrados](https://github.com/Varejonline/api/wiki/Controle-de-registros-integrados):** Filtro de controle de integração de registros(boolean)
+  * **1** retorna apenas registros já marcados como coletados pelo integrador
+  * **0** retorna apenas registros não marcados como coletados pelo integrador
+* **[integrador](https://github.com/Varejonline/api/wiki/Controle-de-registros-integrados):** Nome utilizado pelo integrador para registrar o registro como integrado (String)
 
 ### Retorno
 
@@ -162,3 +166,13 @@ Estrutura comum para tributos:
    }
 ]
 ```
+
+### URL de controle de registro integrado
+
+> POST https://integrador.varejonline.com.br/apps/api/notas-mercadoria/registro/integracao/{integrador}
+
+Onde {integrador} deve ser substituído pelo nome de integrador utilizado no controle de registros integrados
+
+No corpo da mensagem, enviar um array com os ids a serem marcados como integrados pelo integrador: 
+
+`[1,2,3,4,5,.....]`
