@@ -16,6 +16,7 @@
     * DEVOLUCAO_VENDA: Retornará apenas notas fiscais vinculadas às operações de devolução de venda
 * **naoEscrituradas:** Indica se devem ser retornadas notas não escrituradas na consulta (boolean)
 * **numeroNotaFiscal:** Permite que seja filtrado as notas com o número informado (Integer)
+* **serieNotaFiscalL** Permite que sejam retornadas apenas notas da série informada (String)
 * **status:** Permite que seja filtrado as notas pelo seu [status](https://github.com/Varejonline/api/wiki/Status-Documentos-Fiscais) (string)
 * **idEntrada:** Permite buscar uma nota fiscal pelo [id da entrada](https://github.com/Varejonline/api/wiki/GET-entradas) no sistema (long)
 * **orderBy:** Tipo da ordenação de resultados desejada (string)
