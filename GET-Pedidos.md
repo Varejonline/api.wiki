@@ -257,4 +257,12 @@ Onde {integrador} deve ser substituído pelo nome de integrador utilizado no con
 
 No corpo da mensagem, enviar um array com os ids a serem marcados como integrados pelo integrador: 
 
-`[1,2,3,4,5,.....]`
+```javascript
+{
+    "objectIds": [
+        1,
+        2,
+        ....
+    ]
+}
+```
