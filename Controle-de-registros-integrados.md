@@ -35,4 +35,12 @@ Em geral a URL de marcação de registro integrado é disponibilizada da seguint
 Onde {integrador} deve ser substituído pelo nome de integrador utilizado no controle de registros integrados
 
 No corpo da mensagem, enviar um array de ids: 
-`[1,2,3,4,5,.....]`
+```javascript
+{
+    "objectIds": [
+        1,
+        2,
+        ....
+    ]
+}
+```
