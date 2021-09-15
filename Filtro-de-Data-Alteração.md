@@ -36,7 +36,7 @@ Na primeira sincronização, irá consultar com a seguinte composição de parâ
    * inicio = 200
    * quantidade = 100
 
-e assim por diante até finalizar às 02:00, quando o total de registros retornados na página for menor que a quantidade solicitada no parâmetro quantidade (critério de parada).
+e assim por diante até finalizar às 02:00, quando o total de registros retornados na página for zero (critério de parada).
 
 Quando terminar sua sincronização completa você deve armazenar como data de última sincronização: **12-12-2016 00:00**.
 
