@@ -99,6 +99,8 @@ Operacional
  * [GET pedidos](/Varejonline/api/wiki/GET-pedidos)
  * [POST pedidos](/Varejonline/api/wiki/POST-pedidos)
  * [POST pedidos-cancelar](/Varejonline/api/wiki/POST-pedidos-cancelar)
+ * [POST pedidos-ajustar-data-de-entrega](/Varejonline/api/wiki/POST-pedidos-ajustar-data-de-entrega)
+ * [POST pedidos-adicionar-observacao-entrega](/Varejonline/api/wiki/POST-pedidos-adicionar-observacao-entrega)
  * [GET planos-pagamento](/Varejonline/api/wiki/GET-planos-pagamento)
  * [ENDPOINTS Produtos](/Varejonline/api/wiki/Endpoints-Produtos)
  * [GET representantes](/Varejonline/api/wiki/GET-representantes)
