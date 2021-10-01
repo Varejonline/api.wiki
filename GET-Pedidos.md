@@ -60,7 +60,10 @@
   * **valorCrediario:** valor gerado no crediário (decimal)
   * **valorTroca:** valor pago com troca (decimal)
   * **valorAdiantamento:** valor pago utilizando adiantamentos (decimal)
-  * **valoresCartao:** Lista de pagamentos em cartão
+  * **valoresPix:** Lista de pagamentos utilizando PIX. Lista de:
+    * **valor:** valor do PIX (decimal)
+    * **nsu:** Número sequêncial único do PIX (string)
+  * **valoresCartao:** Lista de pagamentos em cartão. Lista de:
     * **valor:** valor do cartão (decimal)
     * **bandeira:** bandeira do cartão (string)
     * **tipoCartao:** tipo do cartão (string CREDITO, DEBITO ou OUTROS)
@@ -144,109 +147,115 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
 
 ```javascript
 {  
-   "id":60378,
-   "data":"13-07-2019",
-   "valorFrete":0,
-   "valorSeguro":0,
-   "valorOutros":0,
-   "cancelado":false,
-   "valorTotal":86.5,
-   "valorLiquido":86.5,
-   "statusConferencia":"CONCLUIDO",
-   "numero":"4-38712",
-   "dataAlteracao":"06-09-2019 19:43:51",
-   "horario":"13:36:58",
-   "vendaConsumidorFinal":false,
-   "cliente":{  
-      "id":1,
-      "nome":"DIVERSOS",
-      "documento":""
-   },
-   "entidade":{  
-      "id":1,
-      "nome":"NOME DA ENTIDADE",
-      "documento":"21.097.764/0001-45"
-   },
-   "representante":{  
-      "id":30,
-      "nome":"VENDEDOR PRINCIPAL",
-      "documento":"069.345.876-31"
-   },
-   "nomeTerminal":"PDV2",
-   "notasFiscais":[  
-      {  
-         "idNotaFiscal":193306,
-         "tipoNotaFiscal":"MERCADORIA"
-      }
-   ],
-   "servicos":[  
-
-   ],
-   "itens":[  
-      {  
-         "quantidade":1,
-         "valorDescontoRateado":0.00,
-         "representante":{  
-            "id":30,
-            "nome":"VENDEDOR DO ITEM",
-            "documento":"087.345.000-02"
-         },
-         "reservarEstoque":true,
-         "dataEntrega":"01-02-2021",
-         "valorCOFINS":0,
-         "valorICMS":0,
-         "valorICMSST":0,
-         "valorIPI":0,
-         "valorCusto":47.79,
-         "idProduto":5299,
-         "idRepresentante":30,
-         "valorTotal":86.5,
-         "valorDesconto":0.00,
-         "valorPIS":0,
-         "unidade":"UN",
-         "tabelaPrecoId":1,
-         "produto":{  
-            "id":5299,
-            "descricao":"PRODUTO DO ITEM UM",
-            "codigoBarras":"78970859143465",
-            "codigoInterno":"",
-            "codigoSistema":"0001"
-         },
-         "valorDescontoItem":0.00
-      }
-   ],
-   "idProvisao":114016,
-   "parcelas":[  
-      {  
-         "id":118755,
-         "valor":86.5,
-         "dataVencimento":"13-07-2019"
-      }
-   ],
-   "composicaoPagamento":{  
-      "saidaId":61269,
-      "valorChequeVista":0,
-      "valorChequePrazo":0,
-      "idPlanoCrediario":1,
-      "valorDinheiro":0,
-      "valorCrediario":0,
-      "valorTroca":0,
-      "valorAdiantamento":0,
-      "valoresCartao":[  
-         {  
-            "valor":86.5,
-            "bandeira":"OUTROS",
-            "tipoCartao":"DEBITO",
-            "operadora":"GETNET",
-            "numeroParcelas":1
-         }
-      ],
-      "plano":{  
-         "id":1,
-         "descricao":"A VISTA"
-      }
-   }
-}
+    "id":60378,
+    "data":"13-07-2019",
+    "valorFrete":0,
+    "valorSeguro":0,
+    "valorOutros":0,
+    "cancelado":false,
+    "valorTotal":86.5,
+    "valorLiquido":86.5,
+    "statusConferencia":"CONCLUIDO",
+    "numero":"4-38712",
+    "dataAlteracao":"06-09-2019 19:43:51",
+    "horario":"13:36:58",
+    "vendaConsumidorFinal":false,
+    "cliente":{  
+       "id":1,
+       "nome":"DIVERSOS",
+       "documento":""
+    },
+    "entidade":{  
+       "id":1,
+       "nome":"NOME DA ENTIDADE",
+       "documento":"21.097.764/0001-45"
+    },
+    "representante":{  
+       "id":30,
+       "nome":"VENDEDOR PRINCIPAL",
+       "documento":"069.345.876-31"
+    },
+    "nomeTerminal":"PDV2",
+    "notasFiscais":[  
+       {  
+          "idNotaFiscal":193306,
+          "tipoNotaFiscal":"MERCADORIA"
+       }
+    ],
+    "servicos":[  
+ 
+    ],
+    "itens":[  
+       {  
+          "quantidade":1,
+          "valorDescontoRateado":0.00,
+          "representante":{  
+             "id":30,
+             "nome":"VENDEDOR DO ITEM",
+             "documento":"087.345.000-02"
+          },
+          "reservarEstoque":true,
+          "dataEntrega":"01-02-2021",
+          "valorCOFINS":0,
+          "valorICMS":0,
+          "valorICMSST":0,
+          "valorIPI":0,
+          "valorCusto":47.79,
+          "idProduto":5299,
+          "idRepresentante":30,
+          "valorTotal":86.5,
+          "valorDesconto":0.00,
+          "valorPIS":0,
+          "unidade":"UN",
+          "tabelaPrecoId":1,
+          "produto":{  
+             "id":5299,
+             "descricao":"PRODUTO DO ITEM UM",
+             "codigoBarras":"78970859143465",
+             "codigoInterno":"",
+             "codigoSistema":"0001"
+          },
+          "valorDescontoItem":0.00
+       }
+    ],
+    "idProvisao":114016,
+    "parcelas":[  
+       {  
+          "id":118755,
+          "valor":86.5,
+          "dataVencimento":"13-07-2019"
+       }
+    ],
+    "composicaoPagamento":{  
+       "saidaId":61269,
+       "valorChequeVista":0,
+       "valorChequePrazo":0,
+       "idPlanoCrediario":1,
+       "valorDinheiro":0,
+       "valorCrediario":0,
+       "valorTroca":0,
+       "valorAdiantamento":0,
+       "valoresCartao":[  
+          {  
+             "valor":10,
+             "nsu":"005539932"
+          }
+       ],
+       "valoresCartao":[  
+          {  
+             "valor":76.5,
+             "bandeira":"OUTROS",
+             "tipoCartao":"DEBITO",
+             "operadora":"GETNET",
+             "numeroParcelas":1
+          }
+       ],
+       "plano":{  
+          "id":1,
+          "descricao":"A VISTA"
+       }
+    }
+ }
 ```
 
 ### URL de controle de registro integrado
