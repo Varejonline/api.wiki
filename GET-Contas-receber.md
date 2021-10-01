@@ -53,7 +53,10 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
      * **agencia:** número da agência (string)
      * **conta:** número da conta (string)
      * **banco:** número do banco (string)
-  * **cartoes:** detalhes do pagamento em cartão
+  * **pix:** detalhes do pagamento utilizando PIX. Lista de:
+     * **valor:** valor pago em PIX (decimal)
+     * **historico:** Histórico contendo o Número sequencial único do PIX (string)
+  * **cartoes:** detalhes do pagamento em cartão. Lista de:
      * **valor:** valor pago com cartão (decimal)
      * **idNegociacao:** id da [negociação](https://github.com/Varejonline/api/wiki/GET-negociacoes-cartao) do cartão (long)
      * **numParcelas:** número de parcelas utilizada na transação do cartão com a operadora (long)
@@ -220,9 +223,15 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
       "idRenegociacao":0,
       "composicaoValorBaixado":{
          "dinheiro":0,
+         "pix":[
+            {
+               "valor":30.9,
+               "historico":"PIX 000550002"
+            }
+         ],
          "cartoes":[
             {
-               "valor":130.9,
+               "valor":100.00,
                "nsu":"000230002",
                "idNegociacao":30,
                "codAutorizacao":"833204",
@@ -231,9 +240,9 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
                   {
                      "autorizacao":"833204",
                      "nsu":"000230002",
-                     "valorBruto":130.9,
+                     "valorBruto":100.00,
                      "numeroParcela":1,
-                     "valorLiquido":129.19,
+                     "valorLiquido":109.19,
                      "dataVencimento":"24-10-2018",
                      "idParcelaOperadoraCartao":291274
                   }
