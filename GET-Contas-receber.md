@@ -229,7 +229,10 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
          "pix":[
             {
                "valor":30.9,
-               "historico":"PIX 000550002"
+               "historico":"PIX 000550002",
+               "agencia":"3176-1",
+               "banco":"033",
+               "conta":"8732482-5"
             }
          ],
          "cartoes":[
