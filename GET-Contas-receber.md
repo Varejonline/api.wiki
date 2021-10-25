@@ -56,6 +56,9 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
   * **pix:** detalhes do pagamento utilizando PIX. Lista de:
      * **valor:** valor pago em PIX (decimal)
      * **historico:** Histórico contendo o Número sequencial único do PIX (string)
+     * **agencia:** número da agência (string)
+     * **conta:** número da conta (string)
+     * **banco:** número do banco (string)
   * **cartoes:** detalhes do pagamento em cartão. Lista de:
      * **valor:** valor pago com cartão (decimal)
      * **idNegociacao:** id da [negociação](https://github.com/Varejonline/api/wiki/GET-negociacoes-cartao) do cartão (long)
