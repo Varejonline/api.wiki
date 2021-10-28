@@ -47,7 +47,7 @@
 * **unidadesProporcao:** Lista de Unidades Proporcionais da Mercadoria
   * **unidade:** Sigla da unidade proporcional (string)
   * **proporcao:** Proporção da unidade sobre a unidade principal (decimal)
-* **classificacao:** Classificação do produto, que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
+* **classificacao:** Classificação do produto, que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, INSUMO (string)
 * **origem:** número de 0 a 7 que representa a [origem](https://github.com/Varejonline/api/wiki/Origens-de-Mercadoria) do produto segundo a receita federal (long)
 * **fci:** número de controle da Ficha de Conteúdo de Importação. (string)
 * **codigoCest:** Código Especificador da Substituição Tributária. (String)
