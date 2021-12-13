@@ -22,6 +22,7 @@ Envie um JSON no corpo da requisição, contendo:
    * **cep:** CEP do endereco sem máscara (string)
    * **codigoIBGECidade:** código do IBGE da cidade (string) (Não incluir o atributo quando seu conteúdo for vazio)
    * **tipoEndereco:** [Tipo do Endereço](https://github.com/Varejonline/api/wiki/Tipos-de-endereço) (string).
+   * **uf:** sigla em caixa alta da UF do endereço (string)
    * **pais:** [País do Endereço](https://github.com/Varejonline/api/wiki/Paises) (string).
 * **telefones:** lista de telefones do terceiro, contendo:
    * **ddd:** Código do DDD (string)
@@ -100,6 +101,7 @@ _Requisição inválida:_
          "numero":"900",
          "bairro":"CENTRO",
          "cep":"12000111",
+         "uf":"SP",
          "codigoIBGECidade":"3554102",
          "tipoEndereco":"ENDERECO_CORRESPONDENCIA"
       },
@@ -109,6 +111,7 @@ _Requisição inválida:_
          "numero":"1020",
          "bairro":"JD. MARIA",
          "cep":"12600123",
+         "uf":"SP",
          "codigoIBGECidade":"3554102",
          "tipoEndereco":"ENDERECO_SEDE"
       }
