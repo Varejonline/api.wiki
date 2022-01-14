@@ -26,7 +26,7 @@ Envie um JSON no corpo da requisição, contendo:
         * **idNegociacao:** id da negociação do cartão a ser utilizado na baixa (long).
         * **numeroParcelas:** numero de parcelas da negociação de cartão (inteiro)
         * **valor:** valor a ser baixado em cartão (decimal)
-        * **nsu:** nau da transação em cartão (string)
+        * **nsu:** nsu da transação em cartão (string)
         * **codAutorizacao:** código de autorização do pagamento em cartão (string)
     * **adiantamentos:** forma de pagamento em adiantamentos.
         * **idAdiantamento:** id do adiantamento a ser utilizado na baixa (long)
