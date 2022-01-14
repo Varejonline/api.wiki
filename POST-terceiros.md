@@ -33,6 +33,7 @@ Envie um JSON no corpo da requisição, contendo:
    * **ramal:** Número do ramal (string)
    * **tipoTelefone:** CELULAR, RESIDENCIAL, COMERCIAL, RECADO (string)
 * **classes:** lista de [classes](https://github.com/Varejonline/api/wiki/Classes-de-Terceiro) às quais o terceiro pertence.
+* **categoria:** Define a categorização do terceiro no Varejonline (string)
 * **camposCustomizados:** Define os valores da estrutura de [campos customizados](https://github.com/Varejonline/api/wiki/GET-Campos-Customizados) da base.
   * **id:** id do terceiro associado aos valores informados (long)
   * **valoresPrimitivo:** valores dos campos customizados [primitivos](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados)
@@ -140,6 +141,7 @@ _Requisição inválida:_
    "classes":[
       "SOCIO_PROPRIETARIO",
       "FUNCIONARIO"
-   ]
+   ],
+   "categoria": "CLIENTES VIP"
 }
 ```
