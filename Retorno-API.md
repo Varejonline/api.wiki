@@ -69,3 +69,6 @@ _Planos de Pagamento_
 
 _Representantes_
 * **500:** Representante não encontrado.
+
+_Cartão_
+* **600:** Negociação de cartão não encontrada.
