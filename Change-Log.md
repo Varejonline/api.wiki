@@ -1,5 +1,10 @@
 Veja abaixo as últimas alteração da API:
 
+# 20/01/2022
+## [GET notas servico](https://github.com/Varejonline/api/wiki/GET-notas-servico)
+## [GET notas mercadoria](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria)
+Criação de um novo filtro de CFOP
+
 # 29/04/2021
 ## [POST ajuste-estoque](https://github.com/Varejonline/api/wiki/POST-Ajuste-de-estoque)
 Criação de uma nova API de ajuste de estoque
