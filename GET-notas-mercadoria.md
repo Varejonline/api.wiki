@@ -30,7 +30,7 @@
   * **1** retorna apenas registros já marcados como coletados pelo integrador
   * **0** retorna apenas registros não marcados como coletados pelo integrador
 * **[integrador](https://github.com/Varejonline/api/wiki/Controle-de-registros-integrados):** Nome utilizado pelo integrador para registrar o registro como integrado (String)
-* **cfops:** Retorna somente as notas que possuem ao menos um dos cfops informados
+* **cfops:** Retorna somente as notas que possuem ao menos um dos cfops informados (lista numérica separada por virgula)
 
 ### Retorno
 
