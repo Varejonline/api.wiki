@@ -26,8 +26,11 @@
 * **ativa:** indica se a entidade está ativa (boolean)
 * **idEmpresa:** id da [empresa](https://github.com/Varejonline/api/wiki/GET-empresas) à qual a entidade pertence (long)
 * **permiteVendaEstoqueNegativo:** boolean que indica se a entidade permite (true) ou não (false) a venda de produtos sem estoque
-* **grupoEntidade:** nome do grupo em que está a entidade (string)
-* **idGrupoEntidade:** id do grupo em que está a entidade (long)
+* **grupoEntidade:** nome do grupo em que está a entidade (string) `deprecated`
+* **idGrupoEntidade:** id do grupo em que está a entidade (long) `deprecated`
+* **grupos:** lista de grupos que esta entidade pertence. (array)
+   * **id:** id do grupo de entidades
+   * **nome:** nome do grupo de entidades
 
 ### Exemplo
 
@@ -38,32 +41,54 @@
   {
       "id": 1,
       "nome": "Varejonline LTDA",
-      "modalidadeTributacao":"SIMPLES_NACIONAL",
+      "modalidadeTributacao": "SIMPLES_NACIONAL",
       "ativa": true,
-      "idEmpresa":1,
-      "permiteVendaEstoqueNegativo":true,
-      "grupoEntidade":"GE2",
-      "idGrupoEntidade":2
+      "idEmpresa": 1,
+      "permiteVendaEstoqueNegativo": true,
+      "grupoEntidade": "GE2",
+      "idGrupoEntidade": 2,
+      "grupos": [
+            {
+                  "id": 2,
+                  "nome": "GE2"
+            }
+      ]
   },
   {
       "id": 2,
       "nome": "Varejonline (LUCRO ARBITRADO)",
-      "modalidadeTributacao":"LUCRO_ARBITRADO",
+      "modalidadeTributacao": "LUCRO_ARBITRADO",
       "ativa": false,
-      "idEmpresa":1,
-      "permiteVendaEstoqueNegativo":false,
-      "grupoEntidade":"GE2",
-      "idGrupoEntidade":2
+      "idEmpresa": 1,
+      "permiteVendaEstoqueNegativo": false,
+      "grupoEntidade": "GE2",
+      "idGrupoEntidade": 2,
+      "grupos": [
+            {
+                  "id": 2,
+                  "nome": "GE2"
+            }
+      ]
   },
   {
       "id": 3,
       "nome": "Varejonline (LUCRO PRESUMIDO)",
-      "modalidadeTributacao":"LUCRO_PRESUMIDO",
+      "modalidadeTributacao": "LUCRO_PRESUMIDO",
       "ativa": true,
-      "idEmpresa":8,
-      "permiteVendaEstoqueNegativo":true,
+      "idEmpresa": 8,
+      "permiteVendaEstoqueNegativo": true,
       "grupoEntidade":"GE2",
-      "idGrupoEntidade":2
+      "idGrupoEntidade": 2,
+      "grupos": [
+            {
+                  "id": 2,
+                  "nome": "GE2"
+            },
+            {
+                  "id": 3,
+                  "nome": "GE2"
+            },
+      ]
   },
 ]
 ```
