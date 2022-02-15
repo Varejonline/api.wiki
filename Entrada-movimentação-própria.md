@@ -1,6 +1,6 @@
 ### URL
 
-> POST https://integrador.varejonline.com.br/apps/entradas/movimentacao-propria
+> POST https://integrador.varejonline.com.br/apps/api/entradas/movimentacao-propria
 
 ### Parâmetros
 
@@ -46,7 +46,7 @@ Requisição inválida:
 
 ### Exemplo
 
-> POST https://integrador.varejonline.com.br/apps/api/pedidos
+> POST https://integrador.varejonline.com.br/apps/api/saidas/movimentacao-propria
 
 'Content-Type'='application/json'
 ```javascript
