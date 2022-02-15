@@ -1,6 +1,6 @@
 ### URL
 
-> POST https://integrador.varejonline.com.br/apps/saidas/movimentacao-propria
+> POST https://integrador.varejonline.com.br/apps/entradas/movimentacao-propria
 
 ### Parâmetros
 
@@ -51,35 +51,38 @@ Requisição inválida:
 'Content-Type'='application/json'
 ```javascript
 {
+    "fornecedor": 192,
     "entidade": 3,
-    "terceiro": 192,
     "dataEmissao": "04-02-2022",
-    "operacao": 1156,
-    "representante": 6,
-    "custoMedio": false,
-    "custoReferencial": true,
-    "custoInformado": false,
-    "consumidorFinal": false,
-    "vendaPresencial": false,
-    "contaDebito": 6,
+    "dataEntrada": "04-02-2022",
+    "operacao": 1155,
+    "tipoDocumento": 35,
+    "contaCredito": 295,
+    "remessa": null,
     "observacao": "TESTE OBS",
     "itens": [{
             "idProduto": 24,
             "codigoSistema": "",
 			"quantidade": 2,
-            "cstIcms": "99",
-            "baseIcms": 0,
-            "aliquotaIcms": 0,
-            "valorIcms": 0,
-            "cstIpi": "99",
-            "baseIpi": 0,
-            "aliquotaIpi": 0,
-            "valorIpi": 0,
-            "valorTotal": 20.00
+            "valorUnitario": 20.00
         }
     ],
-    "chavesNfeReferencia": [
-        "50220230890507000129550010000000011630351462"
-    ]
+    "pagamento": {
+        "planoPagamento": 1,
+        "contaDebito": 6,
+        "contaCredito": 138,
+        "parcelas": [{
+                "dataVencimento": "04-02-2022",
+                "dataPagamento": "04-02-2022",
+                "valor": 20,
+                "linhaDigitavel": "(string)"
+            }, {
+                "dataVencimento": "04-03-2022",
+                "dataPagamento": "04-03-2022",
+                "valor": 20,
+                "linhaDigitavel": "(string)"
+            }
+        ]
+    }
 }
 ```
