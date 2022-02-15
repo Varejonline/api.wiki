@@ -106,6 +106,8 @@ Operacional
  * [GET representantes](/Varejonline/api/wiki/GET-representantes)
  * [GET atendimentos](/Varejonline/api/wiki/GET-Atendimentos)
  * [GET saidas](/Varejonline/api/wiki/GET-saidas)
+ * [POST entrada movimentação própria](/Varejonline/api/wiki/Entrada-movimentação-própria)
+ * [POST saída movimentação própria](/Varejonline/api/wiki/Saída-movimentação-própria)
  * [GET saldos-liquidos-mercadorias](/Varejonline/api/wiki/GET-saldos-liquidos-mercadorias)
  * [GET saldos-mercadorias](/Varejonline/api/wiki/GET-saldos-mercadorias)
  * [GET servicos](/Varejonline/api/wiki/GET-servicos)
