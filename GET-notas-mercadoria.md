@@ -180,7 +180,7 @@ Estrutura comum para tributos:
             }
          }
       ],
-      "transporte": {
+      "transporte":{
          "modalidade":"EMITENTE",
          "especie":"caixa",
          "numero":"exemplo",
@@ -191,7 +191,7 @@ Estrutura comum para tributos:
          "placaVeiculo":"VUC-1234",
          "pesoBruto":10,
          "pesoLiquido":10,
-         "transportador": {
+         "transportador":{
             "id":999,
             "nome":"Transportadora Exemplo LTDA",
             "documento":"12.123.123/1234-12"
