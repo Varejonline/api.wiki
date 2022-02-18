@@ -87,9 +87,9 @@
    * **pesoBruto:** peso bruto dos produtos em kg (decimal)
    * **pesoLiquido:** peso líquido dos produtos em kg (decimal)
    * **transportador:** dados do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) transportador (objeto complexo)
-      * **id:** id do transportador
-      * **nome:** nome do transportador
-      * **documento:** documento do transportador
+      * **id:** id do transportador (long)
+      * **nome:** nome do transportador (string)
+      * **documento:** documento do transportador (string)
  
 Estrutura comum para tributos:
    * **base:** valor da base de cálculo do tributo (decimal)
