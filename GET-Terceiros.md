@@ -21,7 +21,10 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
   * **dataCriacao** ordenação crescente pela data de criação dos registros
   * **documentoTerceiro** ordenação crescente pelo documento CPF ou CNPJ do terceiro
   * **nome** ordenação crescente pelo nome do terceiro
-
+* **[integrados](https://github.com/Varejonline/api/wiki/Controle-de-registros-integrados):** Filtro de controle de integração de registros (boolean)
+  * **1** retorna apenas registros já marcados como coletados pelo integrador
+  * **0** retorna apenas registros não marcados como coletados pelo integrador
+* **[integrador](https://github.com/Varejonline/api/wiki/Controle-de-registros-integrados):** Nome utilizado pelo integrador para registrar o registro como integrado (String)
 
 ### Retorno
 
@@ -224,3 +227,20 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
    }
 ]
 ```
+
+### URL de controle de registro integrado
+
+> POST https://integrador.varejonline.com.br/apps/api/pedidos/registro/integracao/{integrador}
+
+Onde {integrador} deve ser substituído pelo nome de integrador utilizado no controle de registros integrados
+
+No corpo da mensagem, enviar um array com os ids a serem marcados como integrados pelo integrador: 
+
+```javascript
+{
+    "objectIds": [
+        1,
+        2,
+        ....
+    ]
+}
