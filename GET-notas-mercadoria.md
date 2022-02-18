@@ -75,7 +75,22 @@
    * **sequencia:** número de sequência do item na nota (Long iniciando em 1)
  * **entradas:** lista com os [ids das entradas](https://github.com/Varejonline/api/wiki/GET-entradas) associadas à nota emitida.
  * **saidas:** lista com os [ids das saídas](https://github.com/Varejonline/api/wiki/GET-saidas) associadas à nota emitida.
-
+* **transporte:** dados do transporte (objeto complexo)
+   * **modalidade:** [modalidade](https://github.com/Varejonline/api/wiki/Modalidade-do-frete) do frete (string)
+   * **especie:** tipo de carga (string)
+   * **numero:** a numeração dos volumes transportados (string)
+   * **marca:** a marca dos volumes transportados (string)
+   * **quantidade:** quantidade de volumes transportados (long)
+   * **estadoVeiculo:**  Nome da UF de registro do veículo (string)
+   * **codigoANTT:** código da Agência Nacional de Transportes Terrestres (string)
+   * **placaVeiculo:** placa do veículo transportador (string)
+   * **pesoBruto:** peso bruto dos produtos em kg (decimal)
+   * **pesoLiquido:** peso líquido dos produtos em kg (decimal)
+   * **transportador:** dados do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) transportador (objeto complexo)
+      * **id:** id do transportador
+      * **nome:** nome do transportador
+      * **documento:** documento do transportador
+ 
 Estrutura comum para tributos:
    * **base:** valor da base de cálculo do tributo (decimal)
    * **aliquota:** valor da alíquota aplicada (decimal)
@@ -164,7 +179,24 @@ Estrutura comum para tributos:
                "cst":"10"
             }
          }
-      ]
+      ],
+      "transporte": {
+         "modalidade": "EMITENTE",
+         "especie": "caixa",
+         "numero": "exemplo",
+         "marca": "padrão",
+         "quantidade": 1,
+         "estadoVeiculo": "São Paulo ",
+         "codigoANTT": "exemplo",
+         "placaVeiculo": "VUC-1234",
+         "pesoBruto": 10,
+         "pesoLiquido": 10,
+         "transportador": {
+            "id": 999,
+            "nome": "Transportadora Exemplo LTDA",
+            "documento": "12.123.123/1234-12"
+         }
+      }
    }
 ]
 ```
