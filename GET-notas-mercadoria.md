@@ -181,20 +181,20 @@ Estrutura comum para tributos:
          }
       ],
       "transporte": {
-         "modalidade": "EMITENTE",
-         "especie": "caixa",
-         "numero": "exemplo",
-         "marca": "padrão",
-         "quantidade": 1,
-         "estadoVeiculo": "São Paulo ",
-         "codigoANTT": "exemplo",
-         "placaVeiculo": "VUC-1234",
-         "pesoBruto": 10,
-         "pesoLiquido": 10,
+         "modalidade":"EMITENTE",
+         "especie":"caixa",
+         "numero":"exemplo",
+         "marca":"padrão",
+         "quantidade":1,
+         "estadoVeiculo":"São Paulo ",
+         "codigoANTT":"exemplo",
+         "placaVeiculo":"VUC-1234",
+         "pesoBruto":10,
+         "pesoLiquido":10,
          "transportador": {
-            "id": 999,
-            "nome": "Transportadora Exemplo LTDA",
-            "documento": "12.123.123/1234-12"
+            "id":999,
+            "nome":"Transportadora Exemplo LTDA",
+            "documento":"12.123.123/1234-12"
          }
       }
    }
