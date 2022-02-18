@@ -14,6 +14,9 @@
 * **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 * **terceiro:** [Veja o filtro de Terceiro](https://github.com/Varejonline/api/wiki/Filtro-de-Terceiro)
 * **carregarPagamentos:** indica se "composicaoPagamento" deve ser carregado (boolean)
+* **numeros:** lista de números dos pedidos de venda gerado pelo sistema (string, separada por vírgula)
+* **numeroPedidoCliente:** número do referência do pedido de venda utilizado pelo cliente (string)
+* **idsOrcamentos:** lista de ids de orçamentos. Retorna as saídas associadas aos orçamentos (long, separado por vírgula)
 * **orderBy:** Tipo da ordenação de resultados desejada (string)
   * **id**  ordenação crescente pelo id dos registros (Valor padrão caso não informado)
   * **saida.dataAlteracao** ordenação crescente pela data de alteração dos registros
