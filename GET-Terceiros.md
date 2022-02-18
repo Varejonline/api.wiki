@@ -230,7 +230,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 
 ### URL de controle de registro integrado
 
-> POST https://integrador.varejonline.com.br/apps/api/pedidos/registro/integracao/{integrador}
+> POST https://integrador.varejonline.com.br/apps/api/terceiros/registro/integracao/{integrador}
 
 Onde {integrador} deve ser substituído pelo nome de integrador utilizado no controle de registros integrados
 
