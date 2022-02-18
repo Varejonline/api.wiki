@@ -1,7 +1,7 @@
 Listagem das possíveis modalidades de frete.
 
 <table>
-<tr><th>Tipo</th></tr>
+<tr><th>Modalidade</th></tr>
 <tr><td>EMITENTE</td></tr>
 <tr><td>DESTINATARIO_REMETENTE</td></tr>
 <tr><td>TERCEIRO</td></tr>
