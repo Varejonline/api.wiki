@@ -24,6 +24,8 @@ Durante a operação do sistema, o saldo reservado ficará bloqueado para venda 
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 * **somenteAtivas:** Permite filtrar somente reservas ativas (true) ou todas (false) (Boolean Opcional)
+* **somenteEcommerce:** Permite filtrar somente produtos integráveis no ecommerce (true) ou todos (false) (Boolean Opcional)
+* **somenteMarketplace:** Permite filtrar somente produtos integráveis no marketplace (true) ou todos (false) (Boolean Opcional)
 * **produtos:** lista de ids dos produtos cujos saldos se deseja obter, separados por vírgula. Funciona somente no GET de **busca paginada (1)**.
 
 ### Retorno
