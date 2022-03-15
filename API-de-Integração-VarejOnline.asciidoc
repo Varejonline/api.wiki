@@ -1,4 +1,4 @@
-# API de Integração VarejOnline
+image::https://github.com/Varejonline/api/blob/master/images/Marca-VarejOnline-Principal.png[VarejOnline]
 
 ### Visão da Solução
 
