@@ -12,4 +12,9 @@ Acesse os https://github.com/Varejonline/api/wiki/Cadastro[Tópicos de Inicializ
 ### Sugestões Varejonline
 Confira no menu "Dicas Gerais", os princípios de https://github.com/Varejonline/api/wiki/Paginação-de-resultados[Paginação de Resultados] e https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração[Coleta de Dados Alterados].
 
+### Quem já integra conosco?
+A varejOnline possui parceira com a https://awtp.com.br/monitor-360-varejonline[AWTP], empresa que conta com inúmeras integrações prontas com nosso sistema. Entre em https://awtp.com.br/contato[contato] e utilize uma solução robusta e homologada.
+
+image::https://github.com/Varejonline/api/blob/master/images/awtp.jpeg[Integrações AWTP <> VO]
+
 Acompanhe as https://github.com/Varejonline/api/wiki/Change-Log[mudanças] na API no menu "Atualizações".
