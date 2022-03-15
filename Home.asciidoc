@@ -17,4 +17,5 @@ A varejOnline possui parceira com a https://awtp.com.br/monitor-360-varejonline[
 
 image::https://github.com/Varejonline/api/blob/master/images/awtp.jpeg[Integrações AWTP <> VO]
 
+### Histórico de atualizações
 Acompanhe as https://github.com/Varejonline/api/wiki/Change-Log[mudanças] na API no menu "Atualizações".
