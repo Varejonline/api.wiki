@@ -1,4 +1,4 @@
-# API de Integração Varejonline
+# API de Integração VarejOnline
 
 ### Visão da Solução
 
