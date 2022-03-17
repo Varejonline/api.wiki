@@ -1,5 +1,21 @@
 Veja abaixo as últimas alteração da API:
 
+# 25/02/2022
+## [GET saldos liquidos mercadorias](https://github.com/Varejonline/api/wiki/GET-saldos-liquidos-mercadorias)
+## [GET saldos mercadorias](https://github.com/Varejonline/api/wiki/GET-saldos-mercadorias)
+## [GET Reserva Estoque](https://github.com/Varejonline/api/wiki/GET-Reserva-Estoque)
+Adicionado filtros somenteEcommerce e somenteMarketplace
+
+# 18/02/2022
+## [GET Terceiros](https://github.com/Varejonline/api/wiki/GET-Terceiros)
+Adicionado filtro de integração
+
+## [GET notas mercadoria](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria)
+Adicionado informações de transporte no retorno
+
+## [GET Pedidos](https://github.com/Varejonline/api/wiki/GET-Pedidos)
+Adicionado filtros numeros e numeroPedidoCliente
+
 # 20/01/2022
 ## [GET notas servico](https://github.com/Varejonline/api/wiki/GET-notas-servico)
 ## [GET notas mercadoria](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria)
