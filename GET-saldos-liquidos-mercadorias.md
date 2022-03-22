@@ -23,7 +23,7 @@ O parâmetro **alteradoApos** é **obrigatório**.
 * **estoqueMinimo:** estoque mínimo da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos) (decimal)
 * **estoqueMaximo:** estoque máximo da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos) (decimal)
 * **saldoAtual:** saldo atual da mercadoria no sistema (decimal)
-* **quantidadeEstoqueTransito:** quantidades em processo de recebimento por transferência (decimal)
+* **quantidadeEstoqueTransito:** quantidades em processo de recebimento por transferência (decimal) e pedidos de compras com status diferentes de CANCELADO, ENCERRADO e ATENDIDO
 * **quantidadeReservada:** quantidades reservada (decimal)
 * **produto:** dados do produto envolvido (objeto complexo)
     * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
