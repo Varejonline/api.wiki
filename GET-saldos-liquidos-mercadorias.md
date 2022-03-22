@@ -35,7 +35,6 @@ O parâmetro **alteradoApos** é **obrigatório**.
     * **id:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-Entidades)
     * **nome:** nome da [entidade](https://github.com/Varejonline/api/wiki/GET-Entidades)
     * **documento:** CNPJ da [empresa](https://github.com/Varejonline/api/wiki/GET-Empresas)
-* **quantidade:** quantidade em estoque do produto (decimal)
 
 ### Exemplo
 
