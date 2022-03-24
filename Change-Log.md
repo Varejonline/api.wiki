@@ -1,5 +1,10 @@
 Veja abaixo as últimas alteração da API:
 
+# 24/03/2022
+## [GET Contas Receber](https://github.com/Varejonline/api/wiki/GET-Contas-pagar)
+## [GET Contas Pagar](https://github.com/Varejonline/api/wiki/GET-Contas-receber)
+Adicionado filtro de entidades
+
 # 25/02/2022
 ## [GET saldos liquidos mercadorias](https://github.com/Varejonline/api/wiki/GET-saldos-liquidos-mercadorias)
 ## [GET saldos mercadorias](https://github.com/Varejonline/api/wiki/GET-saldos-mercadorias)
