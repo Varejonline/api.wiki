@@ -6,5 +6,4 @@ Listagem das possíveis operações da conferência de caixa.
 <tr><td>FECHAMENTO</td></tr>
 <tr><td>SANGRIA</td></tr>
 <tr><td>SUPRIMENTO</td></tr>
-<tr><td>VENDA</td></tr>
 </table>
