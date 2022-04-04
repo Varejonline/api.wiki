@@ -39,26 +39,28 @@
 * **statusConferencia:** [status](https://github.com/Varejonline/api/wiki/conferencias-caixa-status) da conferência de caixa (string)
 * **fechamentoCaixa:** informações da operação FECHAMENTO de caixa
   * **observacao:** Observação do fechamento de caixa (string)
-  * **informadoDinheiro:** valor informado em dinheiro (decimal)
-  * **informadoPix:** valor informado em pix (decimal)
-  * **informadoChequePrazo:** valor informado em cheque à prazo (decimal)
-  * **informadoChequeAVista:** valor informado em cheque à vista (decimal)
-  * **informadoCrediario:** valor informado em crediário (decimal)
-  * **informadoCartaoCredito:** valor informado cartão de crédito (decimal)
-  * **informadoCartaoDebito:** valor informado em cartão de débito (decimal)
-  * **informadoCartaoOutros:** valor informado em outros cartões (decimal)
-  * **informadoAdiantamento:** valor informado em adiantamentos (decimal)
-  * **informadoValeTroca:** valor informado em vale troca (decimal)
-  * **calculadoDinheiro:** valor calculado em dinheiro (decimal)
-  * **calculadoPix:** valor calculado em pix (decimal)
-  * **calculadoChequePrazo:** valor calculado em cheque à prazo (decimal)
-  * **calculadoChequeAVista:** valor calculado em cheque à vista (decimal)
-  * **calculadoCrediario:** valor calculado em crediário (decimal)
-  * **calculadoCartaoCredito:** valor calculado cartão de crédito (decimal)
-  * **calculadoCartaoDebito:** valor calculado em cartão de débito (decimal)
-  * **calculadoCartaoOutros:** valor calculado em outros cartões (decimal)
-  * **calculadoAdiantamento:** valor calculado em adiantamentos (decimal)
-  * **calculadoValeTroca:** valor calculado em vale troca (decimal)
+  * **valoresInformados:** valores informados (decimal)
+    * **dinheiro:** valor informado em dinheiro
+    * **pix:** valor informado em pix
+    * **chequePrazo:** valor informado em cheque à prazo
+    * **chequeAVista:** valor informado em cheque à vista 
+    * **crediario:** valor informado em crediário 
+    * **cartaoCredito:** valor informado cartão de crédito 
+    * **cartaoDebito:** valor informado em cartão de débito 
+    * **cartaoOutros:** valor informado em outros cartões 
+    * **adiantamento:** valor informado em adiantamentos 
+    * **valeTroca:** valor informado em vale troca 
+  * **valoresCalculados:** valores calculados (decimal)
+    * **dinheiro:** valor calculado em dinheiro 
+    * **pix:** valor calculado em pix 
+    * **chequePrazo:** valor calculado em cheque à prazo 
+    * **chequeAVista:** valor calculado em cheque à vista 
+    * **crediario:** valor calculado em crediário 
+    * **cartaoCredito:** valor calculado cartão de crédito 
+    * **cartaoDebito:** valor calculado em cartão de débito 
+    * **cartaoOutros:** valor calculado em outros cartões 
+    * **adiantamento:** valor calculado em adiantamentos 
+    * **valeTroca:** valor calculado em vale troca 
 
 
 
@@ -85,26 +87,31 @@
         "instalacao": 1,
         "statusConferencia": "CONFERIDO_AUTOMATICAMENTE",
         "fechamentoCaixa": {
-            "informadoDinheiro": 0,
-            "informadoPix": 0,
-            "informadoChequePrazo": 0,
-            "informadoChequeAVista": 0,
-            "informadoCrediario": 0,
-            "informadoCartaoCredito": 0,
-            "informadoCartaoDebito": 0,
-            "informadoCartaoOutros": 0,
-            "informadoAdiantamento": 0,
-            "informadoValeTroca": 0,
-            "calculadoPix": 0,
-            "calculadoCrediario": 0,
-            "calculadoDinheiro": 0,
-            "calculadoChequePrazo": 0,
-            "calculadoCartaoOutros": 0,
-            "calculadoValeTroca": 0,
-            "calculadoCartaoDebito": 0,
-            "calculadoChequeAVista": 0,
-            "calculadoAdiantamento": 0,
-            "calculadoCartaoCredito": 0
+            "valoresCalculados": {
+                "observacao": "observação de fechamento",
+                "adiantamento": 0,
+                "dinheiro": 0,
+                "pix": 0,
+                "valeTroca": 0,
+                "crediario": 0,
+                "cartaoDebito": 0,
+                "cartaoCredito": 0,
+                "chequeAVista": 0,
+                "chequePrazo": 0,
+                "cartaoOutros": 0
+            },
+            "valoresInformados": {
+                "adiantamento": 0,
+                "dinheiro": 0,
+                "pix": 0,
+                "valeTroca": 0,
+                "crediario": 0,
+                "cartaoDebito": 0,
+                "cartaoCredito": 0,
+                "chequeAVista": 0,
+                "chequePrazo": 0,
+                "cartaoOutros": 0
+            }
         }
  }
 ```
