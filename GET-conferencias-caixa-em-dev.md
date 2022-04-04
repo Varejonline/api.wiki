@@ -9,12 +9,12 @@
 * **entidades:** [Veja como Funciona este Filtro](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
 * **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
-* **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
+* **alteradoApos:** (considera-se o campo dataOperacao) [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 * **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 * **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 * **representantes:** [Veja como Funciona este Filtro](https://github.com/Varejonline/api/wiki/Filtro-de-Representantes) 
 * **instalacoes:**  lista de ids das instalações desejadas, separados por vírgula
-* **operacoes:**  lista de [operações](https://github.com/Varejonline/api/wiki/conferencias-caixa-operacoes) separadas por vírgula
+* **operacoes:**  lista das possíveis operações: ABERTURA, SANGRIA, SUPRIMENTO ou FECHAMENTO. Separadas por vírgula
 
 ### Retorno
 
@@ -34,7 +34,7 @@
   * **nome:** nome do [representante](https://github.com/Varejonline/api/wiki/GET-representantes) (string)
   * **documento:** documento do [representante](https://github.com/Varejonline/api/wiki/GET-representantes) (string)
 * **terminal:** nome do terminal (string)
-* **operacao:** [operação](https://github.com/Varejonline/api/wiki/conferencias-caixa-operacoes) de caixa (string)
+* **operacao:** operação de caixa (ABERTURA, SANGRIA, SUPRIMENTO ou FECHAMENTO) (string)
 * **instalacao:** id da instalação (long)
 * **statusConferencia:** [status](https://github.com/Varejonline/api/wiki/conferencias-caixa-status) da conferência de caixa (string)
 * **fechamentoCaixa:** informações da operação FECHAMENTO de caixa
