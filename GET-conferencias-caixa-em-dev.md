@@ -18,7 +18,7 @@
 
 ### Retorno
 
-* **id:** identificador da saída (long)
+* **id:** identificador da conferência de caixa (long)
 * **dataOperacao:** data em que a operação foi efetuada, no formato dd-mm-aaaa hh:mi:ss (string)
 * **motivo:** motivo das operações SANGRIA ou SUPRIMENTO (string)
 * **observacao:** observação das operações SANGRIA ou SUPRIMENTO (string)
@@ -38,6 +38,7 @@
 * **instalacao:** id da instalação (long)
 * **statusConferencia:** [status](https://github.com/Varejonline/api/wiki/conferencias-caixa-status) da conferência de caixa (string)
 * **fechamentoCaixa:** informações da operação FECHAMENTO de caixa
+  * **observacao:** Observação do fechamento de caixa (string)
   * **informadoDinheiro:** valor informado em dinheiro (decimal)
   * **informadoPix:** valor informado em pix (decimal)
   * **informadoChequePrazo:** valor informado em cheque à prazo (decimal)
