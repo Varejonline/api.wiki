@@ -1,5 +1,10 @@
 Veja abaixo as últimas alteração da API:
 
+# 04/05/2022
+## [GET Empresas](https://github.com/Varejonline/api/wiki/GET-empresas)
+Adicionado campos customizados na api
+
+
 # 24/03/2022
 ## [GET Contas Receber](https://github.com/Varejonline/api/wiki/GET-Contas-pagar)
 ## [GET Contas Pagar](https://github.com/Varejonline/api/wiki/GET-Contas-receber)
