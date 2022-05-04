@@ -16,6 +16,30 @@
 * **documento:** cpf ou cnpj da empresa formatado (string)
 * **ativa:** indica se a empresa está ativa (boolean)
 * **idTerceiro** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) associado com a empresa (long)
+* **camposCustomizados:** Define os valores da estrutura de [campos customizados](https://github.com/Varejonline/api/wiki/GET-Campos-Customizados) da base.
+  * **id:** id do terceiro associado aos valores informados (long)
+  * **valoresPrimitivo:** valores dos campos customizados [primitivos](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados)
+    * **id:** id do campo customizado (long)
+    * **value:** valor do campo customizado (object - varia conforme tipagem do campo)
+    * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string)
+  * **valoresComposicao:** valores dos campos customizados do [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) COMPOSICAO
+    * **id:** id do campo customizado (long)
+    * **valores:** lista de valores primitivos 
+      * **id:** id do campo customizado (long)
+      * **value:** valor do campo customizado (object - varia conforme tipagem do campo)
+      * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string)
+  * **valoresLista:** valores dos campos customizados do [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) LISTA 
+    * **campoId:** id do campo customizado retornado pela lista (long)
+    * **valoresPrimitivo:** lista de valores primitivos 
+      * **id:** id do campo customizado (long)
+      * **value:** valor do campo customizado (object - varia conforme tipagem do campo)
+      * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string)
+    * **valoresComposicao:** valores dos campos customizados do [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) COMPOSICAO
+      * **id:** id do campo customizado (long)
+      * **valores:** lista de valores primitivos 
+        * **id:** id do campo customizado (long)
+        * **value:** valor do campo customizado (object - varia conforme tipagem do campo)
+        * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string)
 
 ### Exemplo
 
