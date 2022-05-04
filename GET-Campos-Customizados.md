@@ -10,7 +10,7 @@ Campos customizados são estruturas de dados dinâmicas, parametrizadas pelo cli
 
 ### Parâmetros
 
-* **telacustomizavel:** Tipo de tela para qual os campos foram configurados (Obrigatório) (Opções: CADASTRO_TERCEIRO)
+* **telacustomizavel:** Tipo de tela para qual os campos foram configurados (Obrigatório) (Opções: CADASTRO_TERCEIRO, CADASTRO_EMPRESA)
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 
 ### Retorno
