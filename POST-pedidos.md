@@ -48,7 +48,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **transporte:** dados de transporte
   * **modalidade:** modalidade do transporte (EMITENTE, DESTINATARIO_REMETENTE, TERCEIRO, PROPRIO_REMETENTE, PROPRIO_DESTINATARIO)
   * **transportador:**
-    * **id:** id do [intermediador](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
+    * **id:** id do [transportador](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
     * **documento:** documento do transportador (string)
   * **codigoANTT:** Código ANTT do transporte (string)
   * **placaVeiculo:** Placa do veiculo de transporte (string)
