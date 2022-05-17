@@ -15,8 +15,9 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
 * **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 * **filtrarDataPor:** especifica qual data será analizada pelos parâmetros desde e até. Este parâmetro é opcional, e pode receber os valores "dataVencimento", "dataEmissao" ou "dataBaixa". Se não for especificado o parâmetro com nenhum desses valores, por padrão o filtro desde a até será aplicado à data de vencimento da conta a pagar.
-* **idProvisao:** id da provisão associada às parcelas buscadas.
+* **idProvisao:** Lista de ids de das provisões associadas às parcelas buscadas, separados por vírgula.
 * **documentoTerceiro:** Filtra apenas parcelas associadas ao [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) do CPF ou CNPJ informado.
+* **idLancamentoPadrao:** Lista de ids de [lançamentos padrões](https://github.com/Varejonline/api/wiki/GET-lancamentos-padroes) desejados, separados por vírgula.
 
 
 ### Retorno
@@ -41,16 +42,17 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
 * **dataBaixa:** data em que foi dada a baixa da conta (string)
 * **composicaoValorBaixado:** mostra como o pagamento foi dividido entre cartão, cheque, dinheiro ou outras formas de pagamento
    * **dinheiro:** valor pago em dinheiro (decimal)
-   * **cheque:** valor pago em cheque(decimal)
-   * **cartao:** valor pago em cartão(decimal)
-   * **renegociacao:** valor baixado com renegociação(decimal) 
-   * **saldoDevedor:** valor de saldo devedor(decimal) 
-   * **baixaContabil:** valor baixado como baixa contábil(decimal) 
-   * **adiantamentoRecebido:** valor baixado com adiantamentos(decimal)
+   * **cheque:** valor pago em cheque (decimal)
+   * **cartao:** valor pago em cartão (decimal)
+   * **renegociacao:** valor baixado com renegociação (decimal) 
+   * **saldoDevedor:** valor de saldo devedor (decimal) 
+   * **baixaContabil:** valor baixado como baixa contábil (decimal) 
+   * **adiantamentoRecebido:** valor baixado com adiantamentos (decimal)
 * **contaContabilCredito:** conta contabil que indica o pagamento da conta no passivo da empresa
 * **classificacoesContabeis:** classificações contábeis que indicam como a conta a pagar está distribuida nas despesas ou custos da empresa.
-   * **contaContabil:** conta contabil onde foi lançado a despesa/custo(string)
-   * **porcentagemApropriada:** porcentagem da conta a pagar a ser apropriado na conta contábil(string)
+   * **contaContabil:** conta contabil onde foi lançado a despesa/custo (string)
+   * **porcentagemApropriada:** porcentagem da conta a pagar a ser apropriado na conta contábil (string)
+   * **idLancamentoPadrao:** id do lançamento padrão associado à parcela (long)
 ### Exemplo
 
 > GET https://integrador.varejonline.com.br/apps/api/contas-pagar
@@ -110,6 +112,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
       "numeroDocumento":"248",
       "tipoDocumento":"NOTA FISCAL",
       "baixada":false,
+      "idLancamentoPadrao":1,
       "contaContabilCredito":"22601 - CONTAS A PAGAR DIVERSAS",
       "classificacoesContabeis":[
          {
