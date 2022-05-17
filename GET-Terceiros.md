@@ -84,7 +84,35 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
         * **id:** id do campo customizado (long)
         * **value:** valor do campo customizado (object - varia conforme tipagem do campo)
         * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string)
-
+* **origem:** origem da venda (ECOMMERCE, MARKETPLACE, LOJA_FISICA) (string)
+* **tipo:** tipo da venda (NORMAL, SHIP_FROM_STORE, CLICK_COLLECT) (string)
+* **statusVenda:** status da venda (PENDENTE, RECUSADO, CANCELADO, PREPARACAO, AGUARDANDO_ENTREGA, FINALIZADO) (string)
+* **intermediador:** intermediador da venda (informar id ou documento)
+  * **id:** id do [intermediador](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
+  * **documento:** documento do intermediador (string)
+* **transporte:** dados de transporte
+  * **modalidade:** modalidade do transporte (EMITENTE, DESTINATARIO_REMETENTE, TERCEIRO, PROPRIO_REMETENTE, PROPRIO_DESTINATARIO)
+  * **transportador:**
+    * **id:** id do [transportador](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
+    * **documento:** documento do transportador (string)
+  * **codigoANTT:** Código ANTT do transporte (string)
+  * **placaVeiculo:** Placa do veiculo de transporte (string)
+  * **estadoVeiculo:** Sigla do estado do veiculo de transporte (string)
+  * **especie:** espécie do volume transportado
+  * **marca:** marca do volume transportado (decimal)
+  * **numero:** número do volume transportado (decimal)
+  * **pesoBruto:** peso bruto transportado (decimal)
+  * **pesoLiquido:** peso líquido transportado  (decimal)
+* **enderecoEntrega:** dados do endereço de entrega
+   * **logradouro:** nome do logradouro (string)
+   * **numero:** número do endereço (string)
+   * **bairro:** bairro do endereço (string)
+   * **complemento:** complemento do endereço (string)
+   * **cep:** CEP do endereço sem máscara (string)
+   * **cidade:** Nome da cidade (string)
+   * **uf:** Sigla do estado (string)
+   * **receptorEntrega:** Nome da pessoa que receberá a entrega (string)
+   * **receptorEntregaDocumento:** Documento da pessoa que receberá a entrega (string)
 ### Exemplo
 
 > GET https://integrador.varejonline.com.br/apps/api/terceiros?classes=PRESTADOR_SERVICO,CLIENTE
