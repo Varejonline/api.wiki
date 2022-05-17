@@ -1,5 +1,15 @@
 Veja abaixo as últimas alteração da API:
 
+# 17/05/2022
+## [POST Pedidos](https://github.com/Varejonline/api/wiki/POST-pedidos)
+Recepção de novas informações: origem da venda, tipo da venda, forma de pagamento da venda, Cnpj da loja, endereço de entrega, intermediador da venda e dados de transporte.
+## [GET Pedidos](https://github.com/Varejonline/api/wiki/GET-pedidos)
+Novos campos na api: status da venda, origem da venda, tipo da venda, forma de pagamento da venda, endereço de entrega, intermediador da venda e dados de transporte.
+## [POST Orcamentos](https://github.com/Varejonline/api/wiki/POST-orcamentos)
+Recepção de novas informações: origem da venda, tipo da venda, cnpj da loja, endereço de entrega, intermediador da venda e dados de transporte.
+## [GET Orcamentos](https://github.com/Varejonline/api/wiki/GET-orcamentos)
+Novos campos na api: origem da venda, tipo da venda, endereço de entrega, intermediador da venda e dados de transporte.
+
 # 04/05/2022
 ## [GET Empresas](https://github.com/Varejonline/api/wiki/GET-empresas)
 Adicionado campos customizados na api
