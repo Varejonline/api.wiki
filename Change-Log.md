@@ -9,6 +9,10 @@ Novos campos na api: status da venda, origem da venda, tipo da venda, forma de p
 Recepção de novas informações: origem da venda, tipo da venda, cnpj da loja, endereço de entrega, intermediador da venda e dados de transporte.
 ## [GET Orcamentos](https://github.com/Varejonline/api/wiki/GET-orcamentos)
 Novos campos na api: origem da venda, tipo da venda, endereço de entrega, intermediador da venda e dados de transporte.
+## [GET Contas Pagar](https://github.com/Varejonline/api/wiki/GET-Contas-pagar)
+## [GET Contas Receber](https://github.com/Varejonline/api/wiki/GET-Contas-receber)
+Novo filtro: idLancamentoPadrao
+Novo campo no retorno: idLancamentoPadrao
 
 # 04/05/2022
 ## [GET Empresas](https://github.com/Varejonline/api/wiki/GET-empresas)
