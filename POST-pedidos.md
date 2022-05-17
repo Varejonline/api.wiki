@@ -38,6 +38,77 @@ Envie um JSON no corpo da requisição, contendo:
   * **valorDesconto:** valor de desconto do serviço (decimal)
   * **valorUnitario:** valor unitário do serviço antes de ser aplicado desconto (decimal)
 
+* **emitirNotaFiscal:** indica se a emissão da nota será feita automáticamente (boolean opcional)
+* **origem:** origem da venda (ECOMMERCE, MARKETPLACE, LOJA_FISICA) (string opcional)
+* **tipo:** tipo da venda (NORMAL, SHIP_FROM_STORE, CLICK_COLLECT) (string opcional)
+* **cnpj:** cnpj da loja que receberá o pedido (long)
+* **intermediador:** intermediador da venda (informar id ou documento) (opcional)
+  * **id:** id do [intermediador](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
+  * **documento:** documento do intermediador (string)
+* **transporte:** dados de transporte
+  * **modalidade:** modalidade do transporte (EMITENTE, DESTINATARIO_REMETENTE, TERCEIRO, PROPRIO_REMETENTE, PROPRIO_DESTINATARIO)
+  * **transportador:**
+    * **id:** id do [intermediador](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
+    * **documento:** documento do transportador (string)
+  * **codigoANTT:** Código ANTT do transporte (string)
+  * **placaVeiculo:** Placa do veiculo de transporte (string)
+  * **estadoVeiculo:** Sigla do estado do veiculo de transporte (string)
+  * **especie:** espécie do volume transportado
+  * **marca:** marca do volume transportado (decimal)
+  * **numero:** número do volume transportado (decimal)
+  * **pesoBruto:** peso bruto transportado (decimal)
+  * **pesoLiquido:** peso líquido transportado  (decimal)
+* **enderecoEntrega:** dados do endereço de entrega
+   * **logradouro:** nome do logradouro (string)
+   * **numero:** número do endereço (string)
+   * **bairro:** bairro do endereço (string)
+   * **complemento:** complemento do endereço (string)
+   * **cep:** CEP do endereço sem máscara (string)
+   * **cidade:** Nome da cidade (string)
+   * **uf:** Sigla do estado (string)
+   * **receptorEntrega:** Nome da pessoa que receberá a entrega (string)
+   * **receptorEntregaDocumento:** Documento da pessoa que receberá a entrega (string)
+* **pagamento:** dados de pagamento
+  * **valorDinheiro:** valor pago em dinheiro (decimal)
+  * **cartoes:** lista de valores pagos em cartões
+    * **valor:** valor da transação (decimal)
+    * **autorizacao:** número de autorização da transação
+    * **quantidadeParcelas:** quantidade de parcelas da transação
+    * **nsu:** NSU da transação
+    * **negociacao:** id da [negociacao](https://github.com/Varejonline/api/wiki/GET-negociacoes-cartao) (obrigatório se não informados algum dos seguintes campos: operadoraNome, bandeiraNome, tipo e parcelamento)
+    * **operadoraNome:** nome da operadora de cartão (obrigatório se não informado o campo negociacao)
+    * **bandeiraNome:** nome da bandeira do cartão (obrigatório se não informado o campo negociacao)
+    * **tipo:** tipo da bandeira do cartão (obrigatório se não informado o campo negociacao)
+    * **parcelamento:** tipo do parcelamento (SEM_PARCELAMENTO, PARCELAMENTO_LOJISTA, PARCELAMENTO_OPERADORA) (obrigatório se não informado o campo negociacao)
+  * **cheques:** lista de cheques
+    * **titular:** id do [titular](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
+    * **banco:** Número do banco (long)
+    * **agencia:** Número da agencia (string)
+    * **conta:** Número da conta (long)
+    * **numero:** Número do cheque (long)
+    * **valor:** Valor do cheque (decimal)
+    * **vencimento:** Data de vencimento do cheque (string dd-MM-yyyy)
+  * **vales:** lista de vales trocas
+    * **numero:** Número do vale(long)
+    * **valor:** Valor utilizado do vale(decimal)
+  * **adiantamentos:** lista de adiantamentos
+    * **numero:** id do [adiantamento](https://github.com/Varejonline/api/wiki/GET-adiantamentos-recebidos) (long)
+    * **valor:** Valor utilizado do adiantamento(decimal)
+  * **crediario:** dados para geração de crediario
+    * **id** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET%20planos-pagamento) utilizado (long).
+    * **valor:** Valor utilizado do adiantamento(decimal)
+    * **valorAcrescimo:** Valor utilizado do adiantamento (decimal)
+    * **parcelas:** lista de parcelas do plano
+      * **numero:** Número sequencia da parcela do crediário (long)
+      * **valor:** valor da parcela (decimal)
+      * **vencimento:** data de vencimento da parcela (string dd-MM-yyyy)
+      > Atenção: no caso de venda com crediario com entrada, o valor total do crediario deve ser igual ao valor total da venda e o valor da primeira parcela deve ser igual ou superior à somatória das outras formas de pagamento, os valores de pagamento contidos nos outros campos de pagamentos serão abatidos da primeira parcela do crediário.
+  * **boletos:** dados para geração de crediario
+    * **valor** valor da parcela (decimal)
+    * **identificacao** identificação interna para obtenção do boleto posteriormente (string)(sugestão: utilizar cód. de barra)
+    * **dataVencimento** data de vencimento do boleto (string dd-MM-yyyy)
+    * **dataPagamento** data de pagamento do boleto (string dd-MM-yyyy)
+    * **codigoConta** código da [conta](https://github.com/Varejonline/api/wiki/GET-contas-disponibilidade) na qual o boleto será vínculado (string)
 
 ### Retorno
 
