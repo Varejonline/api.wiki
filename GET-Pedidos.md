@@ -140,6 +140,36 @@
 * **valeTrocasUtilizados:** lista de valores de vale trocas utilizados no pagamento do pedido
   * **valorUtilizado:** valor utilizado no pagamento (decimal)
 
+* **origem:** origem da venda (ECOMMERCE, MARKETPLACE, LOJA_FISICA) (string)
+* **tipo:** tipo da venda (NORMAL, SHIP_FROM_STORE, CLICK_COLLECT) (string)
+* **statusVenda:** status da venda (PENDENTE, RECUSADO, CANCELADO, PREPARACAO, AGUARDANDO_ENTREGA, FINALIZADO) (string)
+* **intermediador:** intermediador da venda (informar id ou documento)
+  * **id:** id do [intermediador](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
+  * **documento:** documento do intermediador (string)
+* **transporte:** dados de transporte
+  * **modalidade:** modalidade do transporte (EMITENTE, DESTINATARIO_REMETENTE, TERCEIRO, PROPRIO_REMETENTE, PROPRIO_DESTINATARIO)
+  * **transportador:**
+    * **id:** id do [transportador](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
+    * **documento:** documento do transportador (string)
+  * **codigoANTT:** Código ANTT do transporte (string)
+  * **placaVeiculo:** Placa do veiculo de transporte (string)
+  * **estadoVeiculo:** Sigla do estado do veiculo de transporte (string)
+  * **especie:** espécie do volume transportado
+  * **marca:** marca do volume transportado (decimal)
+  * **numero:** número do volume transportado (decimal)
+  * **pesoBruto:** peso bruto transportado (decimal)
+  * **pesoLiquido:** peso líquido transportado  (decimal)
+* **enderecoEntrega:** dados do endereço de entrega
+   * **logradouro:** nome do logradouro (string)
+   * **numero:** número do endereço (string)
+   * **bairro:** bairro do endereço (string)
+   * **complemento:** complemento do endereço (string)
+   * **cep:** CEP do endereço sem máscara (string)
+   * **cidade:** Nome da cidade (string)
+   * **uf:** Sigla do estado (string)
+   * **receptorEntrega:** Nome da pessoa que receberá a entrega (string)
+   * **receptorEntregaDocumento:** Documento da pessoa que receberá a entrega (string)
+
 ### Observações Importantes
 
 As parcelas do pedido só são geradas após a conferência de caixa, ou seja, as parcelas só serão retornadas no endpoint quando o statusConferencia for 'CONCLUIDO' ou 'CONFERIDO_AUTOMATICAMENTE'.
@@ -257,6 +287,40 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
           "id":1,
           "descricao":"A VISTA"
        }
+    },
+    "statusVenda": "FINALIZADO",
+    "origem": "MARKETPLACE",
+    "tipo": "NORMAL",
+    "enderecoEntrega": {
+        "logradouro": "Rua iririu",
+        "numero": "1777",
+        "complemento": "Em cima do bradesco",
+        "bairro": "Iririu",
+        "cep": "89227-000",
+        "cidade": "Joinville",
+        "uf": "SC",
+        "receptorEntrega": "Maria",
+        "receptorEntregaDocumento": "000.000.000-00"
+    },
+    "intermediador": {
+        "id": 1,
+        "documento": "00.000.000/0001-00"
+    },
+    "transporte": {
+        "modalidade": "EMITENTE",
+        "transportador": {
+            "id": 1,
+            "documento": "00.000.000/0001-00"
+        },
+        "codigoANTT": "ABC1777",
+        "placaVeiculo": "AFE8B87",
+        "estadoVeiculo": "SC",
+        "quantidade": "2",
+        "especie": "CAIXA",
+        "marca": "ASD",
+        "numero": "23",
+        "pesoBruto": 50,
+        "pesoLiquido": 40
     }
  }
 ```
