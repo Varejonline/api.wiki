@@ -65,72 +65,135 @@
 * **vendaConsumidorFinal:** indicador de orçamento para cliente final (boolean)
 * **reservarEstoque:** boolean indicando se o orçamento possui [reservas de estoque](https://github.com/Varejonline/api/wiki/GET-Reserva-Estoque)
 
+* **origem:** origem da venda (ECOMMERCE, MARKETPLACE, LOJA_FISICA) (string)
+* **tipo:** tipo da venda (NORMAL, SHIP_FROM_STORE, CLICK_COLLECT) (string)
+* **statusVenda:** status da venda (PENDENTE, RECUSADO, CANCELADO, PREPARACAO, AGUARDANDO_ENTREGA, FINALIZADO) (string)
+* **intermediador:** intermediador da venda (informar id ou documento)
+  * **id:** id do [intermediador](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
+  * **documento:** documento do intermediador (string)
+* **transporte:** dados de transporte
+  * **modalidade:** modalidade do transporte (EMITENTE, DESTINATARIO_REMETENTE, TERCEIRO, PROPRIO_REMETENTE, PROPRIO_DESTINATARIO)
+  * **transportador:**
+    * **id:** id do [transportador](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
+    * **documento:** documento do transportador (string)
+  * **codigoANTT:** Código ANTT do transporte (string)
+  * **placaVeiculo:** Placa do veiculo de transporte (string)
+  * **estadoVeiculo:** Sigla do estado do veiculo de transporte (string)
+  * **especie:** espécie do volume transportado
+  * **marca:** marca do volume transportado (decimal)
+  * **numero:** número do volume transportado (decimal)
+  * **pesoBruto:** peso bruto transportado (decimal)
+  * **pesoLiquido:** peso líquido transportado  (decimal)
+* **enderecoEntrega:** dados do endereço de entrega
+   * **logradouro:** nome do logradouro (string)
+   * **numero:** número do endereço (string)
+   * **bairro:** bairro do endereço (string)
+   * **complemento:** complemento do endereço (string)
+   * **cep:** CEP do endereço sem máscara (string)
+   * **cidade:** Nome da cidade (string)
+   * **uf:** Sigla do estado (string)
+   * **receptorEntrega:** Nome da pessoa que receberá a entrega (string)
+   * **receptorEntregaDocumento:** Documento da pessoa que receberá a entrega (string)
 ### Exemplo
 
 > GET https://integrador.varejonline.com.br/apps/api/orcamentos
 
 ```javascript
 [
-   { 
-      "dataAlteracao" : "19-05-2014",
-      "dataEmissao" : "19-05-2014",
-      "dataValidade" : "03-06-2014",
-      "id" : 192,
-      "status" : "VIROU_PEDIDO",
-      "idSaida" : 79,
-      "idPedido":464,
-      "idEntidade" : 1,
-      "plano" : { 
-          "id": 1,
-          "descricao": "A VISTA" 
-      },
-      "representante" : { 
-          "id": 1,
-          "nome": "ANA MARIA",
-          "documento": "051.265.098-34" 
-      },
-      "idTerceiro" : 2,
-      "documentoTerceiro" : "88.559.252/0001-04",
-      "itens" : [ 
-          { 
-            "id" : 1002,
+{
+    "dataAlteracao": "19-05-2014",
+    "dataEmissao": "19-05-2014",
+    "dataValidade": "03-06-2014",
+    "id": 192,
+    "status": "VIROU_PEDIDO",
+    "idSaida": 79,
+    "idPedido": 464,
+    "idEntidade": 1,
+    "plano": {
+        "id": 1,
+        "descricao": "A VISTA"
+    },
+    "representante": {
+        "id": 1,
+        "nome": "ANA MARIA",
+        "documento": "051.265.098-34"
+    },
+    "idTerceiro": 2,
+    "documentoTerceiro": "88.559.252/0001-04",
+    "itens": [
+        {
+            "id": 1002,
             "produto": {
-                 "id" : 245,
-                 "descricao":"BLUSA MALHA PRETA GG",
-                 "codigoSistema":"0001.0001",
-                 "codigoInterno":"",
-                 "codigoBarras":""
+                "id": 245,
+                "descricao": "BLUSA MALHA PRETA GG",
+                "codigoSistema": "0001.0001",
+                "codigoInterno": "",
+                "codigoBarras": ""
             },
-            "quantidade" : 8,
+            "quantidade": 8,
             "tabelaPrecoId": 1,
-            "valorUnitario" : 10,
-            "valorDesconto" : 1,
-            "ordem" : 1
-          } 
-      ],
-      "servicos" : [ 
-          { 
-            "id" : 1003,
+            "valorUnitario": 10,
+            "valorDesconto": 1,
+            "ordem": 1
+        }
+    ],
+    "servicos": [
+        {
+            "id": 1003,
             "serviço": {
-                 "id" : 15,
-                 "descricao":"Limpeza de artefatos",
-                 "codigoSistema":"S099.0003"
+                "id": 15,
+                "descricao": "Limpeza de artefatos",
+                "codigoSistema": "S099.0003"
             },
-            "quantidade" : 1,
-            "valorUnitario" : 5,
-            "valorDesconto" : 0,
-            "ordem" : 2,
-            "tabelaPrecoId" : 1
-          } 
-      ],
-      "numeroOrcamento" : "1-1212",
-      "numeroPedidoCliente" : "111-12",
-      "observacao" : "Entrar em contato pelo tel: XXXXXXX",
-      "valorFrete" : 2,
-      "valorOutros" : 4,
-      "valorSeguro" : 6,
-      "vendaConsumidorFinal" : true,
-      "reservarEstoque":false
-   }
+            "quantidade": 1,
+            "valorUnitario": 5,
+            "valorDesconto": 0,
+            "ordem": 2,
+            "tabelaPrecoId": 1
+        }
+    ],
+    "numeroOrcamento": "1-1212",
+    "numeroPedidoCliente": "111-12",
+    "observacao": "Entrar em contato pelo tel: XXXXXXX",
+    "valorFrete": 2,
+    "valorOutros": 4,
+    "valorSeguro": 6,
+    "vendaConsumidorFinal": true,
+    "reservarEstoque": false,
+    "statusVenda": "FINALIZADO",
+    "origem": "MARKETPLACE",
+    "tipo": "NORMAL",
+    "enderecoEntrega": {
+        "logradouro": "Rua iririu",
+        "numero": "1777",
+        "complemento": "Em cima do bradesco",
+        "bairro": "Iririu",
+        "cep": "89227-000",
+        "cidade": "Joinville",
+        "uf": "SC",
+        "receptorEntrega": "Maria",
+        "receptorEntregaDocumento": "000.000.000-00"
+    },
+    "intermediador": {
+        "id": 1,
+        "documento": "00.000.000/0001-00"
+    },
+    "transporte": {
+        "modalidade": "EMITENTE",
+        "transportador": {
+            "id": 1,
+            "documento": "00.000.000/0001-00"
+        },
+        "codigoANTT": "ABC1777",
+        "placaVeiculo": "AFE8B87",
+        "estadoVeiculo": "SC",
+        "quantidade": "2",
+        "especie": "CAIXA",
+        "marca": "ASD",
+        "numero": "23",
+        "pesoBruto": 50,
+        "pesoLiquido": 40
+    }
+}
 ]
 ```
