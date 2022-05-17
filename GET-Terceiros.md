@@ -252,7 +252,41 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
         ],
         "valoresComposicao": []
       }
-   }
+   },
+    "statusVenda": "FINALIZADO",
+    "origem": "MARKETPLACE",
+    "tipo": "NORMAL",
+    "enderecoEntrega": {
+        "logradouro": "Rua iririu",
+        "numero": "1777",
+        "complemento": "Em cima do bradesco",
+        "bairro": "Iririu",
+        "cep": "89227-000",
+        "cidade": "Joinville",
+        "uf": "SC",
+        "receptorEntrega": "Maria",
+        "receptorEntregaDocumento": "000.000.000-00"
+    },
+    "intermediador": {
+        "id": 1,
+        "documento": "00.000.000/0001-00"
+    },
+    "transporte": {
+        "modalidade": "EMITENTE",
+        "transportador": {
+            "id": 1,
+            "documento": "00.000.000/0001-00"
+        },
+        "codigoANTT": "ABC1777",
+        "placaVeiculo": "AFE8B87",
+        "estadoVeiculo": "SC",
+        "quantidade": "2",
+        "especie": "CAIXA",
+        "marca": "ASD",
+        "numero": "23",
+        "pesoBruto": 50,
+        "pesoLiquido": 40
+    }
 ]
 ```
 
