@@ -38,6 +38,36 @@ Envie um JSON no corpo da requisição, contendo:
 * **vendaConsumidorFinal:** indica se o orçamento é para consumidor final (boolean obrigatório)
 * **reservarEstoque:** indica se deverá ser criado uma reserva de estoque para os itens do orçamento (boolean opcional).
 
+* **origem:** origem da venda (ECOMMERCE, MARKETPLACE, LOJA_FISICA) (string opcional)
+* **tipo:** tipo da venda (NORMAL, SHIP_FROM_STORE, CLICK_COLLECT) (string opcional)
+* **cnpj:** cnpj da loja que receberá o pedido (long)
+* **intermediador:** intermediador da venda (informar id ou documento) (opcional)
+  * **id:** id do [intermediador](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
+  * **documento:** documento do intermediador (string)
+* **transporte:** dados de transporte
+  * **modalidade:** modalidade do transporte (EMITENTE, DESTINATARIO_REMETENTE, TERCEIRO, PROPRIO_REMETENTE, PROPRIO_DESTINATARIO)
+  * **transportador:**
+    * **id:** id do [transportador](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
+    * **documento:** documento do transportador (string)
+  * **codigoANTT:** Código ANTT do transporte (string)
+  * **placaVeiculo:** Placa do veiculo de transporte (string)
+  * **estadoVeiculo:** Sigla do estado do veiculo de transporte (string)
+  * **especie:** espécie do volume transportado
+  * **marca:** marca do volume transportado (decimal)
+  * **numero:** número do volume transportado (decimal)
+  * **pesoBruto:** peso bruto transportado (decimal)
+  * **pesoLiquido:** peso líquido transportado  (decimal)
+* **enderecoEntrega:** dados do endereço de entrega
+   * **logradouro:** nome do logradouro (string)
+   * **numero:** número do endereço (string)
+   * **bairro:** bairro do endereço (string)
+   * **complemento:** complemento do endereço (string)
+   * **cep:** CEP do endereço sem máscara (string)
+   * **cidade:** Nome da cidade (string)
+   * **uf:** Sigla do estado (string)
+   * **receptorEntrega:** Nome da pessoa que receberá a entrega (string)
+   * **receptorEntregaDocumento:** Documento da pessoa que receberá a entrega (string)
+
 ### Retorno
 
 Retorna um Json com informações do resultado da operação realizada, contendo:
