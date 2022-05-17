@@ -17,7 +17,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
 * **filtrarDataPor:** especifica qual data será analizada pelos parâmetros desde e até. Este parâmetro é opcional, e pode receber os valores "dataVencimento", "dataEmissao" ou "dataBaixa". Se não for especificado o parâmetro com nenhum desses valores, por padrão o filtro desde a até será aplicado à data de vencimento da conta a pagar.
 * **idProvisao:** Lista de ids de das provisões associadas às parcelas buscadas, separados por vírgula.
 * **documentoTerceiro:** Filtra apenas parcelas associadas ao [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) do CPF ou CNPJ informado.
-* **idLancamentoPadrao:** Lista de ids de [lançamentos padrões](https://github.com/Varejonline/api/wiki/GET-lancamentos-padroes) desejados, separados por vírgula.
+* **idLancamentoPadrao:** Lista de ids de [lançamentos padrões](https://github.com/Varejonline/api/wiki/GET-lancamentos-padroes) desejados associados às parcelas, separados por vírgula.
 
 
 ### Retorno
