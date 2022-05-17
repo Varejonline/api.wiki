@@ -159,7 +159,6 @@
     "valorSeguro": 6,
     "vendaConsumidorFinal": true,
     "reservarEstoque": false,
-    "statusVenda": "FINALIZADO",
     "origem": "MARKETPLACE",
     "tipo": "NORMAL",
     "enderecoEntrega": {
