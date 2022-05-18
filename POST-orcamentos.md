@@ -7,7 +7,8 @@
 Envie um JSON no corpo da requisição, contendo:
 
 * **validade:** dias de validade para o vencimento do orçamento (long obrigatório)
-* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long obrigatório)
+* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long obrigatório) (obrigatório se não informado o campo cnpj)
+* **cnpj:** cnpj da loja que receberá o pedido (long)  (obrigatório se não informado o campo idEntidade)
 * **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (long obrigatório)
 * **itens:** lista de itens do orçamento, contendo:
    * **produto:** (obrigatório se existir itens)
@@ -40,7 +41,6 @@ Envie um JSON no corpo da requisição, contendo:
 
 * **origem:** origem da venda (ECOMMERCE, MARKETPLACE, LOJA_FISICA) (string opcional)
 * **tipo:** tipo da venda (NORMAL, SHIP_FROM_STORE, CLICK_COLLECT) (string opcional)
-* **cnpj:** cnpj da loja que receberá o pedido (long)
 * **intermediador:** intermediador da venda (informar id ou documento) (opcional)
   * **id:** id do [intermediador](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
   * **documento:** documento do intermediador (string)
