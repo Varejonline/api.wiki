@@ -9,7 +9,8 @@ Envie um JSON no corpo da requisição, contendo:
 * **numeroPedidoCliente:** número do referência do pedido de venda utilizado pelo cliente (string) (opcional)
 * **data:** data de criação do pedido (string dd-MM-yyyy)
 * **horario:** horário de criação do pedido, no formato hh:mm:ss (string)
-* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long)
+* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long) (obrigatório se não informado o campo cnpj)
+* **cnpj:** cnpj da loja que receberá o pedido (long)  (obrigatório se não informado o campo idEntidade)
 * **plano:** (Informar o id e/ou descrição do plano) 
   * **id** do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET%20planos-pagamento) utilizado (long).
   * **descricao** do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET%20planos-pagamento) utilizado (string).
@@ -41,7 +42,6 @@ Envie um JSON no corpo da requisição, contendo:
 * **emitirNotaFiscal:** indica se a emissão da nota será feita automáticamente (boolean opcional)
 * **origem:** origem da venda (ECOMMERCE, MARKETPLACE, LOJA_FISICA) (string opcional)
 * **tipo:** tipo da venda (NORMAL, SHIP_FROM_STORE, CLICK_COLLECT) (string opcional)
-* **cnpj:** cnpj da loja que receberá o pedido (long)
 * **intermediador:** intermediador da venda (informar id ou documento) (opcional)
   * **id:** id do [intermediador](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
   * **documento:** documento do intermediador (string)
