@@ -21,7 +21,8 @@
 * **id:** identificador da conferência de caixa (long)
 * **dataOperacao:** data em que a operação foi efetuada, no formato dd-mm-aaaa hh:mi:ss (string)
 * **motivo:** motivo das operações SANGRIA ou SUPRIMENTO (string)
-* **observacao:** observação das operações SANGRIA ou SUPRIMENTO (string)
+* **observacaoPDV:** observação realizada durante a operação no PDV (string)
+* **observacaoERP:** observação feita na conferência de caixa no ERP (string)
 * **valorDinheiro:** valor em dinheiro para as operações ABERTURA, SANGRIA ou SUPRIMENTO (decimal)
 * **valorCheque:** valor em cheque para as operações ABERTURA, SANGRIA ou SUPRIMENTO (decimal)
 
@@ -38,8 +39,7 @@
 * **instalacao:** id da instalação (long)
 * **statusConferencia:** [status](https://github.com/Varejonline/api/wiki/conferencias-caixa-status) da conferência de caixa (string)
 * **fechamentoCaixa:** informações da operação FECHAMENTO de caixa
-  * **observacao:** Observação do fechamento de caixa (string)
-  * **valoresInformados:** valores informados (decimal)
+  * **valoresInformados:** valores informados (classe com todas as propriedades tipo decimal)
     * **dinheiro:** valor informado em dinheiro
     * **pix:** valor informado em pix
     * **chequePrazo:** valor informado em cheque à prazo
@@ -50,7 +50,7 @@
     * **cartaoOutros:** valor informado em outros cartões 
     * **adiantamento:** valor informado em adiantamentos 
     * **valeTroca:** valor informado em vale troca 
-  * **valoresCalculados:** valores calculados (decimal)
+  * **valoresCalculados:** valores calculados (classe com todas as propriedades tipo decimal)
     * **dinheiro:** valor calculado em dinheiro 
     * **pix:** valor calculado em pix 
     * **chequePrazo:** valor calculado em cheque à prazo 
@@ -86,9 +86,10 @@
         "operacao": "FECHAMENTO",
         "instalacao": 1,
         "statusConferencia": "CONFERIDO_AUTOMATICAMENTE",
+        "observacaoPDV": "Observação pdv",
+        "observacaoERP": "Observação erp",
         "fechamentoCaixa": {
             "valoresCalculados": {
-                "observacao": "observação de fechamento",
                 "adiantamento": 0,
                 "dinheiro": 0,
                 "pix": 0,
