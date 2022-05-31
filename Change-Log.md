@@ -1,5 +1,8 @@
 Veja abaixo as últimas alteração da API:
 
+# 31/05/2022
+## [GET conferencias-caixa](https://github.com/Varejonline/api/wiki/GET-conferencias-caixa)
+Criação do endpoint para busca de conferências de caixa.
 # 17/05/2022
 ## [POST Pedidos](https://github.com/Varejonline/api/wiki/POST-pedidos)
 Recepção de novas informações: origem da venda, tipo da venda, forma de pagamento da venda, Cnpj da loja, endereço de entrega, intermediador da venda e dados de transporte.
