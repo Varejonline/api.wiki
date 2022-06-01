@@ -27,6 +27,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **disponivelMarketplace:** Define se o produto pode ser disponibilizado no marketplace (boolean) _(opcional)_
 * **especificacao:** texto contendo uma especificação para o produto (string) _(opcional)_
 * **codigoBarras:** código de barras do produto (string) _(opcional)_
+* **codigosBarraAdicionais:** lista de códigos de barras adicionais do produto (Lista de string) _(opcional)_
 * **codigoInterno:** código interno do produto na empresa (string) _(opcional)_
 * **tags:** Strings concatenadas por vírgula que permitem consulta de produtos no sistema (string) _(opcional)_
 * **estoqueMaximo:** quantidade máxima de estoque produto (decimal) _(opcional)_
@@ -98,6 +99,10 @@ Atualização de um produto simples ou base de grade. No caso de um produto base
       "fci":"B01F70AF-10BF-4B1F-848C-65FF57F616FE",
       "codigoCest":"22.001.00",
       "codigoBarras":"6445662344598",
+      "codigosBarraAdicionais": [
+          "6445662344599",
+          "6445662344580"
+      ],
       "codigoInterno":"12322",
       "tags":"000192,camisalarga,ponta de estoque",
       "codigoSistema":"0001",
