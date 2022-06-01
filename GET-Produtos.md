@@ -40,6 +40,7 @@
 * **comprimento:** comprimento do produto (decimal)
 * **largura:** largura do produto (decimal)
 * **codigoBarras:** código de barras do produto (string)
+* **codigosBarraAdicionais:** lista de códigos de barras adicionais do produto (Lista de string)
 * **codigoInterno:** código interno do produto na empresa (string)
 * **codigoSistema:** código do sistema gerado para o produto (string)
 * **tags:** Strings concatenadas por vírgula que permitem consulta de produtos no sistema (string)
@@ -122,6 +123,10 @@
       "comprimento":65.00,
       "largura":65.00,
       "codigoBarras":"6445662344598",
+      "codigosBarraAdicionais": [
+          "6445662344599",
+          "6445662344580"
+      ],
       "codigoInterno":"12322",
       "codigoSistema":"0001",
       "tags":"000192,camisalarga,ponta de estoque",
