@@ -30,6 +30,7 @@ Envie um JSON no corpo da requisição, contendo:
       O fornecedor deve estar previamente cadastrado no sistema.
 * **especificacao:** texto contendo uma especificação para o produto (string) _(opcional)_
 * **codigoBarras:** código de barras do produto (string) _(opcional)_
+* **codigosBarraAdicionais:** lista de códigos de barras adicionais do produto (Lista de string) _(opcional)_
 * **codigoInterno:** código interno do produto na empresa (string) _(opcional)_
 * **codigoSistema:** Deve ser informado quando a empresa utiliza geração de código manual (string) _(obrigatório apenas em bases com geração de código manual)_
 * **tags:** Strings concatenadas por vírgula que permitem consulta de produtos no sistema (string) _(opcional)_
@@ -95,6 +96,10 @@ Criação de um produto simples ou base de grade:
       "codigoNcm": "2313.23.23",	
       "origem":0,
       "codigoBarras":"6445662344598",
+      "codigosBarraAdicionais": [
+          "6445662344599",
+          "6445662344580"
+      ],
       "codigoInterno":"12322",
       "codigoSistema":"0001",
       "tags":"000192,camisalarga,ponta de estoque",
