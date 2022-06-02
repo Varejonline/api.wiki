@@ -1,5 +1,8 @@
 Veja abaixo as últimas alteração da API:
 
+# 07/06/2022
+## [GET, POST e PUT terceiros](https://github.com/Varejonline/api/wiki/GET-Terceiros)
+Tratamentos nos endpoints de terceiros para permitir leitura e gravação dos Opt-in de comunicação por sms ou email.
 # 31/05/2022
 ## [GET conferencias-caixa](https://github.com/Varejonline/api/wiki/GET-conferencias-caixa)
 Criação do endpoint para busca de conferências de caixa.
