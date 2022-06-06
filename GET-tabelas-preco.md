@@ -17,7 +17,7 @@
 * **nome:** nome da tabela de preço (String)
 * **idsEntidades:** ids das [entidades](https://github.com/Varejonline/api/wiki/GET-entidades) para as quais a tabela de preços é válida (array). 
 Quando vazio, significa que a tabela é válida para todas as entidades.
-* **idsClassificacoesClientes:** ids das classificações de cliente para as quais a tabela de preços é válida (array). Quando vazio, significa que é válida para todas as classificações.
+* **idsClassificacoesClientes:** ids das [classificações](https://github.com/Varejonline/api/wiki/GET-classificacoes-clientes) de cliente para as quais a tabela de preços é válida (array). Quando vazio, significa que é válida para todas as classificações.
 * **disponivel:** indica se a tabela de preços está disponível para uso no momento da consulta. As tabelas de preços podem ter uma vigência configurável, podendo estar disponíveis apenas entre datas específicas ou durante um período específico do dia (boolean)
 * **ativo:** indica se a tabela pode (true) ou não (false) ser aplicada (boolean).
 * **permanente:** indica se a tabela é (true) ou não (false) permanente (boolean).
