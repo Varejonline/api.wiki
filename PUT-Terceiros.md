@@ -14,7 +14,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **rg:** número do RG do terceiro. Apenas para terceiro com documento de Pessoa Física (string)
 * **dataNascimento** data de nascimento do terceiro quando Pessoa Física (dd-mm-aaaa)
 * **ie:** número da Inscrição Estadual do terceiro. Apenas para terceiro com documento de Pessoa Jurídica (string)
-* **entidadeCadastro:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utlizada (long) (obrigatório)
+* **entidadeCadastro:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) de cadastro do terceiro(long)
 * **enderecos:** lista de endereços do terceiro, contendo:
    * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro)
    * **logradouro:** nome do logradouro (string)
