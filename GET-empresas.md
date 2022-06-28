@@ -13,6 +13,7 @@
 
 * **id:** id da empresa (long)
 * **nome:** nome da empresa (string)
+* **entidades:** lista de entidades da empresa com as mesmas propriedades do [GET-Entidades](https://github.com/Varejonline/api/wiki/GET-entidades)
 * **documento:** cpf ou cnpj da empresa formatado (string)
 * **ativa:** indica se a empresa está ativa (boolean)
 * **idTerceiro** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) associado com a empresa (long)
