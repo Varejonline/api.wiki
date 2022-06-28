@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
-
+# 28/06/2022
+## [POST e PUT terceiros](https://github.com/Varejonline/api/wiki/POST-Terceiros)
+Tratamentos nos endpoints de terceiros para permitir gravação do campo de entidade de cadastro do terceiro.
+## [GET empresas](https://github.com/Varejonline/api/wiki/GET-empresas)
+Retornar a lista de entidades vinculada à empresa e permitir filtrar empresa por campo customizado
 # 07/06/2022
 ## [GET, POST e PUT terceiros](https://github.com/Varejonline/api/wiki/GET-Terceiros)
 Tratamentos nos endpoints de terceiros para permitir leitura e gravação dos Opt-in de comunicação por sms ou email.
