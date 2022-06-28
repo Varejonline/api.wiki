@@ -8,6 +8,8 @@
 
 * **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **campoCustomizadoNome:** Nome de um campo customizado que pode ser encontrando no endpoint [GET Campos Customizados](https://github.com/Varejonline/api/wiki/GET-Campos-Customizados)
+* **campoCustomizadoValor:** Irá filtrar o valor do campo informado na propriedade **campoCustomizadoNome** (Só filtra valores contidos na estrutura de **valoresPrimitivo**)
 
 ### Retorno
 
