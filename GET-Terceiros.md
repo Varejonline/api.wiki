@@ -41,7 +41,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 * **dataNascimento:** data de nascimento do terceiro. Retornado apenas para terceiros Pessoa Fisica, no formato dd-mm-aaaa hh:mi:ss.
 * **ie:** número da Inscrição Estadual do terceiro. Retornado apenas para terceiros Pessoa Jurídica, se existir (string)
 * **inscricaoMunicipal:** número da inscrição municipal do terceiro. Retornado apenas para terceiros Pessoa Jurídica, se existir (string)
-* **modalidadeTributacao:** indica qual é a modalidade de tributação do terceiro, aplicado apenas para Pessoa Jurídica, se existir (string)
+* **modalidadeTributacao:** indica qual é a [modalidade de tributação](https://github.com/Varejonline/api/wiki/Modalidades-de-tributa%C3%A7%C3%A3o) do terceiro, aplicado apenas para Pessoa Jurídica, se existir (string)
 * **enderecos:** lista de endereços do terceiro, contendo:
   * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro)
   * **logradouro:** logradouro do endereço (string)
