@@ -30,7 +30,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 
 * **id**: id do terceiro (long)
 * **ativo:** indica se o terceiro está ativo ou não (boolean)
-* **dataAlteração:** última data de alteração do terceiro, no formato dd-mm-aaaa hh:mi:ss 
+* **dataAlteracao:** última data de alteração do terceiro, no formato dd-mm-aaaa hh:mi:ss 
 * **nome:** nome do terceiro Pessoa Física ou Razão Social da Pessoa Jurídica (string)
 * **nomeFantasia:** nome fantasia do terceiro. Retornado apenas para terceiros Pessoa Jurídica (string)
 * **documento:** cpf ou cnpj do terceiro formatado (string)
@@ -96,7 +96,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
    {
       "id":1,
       "ativo":true,
-      "dataAlteração":"21-01-2013 15:28:05",
+      "dataAlteracao":"21-01-2013 15:28:05",
       "nome":"Empresa Exemplo",
       "nomeFantasia":"Nome Fantasia da Empresa"
       "documento":"12.123.123/0001-12",
