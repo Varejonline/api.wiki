@@ -42,7 +42,7 @@
 * **serie:** número de série associado com o documento da nota fiscal de mercadoria. (string)
 * **numeroNotaFiscal:** número do documento fiscal da nota de mercadoria. (long)
 * **data:** data de emissão da nota (string)
-* **idTerceiroRemetente:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente ad nota (long)
+* **idTerceiroRemetente:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente da nota (long)
 * **documentoRemetente:** CPF ou CNPJ formatado do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente ad nota (string)
 * **idTerceiroDestinatario:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) destinatário da nota (long)
 * **documentoDestinatario:** CPF ou CNPJ formatado do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) destinatário ad nota (string)
