@@ -9,7 +9,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **idEntidadeDestinataria:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) destinatária utilizada (long)
 * **idOperacaoEntrada:** valor que indica o id de operação de entrada (long)
 * **idOperacaoSaida:** valor que indica o id de operação de saída (long)
-* **tipoValor:** CUSTO (custo médio) ou VENDA (preço de venda) (string)
+* **tipoValor:** CUSTO (custo médio), VENDA (preço de venda) ou ULTIMA_COMPRA (string)
 * **produtos:** lista de itens a serem transferidos, contendo:
   * **produto:** (obrigatório informar o id e/ou código sistema do item)
        * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
