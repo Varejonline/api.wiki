@@ -1,4 +1,7 @@
 Veja abaixo as últimas alteração da API:
+# 19/07/2022
+## [POST transferencia](https://github.com/Varejonline/api/wiki/POST-Transferencia)
+Nova opção para o tipoValor: ULTIMA_COMPRA.
 # 28/06/2022
 ## [POST e PUT terceiros](https://github.com/Varejonline/api/wiki/POST-Terceiros)
 Tratamentos nos endpoints de terceiros para permitir gravação do campo de entidade de cadastro do terceiro.
