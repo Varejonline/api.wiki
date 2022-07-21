@@ -1,7 +1,7 @@
 Endpoint para geração de provisões e parcelas a pagar ou receber.
 
 A definição do tipo de provisão (pagar ou receber) é estabelecida pela configuração do lançamento padrão utilizado.
-Caso seja informado um [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) para a provisão, o [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) do lançamento padrão será desconsiderado. Da mesma forma, caso sejam informadas parcelas para a provisão, será desconsiderada a configuração presente no lançamento padrão.
+Caso seja informado um [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) para a provisão, o [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) do lançamento padrão será desconsiderado. Da mesma forma, caso sejam informadas parcelas ou tipo de documento para a provisão, será desconsiderada a configuração presente no lançamento padrão.
 
 ### URL
 
@@ -11,8 +11,15 @@ Caso seja informado um [terceiro](https://github.com/Varejonline/api/wiki/GET-te
 
 Envie um JSON no corpo da requisição, contendo:
 * **idLancamentoPadrao:** id do lançamento padrão em que esta provisão será baseada (long) _(obrigatório)_
-* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) para a qual esta provisão será feita (long) _(obrigatório)_
-* **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) a quem se destina a provisão (long)
+* **tipoDocumento:** objeto com opções de identificadores para o [tipoDocumento](https://github.com/Varejonline/api/wiki/Tipos-de-Documentos-Financeiros) 
+     * **id:** id do [tipoDocumento](https://github.com/Varejonline/api/wiki/Tipos-de-Documentos-Financeiros) (long)
+     * **nome:** nome do [tipoDocumento](https://github.com/Varejonline/api/wiki/Tipos-de-Documentos-Financeiros) (string)
+* **numeroDocumento:** número do documento da provisão. Obrigatório de acordo com o [tipoDocumento](https://github.com/Varejonline/api/wiki/Tipos-de-Documentos-Financeiros) informado (string)
+* **entidade:** objeto da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) para a qual esta provisão será feita _(obrigatório)_
+     * **id:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long)
+* **terceiro:** Objeto com opções de identificadores para o [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) a quem se destina a provisão. Obrigatório caso não informado no lançamento padrão
+     * **id:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
+     * **documento:** documento do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) com/sem formatação (string)
 * **data:**  data da provisão 'dd-mm-aaaa' (string) _(obrigatório)_
 * **valor:**  valor da provisão (decimal) _(obrigatório)_
 * **historico:** Histórico de controle para os lançamentos contábeis (string)
@@ -42,9 +49,19 @@ Requisição inválida:
 {
     "data": "03-04-2017",
     "idLancamentoPadrao": 1009,
+    "numeroDocumento": "111-1",
     "valor" : 20.0,
-    "idEntidade" : 1,
-    "idTerceiro" : 1,
+    "tipoDocumento" :{
+        "id": "20",
+        "nome": "BOLETO"
+    },
+    "entidade" :{
+        "id": "1"
+    },
+     "terceiro" :{
+        "id": "1",
+        "documento": "99999999999"
+    },
     "historico" : "Criacao de Provisao a Pagar com parcelas definidas",
     "parcelas" : [
         {
