@@ -1,4 +1,7 @@
 Veja abaixo as últimas alteração da API:
+# 21/07/2022
+## [POST provisoes](https://github.com/Varejonline/api/wiki/POST-provisoes)
+Recepção de novas informações: tipo de documento, número do documento e documento de terceiro.
 # 19/07/2022
 ## [POST transferencia](https://github.com/Varejonline/api/wiki/POST-Transferencia)
 Nova opção para o tipoValor: ULTIMA_COMPRA.
