@@ -59,6 +59,7 @@
   {
       "id": 2,
       "nome": "Varejonline (LUCRO ARBITRADO)",
+      "principal": false,
       "modalidadeTributacao": "LUCRO_ARBITRADO",
       "ativa": false,
       "idEmpresa": 1,
@@ -75,6 +76,7 @@
   {
       "id": 3,
       "nome": "Varejonline (LUCRO PRESUMIDO)",
+      "principal": false,
       "modalidadeTributacao": "LUCRO_PRESUMIDO",
       "ativa": true,
       "idEmpresa": 8,
