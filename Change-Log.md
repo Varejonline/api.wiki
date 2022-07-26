@@ -1,4 +1,9 @@
 Veja abaixo as últimas alteração da API:
+# 26/07/2022
+## [GET entidades](https://github.com/Varejonline/api/wiki/GET-entidades)
+Nova propriedade no retorno: para indicar se a entidade é a principal
+## [GET empresas](https://github.com/Varejonline/api/wiki/GET-empresas)
+Nova propriedade no retorno: id da entidade principal
 # 21/07/2022
 ## [POST provisoes](https://github.com/Varejonline/api/wiki/POST-provisoes)
 Recepção de novas informações: tipo de documento, número do documento e documento de terceiro.
