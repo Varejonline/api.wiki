@@ -14,6 +14,7 @@
 
 * **id:** id da entidade (long)
 * **nome:** nome da entidade (string)
+* **principal:** indica se a entidade é a principal (boolean)
 * **modalidadeTributacao:** modalidade de tributação da empresa (string). Pode assumir os seguintes valores: 
     * SIMPLES_NACIONAL
     * LUCRO_PRESUMIDO
