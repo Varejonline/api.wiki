@@ -42,6 +42,7 @@
   {
       "id": 1,
       "nome": "Varejonline LTDA",
+      "principal": true,
       "modalidadeTributacao": "SIMPLES_NACIONAL",
       "ativa": true,
       "idEmpresa": 1,
