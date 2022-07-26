@@ -15,10 +15,15 @@
 
 * **id:** id da empresa (long)
 * **nome:** nome da empresa (string)
-* **entidades:** lista de entidades da empresa com as mesmas propriedades do [GET-Entidades](https://github.com/Varejonline/api/wiki/GET-entidades)
 * **documento:** cpf ou cnpj da empresa formatado (string)
+* **entidades:** lista de entidades da empresa com as mesmas propriedades do [GET-Entidades](https://github.com/Varejonline/api/wiki/GET-entidades)
 * **ativa:** indica se a empresa está ativa (boolean)
-* **idTerceiro** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) associado com a empresa (long)
+* **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) associado com a empresa (long)
+* **grupoEmpresarial:** grupo empresarial (string)
+* **utilizaLinkJusta:** indica se a empresa utiliza o serviço de link de pagamento no aplicativo [VO Closer](https://varejonline.movidesk.com/kb/article/130648/vocloser) (boolean)
+* **tokenLinkPagamentoJusta:** token do serviço, se utilizado (string)
+
+* **idEntidadePrincipal:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) principal (long)
 * **camposCustomizados:** Define os valores da estrutura de [campos customizados](https://github.com/Varejonline/api/wiki/GET-Campos-Customizados) da base.
   * **id:** id do terceiro associado aos valores informados (long)
   * **valoresPrimitivo:** valores dos campos customizados [primitivos](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados)
@@ -55,14 +60,62 @@
       "nome":"Empresa Exemplo",
       "documento":"12.123.123/0001-12",
       "ativa": true,
-      "idTerceiro": 12
+      "idTerceiro": 12,
+      "idEntidadePrincipal": 1,
+      "camposCustomizados": {
+          "id": 1,
+          "valoresPrimitivo": [],
+          "valoresComposicao": [],
+          "valoresLista": []
+      },
+      "entidades": [
+            {
+                "id": 1,
+                "principal": true,
+                "nome": "Varejonline LTDA",
+                "permiteVendaEstoqueNegativo": true,
+                "grupos": [],
+                "modalidadeTributacao": "SIMPLES_NACIONAL",
+                "idEmpresa": 1,
+                "ativa": true
+            },
+            {
+                "id": 2,
+                "principal": false,
+                "nome": "LETÍCIA LUCRO REAL",
+                "permiteVendaEstoqueNegativo": false,
+                "grupos": [],
+                "modalidadeTributacao": "LUCRO_REAL",
+                "idEmpresa": 2,
+                "ativa": false
+            }
+        ],
+
   },
   {
-      "id": 2,
-      "nome": "Varejonline LTDA",
-      "documento":"19.100.999/0001-12",
-      "ativa": false,
-      "idTerceiro": 121
+      "id":2,
+      "nome":"Empresa Exemplo 2",
+      "documento":"12.123.123/0001-12",
+      "ativa": true,
+      "idTerceiro": 2,
+      "camposCustomizados": {
+          "id": 9,
+          "valoresPrimitivo": [],
+          "valoresComposicao": [],
+          "valoresLista": []
+      },
+      "entidades": [
+            {
+                "id": 2,
+                "principal": false,
+                "nome": "LETÍCIA LUCRO REAL",
+                "permiteVendaEstoqueNegativo": false,
+                "grupos": [],
+                "modalidadeTributacao": "LUCRO_REAL",
+                "idEmpresa": 2,
+                "ativa": false
+            }
+        ],
   }
 ]
 ```
