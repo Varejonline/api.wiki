@@ -5,7 +5,7 @@
 > GET https://integrador.varejonline.com.br/apps/api/vouchers
 
 ### Parâmetros
-Envie um JSON no corpo da requisição, contendo:
+
 * **entidades:** ids das [entidades](https://github.com/Varejonline/api/wiki/GET-entidades) (long) (opcional)
 * **somenteWeb:** Para filtrar somente vouchers criados para Ecommerce/Marketplace (boolean) (opcional)
 * **documentoCliente:** Para filtrar vouchers nominais pelo documento do cliente não formatado (string) (opcional)
