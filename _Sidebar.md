@@ -126,6 +126,7 @@ Operacional
  * [POST transferencia](/Varejonline/api/wiki/POST-Transferencia)
  * [GET Vouchers](/Varejonline/api/wiki/GET-vouchers)
  * [POST Reserva de voucher](/Varejonline/api/wiki/POST-Reserva-de-voucher)
+ * [DELETE Cancelar reserva de voucher](/Varejonline/api/wiki/DELETE-Cancelamento-de-reserva-de-voucher)
 
 ### Dicas Gerais
 
