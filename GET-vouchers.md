@@ -49,7 +49,7 @@ Retorna uma lista JSONs com informações do resultado da operação realizada, 
 * **percentualUsoVenda:** Define o percentual de uso em venda para o voucher (decimal)
 * **dataValidadeInicial:** Define a data de validade inicial para consumo no formato dd-mm-aaaa (string)
 * **dataValidadeFinal:** Define a data de validade final para consumo no formato dd-mm-aaaa (string)
-* **usoUnico:** Define se o voucher pode ser utilizado uma única vez (boolean)
+* **usoUnico:** Define se o voucher pode ser utilizado apenas uma única vez (boolean)
 * **excluido:** Define se o voucher foi excluído (boolean)
 * **encerrado:** Define se o voucher foi encerrado (boolean)
 * **cancelado:** Referente ao vale presente. Define se o voucher foi cancelado (boolean)
