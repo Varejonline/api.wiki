@@ -56,9 +56,9 @@ Retorna uma lista JSONs com informações do resultado da operação realizada, 
 * **observacoes:** Observações referente ao voucher (string)
 * **somenteWeb:** Define se o voucher só pode ser utilizado em Ecommerce/Marketplace (boolean)
 * **franquias:** lista de terceiros cadastrados para a integração
-  * **id:** id do [terceiro] (https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
-  * **nome:** nome do [terceiro] (https://github.com/Varejonline/api/wiki/GET-terceiros) (string)
-  * **documento:** Número do documento formatado do [terceiro] (https://github.com/Varejonline/api/wiki/GET-terceiros) (string)
+  * **id:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
+  * **nome:** nome do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) (string)
+  * **documento:** Número do documento formatado do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) (string)
 
 Requisição inválida: 
 * HTTP STATUS 400 – BAD REQUEST
