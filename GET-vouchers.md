@@ -6,7 +6,6 @@
 
 ### Parâmetros
 Envie um JSON no corpo da requisição, contendo:
-* **ids:** lista de ids dos vouchers (long) (opcional)
 * **entidades:** ids das [entidades](https://github.com/Varejonline/api/wiki/GET-entidades) (long) (opcional)
 * **somenteWeb:** Para filtrar somente vouchers criados para Ecommerce/Marketplace (boolean) (opcional)
 * **documentoCliente:** Para filtrar vouchers nominais pelo documento do cliente não formatado (string) (opcional)
@@ -18,7 +17,7 @@ Envie um JSON no corpo da requisição, contendo:
 Sucesso HTTP 200 OK:
 
 Retorna uma lista JSONs com informações do resultado da operação realizada, contendo:
-* **id:** id do voucher(long)
+* **id:** id do voucher (long)
 * **entidades:** lista de entidades cadastradas para o voucher
   * **id:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long)
   * **nome:** nome da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (string)
