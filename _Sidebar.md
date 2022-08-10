@@ -125,7 +125,7 @@ Operacional
  * [PUT unidades](/Varejonline/api/wiki/PUT-unidades)
  * [POST transferencia](/Varejonline/api/wiki/POST-Transferencia)
  * [GET Vouchers](/Varejonline/api/wiki/GET-vouchers)
- * [POST Reserva de voucher](/Varejonline/api/wiki/POST-vouchers-reserva)
+ * [POST Reserva de voucher](/Varejonline/api/wiki/POST-Reserva-de-voucher)
 
 ### Dicas Gerais
 
