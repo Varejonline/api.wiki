@@ -64,7 +64,7 @@ Requisição inválida:
 * HTTP STATUS 400 – BAD REQUEST
 * Body: mensagem de erro
 
-### Exemplo
+### Exemplos
 
 > GET https://integrador.varejonline.com.br/apps/api/vouchers?entidades=1,2,3&somenteWeb=true&documentoCliente=92657392075&codigoPromocional=123456&somenteAtivos=true
 
@@ -156,4 +156,31 @@ Requisição inválida:
         "id": 1021
     }
 ]
+```
+
+> GET https://integrador.varejonline.com.br/apps/api/vouchers/1001
+
+```javascript
+{
+        "formaAplicacao": "PAGAMENTO",
+        "dataValidadeInicial": "29-07-2022",
+        "dataValidadeFinal": "31-12-2022",
+        "valor": 10,
+        "tipoLancamento": "MANUAL",
+        "usoUnico": false,
+        "encerrado": false,
+        "promocional": {
+            "clienteObrigatorio": false,
+            "quantidadeLimitada": false,
+            "codigo": "123456",
+            "id": 1001
+        },
+        "cancelado": false,
+        "entidades": [],
+        "excluido": false,
+        "franquias": [],
+        "somenteWeb": false,
+        "tipoValor": "VALOR_UNITARIO",
+        "id": 1001
+}
 ```
