@@ -18,6 +18,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **id** do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) utilizado (long)
   * **nome** do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) utilizado (string)
 * **idTerceiro:** id to [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (long)
+* **valorDesconto:** valor do desconto aplicado no total do pedido (decimal)
 * **observacao:** observações do pedido (string) (opcional)
 * **valorFrete:** valor de frete do pedido (decimal)
 * **valorOutros:** valor de outros do pedido (decimal)
@@ -109,6 +110,10 @@ Envie um JSON no corpo da requisição, contendo:
     * **dataVencimento** data de vencimento do boleto (string dd-MM-yyyy)
     * **dataPagamento** data de pagamento do boleto (string dd-MM-yyyy)
     * **codigoConta** código da [conta](https://github.com/Varejonline/api/wiki/GET-contas-disponibilidade) na qual o boleto será vínculado (string)
+  * **vouchers:** lista de vouchers
+    * **voucher:** voucher
+       * **id:** id do [voucher](https://github.com/Varejonline/api/wiki/GET-vouchers) (long)
+    * **valor:** Valor utilizado do voucher (decimal)
 
 ### Retorno
 
@@ -135,6 +140,7 @@ Requisição inválida:
     "horario": "15:28:05",
     "idEntidade": 2,
     "idTerceiro": 475,
+    "valorDesconto": 50,
     "representante": {
         "nome": "NOME DO VENDEDOR",
         "id": 1
@@ -182,7 +188,7 @@ Requisição inválida:
     "origem": "MARKETPLACE",
     "tipo": "NORMAL",
     "pagamento": {
-        "valorDinheiro": 500,
+        "valorDinheiro": 450,
         "cartoes": [
             {
                 "operadoraNome": "STONE",
@@ -224,7 +230,7 @@ Requisição inválida:
         "adiantamentos": [
             {
                 "id": 131,
-                "valor": 20
+                "valor": 10
             }
         ],
         "crediario": {
@@ -252,7 +258,21 @@ Requisição inválida:
                 "dataPagamento": "07-02-2022 08:50:50",
                 "codigoConta": "1138-40"
             }
-        ]
+        ],
+	"vouchers": [
+	   {
+		"voucher": {
+		   "id": 1001
+		},
+		"valor": 10
+	   },
+	   {
+		"voucher": {
+		   "id": 1002
+		},
+		"valor": 15
+	   }
+	]
     },
     "cnpj": "",
     "enderecoEntrega": {
@@ -285,4 +305,3 @@ Requisição inválida:
         "pesoLiquido": 40
     }
 }
-```
