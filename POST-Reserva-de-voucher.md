@@ -39,6 +39,8 @@ Requisição inválida:
 {
     "origem": "ECOMMERCE",
     "numeroPedido": "1515",
+    "nomeEmpresa" "Empresa",
+    "documentoEmpresa": "59838283000198",
     "nomeCliente": "Mathias",
     "documentoCliente": "00197384048",
     "dataPedido": "05-08-2022 15:15:12",
