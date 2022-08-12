@@ -129,6 +129,7 @@ Operacional
  * [DELETE Cancelar reserva de voucher](/Varejonline/api/wiki/DELETE-Cancelar-reserva-de-voucher)
  * [POST Consumo de voucher](/Varejonline/api/wiki/POST-Consumo-de-voucher)
  * [DELETE Cancelar consumo de voucher](/Varejonline/api/wiki/DELETE-Cancelar-consumo-de-voucher)
+ * [GET Consultar vouchers](/Varejonline/api/wiki/GET-Consultar-vouchers)
 
 ### Dicas Gerais
 
