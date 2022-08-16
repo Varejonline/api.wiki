@@ -1,4 +1,7 @@
 Veja abaixo as últimas alteração da API:
+# 16/08/2022
+## [POST pedidos-alterar-status](https://github.com/Varejonline/api/wiki/POST-pedidos-alterar-status)
+Novo endpoint para alteração de status de pedidos
 # 26/07/2022
 ## [GET entidades](https://github.com/Varejonline/api/wiki/GET-entidades)
 Nova propriedade no retorno para indicar se a entidade é a principal
