@@ -100,6 +100,9 @@
   * **tipo:** Tipo do desconto. Pode ser PERCENTUAL ou VALOR_UNITARIO (string)
   * **desconto:** Valor do desconto a ser aplicado (string)
   * **ativo:** Indica se o desconto progressivo está ou não ativo (string)
+* **atributosProduto:** Lista com os dados dos atributos que o produto faz parte.
+  * **id:** id do atributo (long)
+  * **nome:** nome do atributo (string)
 
 
 
@@ -191,7 +194,29 @@
          "https://uploader-vpsa-store.s3.amazonaws.com/b5afee84-ba5f-44d1-be4f-48856d7a65a7.png"
       ],
       "disponivelEcommerce": true,
-      "disponivelMarketplace": true
+      "disponivelMarketplace": true,
+      "atributosProduto": [
+        {
+            "id": 126,
+            "nome": "Pulso"
+        },
+        {
+            "id": 129,
+            "nome": "Digital"
+        },
+        {
+            "id": 122,
+            "nome": "Relógio"
+        },
+        {
+            "id": 132,
+            "nome": "Bussola"
+        },
+        {
+            "id": 137,
+            "nome": "Telegram"
+         }
+      ]
    },
    {
       "id":242,
@@ -279,7 +304,29 @@
          "https://uploader-vpsa-store.s3.amazonaws.com/b5afee84-ba5f-44d1-be4f-48856d7a65a7.png"
       ],
       "disponivelEcommerce": false,
-      "disponivelMarketplace": true
+      "disponivelMarketplace": true,
+      "atributosProduto": [
+        {
+            "id": 126,
+            "nome": "Pulso"
+        },
+        {
+            "id": 129,
+            "nome": "Digital"
+        },
+        {
+            "id": 122,
+            "nome": "Relógio"
+        },
+        {
+            "id": 132,
+            "nome": "Bussola"
+        },
+        {
+            "id": 137,
+            "nome": "Telegram"
+         }
+      ]
    }
 ]
 ```
