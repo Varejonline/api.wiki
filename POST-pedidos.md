@@ -11,7 +11,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **horario:** horário de criação do pedido, no formato hh:mm:ss (string)
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long) (obrigatório se não informado o campo cnpj)
 * **cnpj:** cnpj da loja que receberá o pedido (long)  (obrigatório se não informado o campo idEntidade)
-* **plano:** (Informar o id e/ou descrição do plano) 
+* **plano:** (Informar o id e/ou descrição do plano) (Esta propriedade será ignorada caso sejam informados pagamentos) 
   * **id** do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET%20planos-pagamento) utilizado (long).
   * **descricao** do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET%20planos-pagamento) utilizado (string).
 * **representante:** (Informar o id e/ou nome do vendedor)
