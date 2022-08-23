@@ -73,10 +73,12 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
          * **numeroParcela:** número sequencial da parcela no pagamento (inteiro)
          * **dataVencimento:** data prevista de pagamento pela operadora (string dd-mm-yyyy)
          * **idParcelaOperadoraCartao:** id da [parcela](https://github.com/Varejonline/api/wiki/GET-Contas-receber) gerada para recebimento da operadora (long)
-  * **renegociacao:** valor baixado com renegociação(decimal) 
-  * **saldoDevedor:** valor de saldo devedor(decimal) 
-  * **baixaContabil:** valor baixado como baixa contábil(decimal) 
-  * **adiantamentoRecebido:** valor baixado com adiantamentos(decimal)
+  * **renegociacao:** valor baixado com renegociação (decimal) 
+  * **saldoDevedor:** valor de saldo devedor (decimal) 
+  * **baixaContabil:** valor baixado como baixa contábil (decimal) 
+  * **adiantamentoRecebido:** valor baixado com adiantamentos (decimal)
+  * **voucher:** valor baixado com voucher (decimal) 
+  * **valePresente:** valor baixado com vale presente (decimal) 
 * **contaContabilCredito:** conta contabil que indica o pagamento da conta no passivo da empresa
 * **classificacoesContabeis:** classificações contábeis que indicam como a conta a pagar está distribuida nas despesas ou custos da empresa.
    * **contaContabil:** conta contabil onde foi lançado a despesa/custo(string)
@@ -144,7 +146,9 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
          "renegociacao":0,
          "saldoDevedor":0,
          "baixaContabil":0,
-         "adiantamentoRecebido":0
+         "adiantamentoRecebido":0,
+         "voucher":0,
+         "valePresente":0
       ],
       "contaContabilCredito":"22601 - CONTAS A PAGAR DIVERSAS",
       "classificacoesContabeis":[
@@ -264,7 +268,9 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
          "renegociacao":0,
          "adiantamentoRecebido":0,
          "outros":439.4,
-         "saldoDevedor":0
+         "saldoDevedor":0,
+         "voucher":0,
+         "valePresente":0
       },
       "idOperacaoFinanceira":0,
       "valorTotalParcelas":570.3,
