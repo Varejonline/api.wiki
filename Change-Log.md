@@ -1,4 +1,7 @@
 Veja abaixo as últimas alteração da API:
+# 23/08/2022
+## [GET contas-receber](https://github.com/Varejonline/api/wiki/GET-Contas-receber)
+Inclusão dos valores de voucher e vale presente na composição do valor baixado.
 # 16/08/2022
 ## [POST pedidos-alterar-status](https://github.com/Varejonline/api/wiki/POST-pedidos-alterar-status)
 Novo endpoint para alteração de status de pedidos
