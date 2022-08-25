@@ -90,6 +90,8 @@
       * **id:** id do transportador (long)
       * **nome:** nome do transportador (string)
       * **documento:** documento do transportador (string)
+* **informacoesAdicionaisFisco:** Informações adicionais de interesse do Fisco (string)
+* **informacoesAdicionais:** Informações adicionais (string)
  
 Estrutura comum para tributos:
    * **base:** valor da base de cálculo do tributo (decimal)
@@ -196,7 +198,9 @@ Estrutura comum para tributos:
             "nome":"Transportadora Exemplo LTDA",
             "documento":"12.123.123/1234-12"
          }
-      }
+      },
+      "informacoesAdicionais": "Val. Aprox. dos Tributos F: R$ 2,10 (4,20%), E: R$ 3,83 (7,66%)\nFonte: IBPT\nValores totais do ICMS Interestadual: DIFAL da UF destino SP: R$1.91 + FCP R$0.00; DIFAL da UF Origem MS: R$0.00\r\nPED.: 1-25\r\n",
+      "informacoesAdicionaisFisco": "Documentos associados a esta nota fiscal: 1-25."
    }
 ]
 ```
