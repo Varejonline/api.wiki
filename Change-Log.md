@@ -1,6 +1,6 @@
 Veja abaixo as últimas alteração da API:
 
-# 23/08/2022
+# 25/08/2022
 ## [GET notas-mercadoria](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria)
 Novas informações adicionadas ao retorno: informacoesAdicionaisFisco, informacoesAdicionais.
 # 23/08/2022
