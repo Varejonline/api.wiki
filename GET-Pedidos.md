@@ -76,6 +76,11 @@
     * **id:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento)(long)
     * **descricao:** nome do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento)(long)
 * **valorTotal:** valor do pedido (Com abatimentos dos descontos concedidos [bruto - descontos]) (decimal)
+* **valorDesconto:** valor de desconto total do pedido (decimal)
+* **descontoDetalhes:** lista de detalhes do desconto, contendo:
+    * **observacao:** observação do desconto (string)
+    * **valor:** valor do desconto (decimal)
+    * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-motivos-de-Desconto) do desconto 
 * **valorLiquido:** valor líquido do pedido (valorTotal - pagamento com vale trocas [valeTrocasUtilizados]) (decimal)
 * **valorFrete:** valor de frete do pedido (decimal)
 * **valorSeguro:** valor de seguro do pedido (decimal)
