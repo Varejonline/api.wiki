@@ -46,6 +46,10 @@ Envie um JSON no corpo da requisição, contendo:
   * **idServico:** id do serviço (long)
   * **quantidade:** quantidade do serviço (long)
   * **valorDesconto:** valor de desconto do serviço (decimal)
+  * **descontoDetalhes:** lista de detalhes do desconto, contendo:
+    * **observacao:** observação do desconto (string)
+    * **valor:** valor do desconto (decimal)
+    * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-motivos-de-Desconto) do desconto
   * **valorUnitario:** valor unitário do serviço antes de ser aplicado desconto (decimal)
 
 * **emitirNotaFiscal:** indica se a emissão da nota será feita automáticamente (boolean opcional)
