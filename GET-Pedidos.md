@@ -95,6 +95,10 @@
     * **dataEntrega:** indica a data em que será entregue o item ao cliente (Apenas para operação de simples faturamento, formato dd-MM-yyyy)
     * **valorTotal:** valor total do item (decimal)
     * **valorDesconto:** valor de desconto total do item (decimal)
+    * **descontoDetalhes:** lista de detalhes do desconto, contendo:
+      * **observacao:** observação do desconto (string)
+      * **valor:** valor do desconto (decimal)
+      * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-motivos-de-Desconto) do desconto 
     * **valorDescontoItem:** valor de desconto oferecido no item (decimal)
     * **valorDescontoRateado:** valor de desconto oferecido na venda, rateado no item (decimal)
     * **valorPIS:** valor do PIS aplicado ao item (decimal)
@@ -122,6 +126,10 @@
     * **quantidade:** quantidade vendida do serviço na unidade informada (decimal)
     * **valorTotal:** valor total do serviço (decimal)
     * **valorDesconto:** valor de desconto oferecido no serviço (decimal)
+    * **descontoDetalhes:** lista de detalhes do desconto, contendo:
+      * **observacao:** observação do desconto (string)
+      * **valor:** valor do desconto (decimal)
+      * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-motivos-de-Desconto) do desconto 
     * **valorPIS:** valor do PIS aplicado ao serviço (decimal)
     * **valorCOFINS:** valor do CONFINS aplicado ao serviço(decimal)
     * **valorISS:** valor do ISS aplicado ao serviço(decimal)
