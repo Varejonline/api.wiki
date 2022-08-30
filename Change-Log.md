@@ -1,5 +1,10 @@
 Veja abaixo as últimas alteração da API:
 
+# 30/08/2022
+## [GET Saidas](https://github.com/Varejonline/api/wiki/GET-saidas) e [GET Pedidos](https://github.com/Varejonline/api/wiki/GET-pedidos)
+Permitir ler detalhes sobre os descontos concedidos nos pedidos
+## [POST Pedidos](https://github.com/Varejonline/api/wiki/POST-pedidos)
+Permitir informar detalhes sobre os descontos concedidos nos pedidos
 # 25/08/2022
 ## [GET notas-mercadoria](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria)
 Novas informações adicionadas ao retorno: informacoesAdicionaisFisco, informacoesAdicionais.
