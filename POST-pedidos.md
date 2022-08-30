@@ -19,6 +19,10 @@ Envie um JSON no corpo da requisição, contendo:
   * **nome** do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) utilizado (string)
 * **idTerceiro:** id to [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (long)
 * **valorDesconto:** valor do desconto aplicado no total do pedido (decimal)
+* **descontoDetalhes:** lista de detalhes do desconto, contendo:
+  * **observacao:** observação do desconto (string)
+  * **valor:** valor do desconto (decimal)
+  * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-motivos-de-Desconto) do desconto 
 * **observacao:** observações do pedido (string) (opcional)
 * **valorFrete:** valor de frete do pedido (decimal)
 * **valorOutros:** valor de outros do pedido (decimal)
@@ -30,6 +34,10 @@ Envie um JSON no corpo da requisição, contendo:
        * **codigoSistema:** código de sistema do produto. (string)
   * **quantidade:** quantidade do item (decimal)
   * **valorDesconto:** valor de desconto do item (decimal)
+  * **descontoDetalhes:** lista de detalhes do desconto, contendo:
+    * **observacao:** observação do desconto (string)
+    * **valor:** valor do desconto (decimal)
+    * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-motivos-de-Desconto) do desconto 
   * **valorUnitario:** valor unitário do item antes de ser aplicado desconto (decimal)
   * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) utilizada para o item (long)
   * **reservarEstoque:** indica se deverá ser criada uma reserva de estoque para o item (boolean opcional).
@@ -141,6 +149,13 @@ Requisição inválida:
     "idEntidade": 2,
     "idTerceiro": 475,
     "valorDesconto": 50,
+    "descontoDetalhes": [
+     {
+       "observacao": "API-Produto",
+       "valor": 50,
+       "origemDesconto": "MANUAL"
+      }
+    ],
     "representante": {
         "nome": "NOME DO VENDEDOR",
         "id": 1
@@ -162,6 +177,13 @@ Requisição inválida:
             "quantidade": 1,
             "valorUnitario": 10.90,
             "valorDesconto": 0.90,
+            "descontoDetalhes": [
+               {
+                  "observacao": "API-Produto",
+                  "valor": 50,
+                  "origemDesconto": "MANUAL"
+               }
+            ],
             "dataEntrega": "30-06-2020",
             "operacao": 1093,
             "reservarEstoque": true
