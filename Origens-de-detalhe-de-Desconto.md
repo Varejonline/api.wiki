@@ -1,4 +1,4 @@
-Listagem dos possíveis motivos de descontos.
+Listagem das possíveis origens de detalhe de desconto.
 
 <table>
 <tr><th>Tipo</th></tr>
