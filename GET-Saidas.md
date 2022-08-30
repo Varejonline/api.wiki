@@ -44,6 +44,10 @@
 	* **idRepresentante:** [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) associado ao item vendido (long)
 	* **tabelaPrecoId:** [tabela de preço](https://github.com/Varejonline/api/wiki/GET-tabelas-preco) aplicada na venda do item (long)
 	* **valorTotalDesconto:** valor total do desconto do item (decimal)
+	* **descontoDetalhes:** lista de detalhes do desconto, contendo:
+	  * **observacao:** observação do desconto (string)
+	  * **valor:** valor do desconto (decimal)
+	  * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-motivos-de-Desconto) do desconto 
 	* **valorDescontoItem:** valor do desconto concedido no item (decimal)
 	* **valorDescontoRateado:** valor do desconto total da venda rateado no item (decimal)
 	* **valorTotalPis:** valor pis (decimal)
