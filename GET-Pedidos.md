@@ -80,7 +80,7 @@
 * **descontoDetalhes:** lista de detalhes do desconto, contendo:
     * **observacao:** observação do desconto (string)
     * **valor:** valor do desconto (decimal)
-    * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-motivos-de-Desconto) do desconto 
+    * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-detalhe-de-Desconto) do desconto 
 * **valorLiquido:** valor líquido do pedido (valorTotal - pagamento com vale trocas [valeTrocasUtilizados]) (decimal)
 * **valorFrete:** valor de frete do pedido (decimal)
 * **valorSeguro:** valor de seguro do pedido (decimal)
@@ -103,7 +103,7 @@
     * **descontoDetalhes:** lista de detalhes do desconto, contendo:
       * **observacao:** observação do desconto (string)
       * **valor:** valor do desconto (decimal)
-      * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-motivos-de-Desconto) do desconto 
+      * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-detalhe-de-Desconto) do desconto 
     * **valorDescontoItem:** valor de desconto oferecido no item (decimal)
     * **valorDescontoRateado:** valor de desconto oferecido na venda, rateado no item (decimal)
     * **valorPIS:** valor do PIS aplicado ao item (decimal)
@@ -134,7 +134,7 @@
     * **descontoDetalhes:** lista de detalhes do desconto, contendo:
       * **observacao:** observação do desconto (string)
       * **valor:** valor do desconto (decimal)
-      * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-motivos-de-Desconto) do desconto 
+      * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-detalhe-de-Desconto) do desconto 
     * **valorPIS:** valor do PIS aplicado ao serviço (decimal)
     * **valorCOFINS:** valor do CONFINS aplicado ao serviço(decimal)
     * **valorISS:** valor do ISS aplicado ao serviço(decimal)
