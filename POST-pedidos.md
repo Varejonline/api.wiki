@@ -37,7 +37,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **descontoDetalhes:** lista de detalhes do desconto, contendo:
     * **observacao:** observação do desconto (string)
     * **valor:** valor do desconto (decimal)
-    * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-motivos-de-Desconto) do desconto 
+    * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-detalhe-de-Desconto) do desconto 
   * **valorUnitario:** valor unitário do item antes de ser aplicado desconto (decimal)
   * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) utilizada para o item (long)
   * **reservarEstoque:** indica se deverá ser criada uma reserva de estoque para o item (boolean opcional).
@@ -49,7 +49,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **descontoDetalhes:** lista de detalhes do desconto, contendo:
     * **observacao:** observação do desconto (string)
     * **valor:** valor do desconto (decimal)
-    * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-motivos-de-Desconto) do desconto
+    * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-detalhe-de-Desconto) do desconto
   * **valorUnitario:** valor unitário do serviço antes de ser aplicado desconto (decimal)
 
 * **emitirNotaFiscal:** indica se a emissão da nota será feita automáticamente (boolean opcional)
