@@ -74,6 +74,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
          * **dataVencimento:** data prevista de pagamento pela operadora (string dd-mm-yyyy)
          * **idParcelaOperadoraCartao:** id da [parcela](https://github.com/Varejonline/api/wiki/GET-Contas-receber) gerada para recebimento da operadora (long)
   * **renegociacao:** valor baixado com renegociação (decimal) 
+  * **idRenegociacao:** id da renegociação de baixa (long) 
   * **saldoDevedor:** valor de saldo devedor (decimal) 
   * **baixaContabil:** valor baixado como baixa contábil (decimal) 
   * **adiantamentoRecebido:** valor baixado com adiantamentos (decimal)
