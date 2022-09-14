@@ -22,7 +22,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **descontoDetalhes:** lista de detalhes do desconto, contendo:
   * **observacao:** observação do desconto (string)
   * **valor:** valor do desconto (decimal)
-  * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-motivos-de-Desconto) do desconto 
+  * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-detalhe-de-Desconto) do desconto 
 * **observacao:** observações do pedido (string) (opcional)
 * **valorFrete:** valor de frete do pedido (decimal)
 * **valorOutros:** valor de outros do pedido (decimal)
