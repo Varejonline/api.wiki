@@ -45,6 +45,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
    * **cheque:** valor pago em cheque (decimal)
    * **cartao:** valor pago em cartão (decimal)
    * **renegociacao:** valor baixado com renegociação (decimal) 
+   * **idRenegociacao:** id da renegociação de baixa (long) 
    * **saldoDevedor:** valor de saldo devedor (decimal) 
    * **baixaContabil:** valor baixado como baixa contábil (decimal) 
    * **adiantamentoRecebido:** valor baixado com adiantamentos (decimal)
