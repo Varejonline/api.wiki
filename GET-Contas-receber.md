@@ -18,6 +18,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
 * **idProvisao:** Lista de ids de das provisões associadas às parcelas buscadas, separados por vírgula.
 * **documentoTerceiro:** Filtra apenas parcelas associadas ao [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) do CPF ou CNPJ informado.
 * **idLancamentoPadrao:** Filtra parcelas associadas aos ids de [lançamentos padrões](https://github.com/Varejonline/api/wiki/GET-lancamentos-padroes), separados por vírgula.
+* **idsRenegociacoes:** Filtra parcelas associadas aos ids de renegociações (tanto parcelas originais dessa renegociação quanto as parcelas geradas a partir dela).
 
 ### Retorno
 
