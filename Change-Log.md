@@ -1,5 +1,8 @@
 Veja abaixo as últimas alteração da API:
 
+# 04/10/2022
+## [GET Saidas](https://github.com/Varejonline/api/wiki/GET-saidas) e [GET Pedidos](https://github.com/Varejonline/api/wiki/GET-pedidos)
+Retornar a descrição da referência do detalhe de desconto
 # 30/08/2022
 ## [GET Saidas](https://github.com/Varejonline/api/wiki/GET-saidas) e [GET Pedidos](https://github.com/Varejonline/api/wiki/GET-pedidos)
 Permitir ler detalhes sobre os descontos concedidos nos pedidos
