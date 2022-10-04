@@ -49,6 +49,7 @@
 	  * **valor:** valor do desconto (decimal)
 	  * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-detalhe-de-Desconto) do desconto 
 	  * **idReferencia:** id da tabela origem do desconto, por exemplo se a origem do desconto for TABELA_PRECO, será o id da tabela (long)
+	  * **descricao:** Nome original de referência (Ex, nome da **tabela de preço** ou nome da **ação promocional** )
 	* **valorDescontoItem:** valor do desconto concedido no item (decimal)
 	* **valorDescontoRateado:** valor do desconto total da venda rateado no item (decimal)
 	* **valorTotalPis:** valor pis (decimal)
