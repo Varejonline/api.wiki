@@ -1,5 +1,8 @@
 Veja abaixo as últimas alteração da API:
 
+# 11/10/2022
+## [GET Contas receber](https://github.com/Varejonline/api/wiki/GET-Contas-receber) e [GET Contas pagar](https://github.com/Varejonline/api/wiki/GET-Contas-pagar)
+Novo filtro carregarLancamentoBaixa: Indicar se as contas contábeis da baixa devem ser exibidas no retorno.
 # 04/10/2022
 ## [GET Saidas](https://github.com/Varejonline/api/wiki/GET-saidas) e [GET Pedidos](https://github.com/Varejonline/api/wiki/GET-pedidos)
 Retornar a descrição da referência do detalhe de desconto
