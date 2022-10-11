@@ -9,10 +9,9 @@ Envie um JSON no corpo da requisição, contendo:
 * **idsEntidades:** [Entidade](https://github.com/Varejonline/api/wiki/GET-entidades) da tabela de preço
 * **disponivel:** Informa se a tabela estará disponível. Ex.: false para indisponível e true para disponível.
 * **idsClassificacoesClientes:** Classificações da tabela de preço
-* **permanente:** Informa se é uma tabela permanente. Ex.: false para não permanente e true para permanente.
+* **permanente:** Informa se é uma tabela permanente. (Boolean) Ex.: false para não permanente e true para permanente.
 * **inicio:** Início da vigência da tabela. Ex.: 01/01/2015 13:00:00
 * **fim:** Fim da vigência da tabela. Ex.: 10/06/2015 11:00:00
-* **permanente:** Indica se a tabela é permanente ou possui vigência (Boolean)
 * **promocao:** Indica se a tabela é promocional ou não (Boolean)
 * **peso:** indica o peso para que a tabela seja aplicada, quando não informado, é usado o seguinte critério:
     * Tabela padrão: Peso 0
