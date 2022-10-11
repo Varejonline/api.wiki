@@ -19,6 +19,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
 * **documentoTerceiro:** Filtra apenas parcelas associadas ao [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) do CPF ou CNPJ informado.
 * **idLancamentoPadrao:** Filtra parcelas associadas aos ids de [lançamentos padrões](https://github.com/Varejonline/api/wiki/GET-lancamentos-padroes), separados por vírgula.
 * **idsRenegociacoes:** Filtra parcelas associadas aos ids de renegociações (tanto parcelas originais dessa renegociação quanto as parcelas geradas a partir dela).
+* **carregarLancamentoBaixa:** Indica se as contas contábeis da baixa devem ser exibidas no retorno (boolean).
 
 ### Retorno
 
@@ -95,6 +96,11 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
 * **idRenegociacao:** id da parcela de renegociação, caso esta seja uma parcela renegociada
 * **idContaContabilDebito:** id da conta débito
 * **idLancamentoPadrao:** id do lançamento padrão associado à parcela (long)
+* **contasContabeisBaixa:** Contas contábeis que indicam como a conta a receber foi baixada.
+   * **idContaContabilDebito:** id da conta contábil débito da baixa (long)
+   * **contaContabilDebito:** nome da conta contábil débito da baixa (string)
+   * **idContaContabilCredito:** id da conta contábil crédito da baixa (long)
+   * **contaContabilCredito:** nome da conta contábil crédito da baixa (string)
 
 ### Exemplo
 
@@ -167,7 +173,13 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
       "idRenegociacao":0,
       "idContaContabilDebito":19,
       "descontoMaxParcela":0.0,
-      "aliqDescontoDiario":0.0
+      "aliqDescontoDiario":0.0,
+      "contasContabeisBaixa": {
+            "idContaContabilDebito": 99,
+            "contaContabilDebito": "13101 - CLIENTES",
+            "idContaContabilCredito": 100,
+            "contaContabilCredito": "22601 - CONTAS A PAGAR DIVERSAS"
+      }
    },
    {
       "id":332,
@@ -289,8 +301,14 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
       "valorBaixado":570.3,
       "valorTotalRetencoes":0,
       "idLancamentoPadrao":1,
-      "contaContabilDebito":"13101 - CLIENTES ",
-      "idContaContabilDebito":19
+      "contaContabilDebito":"13101 - CLIENTES",
+      "idContaContabilDebito":19,
+      "contasContabeisBaixa": {
+            "idContaContabilDebito": 99,
+            "contaContabilDebito": "13101 - CLIENTES",
+            "idContaContabilCredito": 100,
+            "contaContabilCredito": "22601 - CONTAS A PAGAR DIVERSAS"
+      }
    }
 ]
 ```
