@@ -19,6 +19,7 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
 * **documentoTerceiro:** Filtra apenas parcelas associadas ao [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) do CPF ou CNPJ informado.
 * **idLancamentoPadrao:** Filtra parcelas associadas aos ids de [lançamentos padrões](https://github.com/Varejonline/api/wiki/GET-lancamentos-padroes), separados por vírgula.
 * **idsRenegociacoes:** Filtra parcelas associadas aos ids de renegociações (tanto parcelas originais dessa renegociação quanto as parcelas geradas a partir dela).
+* **carregarLancamentoBaixa:** Indica se as contas contábeis da baixa devem ser exibidas no retorno (boolean).
 
 ### Retorno
 
@@ -49,11 +50,17 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
    * **saldoDevedor:** valor de saldo devedor (decimal) 
    * **baixaContabil:** valor baixado como baixa contábil (decimal) 
    * **adiantamentoRecebido:** valor baixado com adiantamentos (decimal)
-* **contaContabilCredito:** conta contabil que indica o pagamento da conta no passivo da empresa
+* **contaContabilCredito:** conta contábil que indica o pagamento da conta no passivo da empresa
 * **classificacoesContabeis:** classificações contábeis que indicam como a conta a pagar está distribuida nas despesas ou custos da empresa.
-   * **contaContabil:** conta contabil onde foi lançado a despesa/custo (string)
+   * **contaContabil:** conta contábil onde foi lançado a despesa/custo (string)
    * **porcentagemApropriada:** porcentagem da conta a pagar a ser apropriado na conta contábil (string)
    * **idLancamentoPadrao:** id do lançamento padrão associado à parcela (long)
+* **contasContabeisBaixa:** Contas contábeis que indicam como a conta a pagar foi baixada.
+   * **idContaContabilDebito:** id da conta contábil débito da baixa (long)
+   * **contaContabilDebito:** nome da conta contábil débito da baixa (string)
+   * **idContaContabilCredito:** id da conta contábil crédito da baixa (long)
+   * **contaContabilCredito:** nome da conta contábil crédito da baixa (string)
+
 ### Exemplo
 
 > GET https://integrador.varejonline.com.br/apps/api/contas-pagar
@@ -94,7 +101,13 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
             "contaContabil":"11215 - CAIXA DESPESAS DIARIAS",
             "porcentagemApropriada":100.0
          }
-      ]
+      ],
+      "contasContabeisBaixa": {
+            "idContaContabilDebito": 99,
+            "contaContabilDebito": "13101 - CLIENTES",
+            "idContaContabilCredito": 100,
+            "contaContabilCredito": "22601 - CONTAS A PAGAR DIVERSAS"
+      }
    },
    {
       "id":332,
