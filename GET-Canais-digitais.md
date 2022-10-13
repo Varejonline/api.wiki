@@ -22,7 +22,7 @@ Permite consultar os canais vinculados às vendas do PDV.
 
 ### Exemplo
 
-> GET https://integrador.varejonline.com.br/apps/api/servicos
+> GET https://integrador.varejonline.com.br/apps/api/canais-digitais
 
 ```javascript
 [
