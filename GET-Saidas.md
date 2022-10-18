@@ -12,6 +12,7 @@
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 * **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 * **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
+* **ignorarSimplesFaturamento:** indica se lançamentos de simples faturamento devem ser ignorados (boolean)
 
 ### Retorno
     
