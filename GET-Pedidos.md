@@ -27,6 +27,7 @@
   * **1** retorna apenas registros já marcados como coletados pelo integrador
   * **0** retorna apenas registros não marcados como coletados pelo integrador
 * **[integrador](https://github.com/Varejonline/api/wiki/Controle-de-registros-integrados):** Nome utilizado pelo integrador para registrar o registro como integrado (String)
+* **ignorarSimplesFaturamento:** indica se lançamentos de simples faturamento devem ser ignorados (boolean)
 
 ### Retorno
     
@@ -129,6 +130,9 @@
       * **id:** id do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes)(long)
       * **nome:** nome do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes)(string)
       * **documento:** CPF formato do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes)(string)
+      * **operacao:** Operação do movimento (long)
+        * **descricao:** descrição da operação (string)
+        * **id:** id da operação (long)
 * **servicos:** lista de servicos vendidos no pedido, cada um contendo:
     * **idServico:** id do [serviço](https://github.com/Varejonline/api/wiki/GET-servicos)(long)
     * **unidade:** unidade utilizada na venda (string)
