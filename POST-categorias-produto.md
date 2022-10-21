@@ -12,6 +12,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **classificacao:** classificação a ser sugerida aos produtos desta categoria, que indica a finalidade para a qual eles serão utilizados. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string) _(obrigatório)_
 * **metodoControle:** método de controle de estoque a ser sugerido aos produtos associados à categoria, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (string) _(obrigatório)_
 * **ativo:** indica se a categoria de produto está ativa ou não. Se não for informado, o produto é cadastrado como ativo. (boolean) ( opcional)
+* **nivel:** nome do nível de categoria (string)
 
 ### Retorno
 
@@ -33,7 +34,8 @@ Retorna um Json com informações do resultado da operação realizada, contendo
       "unidade":"CAIXA",
       "metodoControle":"ESTOCAVEL",
       "origem":0,
-      "ativo":true
+      "ativo":true,
+      "nivel":"NOME DO NIVEL",
    }
 ```
 
