@@ -8,7 +8,7 @@
 Envie um JSON no corpo da requisição, contendo:
 
 * **idPedido:** id do pedido que deseja ajustar (long) (obrigatório)
-* **status:** novo status para o pedido (PENDENTE, RECUSADO, CANCELADO, PREPARACAO, AGUARDANDO_ENTREGA, FINALIZADO) (string) (obrigatório)
+* **status:** [novo status para o pedido](https://github.com/Varejonline/api/wiki/Status-de-venda) (string) (obrigatório)
 
 
 ### Retorno
