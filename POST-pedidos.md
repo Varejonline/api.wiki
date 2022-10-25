@@ -126,6 +126,7 @@ Envie um JSON no corpo da requisição, contendo:
     * **voucher:** voucher
        * **id:** id do [voucher](https://github.com/Varejonline/api/wiki/GET-vouchers) (long)
     * **valor:** Valor utilizado do voucher (decimal)
+* **urlEtiqueta:** url de impressão da etiqueta (string) (opcional)
 
 ### Retorno
 
