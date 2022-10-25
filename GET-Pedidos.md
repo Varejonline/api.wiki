@@ -165,7 +165,7 @@
 
 * **origem:** origem da venda (ECOMMERCE, MARKETPLACE, LOJA_FISICA) (string)
 * **tipo:** tipo da venda (NORMAL, SHIP_FROM_STORE, CLICK_COLLECT) (string)
-* **statusVenda:** status da venda (PENDENTE, RECUSADO, CANCELADO, PREPARACAO, AGUARDANDO_ENTREGA, FINALIZADO) (string)
+* **statusVenda:** [Status da venda](https://github.com/Varejonline/api/wiki/Status-de-venda) (string)
 * **intermediador:** intermediador da venda (informar id ou documento)
   * **id:** id do [intermediador](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
   * **documento:** documento do intermediador (string)
