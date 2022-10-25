@@ -193,6 +193,7 @@
    * **receptorEntrega:** Nome da pessoa que receberá a entrega (string)
    * **receptorEntregaDocumento:** Documento da pessoa que receberá a entrega (string)
 * **idsOrcamentos:** lista de ids de orçamentos. Retorna as saídas associadas aos orçamentos (lista de longs)
+* **urlEtiqueta:** url de impressão da etiqueta (string)
 
 ### Observações Importantes
 
