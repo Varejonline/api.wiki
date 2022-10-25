@@ -1,5 +1,8 @@
 Veja abaixo as últimas alteração da API:
 
+# 25/10/2022
+## [GET notas mercadoria](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria)
+Novo filtro chaves: Indica quais chaves de notas devem ser filtradas.
 # 18/10/2022
 ## [GET Saidas](https://github.com/Varejonline/api/wiki/GET-Saidas) e [GET Pedidos](https://github.com/Varejonline/api/wiki/GET-Pedidos)
 Novo filtro ignorarSimplesFaturamento: Indica se lançamentos de simples faturamento devem ser ignorados.
