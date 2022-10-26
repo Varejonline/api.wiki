@@ -53,14 +53,16 @@ Endpoint para coleta de lançamentos contábeis.
                 "nome": "13802 Débitos C/C ENTIDADES",
                 "classificador": "1.01.20.50.01.00.00",
                 "acesso": "13501",
-                "natureza": "DEBITO"
+                "natureza": "DEBITO",
+                "contaAcessoExterna": "19-555"
             },
             {
                 "id": 722,
                 "nome": "13802 CRÉDITOS C/C ENTIDADES",
                 "classificador": "1.01.20.90.70.00.00",
                 "acesso": "13970",
-                "natureza": "CREDITO"
+                "natureza": "CREDITO",
+                "contaAcessoExterna": "12892"
             }
         ],
         "tipoDocumento": "CUPOM FISCAL"
