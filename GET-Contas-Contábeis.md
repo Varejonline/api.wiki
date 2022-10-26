@@ -17,6 +17,7 @@ Informar o número do acesso da conta desejada.
 * **classificador:** classificador completo da conta (string)
 * **acesso:** número de acesso da conta contábil (string)
 * **natureza:** natureza da conta contábil (string "CREDITO" ou "DEBITO")
+* **contaAcessoExterna:** número de acesso da conta externa (string)
 
 ### Exemplo
 
