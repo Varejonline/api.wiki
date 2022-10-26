@@ -29,6 +29,7 @@ Informar o número do acesso da conta desejada.
     "nome": "13802 CRÉDITOS C/C ENTIDADES",
     "acesso": "13802",
     "natureza": "CREDITO",
-    "classificador": "1.01.20.80.02.00.00"
+    "classificador": "1.01.20.80.02.00.00",
+    "contaAcessoExterna" "99-55"
 }
 ```
