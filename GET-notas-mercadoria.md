@@ -32,6 +32,7 @@
 * **[integrador](https://github.com/Varejonline/api/wiki/Controle-de-registros-integrados):** Nome utilizado pelo integrador para registrar o registro como integrado (String)
 * **cfops:** Retorna somente as notas que possuem ao menos um dos cfops informados (lista numérica separada por virgula)
 * **chaves:** Retorna somente as notas cujo a chave esteja nesta lista (lista string separada por virgula)
+* **modeloDocumentoFiscal:** [modelo](https://github.com/Varejonline/api/wiki/Modelos-de-Notas-Fiscais) do documento (lista string separada por virgula)
 
 ### Retorno
 
