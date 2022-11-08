@@ -1,5 +1,10 @@
 Veja abaixo as últimas alteração da API:
 
+# 08/11/2022
+## [GET notas mercadoria](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria)
+Novo filtro modeloDocumentoFiscal: Permitir filtrar apenas os modelos de doc desejados.
+## [GET Pedidos Compra](https://github.com/Varejonline/api/wiki/GET-Pedidos-Compra)
+Novo filtro status: Permitir filtrar apenas os pedidos nos status desejados.
 # 25/10/2022
 ## [GET notas mercadoria](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria)
 Novo filtro chaves: Indica quais chaves de notas devem ser filtradas.
