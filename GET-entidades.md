@@ -40,7 +40,7 @@
 
 ### Exemplo
 
-> GET https://integrador.varejonline.com.br/apps/api/entidades?inicio=0&quantidade=3
+> GET https://integrador.varejonline.com.br/apps/api/entidades?inicio=0&quantidade=4&status=ATIVO,INATIVO,EXCLUIDO
 
 ```javascript
 [
