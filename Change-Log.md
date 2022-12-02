@@ -1,5 +1,12 @@
 Veja abaixo as últimas alteração da API:
 
+# 02/12/2022
+## [GET Grupo entidades](https://github.com/Varejonline/api/wiki/Get-grupo-entidades)
+Novo endpoint.
+## [GET empresas](https://github.com/Varejonline/api/wiki/GET-empresas), [GET entidades](https://github.com/Varejonline/api/wiki/GET-entidades) e [GET terceiros](https://github.com/Varejonline/api/wiki/GET-terceiros)
+Novo filtro de status, para pesquisa de registros ativos, inativos ou excluídos.  
+Também foi incluso um boolean no retorno para indicar se o registro foi excluído.  
+Adicionalmente, no [GET entidades](https://github.com/Varejonline/api/wiki/GET-entidades), foi incluso um boolean nos grupos que a entidade faz parte, para indicar se o mesmo está ativo.
 # 08/11/2022
 ## [GET notas mercadoria](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria)
 Novo filtro modeloDocumentoFiscal: Permitir filtrar apenas os modelos de doc desejados.
