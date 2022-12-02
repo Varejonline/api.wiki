@@ -57,6 +57,7 @@
       "grupos": [
             {
                   "id": 2,
+                  "ativo": true,
                   "nome": "GE2"
             }
       ]
@@ -75,6 +76,7 @@
       "grupos": [
             {
                   "id": 2,
+                  "ativo": true,
                   "nome": "GE2"
             }
       ]
@@ -93,11 +95,13 @@
       "grupos": [
             {
                   "id": 2,
+                  "ativo": true,
                   "nome": "GE2"
             },
             {
                   "id": 3,
-                  "nome": "GE2"
+                  "ativo": false,
+                  "nome": "GE3"
             },
       ]
   },
