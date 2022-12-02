@@ -12,6 +12,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 
 * **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **status:** filtra pelo status do terceiro (enum: ATIVO, INATIVO, EXCLUIDO), separados por vírgula
 * **classes:** lista de [classes](https://github.com/Varejonline/api/wiki/Classes-de-Terceiro) de terceiro desejadas, separadas por vírgula.
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 * **documento:** [Veja este Filtro](https://github.com/Varejonline/api/wiki/Filtro-documento)
@@ -30,6 +31,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 
 * **id**: id do terceiro (long)
 * **ativo:** indica se o terceiro está ativo ou não (boolean)
+* **excluido:** indica se o terceiro foi excluído (boolean)
 * **dataAlteracao:** última data de alteração do terceiro, no formato dd-mm-aaaa hh:mi:ss 
 * **nome:** nome do terceiro Pessoa Física ou Razão Social da Pessoa Jurídica (string)
 * **nomeFantasia:** nome fantasia do terceiro. Retornado apenas para terceiros Pessoa Jurídica (string)
@@ -98,6 +100,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
    {
       "id":1,
       "ativo":true,
+      "excluido":false,
       "dataAlteracao":"21-01-2013 15:28:05",
       "nome":"Empresa Exemplo",
       "nomeFantasia":"Nome Fantasia da Empresa"
@@ -141,6 +144,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
    {
       "id":2,
       "ativo":true,
+      "excluido":false,
       "nome":"Cliente Exemplo",
       "documento":"123.123.123-12",
       "tipoPessoa":"PF",
@@ -230,7 +234,38 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
         ],
         "valoresComposicao": []
       }
-   }
+   },
+   {
+      "classes": [
+          "CLIENTE"
+      ],
+      "id": 3,
+      "website": "DELETADO",
+      "entidadeCadastro": 2,
+      "categoriasAdicionais": [],
+      "dataAlteracao": "30-10-2020 11:27:33",
+      "excluido": true,
+      "ativo": false,
+      "tipoPessoa": "PF",
+      "emails": [],
+      "enderecos": [],
+      "telefones": [],
+      "nome": "DELETADO",
+      "dataCriacao": "30-10-2020 11:15:55",
+      "documento": "999.999.999-99",
+      "nomeContato": "DELETADO",
+      "observacao": "DELETADO",
+      "camposCustomizados": {
+          "id": 6670,
+          "valoresComposicao": [],
+          "valoresPrimitivo": [],
+          "valoresLista": []
+      },
+      "autorizaReceberEmail": false,
+      "participaProgramaFidelidade": false,
+      "autorizaReceberSms": false,
+      "categoria": "PADRÃO"
+    }
 ]
 ```
 
