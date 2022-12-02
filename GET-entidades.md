@@ -11,6 +11,8 @@
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 * **status:** filtra pelo status da entidade (enum: ATIVO, INATIVO, EXCLUIDO), separados por vírgula
 
+<em>Obs.: Entidades excluídas são exibidas apenas se incluso o parâmetro status EXCLUIDO.</em>
+
 ### Retorno
 
 * **id:** id da entidade (long)
