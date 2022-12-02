@@ -8,8 +8,11 @@
 
 * **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **status:** filtra pelo status da empresa (enum: ATIVO, INATIVO, EXCLUIDO), separados por vírgula
 * **campoCustomizadoNome:** Nome de um campo customizado que pode ser encontrando no endpoint [GET Campos Customizados](https://github.com/Varejonline/api/wiki/GET-Campos-Customizados)
 * **campoCustomizadoValor:** Irá filtrar o valor do campo informado na propriedade **campoCustomizadoNome** (Só filtra valores contidos na estrutura de **valoresPrimitivo**)
+
+<em> Obs.: Empresas excluídas são exibidas apenas se incluso o parâmetro status EXCLUIDO e não exibem nem são filtradas por campo customizado.</em>
 
 ### Retorno
 
@@ -18,6 +21,7 @@
 * **documento:** cpf ou cnpj da empresa formatado (string)
 * **entidades:** lista de entidades da empresa com as mesmas propriedades do [GET-Entidades](https://github.com/Varejonline/api/wiki/GET-entidades)
 * **ativa:** indica se a empresa está ativa (boolean)
+* **excluida:** indica se a empresa foi excluída (boolean)
 * **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) associado com a empresa (long)
 * **grupoEmpresarial:** grupo empresarial (string)
 * **utilizaLinkJusta:** indica se a empresa utiliza o serviço de link de pagamento no aplicativo [VO Closer](https://varejonline.movidesk.com/kb/article/130648/vocloser) (boolean)
@@ -60,6 +64,7 @@
       "nome":"Empresa Exemplo",
       "documento":"12.123.123/0001-12",
       "ativa": true,
+      "excluida": false,
       "idTerceiro": 12,
       "idEntidadePrincipal": 1,
       "camposCustomizados": {
@@ -97,6 +102,7 @@
       "nome":"Empresa Exemplo 2",
       "documento":"12.123.123/0001-12",
       "ativa": true,
+      "excluida": false,
       "idTerceiro": 2,
       "camposCustomizados": {
           "id": 9,
@@ -116,6 +122,13 @@
                 "ativa": false
             }
         ],
+  },
+  {
+      "id": 3,
+      "ativa": false,
+      "excluida": true,
+      "entidades": [],
+      "utilizaLinkJusta": false
   }
 ]
 ```
