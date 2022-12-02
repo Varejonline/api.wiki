@@ -9,6 +9,7 @@
 * **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
+* **status:** filtra pelo status da entidade (enum: ATIVO, INATIVO, EXCLUIDO), separados por vírgula
 
 ### Retorno
 
@@ -25,6 +26,7 @@
     * ISENTO
     * PESSOA_FISICA
 * **ativa:** indica se a entidade está ativa (boolean)
+* **excluida:** indica se a entidade foi excluída (boolean)
 * **idEmpresa:** id da [empresa](https://github.com/Varejonline/api/wiki/GET-empresas) à qual a entidade pertence (long)
 * **permiteVendaEstoqueNegativo:** boolean que indica se a entidade permite (true) ou não (false) a venda de produtos sem estoque
 * **grupoEntidade:** nome do grupo em que está a entidade (string) `deprecated`
@@ -45,6 +47,7 @@
       "principal": true,
       "modalidadeTributacao": "SIMPLES_NACIONAL",
       "ativa": true,
+      "excluida": false,
       "idEmpresa": 1,
       "permiteVendaEstoqueNegativo": true,
       "grupoEntidade": "GE2",
@@ -62,6 +65,7 @@
       "principal": false,
       "modalidadeTributacao": "LUCRO_ARBITRADO",
       "ativa": false,
+      "excluida": false,
       "idEmpresa": 1,
       "permiteVendaEstoqueNegativo": false,
       "grupoEntidade": "GE2",
@@ -79,6 +83,7 @@
       "principal": false,
       "modalidadeTributacao": "LUCRO_PRESUMIDO",
       "ativa": true,
+      "excluida": false,
       "idEmpresa": 8,
       "permiteVendaEstoqueNegativo": true,
       "grupoEntidade":"GE2",
@@ -94,5 +99,16 @@
             },
       ]
   },
+  {
+      "id": 4,
+      "grupos": [],
+      "ativa": false,
+      "excluida": true,
+      "idEmpresa": 5,
+      "nome": "ESTOQUE SP",
+      "modalidadeTributacao": "LUCRO_PRESUMIDO",
+      "principal": false,
+      "permiteVendaEstoqueNegativo": false
+  }
 ]
 ```
