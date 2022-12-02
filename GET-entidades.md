@@ -34,8 +34,9 @@
 * **grupoEntidade:** nome do grupo em que está a entidade (string) `deprecated`
 * **idGrupoEntidade:** id do grupo em que está a entidade (long) `deprecated`
 * **grupos:** lista de grupos que esta entidade pertence. (array)
-   * **id:** id do grupo de entidades
-   * **nome:** nome do grupo de entidades
+   * **id:** id do grupo de entidades (long)
+   * **ativo:** indica se o grupo está ativo (boolean)
+   * **nome:** nome do grupo de entidades (string)
 
 ### Exemplo
 
