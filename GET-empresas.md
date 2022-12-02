@@ -55,7 +55,7 @@
 
 ### Exemplo
 
-> GET https://integrador.varejonline.com.br/apps/api/empresas?inicio=0&quantidade=3
+> GET https://integrador.varejonline.com.br/apps/api/empresas?inicio=0&quantidade=3&status=ATIVO,INATIVO,EXCLUIDO
 
 ```javascript
 [
