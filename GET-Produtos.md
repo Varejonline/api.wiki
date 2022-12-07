@@ -24,6 +24,9 @@
 * **alteracaoAte:** Produtos alterados até a data informada (String dd-mm-aaaa hh:mm:ss ou dd/mm/aaaa hh:mm:ss)
 * **criacaoDesde:** Produtos criados a partir da data informada (String dd-mm-aaaa hh:mm:ss ou dd/mm/aaaa hh:mm:ss)
 * **criacaoAte:** Produtos criados até a data informada (String dd-mm-aaaa hh:mm:ss ou dd/mm/aaaa hh:mm:ss)
+* **idsProdutos:** Lista de ids dos produtos desejados, separados por vírgula. 
+* **idsTabelasPrecos:** Lista de ids das tabelas de preço desejadas, separados por vírgula. Quando informado, será incluído no JSON do produto retornado, um array contendo os preços do produto em cada uma das tabelas solicitadas, quando existir. Funciona apenas para o GET de produtos paginado, sem informar um id específico. Porém pode ser usado em conjunto com o parâmetro **idsProdutos**, gerando o mesmo resultado.
+
 
 ### Retorno 
 
@@ -103,8 +106,9 @@
 * **atributosProduto:** Lista com os dados dos atributos que o produto faz parte.
   * **id:** id do atributo (long)
   * **nome:** nome do atributo (string)
-
-
+* **precosPorTabelas:** Lista com os preços solicitados no parâmetro **idsTabelasPrecos**
+  * **preco:** preço do produto na tabela (Decimal)
+  * **idTabelaPreco:** id da tabela (long)
 
 ### Exemplo
 
@@ -302,6 +306,10 @@
       "urlsFotosProduto":[
          "https://uploader-vpsa-store.s3.amazonaws.com/df9b08f3-d441-44af-8684-a37813f18ee0.png",
          "https://uploader-vpsa-store.s3.amazonaws.com/b5afee84-ba5f-44d1-be4f-48856d7a65a7.png"
+      ],
+      "precosPorTabelas":[
+         {"preco":30.45,"idTabelaPreco":1},
+         {"preco":27.405000,"idTabelaPreco":2}
       ],
       "disponivelEcommerce": false,
       "disponivelMarketplace": true,
