@@ -25,7 +25,7 @@
 * **criacaoDesde:** Produtos criados a partir da data informada (String dd-mm-aaaa hh:mm:ss ou dd/mm/aaaa hh:mm:ss)
 * **criacaoAte:** Produtos criados até a data informada (String dd-mm-aaaa hh:mm:ss ou dd/mm/aaaa hh:mm:ss)
 * **idsProdutos:** Lista de ids dos produtos desejados, separados por vírgula. 
-* **idsTabelasPrecos:** Lista de ids das tabelas de preço desejadas, separados por vírgula. Quando informado, será incluído no JSON do produto retornado, um array contendo os preços do produto em cada uma das tabelas solicitadas, quando existir. Funciona apenas para o GET de produtos paginado, sem informar um id específico. Porém pode ser usado em conjunto com o parâmetro **idsProdutos**, gerando o mesmo resultado.
+* **idsTabelasPrecos:** Lista de ids das tabelas de preço desejadas, separados por vírgula. Quando informado, será incluído no JSON do produto retornado, um array contendo os preços do produto em cada uma das tabelas solicitadas, quando existir. Funciona apenas para o GET de produtos paginado, sem informar um id específico. Porém pode ser usado em conjunto com o parâmetro **idsProdutos**, gerando o mesmo resultado. (_Este parâmetro afeta o tempo de resposta da API._)
 
 
 ### Retorno 
