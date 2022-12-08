@@ -74,7 +74,7 @@ Negociações de Cartão são qualquer negociação feita com a operadora de car
       "ativo":true,
       "dataAlteracao":"12-04-2010 11:45:20",
       "descricao":"MASTER DEBITO",
-      "operadoradora":"CIELO",
+      "operadora":"CIELO",
       "bandeira":"MASTERCARD",
       "tipoCartao":"DEBITO",
       "vigencias":[
