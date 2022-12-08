@@ -24,7 +24,7 @@ Requisição inválida:
 
 ### Exemplo
 
-> GET https://integrador.varejonline.com.br/apps/api/balancos-estoque?entidade=1
+> POST https://integrador.varejonline.com.br/apps/api/balancos-estoque
 
 ```javascript
 [
@@ -33,14 +33,12 @@ Requisição inválida:
       "contagens":[{
           "idProduto":7,
           "quantidade":1000.00,
-      }]
-   },
-   {
-      "id":2,
-      "contagens":[{
-          "idProduto":9,
-          "quantidade":200.00,
-      }]
+      },
+      {
+          "idProduto":8,
+          "quantidade":100.00,
+      }
+     ]
    }
 ]
 
