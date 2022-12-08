@@ -30,7 +30,8 @@ Requisição inválida:
 [
    {
       "id":1,
-      "contagens":[{
+      "contagens":[
+      {
           "idProduto":7,
           "quantidade":1000.00,
       },
