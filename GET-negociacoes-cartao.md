@@ -47,7 +47,7 @@ Negociações de Cartão são qualquer negociação feita com a operadora de car
       "ativo":true,
       "dataAlteracao":"12-05-2010 12:05:56",
       "descricao":"VISA DEBITO",
-      "operadoradora":"CIELO",
+      "operadora":"CIELO",
       "bandeira":"VISA",
       "tipoCartao":"DEBITO",
       "vigencias":[
