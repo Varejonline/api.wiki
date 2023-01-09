@@ -38,11 +38,11 @@ Deve ser utilizado o mesmo procedimento para consumo de qualquer _endpoint_ da A
 </tr>
 <tr>
 <td>PEDIDO</td>
-<td>POST</td>
+<td>POST, PUT</td>
 </tr>
 <tr>
 <td>NOTAFISCAL</td>
-<td>POST</td>
+<td>POST, PUT</td>
 </tr>
 <tr>
 <td>BAIXAPARCELAPAGAR</td>
@@ -51,6 +51,14 @@ Deve ser utilizado o mesmo procedimento para consumo de qualquer _endpoint_ da A
 <tr>
 <td>BAIXAPARCELARECEBER</td>
 <td>PUT</td>
+</tr>
+<tr>
+<td>ACAOPROMOCIONAL</td>
+<td>POST, PUT</td>
+</tr>
+<tr>
+<td>VOUCHERS</td>
+<td>POST, PUT</td>
 </tr>
 </table>
 
