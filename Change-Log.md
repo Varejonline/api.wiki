@@ -1,5 +1,7 @@
 Veja abaixo as últimas alteração da API:
-
+# 12/01/2023
+## [GET Planos de Pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento)
+Agora são exibidas no retorno as parcelas do plano.
 # 02/12/2022
 ## [GET Grupo entidades](https://github.com/Varejonline/api/wiki/Get-grupo-entidades)
 Novo endpoint.
