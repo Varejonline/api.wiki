@@ -6,7 +6,7 @@ Nossos servidores de integração possuem uma política de aceitação de solici
 
 **A regra atual da Varejonline para Rate Limit é de:**
 
-60 requests a cada 2 segundos, por IP.
+30 requests a cada 2 segundos, por IP.
 
 Caso excedido, o ip será bloqueado por um período de 15 segundos e você receberá a resposta **429 too many requests**.
 
