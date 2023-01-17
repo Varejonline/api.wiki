@@ -15,6 +15,6 @@ Para obter o xml associado ao evento de cancelamento da nota fiscal:
 **Observações:**
 * Só é possível obter o XML de notas modelo 55, 59 e 65.
 * Só é possível obter o XML de notas:
-   * Emitidas pelo próprio sistema (Varejonline) 
-   * Recebidas importando o XML do fornecedor.
+   * Emitidas pelo sistema Varejonline
+   * Recebidas via importação do XML do fornecedor.
 * Só é possível obter o XML de notas autorizadas ou canceladas.
