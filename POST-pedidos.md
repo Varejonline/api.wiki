@@ -53,6 +53,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **valorUnitario:** valor unitário do serviço antes de ser aplicado desconto (decimal)
 
 * **emitirNotaFiscal:** indica se a emissão da nota será feita automáticamente (boolean opcional)
+* **emitirNotaFiscalPresente:** indica se a emissão da nota de presente será feita automáticamente (boolean opcional, só funciona se emitirNotaFiscal também for boolean pois a nota de presente depende da nota de venda para referência)
 * **origem:** origem da venda (ECOMMERCE, MARKETPLACE, LOJA_FISICA) (string opcional)
 * **tipo:** tipo da venda (NORMAL, SHIP_FROM_STORE, CLICK_COLLECT) (string opcional)
 * **intermediador:** intermediador da venda (informar id ou documento) (opcional)
