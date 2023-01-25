@@ -38,6 +38,8 @@ Novas informações adicionadas ao retorno: informacoesAdicionaisFisco, informac
 # 23/08/2022
 ## [GET contas-receber](https://github.com/Varejonline/api/wiki/GET-Contas-receber)
 Inclusão dos valores de voucher e vale presente na composição do valor baixado.
+## [GET pedidos](https://integrador.varejonline.com.br/apps/api/pedidos)
+Inclusão dos valores de voucher e vale presente na composição do pagamento.
 # 16/08/2022
 ## [POST pedidos-alterar-status](https://github.com/Varejonline/api/wiki/POST-pedidos-alterar-status)
 Novo endpoint para alteração de status de pedidos
