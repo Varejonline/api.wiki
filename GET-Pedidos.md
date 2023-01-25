@@ -63,6 +63,8 @@
   * **valorChequePrazo:** valor pago em cheque a prazo (decimal)
   * **valorDinheiro:** valor pago em dinheiro (decimal)
   * **valorCrediario:** valor gerado no crediário (decimal)
+  * **valorVoucher:** valor pago em voucher (decimal)
+  * **valorValePresente:** valor pago com vale presente (decimal)
   * **valorTroca:** valor pago com troca (decimal)
   * **valorAdiantamento:** valor pago utilizando adiantamentos (decimal)
   * **valoresPix:** Lista de pagamentos utilizando PIX. Lista de:
@@ -292,6 +294,8 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
        "idPlanoCrediario":1,
        "valorDinheiro":0,
        "valorCrediario":0,
+       "valorVoucher":0,
+       "valorValePresente":0,
        "valorTroca":0,
        "valorAdiantamento":0,
        "valoresCartao":[  
