@@ -112,6 +112,9 @@ Content-Type = application/json
 
 Utilizado para cadastrar um novo webhook em uma base Varejonline
 
+> **Atenção**: Após cadastro, pode levar até 30 minutos para que este webhook comece a ser notificado dos eventos.
+
+
 **Parâmetros - JSON Body:**
 * **event:** Evento associado ao Webhook (String).
 * **types:** Operações que serão notificadas (POST, PUT, DELETE) (Array String).
