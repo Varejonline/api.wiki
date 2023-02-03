@@ -72,6 +72,7 @@
   * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long)
   * **estoqueMinimo:** Estoque mínimo referencial do produto na entidade (decimal)
   * **estoqueMaximo:** Estoque máximo referencial do produto na entidade (decimal)
+  * **codBeneficioFiscal:** Código do benefício fiscal do produto na entidade (string)
 * **valorAtributos:** Valor dos atributos de grade configurados no SKU (Somente para itens de grade).
   * **nome:** nome do atributo da grade (string)
   * **valor:** valor do atributo para este produto (string)
@@ -163,12 +164,14 @@
          {
             "entidade":1,
             "estoqueMinimo":450,
-            "estoqueMaximo":550
+            "estoqueMaximo":550,
+            "codBeneficioFiscal": "" 
          },
          {
             "entidade":2,
             "estoqueMinimo":250,
-            "estoqueMaximo":400
+            "estoqueMaximo":400,
+            "codBeneficioFiscal": "" 
          }
       ],
       "categorias": [
