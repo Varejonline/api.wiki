@@ -45,6 +45,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long) _(obrigatório)_
   * **estoqueMinimo:** Estoque mínimo referencial do produto na entidade (decimal) _(obrigatório)_
   * **estoqueMaximo:** Estoque máximo referencial do produto na entidade (decimal) _(obrigatório)_
+  * **codBeneficioFiscal:** Código do benefício fiscal do produto na entidade (string) _(opcional)_
 * **produtoBase:** Dados do produto pai do SKU que será criado. _(Obrigatório para itens de grade.)_
   * **id:** id do produto pai (Long) _(opcional se codigoSistema for informado)_
   * **codigoSistema:** Código do sistema para o produto pai (string)_(opcional se id for informado)_
