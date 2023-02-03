@@ -40,6 +40,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long)
   * **estoqueMinimo:** Estoque mínimo referencial do produto na entidade (decimal)
   * **estoqueMaximo:** Estoque máximo referencial do produto na entidade (decimal)
+  * **codBeneficioFiscal:** Código do benefício fiscal do produto na entidade (string) _(opcional)_
 * **produtoBase:** Dados do produto pai do SKU que será atualizado. Obrigatório para itens de grade.
   * **id:** id do produto pai (Long) _(opcional)_
   * **codigoSistema:** Código do sistema para o produto pai (string)
