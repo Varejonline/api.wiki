@@ -7,10 +7,14 @@
 ### Parâmetros
 
 * **entidades:** ids das [entidades](https://github.com/Varejonline/api/wiki/GET-entidades) (long) (opcional)
-* **somenteWeb:** Para filtrar somente vouchers criados para Ecommerce/Marketplace (boolean) (opcional)
 * **documentoCliente:** Para filtrar vouchers nominais pelo documento do cliente não formatado (string) (opcional)
 * **codigoPromocional:** Para filtrar vouchers promocionais pelo código (string) (opcional)
+* **numeroValePresente:** Para filtrar voucher de vale presente pelo número/código (string) (opcional)
 * **somenteAtivos:** Para filtrar vouchers ativos, ou seja, não encerrados/excluídos/cancelados e que estão válidos na data atual (boolean) (opcional)
+* **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
+* **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
+
 
 ### Retorno
 
