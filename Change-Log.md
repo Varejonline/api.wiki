@@ -18,6 +18,13 @@ Veja abaixo as últimas alteração da API:
 #### [GET Saídas](https://github.com/Varejonline/api/wiki/GET-Saidas) (entidade e terceiro)
 #### [GET Saldos mercadorias](https://github.com/Varejonline/api/wiki/GET-saldos-mercadorias) (entidade)
 #### [POST Transferência](https://github.com/Varejonline/api/wiki/POST-Transferencia) (remetente e destinatário)
+#### [GET Lançamentos Contábeis](https://github.com/Varejonline/api/wiki/GET-Lan%C3%A7amentos-Cont%C3%A1beis) (entidade e terceiro)
+#### [POST baixas](https://github.com/Varejonline/api/wiki/POST-baixas) (entidade)
+#### [GET negociações cartão](https://github.com/Varejonline/api/wiki/GET-negociacoes-cartao) (terceiro)
+#### [GET Contas pagar](https://github.com/Varejonline/api/wiki/GET-Contas-pagar) (entidade e terceiro)
+#### [GET Contas receber](https://github.com/Varejonline/api/wiki/GET-Contas-receber) (entidade e terceiro)
+
+
 
 
 
