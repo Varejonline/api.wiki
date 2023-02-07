@@ -25,7 +25,10 @@ Quando o parâmetro **data** não for informado nem o parâmetro **alteradoApos*
 
 ### Retorno
 
-* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o saldo se refere (long)
+* **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o saldo se refere  (objeto complexo)
+    * **id:** id da entidade (long)
+    * **nome:** nome da entidade (string)
+    * **documento:** documento da entidade (string)
 * **produto:** dados do produto devolvido (objeto complexo)
     * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
     * **descricao:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
@@ -43,7 +46,11 @@ Quando o parâmetro **data** não for informado nem o parâmetro **alteradoApos*
 ```javascript
 [
    {
-      "idEntidade":1,
+      "entidade": {
+          "id": 3,
+          "nome": "Entidade teste",
+          "documento": "00.000.000/0000-00"
+      },
       "quantidade":500,
       "dataAlteracao": "12/12/2012 23:30:00",
       "produto": {
