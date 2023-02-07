@@ -8,6 +8,10 @@ Veja abaixo as últimas alteração da API:
 #### [GET Notas Mercadoria](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria) (entidade, remetente e destinatário)
 #### [GET Notas consumo](https://github.com/Varejonline/api/wiki/GET-notas-consumo) (entidade, remetente e destinatário)
 #### [GET Entradas](https://github.com/Varejonline/api/wiki/GET-Entradas) (entidade e terceiro)
+#### [GET Orçamentos](https://github.com/Varejonline/api/wiki/GET-orcamentos) (entidade e terceiro)
+#### [POST Orçamentos](https://github.com/Varejonline/api/wiki/POST-orcamentos) (entidade e terceiro)
+#### [PUT Orçamentos](https://github.com/Varejonline/api/wiki/PUT-orcamentos) (entidade e terceiro)
+
 
 # 12/01/2023
 ## [GET Planos de Pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento)
