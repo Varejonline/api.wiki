@@ -19,8 +19,14 @@ Endpoint para coleta de lançamentos contábeis.
 * **data:** data base da operação contábil (string format dd-mm-aaaa)
 * **valor:** valor do lançamento contábil (decimal)
 * **sequencia:** número sequencial do lançamento dentro da operação contábil (long)
-* **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) associado ao lançamento contábil (long)
-* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) associada à operação contábil (long)
+* **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) associada à operação contábil  (objeto complexo)
+    * **id:** id da entidade (long)
+    * **nome:** nome da entidade (string)
+    * **documento:** documento da entidade (string)
+* **terceiro:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) associado ao lançamento contábil (objeto complexo)
+    * **id:**  id do terceiro (long)
+    * **nome:** nome do terceiro (string)
+    * **documento:** documento do terceiro (string)
 * **numero:** número do lançamento contábil, informado pelo usuário (string)
 * **historico:** histórico do lançamento contábil (string - possui quebras de linha "\n")
 * **contas:** par de contas contábeis associadas ao lançamento contábil (array)
@@ -43,8 +49,16 @@ Endpoint para coleta de lançamentos contábeis.
         "data": "23-09-2016",
         "valor": 55.58,
         "sequencia": 1,
-        "idTerceiro": 1408,
-        "idEntidade": 1,
+        "entidade": {
+            "id": 3,
+            "nome": "Entidade teste",
+            "documento": "00.000.000/0000-00"
+        },
+        "terceiro": {
+            "id": 1,
+            "nome": "DIVERSOS",
+            "documento": "000.000.000-00"
+        },
         "numero": "27706.0",
         "historico": "CUPOM FISCAL - 27706",
         "contas": [
