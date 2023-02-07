@@ -63,7 +63,11 @@ Quando o parâmetro **data** não for informado nem o parâmetro **alteradoApos*
       "data": "12/12/2012"
    },
    {
-      "idEntidade":2,
+      "entidade": {
+          "id": 3,
+          "nome": "Entidade teste",
+          "documento": "00.000.000/0000-00"
+      },
       "quantidade":0,
       "dataAlteracao": "12/12/2012 23:30:00",
       "produto": {
