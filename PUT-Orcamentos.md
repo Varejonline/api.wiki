@@ -8,8 +8,12 @@ Envie um JSON no corpo da requisição, contendo:
 
 * **id:** id do orçamento (long obrigatório) 
 * **validade:** dias de validade para o vencimento do orçamento (long obrigatório)
-* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long obrigatório)
-* **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (long obrigatório)
+* **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (obrigatório) (objeto complexo)
+    * **id:** id da entidade (opcional) (long)
+    * **documento:** documento da entidade (opcional) (string)
+* **terceiro:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (objeto complexo)
+    * **id:**  id do terceiro (opcional) (long)
+    * **documento:** documento do terceiro (opcional) (string)
 * **itens:** lista de itens do orçamento, contendo:
    * **produto:** (obrigatório se existir itens)
        * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
@@ -52,8 +56,14 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 ```javascript
 {
    "validade":15,
-   "idEntidade":1,
-   "idTerceiro":2,
+   "entidade": {
+      "id": 1,
+      "documento": "00.000.000/0000-00"
+   },
+   "terceiro": {
+      "id": 1,
+      "documento": "000.000.000-00"
+   },
    "itens":[
       {
          "produto": {
