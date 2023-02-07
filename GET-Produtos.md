@@ -107,6 +107,7 @@
 * **atributosProduto:** Lista com os dados dos atributos que o produto faz parte.
   * **id:** id do atributo (long)
   * **nome:** nome do atributo (string)
+  * **campo:** id do campo que o atributo pertence (long)
 * **precosPorTabelas:** Lista com os preços solicitados no parâmetro **idsTabelasPrecos**
   * **preco:** preço do produto na tabela (Decimal)
   * **idTabelaPreco:** id da tabela (long)
@@ -204,25 +205,20 @@
       "disponivelMarketplace": true,
       "atributosProduto": [
         {
-            "id": 126,
-            "nome": "Pulso"
+            "nome": "Relógio",
+	    "campo": 101,
+	    "id": 103
         },
         {
-            "id": 129,
-            "nome": "Digital"
+            "nome": "Ano novo",
+	    "campo": 121,
+	    "id": 122
         },
         {
-            "id": 122,
-            "nome": "Relógio"
-        },
-        {
-            "id": 132,
-            "nome": "Bussola"
-        },
-        {
-            "id": 137,
-            "nome": "Telegram"
-         }
+            "nome": "Smart",
+	    "campo": 124,
+	    "id": 125
+        }
       ]
    },
    {
@@ -318,25 +314,20 @@
       "disponivelMarketplace": true,
       "atributosProduto": [
         {
-            "id": 126,
-            "nome": "Pulso"
+            "nome": "Relógio",
+	    "campo": 101,
+	    "id": 103
         },
         {
-            "id": 129,
-            "nome": "Digital"
+            "nome": "Ano novo",
+	    "campo": 121,
+	    "id": 122
         },
         {
-            "id": 122,
-            "nome": "Relógio"
-        },
-        {
-            "id": 132,
-            "nome": "Bussola"
-        },
-        {
-            "id": 137,
-            "nome": "Telegram"
-         }
+            "nome": "Smart",
+	    "campo": 124,
+	    "id": 125
+        }
       ]
    }
 ]
