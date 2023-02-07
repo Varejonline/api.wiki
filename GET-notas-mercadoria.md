@@ -44,11 +44,18 @@
 * **serie:** número de série associado com o documento da nota fiscal de mercadoria. (string)
 * **numeroNotaFiscal:** número do documento fiscal da nota de mercadoria. (long)
 * **data:** data de emissão da nota (string dd-mm-aaaa)
-* **idTerceiroRemetente:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente da nota (long)
-* **documentoRemetente:** CPF ou CNPJ formatado do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente ad nota (string)
-* **idTerceiroDestinatario:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) destinatário da nota (long)
-* **documentoDestinatario:** CPF ou CNPJ formatado do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) destinatário ad nota (string)
-* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) da nota (long)
+* **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) da nota (objeto complexo)
+    * **id:** id da entidade (long)
+    * **nome:** nome da entidade (string)
+    * **documento:** documento da entidade (string)
+* **remetente:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente da nota (objeto complexo)
+    * **id:**  id do remetente (long)
+    * **nome:** nome do remetente (string)
+    * **documento:** documento do remetente (string)
+* **destinatario:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) destinatário da nota (objeto complexo)
+    * **id:**  id do destinatário (long)
+    * **nome:** nome do destinatário (string)
+    * **documento:** documento do destinatário (string)
 * **status:** [status](https://github.com/Varejonline/api/wiki/Status-Documentos-Fiscais) da nota (string).
 * **escriturada:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Escrituração) de escrituração da nota.
 * **valorTotal:** valor total da nota (decimal)
@@ -118,11 +125,21 @@ Estrutura comum para tributos:
       "serie":"100",
       "numeroNotaFiscal":9999,
       "data":"26-08-2012",
-      "idTerceiroRemetente":46,
-      "documentoRemetente":"12.123.123/0001-12",
-      "idTerceiroDestinatario":46,
-      "documentoDestinatario":"19.100.999/0001-12",
-      "idEntidade":1,
+      "remetente": {
+          "id": 6,
+          "nome": "remetente",
+          "documento": "00.000.000/0000-00"
+      },
+      "destinatario": {
+          "id": 9,
+          "nome": "destinatario",
+          "documento": "000.000.000-00"
+      },
+      "entidade": {
+          "id": 2,
+          "nome": "Entidade teste",
+          "documento": "00.000.000/0000-00"
+      },
       "status":"EMITIDO",
       "escriturada":"ESCRITURADA_EXTERNO",
       "valorTotal":16622.20,
