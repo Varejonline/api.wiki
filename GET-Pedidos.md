@@ -39,7 +39,6 @@
 * **horario:** horário de criação do pedido, no formato hh:mm:ss (string)
 * **dataAlteracao:** última data de alteração do pedido, no formato dd-mm-aaaa hh:mi:ss (string)
 * **cancelado:** informa se o pedido está cancelado (boolean)
-* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o pedido pertence (long)
 * **entidade:** dados da entidade onde foi realizado o pedido
   * **id:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades)(long)
   * **nome:** nome da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades)(string)
@@ -224,7 +223,7 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
     "cliente":{  
        "id":1,
        "nome":"DIVERSOS",
-       "documento":""
+       "documento":"000.000.000-00"
     },
     "entidade":{  
        "id":1,
