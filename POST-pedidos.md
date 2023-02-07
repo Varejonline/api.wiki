@@ -9,15 +9,18 @@ Envie um JSON no corpo da requisição, contendo:
 * **numeroPedidoCliente:** número do referência do pedido de venda utilizado pelo cliente (string) (opcional)
 * **data:** data de criação do pedido (string dd-MM-yyyy)
 * **horario:** horário de criação do pedido, no formato hh:mm:ss (string)
-* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long) (obrigatório se não informado o campo cnpj)
-* **cnpj:** cnpj da loja que receberá o pedido (long)  (obrigatório se não informado o campo idEntidade)
+* **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (obrigatório) (objeto complexo)
+    * **id:** id da entidade (opcional) (long)
+    * **documento:** documento da entidade (opcional) (string)
+* **terceiro:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (obrigatório) (objeto complexo)
+    * **id:**  id do terceiro (opcional) (long)
+    * **documento:** documento do terceiro (opcional) (string)
 * **plano:** (Informar o id e/ou descrição do plano) (Esta propriedade será ignorada caso sejam informados pagamentos) 
   * **id** do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET%20planos-pagamento) utilizado (long).
   * **descricao** do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET%20planos-pagamento) utilizado (string).
 * **representante:** (Informar o id e/ou nome do vendedor)
   * **id** do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) utilizado (long)
   * **nome** do [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) utilizado (string)
-* **idTerceiro:** id to [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (long)
 * **valorDesconto:** valor do desconto aplicado no total do pedido (decimal)
 * **descontoDetalhes:** lista de detalhes do desconto, contendo:
   * **observacao:** observação do desconto (string)
@@ -152,8 +155,14 @@ Requisição inválida:
 {
     "data": "04-09-2012",
     "horario": "15:28:05",
-    "idEntidade": 2,
-    "idTerceiro": 475,
+    "entidade": {
+       "id": 1,
+       "documento": "00.000.000/0000-00"
+    },
+    "terceiro": {
+       "id": 1,
+       "documento": "000.000.000-00"
+    },
     "valorDesconto": 50,
     "descontoDetalhes": [
      {
