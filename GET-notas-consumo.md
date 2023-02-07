@@ -19,9 +19,18 @@ Estas são as contas de consumo, como, por exemplo, contas de água, energia el�
 * **serie:** número de série associado com o documento de nota de consumo. (string)
 * **numeroNotaConsumo:** número do documento de nota de consumo. (string)
 * **data:** data de emissão da conta (string)
-* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) da nota (long)
-* **idTerceiroRemetente:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente da nota (long)
-* **idTerceiroDestinatario:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) destinatário da nota (long)
+* **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) da nota (objeto complexo)
+    * **id:** id da entidade (long)
+    * **nome:** nome da entidade (string)
+    * **documento:** documento da entidade (string)
+* **remetente:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente da nota (objeto complexo)
+    * **id:**  id do remetente (long)
+    * **nome:** nome do remetente (string)
+    * **documento:** documento do remetente (string)
+* **destinatario:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) destinatário da nota (objeto complexo)
+    * **id:**  id do destinatário (long)
+    * **nome:** nome do destinatário (string)
+    * **documento:** documento do destinatário (string)
 * **status:** status da nota (string). [veja os valores de status de documentos  fiscais] (Status-Documentos-Fiscais)
 * **cfop:** código CFOP da operação (integer)
 * **valorTotal:** valor total da nota (decimal)
@@ -49,9 +58,21 @@ Estrutura comum para tributos:
       "serie":"100",
       "numeroNotaConsumo":9999,
       "data":"19-06-2012",
-      "idTerceiroRemetente":17,
-      "idTerceiroDestinatario":151,
-      "idEntidade":1,
+      "remetente": {
+          "id": 6,
+          "nome": "remetente",
+          "documento": "00.000.000/0000-00"
+      },
+      "destinatario": {
+          "id": 9,
+          "nome": "destinatario",
+          "documento": "000.000.000-00"
+      },
+      "entidade": {
+          "id": 2,
+          "nome": "Entidade teste",
+          "documento": "00.000.000/0000-00"
+      },
       "cfop":2503,
       "valorTotal":1000,
       "valorDesconto":0,
@@ -80,9 +101,21 @@ Estrutura comum para tributos:
       "modelo":"COMUNICACAO",
       "serie":"100",
       "numeroNotaConsumo":9998,
-      "idTerceiroRemetente":54,
-      "idTerceiroDestinatario":46,
-      "idEntidade":1,
+      "remetente": {
+          "id": 6,
+          "nome": "remetente",
+          "documento": "00.000.000/0000-00"
+      },
+      "destinatario": {
+          "id": 9,
+          "nome": "destinatario",
+          "documento": "000.000.000-00"
+      },
+      "entidade": {
+          "id": 2,
+          "nome": "Entidade teste",
+          "documento": "00.000.000/0000-00"
+      },
       "cfop":2303,
       "valorTotal":5000,
       "valorDesconto":0,
