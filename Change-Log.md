@@ -11,6 +11,9 @@ Veja abaixo as últimas alteração da API:
 #### [GET Orçamentos](https://github.com/Varejonline/api/wiki/GET-orcamentos) (entidade e terceiro)
 #### [POST Orçamentos](https://github.com/Varejonline/api/wiki/POST-orcamentos) (entidade e terceiro)
 #### [PUT Orçamentos](https://github.com/Varejonline/api/wiki/PUT-orcamentos) (entidade e terceiro)
+#### [GET Pedidos](https://github.com/Varejonline/api/wiki/GET-Pedidos) (entidade e cliente)
+#### [POST Pedidos](https://github.com/Varejonline/api/wiki/POST-pedidos) (entidade e terceiro)
+
 
 
 # 12/01/2023
