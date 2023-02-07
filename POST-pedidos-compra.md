@@ -57,7 +57,7 @@ Requisição inválida:
    },
    "fornecedor": {
        "id": 1,
-       "documento": "00.000.000/0000-00"
+       "documento": "00000000000000"
    },
    "referenciaPedidoFornecedor":"REF. PEDIDO 1",
    "valorSeguro":0,
