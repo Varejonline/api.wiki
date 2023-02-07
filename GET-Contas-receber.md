@@ -116,11 +116,18 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
    {
       "id":331,
       "dataAlteração":"19-06-2012 15:28:05",
-      "idEntidade":2,
       "idProvisao":33769,
-      "idTerceiro":12,
-      "documentoTerceiro":"00077343000100",
-      "nomeTerceiro":"ANA MARIA FORNECEDORA",
+      "entidade": {
+          "id": 3,
+          "nome": "Entidade teste",
+          "documento": "00.000.000/0000-00"
+      },
+      "terceiro": {
+          "id": 1,
+          "nome": "DIVERSOS",
+          "documento": "000.000.000-00",
+          "endereco": "Rua teste endereço"
+      },
       "valor":5734.72,
       "dataVencimento":"06-07-2012",
       "dataEmissao":"06-06-2012",
@@ -189,11 +196,18 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
    {
       "id":332,
       "dataAlteração":"24-02-2013 08:44:11",
-      "idEntidade":2,
       "idProvisao":33769,
-      "idTerceiro":12,
-      "documentoTerceiro":"00077343000100",
-      "nomeTerceiro":"ANA MARIA FORNECEDORA",
+      "entidade": {
+          "id": 3,
+          "nome": "Entidade teste",
+          "documento": "00.000.000/0000-00"
+      },
+      "terceiro": {
+          "id": 1,
+          "nome": "DIVERSOS",
+          "documento": "000.000.000-00",
+          "endereco": "Rua teste endereço"
+      },
       "valor":100.0,
       "dataVencimento":"06-08-2012",
       "dataEmissao":"01-01-2012",
@@ -226,17 +240,23 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
    },
    {
       "id":291273,
-      "idTerceiro":11615,
-      "idEntidade":7,
-      "documentoTerceiro":"00077343000100",
-      "nomeTerceiro":"ANA MARIA BRAGA",
+      "entidade": {
+          "id": 3,
+          "nome": "Entidade teste",
+          "documento": "00.000.000/0000-00"
+      },
+      "terceiro": {
+          "id": 1,
+          "nome": "DIVERSOS",
+          "documento": "000.000.000-00",
+          "endereco": "Rua teste endereço"
+      },
       "valor":570.3,
       "numeroParcela":1,
       "baixada":true,
       "idProvisao":143484,
       "dataVencimento":"23-10-2018",
       "juros":0.0,
-      "documentoTerceiro":"00028540010",
       "numeroDocumento":"1309/1",
       "dataBaixa":"23-10-2018",
       "descontoMaxParcela":0.0,
