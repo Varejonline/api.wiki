@@ -11,7 +11,10 @@ Balanço de estoque é o aferimento da quantidade em estoque físico real com a 
 ### Retorno
 
 * **id:** identificador do balanço de estoque (long)
-* **idEntidade:** identificador da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) na qual o balanço de estoque se refere (long)
+* **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) na qual o balanço de estoque se refere  (objeto complexo)
+    * **id:** id da entidade (long)
+    * **nome:** nome da entidade (string)
+    * **documento:** documento da entidade (string)
 * **descricao:** descricao do balanço de estoque (string)
 * **contagens:** lista de produtos relacionados ao balanço de estoque, contendo:
 	* **idProduto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
@@ -30,7 +33,11 @@ Balanço de estoque é o aferimento da quantidade em estoque físico real com a 
 [
    {
       "id":1,
-      "idEntidade":1,
+      "entidade": {
+          "id": 3,
+          "nome": "Entidade teste",
+          "documento": "00.000.000/0000-00"
+      },
       "descricao":”Balanço de Final de Ano FILIAL 1”,
       "contagens":[{
           "idProduto":7,
