@@ -25,9 +25,15 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
 
 * **id:** id da conta (long)
 * **dataAlteracao:** última data de alteração do conta a pagar, no formato dd-mm-aaaa hh:mi:ss (string)
-* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) que será paga (long)
 * **idProvisao:** id da provisão associadas as parcelas
-* **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) a quem a conta será paga (long)
+* **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) que será paga  (objeto complexo)
+    * **id:** id da entidade (long)
+    * **nome:** nome da entidade (string)
+    * **documento:** documento da entidade (string)
+* **terceiro:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) a quem a conta será paga (objeto complexo)
+    * **id:**  id do terceiro (long)
+    * **nome:** nome do terceiro (string)
+    * **documento:** documento do terceiro (string)
 * **valor:** valor da conta (decimal)
 * **dataVencimento:** data de vencimento da conta (string)
 * **dataEmissao:** data em que a conta a pagar foi emitida (string)
@@ -70,9 +76,17 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
    {
       "id":331,
       "dataAlteração":"19-06-2012 15:28:05",
-      "idEntidade":2,
       "idProvisao": 33769,
-      "idTerceiro":12,
+      "entidade": {
+          "id": 3,
+          "nome": "Entidade teste",
+          "documento": "00.000.000/0000-00"
+      },
+      "terceiro": {
+          "id": 1,
+          "nome": "DIVERSOS",
+          "documento": "000.000.000-00"
+      },
       "valor":5734.72,
       "dataVencimento":"06-07-2012",
       "dataEmissao":"01-06-2012",
@@ -112,9 +126,17 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
    {
       "id":332,
       "dataAlteração":"24-02-2013 08:44:11",
-      "idEntidade":2,
       "idProvisao": 33769,
-      "idTerceiro":12,
+      "entidade": {
+          "id": 3,
+          "nome": "Entidade teste",
+          "documento": "00.000.000/0000-00"
+      },
+      "terceiro": {
+          "id": 1,
+          "nome": "DIVERSOS",
+          "documento": "000.000.000-00"
+      },
       "valor":100.0,
       "dataVencimento":"06-08-2012",
       "dataEmissao":"01-06-2012",
