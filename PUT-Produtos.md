@@ -60,6 +60,12 @@ Envie um JSON no corpo da requisição, contendo:
 * **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto. Deve ser informada uma categoria para cada nível de categoria cadastrado [nível de categoria cadastrado](https://github.com/Varejonline/api/wiki/GET-niveis-categoria).
   * **nome:** Nome da Categoria (string) _(obrigatório)_
   * **nivel:** **Nome** do Nível onde está localizada a categoria (string) _(obrigatório)_
+* **atributosProduto:** Lista com os dados dos atributos de produto _(opcional)_
+  * **id:** id do atributo de produto (long) _(opcional, caso queira criar um novo valor)_
+  * **nome:** nome do atributo para pesquisa no sistema (string) _(opcional)_ _(caso o id não seja informado será realizada a busca pelo nome, se não encontrado, será criado um atributo do tipo 'VALOR' utilizando este nome e vinculando ao campo informado)_
+  * **campo:** id do campo que o atributo pertence (long) _(obrigatório)_ (consultar estrutura em: [atributos de produto](https://github.com/Varejonline/api/wiki/GET-atributos-de-produtos))
+
+    É possível criar apenas atributos do tipo 'VALOR', e a estrutura deve estar completamente preenchida.
 
 Caso a classificação do produto seja INDUSTRIALIZACAO_PROPRIA ou COMERCIALIZACAO_REVENDA, os campos abaixo podem ser preenchidos. 
 Caso não seja, os mesmos não devem ser preenchidos com qualquer valor diferente de zero. 
@@ -142,6 +148,23 @@ Atualização de um produto simples ou base de grade. No caso de um produto base
          {
              "nome":"Graos",
              "nivel":"SETOR",
+         }
+      ],
+      "atributosProduto": [
+         {
+             "nome": "Relógio",
+	     "campo": 101,
+	     "id": 103
+         },
+         {
+             "nome": "Ano novo",
+	     "campo": 121,
+	     "id": 122
+         },
+         {
+             "nome": "Smart",
+	     "campo": 124,
+	     "id": 125
          }
       ]
    }
