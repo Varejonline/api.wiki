@@ -10,8 +10,14 @@
 
 ### Retorno
 
-* **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) relacionado à previsão (long)
-* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual a previsão pertence (long)
+* **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual a previsão pertence  (objeto complexo)
+    * **id:** id da entidade (long)
+    * **nome:** nome da entidade (string)
+    * **documento:** documento da entidade (string)
+* **terceiro:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) relacionado à previsão  (objeto complexo)
+    * **id:**  id do terceiro (long)
+    * **nome:** nome do terceiro (string)
+    * **documento:** documento do terceiro (string)
 * **valor:** valor da previsão (decimal)
 * **data:** data da previsão (string)
 * **tipoDocumento:** tipo de documento da previsão (string)
@@ -29,8 +35,16 @@
 ```javascript
 [
    {
-      "idTerceiro":46,
-      "idEntidade":7,
+      "entidade": {
+          "id": 3,
+          "nome": "Entidade teste",
+          "documento": "00.000.000/0000-00"
+      },
+      "terceiro": {
+          "id": 1,
+          "nome": "teste",
+          "documento": "000.000.000-00"
+      },
       "valor":4500.0,
       "data":"20-02-2013",
       "tipoDocumento":"NOTA FISCAL",
