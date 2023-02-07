@@ -22,16 +22,21 @@
 * **status:** Status do Orçamento (string) APROVADO, AGUARDANDO_APROVACAO, NEGADO, VIROU_PEDIDO
 * **idSaida:** Id da [saída](https://github.com/Varejonline/api/wiki/GET-saidas) gerada na efetivação da venda dos itens do orçamento.
 * **idPedido:** Id do [pedido](https://github.com/Varejonline/api/wiki/GET-pedidos) gerado na efetivação da venda dos itens do orçamento.
-* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o orçamento pertence (long)
 * **plano:** [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento) utilizado no orçamento (string)
    * **id:** id do plano de pagamento
    * **descricao:** nome do plano de pagamento
+* **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o orçamento pertence (objeto complexo)
+    * **id:** id da entidade (long)
+    * **nome:** nome da entidade (string)
+    * **documento:** documento da entidade (string)
+* **terceiro:** [cliente](https://github.com/Varejonline/api/wiki/GET-terceiros) associado ao orçamento (objeto complexo)
+    * **id:**  id do cliente (long)
+    * **nome:** nome do cliente (string)
+    * **documento:** documento do cliente (string)
 * **representante:** [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) associado ao orçamento (string)
    * **id:** id do vendedor
    * **nome:** nome do vendedor
    * **documento:** CPF do vendedor
-* **idTerceiro:** id do [cliente](https://github.com/Varejonline/api/wiki/GET-terceiros) associado ao orçamento (long)
-* **documentoTerceiro:** documento do cliente associado ao orçamento (string)
 * **itens:** lista de itens do orçamento, cada um contendo:
    * **id:** id do item no orçamento
    * **produto:**
@@ -107,17 +112,25 @@
     "status": "VIROU_PEDIDO",
     "idSaida": 79,
     "idPedido": 464,
-    "idEntidade": 1,
     "plano": {
         "id": 1,
         "descricao": "A VISTA"
+    },
+    "entidade": {
+        "id": 3,
+        "nome": "Entidade teste",
+        "documento": "00.000.000/0000-00"
+    },
+    "terceiro": {
+        "id": 1,
+        "nome": "DIVERSOS",
+        "documento": "000.000.000-00"
     },
     "representante": {
         "id": 1,
         "nome": "ANA MARIA",
         "documento": "051.265.098-34"
     },
-    "idTerceiro": 2,
     "documentoTerceiro": "88.559.252/0001-04",
     "itens": [
         {
