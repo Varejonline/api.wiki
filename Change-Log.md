@@ -1,5 +1,14 @@
 Veja abaixo as últimas alteração da API:
 # 12/01/2023
+### Ajuste em diversos endpoints para usar objetos complexos para entidade e/ou terceiro:
+### endpoints com alterações:
+#### [POST Pedidos compra](https://github.com/Varejonline/api/wiki/POST-pedidos-compra) (entidade, fornecedor)
+#### [PUT Pedidos compra](https://github.com/Varejonline/api/wiki/PUT-pedidos-compra) (entidade, fornecedor)
+#### [GET Devoluções](https://github.com/Varejonline/api/wiki/GET-devolucoes) (terceiro, entidade)
+#### [GET Notas Mercadoria](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria) (entidade, remetente e destinatário)
+
+
+# 12/01/2023
 ## [GET Planos de Pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento)
 Agora são exibidas no retorno as parcelas do plano.
 # 02/12/2022
