@@ -19,8 +19,14 @@
 * **id:** id da devolução (long) 
 `Obs: São duas sequências de id (uma para devoluções ONLINE e outra para devoluções OFFLINE - vide atributo tipoDevolucao)`
 * **data:** data de realização da devolução (string dd-mm-aaaa hh:mm:ss)
-* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual a devolução pertence (long)
-* **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) que realizou a devolução (long)
+* **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual a devolução pertence (objeto complexo)
+    * **id:** id da entidade (long)
+    * **nome:** nome da entidade (string)
+    * **documento:** documento da entidade (string)
+* **terceiro:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) que realizou a devolução (objeto complexo)
+    * **id:**  id do terceiro (long)
+    * **nome:** nome do terceiro (string)
+    * **documento:** documento do terceiro (string)
 * **idPedidoOrigem:** id do pedido de venda do item que foi devolvido (long) **(DEPRECATED)**
 * **idEntradaGerada:** id da entrada gerada pela devolução (long)
 * **tipoDevolucao:** Define se a devolução foi ONLINE (realizada no ERP) ou OFFLINE (realizada no PDV)
@@ -57,8 +63,16 @@ O valor devolvido representa o preço de venda aplicado no item que está sendo 
    { 
       "id":1, 
       "data":"14-05-2013 23:59:59", 
-      "idEntidade":10, 
-      "idTerceiro":1, 
+      "entidade": {
+          "id": 3,
+          "nome": "Entidade teste",
+          "documento": "00.000.000/0000-00"
+      },
+      "terceiro": {
+          "id": 1,
+          "nome": "DIVERSOS",
+          "documento": "000.000.000-00"
+      },
       "idPedidoOrigem":1813, 
       "idEntradaGerada":114, 
       "tipoDevolucao": "ONLINE",
@@ -81,8 +95,16 @@ O valor devolvido representa o preço de venda aplicado no item que está sendo 
    { 
       "id":2, 
       "data":"14-05-2013 23:59:59", 
-      "idEntidade":8, 
-      "idTerceiro":1, 
+      "entidade": {
+          "id": 3,
+          "nome": "Entidade teste",
+          "documento": "00.000.000/0000-00"
+      },
+      "terceiro": {
+          "id": 1,
+          "nome": "DIVERSOS",
+          "documento": "000.000.000-00"
+      },
       "idPedidoOrigem":464, 
       "idEntradaGerada":128, 
       "tipoDevolucao": "OFFLINE",
