@@ -11,7 +11,9 @@
 Envie um JSON no corpo da requisição, contendo:
 * **dataCompra:** data do pedido de compra (string) (obrigatório)
 * **dataLimiteEntrega:** data de limite de entrga do pedido de compra (string) (obrigatório)
-* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utlizada (long) (obrigatório)
+* **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (obrigatório)
+  * **id:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long) (opcional)
+  * **documento:** documento da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (string)  (opcional)
 * **fornecedor:** fornecedor do pedido (obrigatório)
   * **id:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) fornecedor do pedido de compra (long) (opcional)
   * **documento:** documento do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) fornecedor do pedido de compra (string)  (opcional)
@@ -52,11 +54,15 @@ Requisição inválida:
 {
    "dataCompra":"07-04-2014",
    "dataLimiteEntrega":"07-05-2014",
-   "idEntidade":1,
-   "fornecedor": {
-       "documento" : "06.023.838/0001-87"
+   "entidade": {
+       "id": 1,
+       "documento" : "00000000000000"
    },
-   "referenciaPedidoFornecedor":"REF. PEDIDO 1",
+   "fornecedor": {
+       "id": 1,
+       "documento" : "00.000.000/0000-00"
+   },
+   "referenciaPedidoFornecedor": "REF. PEDIDO 1",
    "valorSeguro":1,
    "valorFrete":2,
    "valorOutros":3,
