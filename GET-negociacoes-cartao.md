@@ -23,7 +23,10 @@ Negociações de Cartão são qualquer negociação feita com a operadora de car
 * **operadora:** nome da [operadora](https://github.com/Varejonline/api/wiki/Operadoras-de-Cartão) de cartão associado a negociação de cartão (string)
 * **bandeira:** nome da [bandeira](https://github.com/Varejonline/api/wiki/Bandeiras-de-Cartão) do cartão associado a negociação de cartão (string)
 * **tipoCartao:** tipo do cartão cadastrado na negociação de cartão (string). Os valores disponíveis são: CREDITO, DEBITO, OUTROS.
-* **idTerceiro:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) da negociação do cartão (long)
+* **terceiro:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) a negociação do cartão  (objeto complexo)
+    * **id:**  id do terceiro (long)
+    * **nome:** nome do terceiro (string)
+    * **documento:** documento do terceiro (string)
 * **entidades:** ids das [entidades](https://github.com/Varejonline/api/wiki/GET-entidades) da negociação do cartão (array)
 * **vigencias:** lista as vigências cadastrados na negociação do cartão
     * **dataVigencia:** data de vigência da negociação do cartão, no formato dd-mm-aaaa hh:mi:ss 
@@ -67,7 +70,11 @@ Negociações de Cartão são qualquer negociação feita com a operadora de car
          }
       ],
       "entidades":[1,2,5,10],
-      "idTerceiro":21
+      "terceiro": {
+          "id": 1,
+          "nome": "DIVERSOS",
+          "documento": "000.000.000-00"
+      }
    },
    {
       "id":6,
@@ -99,7 +106,11 @@ Negociações de Cartão são qualquer negociação feita com a operadora de car
          }
       ],
       "entidades":[1,3],
-      "idTerceiro":1
+      "terceiro": {
+          "id": 1,
+          "nome": "DIVERSOS",
+          "documento": "000.000.000-00"
+      }
    }
 ]
 ```
