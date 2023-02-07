@@ -70,7 +70,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **atributosProduto:** Lista com os dados dos atributos de produto _(opcional)_
   * **id:** id do atributo de produto (long) _(opcional, caso queira criar um novo valor)_
   * **nome:** nome do atributo para pesquisa no sistema (string) _(opcional)_ _(caso o id não seja informado será realizada a busca pelo nome, se não encontrado, será criado um atributo do tipo 'VALOR' utilizando este nome e vinculando ao campo informado)_
-  * **campo:** id do campo que o atributo pertence (long) _(obrigatório)_
+  * **campo:** id do campo que o atributo pertence (long) _(obrigatório)_ (consultar estrutura em: [atributos de produto](https://github.com/Varejonline/api/wiki/GET-atributos-de-produtos))
 
     É possível criar apenas atributos do tipo 'VALOR', e a estrutura deve estar completamente preenchida.
 
