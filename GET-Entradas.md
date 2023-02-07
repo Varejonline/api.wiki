@@ -16,9 +16,14 @@
 ### Retorno
     
 * **id:** identificador da entrada (long)
-* **idEntidade:** identificador da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) onde ocorreu a entrada (long)
-* **idTerceiro:** id do [emitente](https://github.com/Varejonline/api/wiki/GET-terceiros) da nota (long).
-* **nomeTerceiro:** nome do [emitente](https://github.com/Varejonline/api/wiki/GET-terceiros) da nota (string).
+* **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) onde ocorreu a entrada (objeto complexo)
+    * **id:** id da entidade  (long)
+    * **nome:** nome da entidade (string)
+    * **documento:** documento da entidade (string)
+* **terceiro:** [emitente](https://github.com/Varejonline/api/wiki/GET-terceiros) da nota (objeto complexo)
+    * **id:**  id do emitente (long)
+    * **nome:** nome do emitente (string)
+    * **documento:** documento do emitente (string)
 * **tipoEntrada:** identificador do [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Movimentos) da entrada (string)
 * **data:** data em que a entrada foi efetuada (string dd-mm-aaaa hh:mm:ss)
 * **dataAlteracao:** data em que a entrada sofreu a última alteração no sistema (string dd-mm-aaaa hh:mm:ss)
@@ -91,11 +96,19 @@
 [
    {
       "id":1,
+      "entidade": {
+          "id": 3,
+          "nome": "Entidade teste",
+          "documento": "00.000.000/0000-00"
+      },
+      "terceiro": {
+          "id": 1,
+          "nome": "DIVERSOS",
+          "documento": "000.000.000-00"
+      },
       "tipoEntrada": "COMPRA",
       "data":”01-01-2013 23:59:59”,
       "dataAlteracao": "21-11-2017 16:19:54",
-      "idTerceiro":1,
-      "nomeTerceiro":”DIVERSOS”,
       "nomeDocumento":”Nota Fiscal”,
       "numeroDocumento":”124578”,
       "idProvisao":13547,
@@ -166,11 +179,19 @@
    },   
    {
       "id":3,
+      "entidade": {
+          "id": 3,
+          "nome": "Entidade teste",
+          "documento": "00.000.000/0000-00"
+      },
+      "terceiro": {
+          "id": 1,
+          "nome": "DIVERSOS",
+          "documento": "000.000.000-00"
+      },
       "data":”15-12-2012 23:59:59”,
       "dataAlteracao": "21-11-2017 16:19:54",
-      "idTerceiro":1,
       "tipoEntrada": "TRANSFERENCIA",
-      "nomeTerceiro":”DIVERSOS”,
       "nomeDocumento":”Nota Fiscal”,
       "numeroDocumento":”456789”,
       "idProvisao":13548,
