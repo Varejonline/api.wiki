@@ -5,8 +5,10 @@
 ### Parâmetros
 Envie um JSON no corpo da requisição, contendo:
 
-* **idEntidadeRemetente:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) remetente utilizada (long)
-* **idEntidadeDestinataria:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) destinatária utilizada (long)
+* **remetente:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) remetente utilizada (objeto complexo)
+    * **id:**  id do remetente (long)
+* **destinatario:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) destinatário utilizada (objeto complexo)
+    * **id:**  id do destinatário (long)
 * **idOperacaoEntrada:** valor que indica o id de operação de entrada (long)
 * **idOperacaoSaida:** valor que indica o id de operação de saída (long)
 * **tipoValor:** CUSTO (custo médio), VENDA (preço de venda) ou ULTIMA_COMPRA (string)
@@ -36,8 +38,12 @@ Requisição inválida:
 
 ```javascript
 {
-  "idEntidadeRemetente": 1018,
-  "idEntidadeDestinataria": 1,
+  "remetente": {
+      "id": 6
+  },
+  "destinatario": {
+      "id": 9
+  },
   "idOperacaoEntrada": 1017,
   "idOperacaoSaida": 1024,
   "tipoValor": "VENDA",
