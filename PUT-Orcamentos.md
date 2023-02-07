@@ -11,7 +11,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (obrigatório) (objeto complexo)
     * **id:** id da entidade (opcional) (long)
     * **documento:** documento da entidade (opcional) (string)
-* **terceiro:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (objeto complexo)
+* **terceiro:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (obrigatório) (objeto complexo)
     * **id:**  id do terceiro (opcional) (long)
     * **documento:** documento do terceiro (opcional) (string)
 * **itens:** lista de itens do orçamento, contendo:
