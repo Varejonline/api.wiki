@@ -15,6 +15,10 @@ Veja abaixo as últimas alteração da API:
 #### [POST Pedidos](https://github.com/Varejonline/api/wiki/POST-pedidos) (entidade e terceiro)
 #### [GET Balanços estoque](https://github.com/Varejonline/api/wiki/GET-Balancos-estoque) (entidade)
 #### [POST Ajuste estoque](https://github.com/Varejonline/api/wiki/POST-Ajuste-de-estoque) (entidade)
+#### [GET Saídas](https://github.com/Varejonline/api/wiki/GET-Saidas) (entidade e terceiro)
+#### [GET Saldos mercadorias](https://github.com/Varejonline/api/wiki/GET-saldos-mercadorias) (entidade)
+#### [POST Transferência](https://github.com/Varejonline/api/wiki/POST-Transferencia) (remetente e destinatário)
+
 
 
 
