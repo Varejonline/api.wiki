@@ -23,10 +23,7 @@ Veja abaixo as últimas alteração da API:
 #### [GET negociações cartão](https://github.com/Varejonline/api/wiki/GET-negociacoes-cartao) (terceiro)
 #### [GET Contas pagar](https://github.com/Varejonline/api/wiki/GET-Contas-pagar) (entidade e terceiro)
 #### [GET Contas receber](https://github.com/Varejonline/api/wiki/GET-Contas-receber) (entidade e terceiro)
-
-
-
-
+#### [GET previsoes](https://github.com/Varejonline/api/wiki/GET-previsoes) (entidade e terceiro)
 
 
 # 12/01/2023
