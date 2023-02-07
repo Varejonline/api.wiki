@@ -9,7 +9,8 @@ Ajuste de estoque é o endpoint utilizado para corrigir o saldo de um produto no
     Todos os campos são obrigatórios
 
 * **data:** Data em que será aplicado o ajuste de saldo (string dd/mm/yyyy hh:mm:ss)
-* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) para a qual o saldo será aplicado (long)
+* **entidade:** (objeto complexo) 
+    * **id:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) para a qual o saldo será aplicado (long)
 * **descricao:** nome do ajuste (string)
 * **contagens:** lista de produtos que serão ajustados, contendo para cada um:
     * **produto:** Utilize o id ou o código sistema para identificar o produto
@@ -41,7 +42,9 @@ Requisição inválida:
 ```javascript
 {
     "data": "26/04/2021 00:00:00",
-    "idEntidade": 2,
+    "entidade": {
+       "id": 3
+    },
     "descricao": "Ajuste teste A",
     "contagens": [
         {
