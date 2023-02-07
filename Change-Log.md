@@ -1,5 +1,5 @@
 Veja abaixo as últimas alteração da API:
-# 12/01/2023
+# 07/02/2023
 ### Ajuste em diversos endpoints para usar objetos complexos para entidade e/ou terceiro:
 ### endpoints com alterações:
 #### [POST Pedidos compra](https://github.com/Varejonline/api/wiki/POST-pedidos-compra) (entidade, fornecedor)
@@ -13,6 +13,8 @@ Veja abaixo as últimas alteração da API:
 #### [PUT Orçamentos](https://github.com/Varejonline/api/wiki/PUT-orcamentos) (entidade e terceiro)
 #### [GET Pedidos](https://github.com/Varejonline/api/wiki/GET-Pedidos) (entidade e cliente)
 #### [POST Pedidos](https://github.com/Varejonline/api/wiki/POST-pedidos) (entidade e terceiro)
+#### [GET Balanços estoque](https://github.com/Varejonline/api/wiki/GET-Balancos-estoque) (entidade)
+#### [POST Ajuste estoque](https://github.com/Varejonline/api/wiki/POST-Ajuste-de-estoque) (entidade)
 
 
 
