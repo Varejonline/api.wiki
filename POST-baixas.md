@@ -8,7 +8,6 @@ Envie um JSON no corpo da requisição, contendo:
 * **idContaBaixar:** id da conta a pagar ou a receber que será alvo da baixa (long) _(obrigatório)_
 * **tipoDoc:** [tipo da fatura](https://github.com/Varejonline/api/wiki/Tipos-de-Documentos-Financeiros). Será aplicado DIVERSOS ou EXTRATO caso não informado, variando de acordo com a conta disponibilidade informada.
 * **codigoContaDisponibilidade:** código da conta disponibilidade na qual será efetuada a baixa (string)  _(obrigatório para pagamentos em dinheiro ou quando não informado o tipo de documento)_.
-* **idEntidade:** 
 * **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) entidade _(obrigatório quando não informado a conta disponibilidade)_ (objeto complexo)
     * **id:** id da entidade onde será realizada a baixa (long) 
 * **data:**  data da baixa (string) _(obrigatório)_
