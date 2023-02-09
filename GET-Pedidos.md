@@ -80,6 +80,7 @@
     * **descricao:** nome do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento)(long)
 * **valorTotal:** valor do pedido (Com abatimentos dos descontos concedidos [bruto - descontos]) (decimal)
 * **valorDesconto:** valor de desconto total do pedido (decimal)
+* **valorAcrescimo:** valor de acréscimo total do pedido (decimal)
 * **descontoDetalhes:** lista de detalhes do desconto, contendo:
     * **observacao:** observação do desconto (string)
     * **valor:** valor do desconto (decimal)
@@ -105,6 +106,7 @@
     * **dataEntrega:** indica a data em que será entregue o item ao cliente (Apenas para operação de simples faturamento, formato dd-MM-yyyy)
     * **valorTotal:** valor total do item (decimal)
     * **valorDesconto:** valor de desconto total do item (decimal)
+    * **valorAcrescimo:** valor de acréscimo total do item (decimal)
     * **descontoDetalhes:** lista de detalhes do desconto, contendo:
       * **observacao:** observação do desconto (string)
       * **valor:** valor do desconto (decimal)
@@ -141,6 +143,7 @@
     * **quantidade:** quantidade vendida do serviço na unidade informada (decimal)
     * **valorTotal:** valor total do serviço (decimal)
     * **valorDesconto:** valor de desconto oferecido no serviço (decimal)
+    * **valorAcrescimo:** valor de acréscimo total no serviço (decimal)
     * **descontoDetalhes:** lista de detalhes do desconto, contendo:
       * **observacao:** observação do desconto (string)
       * **valor:** valor do desconto (decimal)
@@ -265,6 +268,7 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
           "idRepresentante":30,
           "valorTotal":86.5,
           "valorDesconto":0.00,
+          "valorAcrescimo":0.00,
           "valorPIS":0,
           "unidade":"UN",
           "tabelaPrecoId":1,
