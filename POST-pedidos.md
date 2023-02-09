@@ -130,6 +130,10 @@ Envie um JSON no corpo da requisição, contendo:
     * **voucher:** voucher
        * **id:** id do [voucher](https://github.com/Varejonline/api/wiki/GET-vouchers) (long)
     * **valor:** Valor utilizado do voucher (decimal)
+  * **pixes:** lista de pix
+    * **dataPagamento** data de pagamento do boleto (string dd-MM-yyyy)
+    * **valor** valor da parcela (decimal)
+    * **nsu:** NSU da transação
 * **urlEtiqueta:** url de impressão da etiqueta (string) (opcional)
 
 ### Retorno
