@@ -6,12 +6,15 @@ Veja abaixo as últimas alteração da API:
 ## [GET Vouchers](https://github.com/Varejonline/api/wiki/GET-vouchers)
 ### Criação de endpoint para obtenção de vouchers
 
+## [GET Pedidos](https://github.com/Varejonline/api/wiki/GET-Pedidos)
+### Inclusão dos valores de acréscimo ao retorno
+
 # 07/02/2023
 ### Novo endpoint: 
-[GET Atributos de Produtos](https://github.com/Varejonline/api/wiki/GET-atributos-de-produtos)
-### Ajuste em [GET Produtos](https://github.com/Varejonline/api/wiki/GET-Produtos):
+## [GET Atributos de Produtos](https://github.com/Varejonline/api/wiki/GET-atributos-de-produtos)
+## Ajuste em [GET Produtos](https://github.com/Varejonline/api/wiki/GET-Produtos):
 Novo atributo "campo" nos atributosProduto.
-### Ajuste em [POST Produtos](https://github.com/Varejonline/api/wiki/POST-Produtos/) e [PUT Produtos](https://github.com/Varejonline/api/wiki/PUT-Produtos/):
+## Ajuste em [POST Produtos](https://github.com/Varejonline/api/wiki/POST-Produtos/) e [PUT Produtos](https://github.com/Varejonline/api/wiki/PUT-Produtos/):
 Nova propriedade opcional "atributosProduto" para o JSON da requisição
 
 ### Ajuste em diversos endpoints para usar objetos complexos para entidade e/ou terceiro:
