@@ -1,4 +1,11 @@
 Veja abaixo as últimas alteração da API:
+# 09/02/2023
+## [POST Pedidos](https://github.com/Varejonline/api/wiki/POST-pedidos)
+### Agora é possível enviar pedidos com pagamentos em PIX
+
+## [GET Vouchers](https://github.com/Varejonline/api/wiki/GET-vouchers)
+### Criação de endpoint para obtenção de vouchers
+
 # 07/02/2023
 ### Novo endpoint: 
 [GET Atributos de Produtos](https://github.com/Varejonline/api/wiki/GET-atributos-de-produtos)
