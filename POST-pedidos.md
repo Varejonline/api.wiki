@@ -311,9 +311,16 @@ Requisição inválida:
 		"voucher": {
 		   "id": 1002
 		},
-		"valor": 15
+		"valor": 14
 	   }
-	]
+	],
+        "pixes": [
+            {
+                "valor": 1,
+                "dataPagamento": "07-02-2022 08:50:50",
+                "nsu": 15000000
+            }
+        ]
     },
     "cnpj": "",
     "enderecoEntrega": {
