@@ -43,8 +43,8 @@ Envie um JSON no corpo da requisição, contendo:
     * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-detalhe-de-Desconto) do desconto 
   * **valorUnitario:** valor unitário do item antes de ser aplicado desconto (decimal)
   * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) utilizada para o item (long)
-  * **reservarEstoque:** indica se deverá ser criada uma reserva de estoque para o item (boolean opcional).
-  * **dataEntrega:** indica a data em que será entregue o item ao cliente (Apenas para operação de simples faturamento, formato dd-MM-yyyy)
+  * **reservarEstoque:** indica se deverá ser criada uma reserva de estoque para o item (boolean opcional - Apenas para operação de simples faturamento).
+  * **dataEntrega:** indica a data em que será entregue o item ao cliente (Opcional - Apenas para operação de simples faturamento, formato dd-MM-yyyy)
 * **servicos:** lista de serviços do pedido, contendo:
   * **idServico:** id do serviço (long)
   * **quantidade:** quantidade do serviço (long)
