@@ -35,6 +35,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 * **dataAlteracao:** última data de alteração do terceiro, no formato dd-mm-aaaa hh:mi:ss 
 * **nome:** nome do terceiro Pessoa Física ou Razão Social da Pessoa Jurídica (string)
 * **nomeFantasia:** nome fantasia do terceiro. Retornado apenas para terceiros Pessoa Jurídica (string)
+* **padraoNome:** indica qual é o campo de nome usando na apresentação do cliente em tela. Opções: "NOME_FANTASIA" ou "RAZAO_SOCIAL" (string)
 * **documento:** cpf ou cnpj do terceiro formatado (string)
 * **entidadeCadastro:** [Entidade](https://github.com/Varejonline/api/wiki/GET-entidades) na qual o terceiro foi cadastrado (long)
 * **emails:** lista de emails do terceiro (string)
@@ -106,6 +107,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
       "nomeFantasia":"Nome Fantasia da Empresa"
       "documento":"12.123.123/0001-12",
       "tipoPessoa":"PJ",
+      "padraoNome": "RAZAO_SOCIAL",
       "entidadeCadastro":1,
       "emails":[
          "contato@empresaexemplo.com.br",
@@ -148,6 +150,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
       "nome":"Cliente Exemplo",
       "documento":"123.123.123-12",
       "tipoPessoa":"PF",
+      "padraoNome": "NOME_FANTASIA",
       "entidadeCadastro":1,
       "emails":[
          "cliente@exemplo.com.br",
@@ -247,6 +250,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
       "excluido": true,
       "ativo": false,
       "tipoPessoa": "PF",
+      "padraoNome": "NOME_FANTASIA",
       "emails": [],
       "enderecos": [],
       "telefones": [],
