@@ -8,7 +8,7 @@
 Envie um JSON no corpo da requisição, contendo:
 
 * **idPedido:** id do pedido que deseja ajustar (long) (obrigatório)
-* **urlEtiqueta:** [nova url da etiqueta de entrega do pedido] (string) (obrigatório)
+* **urlEtiqueta:** nova url da etiqueta de entrega do pedido (string) (obrigatório)
 
 
 ### Retorno
