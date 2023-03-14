@@ -4,6 +4,7 @@
 ## [POST alterar-status](/Varejonline/api/wiki/POST-pedidos-alterar-status)
 ## [POST ajustar-data-entrega](/Varejonline/api/wiki/POST-pedidos-ajustar-data-de-entrega)
 ## [POST adicionar-observacao-entrega](/Varejonline/api/wiki/POST-pedidos-adicionar-observacao-entrega)
+## [POST atribuir-url-etiqueta](/Varejonline/api/wiki/POST-pedidos-atribuir-url-etiqueta)
 
 
 
