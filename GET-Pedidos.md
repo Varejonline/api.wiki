@@ -160,6 +160,7 @@
 * **statusConferencia:** status da conferência de caixa: 'NAO_CONFERIDO', 'CONFERIDO', 'CONFIRMADO', 'PROCESSANDO', 'CONCLUIDO', 'CONFERIDO_AUTOMATICAMENTE' e 'ERRO'  (string)
 * **nomeTerminal:** nome do terminal onde foi realizada a venda na loja (string)
 * **notasFiscais:**  lista de notas fiscais do pedido, cada uma contendo:
+  * **status:** [status](https://github.com/Varejonline/api/wiki/Status-Documentos-Fiscais) da nota fiscal (string).
   * **idNotaFiscal:** id da [nota fiscal](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria) (long)
   * **tipoNotaFiscal:** tipo da nota fiscal (string)
 * **valeTrocaGerado:** Vale trocas gerados durante a venda (Venda com troca de mercadorias)
@@ -241,6 +242,7 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
     "nomeTerminal":"PDV2",
     "notasFiscais":[  
        {  
+          "status":"EMITIDO",
           "idNotaFiscal":193306,
           "tipoNotaFiscal":"MERCADORIA"
        }
