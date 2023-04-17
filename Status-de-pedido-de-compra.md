@@ -17,3 +17,5 @@ Listagem dos possíveis tipos de status de pedidos de compra
 ### PUT Enabled?
 
 Define a lista de status que podem ser enviados em uma atualização de pedido de compra (Operação PUT)
+
+Adicionalmente, apenas pedidos que estejam com status ABERTO ou BLOQUEADO_INTEGRACAO, podem receber atualização via API.
