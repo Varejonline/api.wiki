@@ -17,7 +17,7 @@
 * **usuarios:** informar o id do usuário do pedido de compra que deseja buscar, se for vários usuários informar os ids separado por vírgula.
 * **fornecedor:** informar o id do fornecedor do pedido de compra que deseja buscar
 * **cnpjFornecedor:** informar o cnpj do fornecedor do pedido de compra que deseja buscar
-* **status:** status do pedido de compras. Pode receber os valores ABERTO, CANCELADO, ATENDIDO ou EM_ANDAMENTO, PARCIALMENTE_ATENDIDO (lista string separada por virgula)
+* **status:** [Status](https://github.com/Varejonline/api/wiki/Status-de-pedido-de-compra) do pedido de compras (lista string separada por virgula)
 
 ### Retorno
     
@@ -25,7 +25,7 @@
 * **numeroPedidoCompra:** número do pedido de compras (string)
 * **dataPedidoCompra:** data do pedido de compras (string)
 * **dataAlteracao:** última data de alteração do pedido, no formato dd-mm-aaaa hh:mi:ss (string)
-* **status:** status do pedido de compras. Pode receber os valores ABERTO, CANCELADO, ATENDIDO ou EM_ANDAMENTO, PARCIALMENTE_ATENDIDO (string)
+* **status:** [Status](https://github.com/Varejonline/api/wiki/Status-de-pedido-de-compra) do pedido de compras (string)
 * **previsaoEntrega:** data de previsão de entrega do pedido, no formato dd-mm-aaaa (string)
 * **limiteEntrega:** data de limite de entrega do pedido, no formato dd-mm-aaaa (string)
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o pedido pertence (long)
