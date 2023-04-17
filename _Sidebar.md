@@ -160,6 +160,7 @@ Operacional
  * [Tipos de Movimento](https://github.com/Varejonline/api/wiki/Tipos-de-Movimentos)
  * [Códigos de Retorno](https://github.com/Varejonline/api/wiki/Retorno-API)
  * [Status de venda](https://github.com/Varejonline/api/wiki/Status-de-venda)
+ * [Status ped. compras](https://github.com/Varejonline/api/wiki/Status-de-pedido-de-compra)
 
 ### Atualizações
 
