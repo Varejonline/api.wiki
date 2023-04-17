@@ -11,6 +11,7 @@
 Envie um JSON no corpo da requisição, contendo:
 * **dataCompra:** data do pedido de compra (string) (obrigatório)
 * **dataLimiteEntrega:** data de limite de entrga do pedido de compra (string) (obrigatório)
+* **status:** [Status](https://github.com/Varejonline/api/wiki/Status-de-pedido-de-compra) do pedido de compras (string)
 * **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (obrigatório)
   * **id:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long) (opcional)
   * **documento:** documento da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (string)  (opcional)
