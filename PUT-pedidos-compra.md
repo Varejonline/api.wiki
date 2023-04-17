@@ -6,7 +6,7 @@
 
 ### Parâmetros
 
-**Obs:** Ao chamar o endereço de encerramento, nenhuma informação é necessária no corpo da requisição. Lembre-se de que pedidos encerrados não podem ser mais manipulados no sistema e seus saldos pendentes passam a ser desconsiderados como estoque em trânsito.
+**Obs:** Ao chamar o endereço de encerramento, nenhuma informação é necessária no corpo da requisição. Lembre-se de que pedidos encerrados não podem ser mais manipulados no sistema e seus saldos pendentes passam a ser desconsiderados como estoque em trânsito. Adicionalmente, apenas pedidos com status ABERTO ou BLOQUEADO_INTEGRACAO, permitem atualização via API.
 
 Envie um JSON no corpo da requisição, contendo:
 * **dataCompra:** data do pedido de compra (string) (obrigatório)
