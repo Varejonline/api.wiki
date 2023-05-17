@@ -66,6 +66,10 @@ Financeiro
  * [POST reneg. pagar](https://github.com/Varejonline/api/wiki/Renegociação-Contas-Pagar)
  * [PUT transacao-cartao](https://github.com/Varejonline/api/wiki/PUT-Ajuste-Transações-de-Cartão)
 
+Controle de crédito
+
+ * [GET limite-credito](https://github.com/Varejonline/api/wiki/GET-limite-dispon%C3%ADvel)
+
 Fiscal
 
  * [GET classificao-produtos](/Varejonline/api/wiki/GET-classificacoes-fiscais-produtos)
