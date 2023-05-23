@@ -79,8 +79,8 @@ Caso não seja, os mesmos não devem ser preenchidos com qualquer valor diferent
 
 * **descontoMaximo:** porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal) _(opcional)_
 * **comissao:** comissão percentual recebida pelo [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) na venda do produto (decimal) OPCIONAL
-* **preco:** preço padrão do produto (decimal) OPCIONAL
-* **precoVariavel:** Define se o preço de venda do produto é definido somente no momento da venda (boolean) _(obrigatório)_
+* **preco:** preço padrão do produto (decimal) _(obrigatório)_
+* **precoVariavel:** Define se o preço de venda do produto é definido somente no momento da venda (boolean) OPCIONAL
 
 ### Retorno
 
