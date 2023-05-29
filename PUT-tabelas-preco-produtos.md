@@ -1,6 +1,10 @@
 ### URL
 
-> PUT https://integrador.varejonline.com.br/apps/api/tabelas-preco/:id_tabela_preco/produtos
+> PUT https://integrador.varejonline.com.br/apps/api/tabelas-preco/:id_tabela_preco/produtos/:id_produto
+
+Onde: 
+* id_tabela_preco é o id da tabela de preço que está sendo atualizada
+* id_produto é o id do produto que está sendo atualizado
 
 ### Parâmetros
 
