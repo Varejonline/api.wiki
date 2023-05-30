@@ -1,4 +1,8 @@
 Veja abaixo as últimas alteração da API:
+# 30/05/2023
+## [GET notas mercadoria](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria)
+### Agora é possível filtrar a nota por sua data de emissão utilizando os parametros desde e ate
+
 # 09/02/2023
 ## [POST Pedidos](https://github.com/Varejonline/api/wiki/POST-pedidos)
 ### Agora é possível enviar pedidos com pagamentos em PIX
