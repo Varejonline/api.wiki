@@ -115,7 +115,11 @@
                 "valorICMS": 6,
                 "valorPis": 0,
                 "valorCofins": 0,
-                "valorCusto": 50
+                "valorCusto": 50,
+                "epcs": [
+                    "ZX0000000000000000000001",
+                    "XX0000000000000000000002"
+                ]
             }
         ],
         "parcelas": [
