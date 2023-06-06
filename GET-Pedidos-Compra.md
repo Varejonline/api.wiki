@@ -59,6 +59,7 @@
    * **valorCofins:** valor do cofins aplicado ao item (decimal)
    * **idOperacao:** valor que indica o id operação de compra do produto, conforme a lista a seguir (long) [veja a lista de operações] (Operações de Compra)
    * **quantidadeRecebida:** quantidade que já foi recebida deste produto no pedido de compras (decimal)
+   * **epcs:** lista de epcs vinculados ao item (lista de string)
 * **parcelas:** lista de parcelas do pagamento do pedido de compras:
    * **numeroParcela:** numero da parcel (long)
    * **dataVencimento:** data de vencimento da parcela de pagamento do pedido de compras (string)
