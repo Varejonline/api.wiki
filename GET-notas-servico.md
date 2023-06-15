@@ -23,6 +23,8 @@
 * **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) da nota (long)
 * **status:** status da nota (string). [veja os valores de status de documentos  fiscais] (Status-Documentos-Fiscais)
 * **valorTotal:** valor total da nota (decimal)
+ * **entradas:** lista com os [ids das entradas](https://github.com/Varejonline/api/wiki/GET-entradas) associadas à nota emitida.
+ * **saidas:** lista com os [ids das saídas](https://github.com/Varejonline/api/wiki/GET-saidas) associadas à nota emitida.
 * **itens:** lista de itens da nota
    * **idServico:** id do servico prestado (long)
    * **cfop:** código CFOP da operação (integer)
