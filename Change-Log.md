@@ -1,4 +1,8 @@
 Veja abaixo as últimas alteração da API:
+# 15/06/2023
+## [GET notas servico](https://github.com/Varejonline/api/wiki/GET-notas-servico)
+### Agora o endpoint retorna o id das "entradas" ou "saidas" vinculadas ao documento.
+
 # 30/05/2023
 ## [GET notas mercadoria](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria)
 ### Agora é possível filtrar a nota por sua data de emissão utilizando os parametros desde e ate
