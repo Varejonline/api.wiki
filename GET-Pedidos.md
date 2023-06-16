@@ -33,6 +33,7 @@
 ### Retorno
     
 * **id:** id do pedido (long)
+* **idSaida:** [id da saída](https://github.com/Varejonline/api/wiki/GET-saidas) vinculada (long)
 * **numero:** número do pedido de venda gerado pelo sistema (string)
 * **numeroPedidoCliente:** número do referência do pedido de venda utilizado pelo cliente (string)
 * **data:** data de emissão do pedido (string)
