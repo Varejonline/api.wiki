@@ -213,6 +213,7 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
 ```javascript
 {  
     "id":60378,
+    "idSaida":103755,
     "data":"13-07-2019",
     "valorFrete":0,
     "valorSeguro":0,
