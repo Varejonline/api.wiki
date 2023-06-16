@@ -21,6 +21,7 @@
 * **serieNotaFiscal:** Permite que sejam retornadas apenas notas da série informada (String)
 * **status:** Permite que seja filtrado as notas pelo seu [status](https://github.com/Varejonline/api/wiki/Status-Documentos-Fiscais) (string)
 * **idEntrada:** Permite buscar uma nota fiscal pelo [id da entrada](https://github.com/Varejonline/api/wiki/GET-entradas) no sistema (long)
+* **idSaida:** Permite buscar uma nota fiscal pelo [id da saída](https://github.com/Varejonline/api/wiki/GET-saidas) no sistema (long)
 * **orderBy:** Tipo da ordenação de resultados desejada (string)
   * **id**  ordenação crescente pelo id dos registros (Valor padrão caso não informado)
   * **notaFiscal.dataAlteracao** ordenação crescente pela data de alteração dos registros
@@ -42,7 +43,10 @@
 * **tipo:** tipo da nota (string). Os valores possíveis são: ENTRADA e SAIDA
 * **modelo:** [tipo](https://github.com/Varejonline/api/wiki/Tipo-de-Documentos-Fiscais) da nota fiscal.
 * **modeloDocumentoFiscal:** [modelo](https://github.com/Varejonline/api/wiki/Modelos-de-Notas-Fiscais) do documento.
-* **chave:** Chave de acesso do documento fiscal.
+* **chave:** Chave de acesso do documento fiscal (string).
+* **protocolo:** Protocolo de processamento do documento fiscal (string).
+* **dataAutorizacao:** Data da autorização do documento fiscal (dd-MM-yyyy).
+* **horaAutorizacao:** Hora da autorização do documento fiscal (HH:mm:ss).
 * **serie:** número de série associado com o documento da nota fiscal de mercadoria. (string)
 * **numeroNotaFiscal:** número do documento fiscal da nota de mercadoria. (long)
 * **data:** data de emissão da nota (string dd-mm-aaaa)
@@ -124,6 +128,8 @@ Estrutura comum para tributos:
       "modelo":"MERCADORIA",
       "modeloDocumentoFiscal":"NOTA_65",
       "chave":"41170605762499000198650030000413821298892995",
+      "dataAutorizacao":"26-08-2012",
+      "horaAutorizacao":"14:20:35",
       "serie":"100",
       "numeroNotaFiscal":9999,
       "data":"26-08-2012",
