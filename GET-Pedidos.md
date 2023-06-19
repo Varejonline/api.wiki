@@ -76,6 +76,8 @@
     * **tipoCartao:** tipo do cartão (string CREDITO, DEBITO ou OUTROS)
     * **operadora:** adquirente do cartão (string)
     * **numeroParcelas:** número de parcelas aplicadas no cartão (inteiro)
+    * **nsu:** NSU da transação (string)
+    * **autorizacao:** Autorização da transação (string)
   * **plano:** Dados do plano de pagamento utilizado na venda
     * **id:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento)(long)
     * **descricao:** nome do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento)(long)
@@ -317,7 +319,9 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
              "bandeira":"OUTROS",
              "tipoCartao":"DEBITO",
              "operadora":"GETNET",
-             "numeroParcelas":1
+             "numeroParcelas":1,
+             "nsu": "01092731",
+             "autorizacao": "01838164871"
           }
        ],
        "plano":{  
