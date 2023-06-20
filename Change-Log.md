@@ -1,4 +1,8 @@
 Veja abaixo as últimas alteração da API:
+# 20/06/2023
+## [GET servicos](https://github.com/Varejonline/api/wiki/GET-servicos)
+### Agora o endpoint retorna os resultados de forma paginada, seguindo o padrão existente nos outros endpoints.
+
 # 15/06/2023
 ## [GET notas servico](https://github.com/Varejonline/api/wiki/GET-notas-servico)
 ### Agora o endpoint retorna o id das "entradas" ou "saidas" vinculadas ao documento.
