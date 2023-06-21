@@ -31,7 +31,7 @@ _Sucesso:_
 
 ### Exemplo
 
-> POST https://integrador.varejonline.com.br/apps/api/terceiros
+> POST https://integrador.varejonline.com.br/apps/api/usuarios
 
 'Content-Type'='application/json'
 
