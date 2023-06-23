@@ -22,7 +22,7 @@ Requisição inválida:
 
 ### Exemplo
 
-> POST https://integrador.varejonline.com.br/apps/api/pedidos-compra/1024/vincular-epcs/84058799
+> POST https://integrador.varejonline.com.br/apps/api/pedidos-compra/1024/vincular-epcs
 
 'Content-Type'='application/json'
 ```javascript
