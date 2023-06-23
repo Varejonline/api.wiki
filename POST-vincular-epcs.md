@@ -5,9 +5,11 @@
 ### Parâmetros
 
 * **id:** id do pedido de [compra](https://github.com/Varejonline/api/wiki/GET-pedidos-compra)
-* **codigo:** código do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
 
-Envie um JSON no corpo da requisição uma lista de string
+
+Envie um JSON no corpo da requisição, contendo:
+* **codigo:** código do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (obrigatório)
+* **epcs:** códigos dos epcs (lista de string) (obrigatório)
 
 ### Retorno
 
@@ -24,10 +26,12 @@ Requisição inválida:
 
 'Content-Type'='application/json'
 ```javascript
-[
-    "CANECABRANCAIMP000000001",
-    "CANECABRANCAIMP000000002",
-    "CANECABRANCAIMP000000003",
-    "CANECABRANCAIMP000000004"
-]
+{
+    "codigo": "84058799",
+    "epcs": [
+        "CANECABRANCAIMP000000001",
+        "CANECABRANCAIMP000000002",
+        "CANECABRANCAIMP000000003"
+    ]
+}
 ```
