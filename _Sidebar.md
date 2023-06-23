@@ -39,6 +39,7 @@ Compras
  * [POST plano-pagamento](/Varejonline/api/wiki/POST-planos-pagamento-compras)
  * [PUT plano-pagamento](/Varejonline/api/wiki/PUT-planos-pagamento-compras)
  * [POST XML Entrada](/Varejonline/api/wiki/POST-XML-Entrada)
+ * [POST vincular-epcs](/Varejonline/api/wiki/POST-vincular-epcs)
 
 Financeiro
 
