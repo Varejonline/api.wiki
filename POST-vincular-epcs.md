@@ -1,6 +1,6 @@
 ### URL
 
-> POST https://integrador.varejonline.com.br/apps/api/pedidos-compra/:id/vincular-epcs/:codigo
+> POST https://integrador.varejonline.com.br/apps/api/pedidos-compra/:id/vincular-epcs
 
 ### Parâmetros
 
