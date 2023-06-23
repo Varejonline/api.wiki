@@ -35,7 +35,6 @@ Envie um JSON no corpo da requisição, contendo:
    * **valorDesconto:** valor de desconto no produto (decimal) (opcional)
    * **valorUnitario:** valor unitário do produto (decimal) (obrigatório)
    * **idOperacao:** valor que indica o id da [operação](/Varejonline/api/wiki/Operações-de-Compra) de compra do produto (obrigatório)
-   * **epcs:** lista de epcs vinculados ao produto (lista de string) (opcional)
 * **dataPrevisaoEntrega:** data de previsão de entrega do pedido de compra (string) (opcional)
 
 ### Retorno
@@ -88,11 +87,7 @@ Requisição inválida:
          "quantidade":10,
          "valorDesconto":1,
          "valorUnitario":5,
-         "idOperacao":20,
-         "epcs": [
-             "ZX0000000000000000000001",
-             "XX0000000000000000000002"
-         ]
+         "idOperacao":20
       }
    ],
    "dataPrevisaoEntrega":"07-05-2014",
