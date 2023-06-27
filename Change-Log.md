@@ -1,4 +1,8 @@
 Veja abaixo as últimas alteração da API:
+# 27/06/2023
+## [GET notas mercadoria](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria)
+### Agora o endpoint retorna o endereço do destinatário e o endereço de entrega
+
 # 20/06/2023
 ## [GET servicos](https://github.com/Varejonline/api/wiki/GET-servicos)
 ### Agora o endpoint retorna os resultados de forma paginada, seguindo o padrão existente nos outros endpoints.
