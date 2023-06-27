@@ -115,7 +115,7 @@
   * **cep:** CEP do endereço (string)
   * **cidade:** cidade do endereço (string)
   * **uf:** UF do endereço (string)
-* **enderecoEntrega:** endereço do destinatário (objeto complexo)
+* **enderecoEntrega:** endereço de entrega das mercadorias (objeto complexo)
   * **logradouro:** logradouro do endereço (string)
   * **numero:** número do endereço (string)
   * **complemento:** complemento do endereço (string)
