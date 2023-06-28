@@ -48,7 +48,7 @@ _Sucesso:_
 }
 ```
 
-### Exemplo: Criar representante a partir do ID de um usuário existente
+### Exemplo: Criar representante a partir do ID de um usuário
 
 > POST https://integrador.varejonline.com.br/apps/api/representantes
 
