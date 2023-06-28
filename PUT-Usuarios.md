@@ -14,7 +14,6 @@ Envie um JSON no corpo da requisição, contendo:
 * **exibirComoComprador:** marcar o usuário como comprador nas rotinas do sistema (boolean) _(opcional, padrão: false)_
 * **ativo:** status do usuário (boolean) _(opcional, padrão: true)_
 * **login:** login do usuário, 3-50 dígitos, único, sem espaços (string) _(opcional, padrão: documento do terceiro, sem formatação)_
-* **senha:** senha para login, mínimo 4 dígitos, sem espaços (string) _(opcional, padrão: 1234mudar)_
 
 ### Exemplo de retorno:
 
@@ -46,7 +45,6 @@ _Sucesso:_
     "permissao": "3",
     "exibirComoComprador": true,
     "ativo": false,
-    "login": "teste",
-    "senha": "teste"
+    "login": "teste"
 }
 ```
