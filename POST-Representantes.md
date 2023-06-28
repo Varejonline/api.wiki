@@ -48,7 +48,7 @@ _Sucesso:_
 }
 ```
 
-### Exemplo: Criar representante com usuário existente usando o ID de usuário
+### Exemplo: Criar representante a partir do ID de um usuário existente
 
 > POST https://integrador.varejonline.com.br/apps/api/representantes
 
@@ -79,7 +79,7 @@ _Sucesso:_
 }
 ```
 
-### Exemplo: Criar com usuário existente usando id ou documento de terceiro
+### Exemplo: Criar representante a partir do ID ou documento de um terceiro
 
 > POST https://integrador.varejonline.com.br/apps/api/representantes
 
@@ -113,7 +113,7 @@ _Sucesso:_
 }
 ```
 
-### Exemplo: Criar com novo usuário
+### Exemplo: Criar representante com novo usuário
 
 > POST https://integrador.varejonline.com.br/apps/api/representantes
 
