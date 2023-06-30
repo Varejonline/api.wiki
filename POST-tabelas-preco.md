@@ -6,6 +6,7 @@
 Envie um JSON no corpo da requisição, contendo:
 
 * **nome:** Nome da tabela de preço
+* **disponivel:** Informa se a tabela estará ativa. Ex.: false para inativa e true para ativa.
 * **idsEntidades:** [Entidade](https://github.com/Varejonline/api/wiki/GET-entidades) da tabela de preço
 * **idsClassificacoesClientes:** Classificações da tabela de preço
 * **permanente:** Informa se é uma tabela permanente. (Boolean) Ex.: false para não permanente e true para permanente.
@@ -37,6 +38,7 @@ Retorna o id da nova tabela de preço.
 ```javascript
    {
       "nome": "Tabela Promocional",
+      "disponivel": true,
       "idsEntidades":[9,5],
       "idsClassificacoesClientes":[1,2],
       "permanente": false,	
