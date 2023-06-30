@@ -7,7 +7,6 @@ Envie um JSON no corpo da requisição, contendo:
 
 * **nome:** Nome da tabela de preço
 * **idsEntidades:** [Entidade](https://github.com/Varejonline/api/wiki/GET-entidades) da tabela de preço
-* **disponivel:** Informa se a tabela estará disponível. Ex.: false para indisponível e true para disponível.
 * **idsClassificacoesClientes:** Classificações da tabela de preço
 * **permanente:** Informa se é uma tabela permanente. (Boolean) Ex.: false para não permanente e true para permanente.
 * **inicio:** Início da vigência da tabela. Ex.: 01/01/2015 13:00:00
@@ -39,7 +38,6 @@ Retorna o id da nova tabela de preço.
    {
       "nome": "Tabela Promocional",
       "idsEntidades":[9,5],
-      "disponivel": true,
       "idsClassificacoesClientes":[1,2],
       "permanente": false,	
       "promocao": true,		
