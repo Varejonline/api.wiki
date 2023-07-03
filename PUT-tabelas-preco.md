@@ -1,6 +1,6 @@
 ### URLs
 
-> POST https://integrador.varejonline.com.br/apps/api/tabelas-preco/:id
+> PUT https://integrador.varejonline.com.br/apps/api/tabelas-preco/:id
 
 ### Parâmetros
 Envie um JSON no corpo da requisição, contendo:
