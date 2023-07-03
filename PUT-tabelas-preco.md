@@ -39,7 +39,7 @@ Retorna o id da nova tabela de preço.
 
 ```javascript
    {
-      "id": 1004,
+      "id": 1002,
       "nome": "Tabela TESTE",
       "idsEntidades":[3],
       "compra": false,
