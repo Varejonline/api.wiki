@@ -1,6 +1,6 @@
 ### URL
 
-> PUT https://integrador.varejonline.com.br/apps/api/tabelas-preco/:id_tabela_preco/produtos/:id_produto
+> PUT https://integrador.varejonline.com.br/apps/api/tabelas-preco/:id_tabela_preco/produtos
 
 Onde: 
 * id_tabela_preco é o id da tabela de preço que está sendo atualizada
@@ -9,7 +9,9 @@ Onde:
 ### Parâmetros
 
 Envie um JSON no corpo da requisição, contendo:
-* **idProduto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
+* **produto:** dados do produto associado ao preço (Obrigatório ao menos um dos dois atributos)
+  * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
+  * **codigoSistema:** código sistema do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
 * **preco:** preço do produto na tabela de preços (decimal)
 
 
@@ -21,7 +23,9 @@ Envie um JSON no corpo da requisição, contendo:
 
 ```javascript
    {
-      "idProduto":119,
+       "produto": {
+          "codigoSistema" : "0062.AAPS"
+       },
       "preco":26.5
    }
 ```
