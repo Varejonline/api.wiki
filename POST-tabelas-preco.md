@@ -28,10 +28,6 @@ Envie um JSON no corpo da requisição, contendo:
     * O maior peso define o preço que será aplicado na venda do item.
     * Deve ser informado um valor maior que 8 para que o peso informado tenha efeito.
 
-### Retorno
-
-Retorna o id da nova tabela de preço.
-
 ### Exemplo
 
 > POST https://integrador.varejonline.com.br/apps/api/tabelas-preco
