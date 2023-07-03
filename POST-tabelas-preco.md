@@ -61,7 +61,11 @@ _Sucesso:_
 * HTTP STATUS 200 – OK
 * Body:
 ```javascript
-1
+{
+      "idRecurso": 1002,
+      "codigoMensagem": 0,
+      "mensagem": "Operação realizada com sucesso."
+}
 ```
 
 _Requisição inválida:_
