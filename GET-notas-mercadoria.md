@@ -16,6 +16,7 @@
 * **operacaoMapa:** Filtra as notas por operação (string)
   * **Opções disponíveis**
     * DEVOLUCAO_VENDA: Retornará apenas notas fiscais vinculadas às operações de devolução de venda
+    * DEVOLUCAO_COMPRA: Retornará apenas notas fiscais vinculadas às operações de devolução de compra
 * **naoEscrituradas:** Indica se devem ser retornadas notas não escrituradas na consulta (boolean)
 * **numeroNotaFiscal:** Permite que seja filtrado as notas com o número informado (Integer)
 * **serieNotaFiscal:** Permite que sejam retornadas apenas notas da série informada (String)
