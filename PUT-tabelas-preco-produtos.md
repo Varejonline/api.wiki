@@ -4,7 +4,6 @@
 
 Onde: 
 * id_tabela_preco é o id da tabela de preço que está sendo atualizada
-* id_produto é o id do produto que está sendo atualizado
 
 ### Parâmetros
 
