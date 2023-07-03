@@ -8,10 +8,11 @@ Envie um JSON no corpo da requisição, contendo:
 * **nome:** Nome da tabela de preço
 * **disponivel:** Informa se a tabela estará ativa. Ex.: false para inativa e true para ativa.
 * **idsEntidades:** [Entidade](https://github.com/Varejonline/api/wiki/GET-entidades) da tabela de preço
-* **idsClassificacoesClientes:** Classificações da tabela de preço
+* **classificacoesCliente:** Classificações da tabela de preço
+    * nome: Nome dado para a classificação de cliente a qual a tabela é restrita
 * **permanente:** Informa se é uma tabela permanente. (Boolean) Ex.: false para não permanente e true para permanente.
-* **inicio:** Início da vigência da tabela. Ex.: 01/01/2015 13:00:00
-* **fim:** Fim da vigência da tabela. Ex.: 10/06/2015 11:00:00
+* **inicioVigencia:** Início da vigência da tabela. Ex.: 01/01/2015 13:00:00
+* **fimVigencia:** Fim da vigência da tabela. Ex.: 10/06/2015 11:00:00
 * **promocao:** Indica se a tabela é promocional ou não (Boolean)
 * **peso:** indica o peso para que a tabela seja aplicada, quando não informado, é usado o seguinte critério:
     * Tabela padrão: Peso 0
@@ -37,15 +38,19 @@ Retorna o id da nova tabela de preço.
 
 ```javascript
    {
-      "nome": "Tabela Promocional",
-      "disponivel": true,
-      "idsEntidades":[9,5],
-      "idsClassificacoesClientes":[1,2],
+      "nome": "Tabela TESTE",
+      "idsEntidades":[3],
+      "compra": false,
+      "aplicaDesconto": true, 
+      "disponivel": true, 
+      "classificacoesCliente":[{
+          "nome":"PADRAO"
+       }],
       "permanente": false,	
       "promocao": true,		
       "peso": 200,	
-      "inicio":"01/01/2015 13:00:00",
-      "fim":"10/06/2015 11:00:00"
+      "inicioVigencia":"01/05/2023 13:00:00",
+      "fimVigencia":"10/07/2023 11:00:00"
    }
 
 ```
