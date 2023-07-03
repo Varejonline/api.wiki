@@ -12,15 +12,6 @@ Envie um JSON no corpo da requisição, contendo:
 * **idProduto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
 * **preco:** preço do produto na tabela de preços (decimal)
 
-### Retorno
-
-Sucesso:
-* HTTP STATUS 200 – OK
-* Body: id do produto que foi definido o preço
-
-Requisição inválida: 
-* HTTP STATUS 400 – BAD REQUEST
-* Body: mensagem de erro
 
 ### Exemplo
 
@@ -33,4 +24,28 @@ Requisição inválida:
       "idProduto":119,
       "preco":26.5
    }
+```
+
+### Retorno
+
+_Sucesso:_
+* HTTP STATUS 200 – OK
+* Body:
+```javascript
+{
+      "idRecurso": 1002,
+      "codigoMensagem": 0,
+      "mensagem": "Operação realizada com sucesso."
+}
+```
+
+_Requisição inválida:_
+* HTTP STATUS 400 – BAD REQUEST
+* Body: 
+```javascript
+{
+      "idRecurso": 0,
+      "codigoMensagem": 10,
+      "mensagem": "Descrição do erro"
+}
 ```
