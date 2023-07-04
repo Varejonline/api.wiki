@@ -1,4 +1,13 @@
 Veja abaixo as últimas alteração da API:
+
+# 04/07/2023
+## [ENDPOINTS Usuários](/Varejonline/api/wiki/Endpoints-Usuarios)
+## [ENDPOINTS Representantes](/Varejonline/api/wiki/Endpoints-Representantes)
+### Novos ENDPOINTS
+
+## [GET representantes](/Varejonline/api/wiki/GET-representantes) e [GET atendimentos](/Varejonline/api/wiki/GET-atendimentos)
+### Novos filtros de entidades e ids de representantes
+
 # 27/06/2023
 ## [GET notas mercadoria](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria)
 ### Agora o endpoint retorna o endereço do destinatário e o endereço de entrega
