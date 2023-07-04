@@ -18,9 +18,11 @@ Vendedores cadastrados no Varejonline.
 
 ### Parâmetros
 
+* **entidades:** [Veja como Funciona este Filtro](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
 * **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
+* **representantes:** Lista de IDs de [Representantes](https://github.com/Varejonline/api/wiki/GET-Representantes), separados por vírgula
 
 ### Retorno
 
