@@ -117,7 +117,6 @@ Operacional
  * [ENDPOINTS Pedidos](/Varejonline/api/wiki/Endpoints-Pedidos)
  * [GET planos-pagamento](/Varejonline/api/wiki/GET-planos-pagamento)
  * [ENDPOINTS Produtos](/Varejonline/api/wiki/Endpoints-Produtos)
- * [GET representantes](/Varejonline/api/wiki/GET-representantes)
  * [GET atendimentos](/Varejonline/api/wiki/GET-Atendimentos)
  * [GET saidas](/Varejonline/api/wiki/GET-saidas)
  * [POST entrada movimentação própria](/Varejonline/api/wiki/Entrada-movimentação-própria)
