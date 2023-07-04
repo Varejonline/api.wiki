@@ -8,8 +8,6 @@ Seu uso mais comum está no cálculo da taxa de conversão de vendas.
 
 > GET https://integrador.varejonline.com.br/apps/api/representantes/atendimentos
 
-> GET https://integrador.varejonline.com.br/apps/api/representantes/atendimentos/:idRepresentante
-
 ### Parâmetros
 
 * **entidades:** [Veja como Funciona este Filtro](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
