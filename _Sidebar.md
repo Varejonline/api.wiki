@@ -19,6 +19,8 @@ Administrativo
  * [POST terceiros](/Varejonline/api/wiki/POST-terceiros)
  * [PUT terceiros](/Varejonline/api/wiki/PUT-terceiros)
  * [GET classificacoes-clientes](/Varejonline/api/wiki/GET-classificacoes-clientes)
+ * [ENDPOINTS Usuários](/Varejonline/api/wiki/Endpoints-Usuarios)
+ * [GET permissao-usuario](/Varejonline/api/wiki/GET-permissao-usuario)
 
 Comercial
 
@@ -29,6 +31,7 @@ Comercial
  * [POST Consumo de voucher](/Varejonline/api/wiki/POST-Consumo-de-voucher)
  * [DELETE Cancelar consumo de voucher](/Varejonline/api/wiki/DELETE-Cancelar-consumo-de-voucher)
  * [GET Consultar vouchers](/Varejonline/api/wiki/GET-Consultar-vouchers)
+ * [ENDPOINTS Representantes](/Varejonline/api/wiki/Endpoints-Representantes)
 
 Compras
 
