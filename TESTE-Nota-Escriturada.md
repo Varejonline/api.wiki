@@ -6,21 +6,33 @@
 
 Envie um JSON no corpo da requisição, contendo:
 
-* **pedidosCompra":** array (long),
 * **entidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long)
 * **fornecedor:** id to [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (long)
 * **dataEmissao:** data de emissão do documento (string dd-MM-yyyy)
 * **dataEntrada:** data de entrada do documento (string dd-MM-yyyy)
 * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) (long)
+* **pedidosCompra":** array (long),
 * **numeroDocumento:** (String)
 * **serie:** (long)
 * **chaveNfe:** (String)
+* **dadosAdicionais:** (String)
+* **cte:** (opcional)
+  *   **numero:** (obrigatório)
+  *   **valorTotal:** (obrigatório)
+  *   **valorIcms:** 
+  *   **data:** (obrigatório)
+  *   **prestadorServico:** id (long) (obrigatório),
+      *   **parcelas:** 
+          *   **data:** (obrigatório),
+          *   **valor:** (obrigatório)
 
 * **itens:** lista de itens do pedido, contendo:
   * **idProduto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
   * **codigoSistema:** código de sistema do produto. (string)
   * **quantidade:** quantidade do item (decimal)
   * **valorUnitario:** valor unitário do item (decimal)
+
+
 * **pagamento:** detalhes do pagamento da entrada  (opcional):
   * **planoPagamento:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento-compras) (long)
   * **parcelas:** lista de parelas da entrada, contendo:
