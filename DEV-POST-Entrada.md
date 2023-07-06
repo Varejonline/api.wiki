@@ -58,12 +58,14 @@ Envie um JSON no corpo da requisição, contendo:
   * **valorPis:** (decimal)
   * **valorCofins:** (decimal)
   * **valorTotal:** (decimal)
-* **pagamento:** detalhes do pagamento da entrada  (opcional):
-  * **planoPagamento:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento-compras) (long)
-  * **parcelas:** lista de parelas da entrada, contendo:
-    * **dataVencimento:** data de vencimento da parcela (string dd-MM-yyyy)
-    * **dataPagamento:** data de pagamento da parcela (string dd-MM-yyyy)
-    * **valor:** valor da parcela (decimal)
+* **pagamento:** detalhes do pagamento da entrada _(obrigatório)_
+  * **planoPagamento:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento-compras) (long) _(obrigatório)_
+  * **parcelas:** lista de parcelas da entrada _(obrigatório)_
+    * **numero:** (long) _(obrigatório)_
+    * **dataVencimento:** data de vencimento da parcela (string dd-MM-yyyy) _(obrigatório)_
+    * **dataPagamento:** data de pagamento da parcela (string dd-MM-yyyy) _(obrigatório)_
+    * **valor:** valor da parcela (decimal) _(obrigatório)_
+    * **valor:** valor da parcela (decimal) _(obrigatório)_
 
 ### Retorno
 
