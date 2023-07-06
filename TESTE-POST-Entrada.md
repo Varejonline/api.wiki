@@ -57,7 +57,7 @@ Requisição inválida:
 
 ### Exemplo
 
-> POST https://integrador.varejonline.com.br/apps/api/saidas/movimentacao-propria
+> POST https://integrador.varejonline.com.br/apps/api/xxx
 
 'Content-Type'='application/json'
 ```javascript
