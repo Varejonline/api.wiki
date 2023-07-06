@@ -31,7 +31,9 @@ Envie um JSON no corpo da requisição, contendo:
       *   **valor:** _(obrigatório)_
 * **desconto:** valor do desconto para ser rateado entre os itens. Caso informado, o desconto individual dos itens será ignorado (decimal) _(opcional)_ 
 * **itens:** lista de itens do pedido _(obrigatório)_
-  * **produto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long) _(obrigatório)_
+  * **produto:** _(obrigatório)_
+     * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (opcional)
+     * **codigoSistema:** código de sistema do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (opcional)
   * **quantidade:** quantidade do item (decimal) _(obrigatório)_
   * **valorUnitario:** valor unitário do item (decimal) _(opcional, padrão: preço de custo referencial)_
   * **operacao:** (long) _(opcional)_
@@ -107,7 +109,9 @@ Requisição inválida:
   "desconto": 0,
   "itens": [
     {
-      "produto": 24,
+      "produto": {
+          "codigoSistema" : "0082.0005" 
+      },
       "operacao": 20,
       "quantidade": 10,
       "valorUnitario": 100,
