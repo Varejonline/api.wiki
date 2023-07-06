@@ -64,6 +64,7 @@ Envie um JSON no corpo da requisição, contendo:
     * **numero:** (long) _(obrigatório)_
     * **dataVencimento:** data de vencimento da parcela (string dd-MM-yyyy) _(obrigatório)_
     * **valor:** valor da parcela (decimal) _(obrigatório)_
+    * **dataPagamento:** data de pagamento da parcela (string dd-MM-yyyy) _(opcional)_
     * **linhaDigitavel:** (string) _(opcional)_
 
 ### Retorno
