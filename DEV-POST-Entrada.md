@@ -19,6 +19,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **tipoNotaFiscal:** (enum) _(obrigatório)_
 * **dadosAdicionais:** (String)  _(opcional)_ 
 * **excluirIcmsDaBasePisCofins:** (boolean)  _(opcional, padrão: false)_ 
+* **desconto:** valor do desconto para ser rateado entre os itens. Caso informado, o desconto individual dos itens será ignorado (decimal) _(opcional)_ 
 
 * **cte:** (opcional)
   *   **numero:** (obrigatório)
@@ -37,7 +38,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **valorUnitario:** valor unitário do item (decimal) _(opcional, padrão: preço de custo referencial)_
   * **operacao:** (long) _(opcional)_
   * **valorTotal:** (decimal) _(opcional)_
-  * **valorDesconto:** (decimal)
+  * **desconto:** (decimal) _(opcional)_
   * **baseIcms:** (decimal) _(opcional)_
   * **valorIcms:**  (decimal) _(opcional)_
   * **baseIcmsSn:** (decimal) _(opcional)_
@@ -89,6 +90,7 @@ Requisição inválida:
   "tipoNotaFiscal": "NOTA_55",
   "dadosAdicionais": "Valor total de custo adicional R$ 10,00.",
   "excluirIcmsDaBasePisCofins": true,
+  "desconto": 0,
   "itens": [
     {
       "produto": 24,
