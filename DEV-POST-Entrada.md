@@ -61,7 +61,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **pagamento:** detalhes do pagamento da entrada _(obrigatório)_
   * **planoPagamento:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento-compras) (long) _(obrigatório)_
   * **formaPagamentoBancario:** (long) _(opcional)_
-  * **contaTerceiro:** (long) _(opcional)_
+  * **contaDestinatario:** (long) _(opcional)_
   * **parcelas:** lista de parcelas da entrada _(obrigatório)_
     * **numero:** (long) _(obrigatório)_
     * **dataVencimento:** data de vencimento da parcela (string dd-MM-yyyy) _(obrigatório)_
@@ -158,7 +158,7 @@ Requisição inválida:
   "pagamento": {
        "planoPagamento": 2,
        "formaPagamentoBancario": 0,
-       "contaTerceiro": 0,
+       "contaDestinatario": 0,
        "parcelas": [
            {
                "numero": 1,
