@@ -66,6 +66,8 @@ Envie um JSON no corpo da requisição, contendo:
     * **valor:** valor da parcela (decimal) _(obrigatório)_
     * **dataPagamento:** data de pagamento da parcela (string dd-MM-yyyy) _(opcional)_
     * **linhaDigitavel:** (string) _(opcional)_
+  * **formaPagamentoBancario:** (long) _(opcional)_
+  * **contaTerceiro:** (long) _(opcional)_
 
 ### Retorno
 
