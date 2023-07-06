@@ -6,26 +6,28 @@
 
 Envie um JSON no corpo da requisição, contendo:
 
-* **entidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long)
-* **fornecedor:** id to [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (long)
-* **destinatario:** id to [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (long)
-* **dataEmissao:** data de emissão do documento (string dd-MM-yyyy)
-* **dataEntrada:** data de entrada do documento (string dd-MM-yyyy)
-* **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) (long)
-* **pedidosCompra:** array (long),
-* **encerrarPedidosCompra:** (boolean),
-* **numeroDocumento:** (String)
-* **serie:** (long)
-* **chaveNfe:** (String)
+* **entidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long) _(obrigatório)_
+* **fornecedor:** id to [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (long) _(obrigatório)_
+* **destinatario:** id to [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (long) 
+* **dataEmissao:** data de emissão do documento (string dd-MM-yyyy) _(obrigatório)_
+* **dataEntrada:** data de entrada do documento (string dd-MM-yyyy) _(obrigatório)_
+* **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) (long) _(obrigatório)_
+* **pedidosCompra:** array (long) _(opcional)_
+* **encerrarPedidosCompra:** (boolean) _(opcional)_ 
+* **numeroDocumento:** (String) _(obrigatório)_
+* **serie:** (long) _(obrigatório)_
+* **chaveNfe:** (String) _(obrigatório)_
+* **tipoNotaFiscal:** (enum) _(obrigatório)_
 * **dadosAdicionais:** (String)
 * **excluirIcmsDaBasePisCofins:** (boolean),
 * **cte:** (opcional)
   *   **numero:** (obrigatório)
   *   **valorTotal:** (obrigatório)
-  *   **valorIcms:** 
+  *   **valorIcms:** _(opcional)_
   *   **data:** (obrigatório)
   *   **prestadorServico:** id (long) (obrigatório),
       *   **parcelas:** 
+          *   **numero:** (obrigatório),
           *   **data:** (obrigatório),
           *   **valor:** (obrigatório)
 * **itens:** lista de itens do pedido, contendo:
@@ -33,7 +35,6 @@ Envie um JSON no corpo da requisição, contendo:
   * **codigoSistema:** código de sistema do produto. (string)
   * **quantidade:** quantidade do item (decimal)
   * **valorUnitario:** valor unitário do item (decimal)
-
 
 * **pagamento:** detalhes do pagamento da entrada  (opcional):
   * **planoPagamento:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento-compras) (long)
@@ -76,6 +77,7 @@ Requisição inválida:
   "chaveNfe": "11111111111111111111111111111111111111111111",
   "tipoNotaFiscal": "NOTA_55",
   "dadosAdicionais": "Valor total de custo adicional R$ 10,00.",
+  "excluirIcmsDaBasePisCofins": true,
   "itens": [
     {
       "produto": 24,
@@ -99,9 +101,6 @@ Requisição inválida:
     "numero": "1",
     "valorTotal": 10,
     "valorIcms": 10,
-    "valorPis": 0,
-    "valorCofins": 0,
-    "quantidadeParcelas": 2,
     "data": "2023-07-06 12:10:41",
     "prestadorServico": "207",
     "parcelas": [
@@ -118,21 +117,16 @@ Requisição inválida:
     ]
   },
   "pagamento": {
-      "planoPagamento": 2,
-      "valorTotal": 1020,
-      "quantidadeParcelas": 1,
-      "parcelas": [
-          {
-              "numero": 1,
-              "data": "06-07-2023 03:00:00",
-              "valor": 1020,
-              "dataPagamento": "2023-07-06T03:00:00.000Z",
-              "linhaDigitavel": "",
-              "qrCodePix": "",
-              "chavePix": ""
-          }
-      ],
-      "rateios": []
-    }
+       "planoPagamento": 2,
+       "parcelas": [
+           {
+               "numero": 1,
+               "data": "06-07-2023 03:00:00",
+               "valor": 1020,
+               "dataPagamento": "06-07-2023 03:00:00",
+           }
+       ],
+       "rateios": [],
+   }
 }
 ```
