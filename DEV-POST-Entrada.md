@@ -8,7 +8,6 @@ Envie um JSON no corpo da requisição, contendo:
 
 * **entidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long) _(obrigatório)_
 * **fornecedor:** id to [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (long) _(obrigatório)_
-* **destinatario:** id to [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (long) 
 * **dataEmissao:** data de emissão do documento (string dd-MM-yyyy) _(obrigatório)_
 * **dataEntrada:** data de entrada do documento (string dd-MM-yyyy) _(obrigatório)_
 * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) (long) _(obrigatório)_
@@ -80,7 +79,6 @@ Requisição inválida:
 {
   "entidade": 1,
   "fornecedor": 217,
-  "destinatario": 2,
   "dataEmissao": "2023-07-06 12:09:55",
   "dataEntrada": "2023-07-06 12:09:55",
   "operacao": 20,
