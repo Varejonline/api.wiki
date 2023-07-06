@@ -19,8 +19,6 @@ Envie um JSON no corpo da requisição, contendo:
 * **tipoNotaFiscal:** (enum) _(obrigatório)_
 * **dadosAdicionais:** (String)  _(opcional)_ 
 * **excluirIcmsDaBasePisCofins:** (boolean)  _(opcional, padrão: false)_ 
-* **desconto:** valor do desconto para ser rateado entre os itens. Caso informado, o desconto individual dos itens será ignorado (decimal) _(opcional)_ 
-
 * **cte:** (opcional)
   *   **numero:** (obrigatório)
   *   **valorTotal:** _(obrigatório)_
@@ -31,7 +29,7 @@ Envie um JSON no corpo da requisição, contendo:
           *   **numero:** _(obrigatório)_
           *   **data:** _(obrigatório)_
           *   **valor:** _(obrigatório)_
-
+* **desconto:** valor do desconto para ser rateado entre os itens. Caso informado, o desconto individual dos itens será ignorado (decimal) _(opcional)_ 
 * **itens:** lista de itens do pedido, contendo:
   * **produto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long) _(obrigatório)_
   * **quantidade:** quantidade do item (decimal) _(obrigatório)_
@@ -48,7 +46,18 @@ Envie um JSON no corpo da requisição, contendo:
   * **valorIpi:** (decimal) _(opcional)_
   * **valorPis:** (decimal) _(opcional)_
   * **valorCofins:** (decimal) _(opcional)_
-
+* **total:** _(opcional)_
+  * **baseCalculoIcms:** (decimal)
+  * **valorIcms:** (decimal)
+  * **baseCalculoIcmsSt:** (decimal)
+  * **valorIcmsSt:** (decimal)
+  * **valorTotalProdutos:** (decimal)
+  * **baseCalculoIcmsSn:** (decimal)
+  * **valorIcmsSn:** (decimal)
+  * **valorIpi:** (decimal)
+  * **valorPis:** (decimal)
+  * **valorCofins:** (decimal)
+  * **valorTotal:** (decimal)
 * **pagamento:** detalhes do pagamento da entrada  (opcional):
   * **planoPagamento:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento-compras) (long)
   * **parcelas:** lista de parelas da entrada, contendo:
@@ -98,7 +107,6 @@ Requisição inválida:
       "quantidade": 10,
       "valorUnitario": 100,
       "valorTotal": 1000,
-      "valorDesconto": 10,
       "baseIcms": 1019.8,
       "valorIcms": 122.38,
       "baseIcmsSn": 0,
@@ -110,6 +118,19 @@ Requisição inválida:
       "valorCofins": 0
     }
   ],
+  "total": {
+      "baseCalculoIcms": 1019.99,
+      "valorIcms": 122.4,
+      "baseCalculoIcmsSt": 0.00,
+      "valorIcmsSt": 0.00,
+      "valorTotalProdutos": 1000,
+      "baseCalculoIcmsSn": 0,
+      "valorIcmsSn": 0,
+      "valorIpi": 0.00,
+      "valorPis": 6.63,
+      "valorCofins": 30.6,
+      "valorTotal": 1019.99,
+  },
   "cte": {
     "numero": "1",
     "valorTotal": 10,
