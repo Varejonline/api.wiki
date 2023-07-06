@@ -19,6 +19,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **tipoNotaFiscal:** (enum) _(obrigatório)_
 * **dadosAdicionais:** (String)  _(opcional)_ 
 * **excluirIcmsDaBasePisCofins:** (boolean)  _(opcional, padrão: false)_ 
+
 * **cte:** (opcional)
   *   **numero:** (obrigatório)
   *   **valorTotal:** _(obrigatório)_
@@ -29,13 +30,14 @@ Envie um JSON no corpo da requisição, contendo:
           *   **numero:** _(obrigatório)_
           *   **data:** _(obrigatório)_
           *   **valor:** _(obrigatório)_
+
 * **itens:** lista de itens do pedido, contendo:
   * **produto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long) _(obrigatório)_
   * **quantidade:** quantidade do item (decimal) _(obrigatório)_
   * **valorUnitario:** valor unitário do item (decimal) _(opcional, padrão: preço de custo referencial)_
   * **operacao:** (long) _(opcional)_
-  * **valorTotal:** 1000 (decimal) _(opcional)_
-  * **valorDesconto:** 10 (decimal)
+  * **valorTotal:** (decimal) _(opcional)_
+  * **valorDesconto:** (decimal)
   * **baseIcms:** (decimal) _(opcional)_
   * **valorIcms:**  (decimal) _(opcional)_
   * **baseIcmsSn:** (decimal) _(opcional)_
@@ -45,9 +47,6 @@ Envie um JSON no corpo da requisição, contendo:
   * **valorIpi:** (decimal) _(opcional)_
   * **valorPis:** (decimal) _(opcional)_
   * **valorCofins:** (decimal) _(opcional)_
-
-
-
 
 * **pagamento:** detalhes do pagamento da entrada  (opcional):
   * **planoPagamento:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento-compras) (long)
