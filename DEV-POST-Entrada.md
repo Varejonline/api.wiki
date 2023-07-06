@@ -30,7 +30,7 @@ Envie um JSON no corpo da requisição, contendo:
           *   **data:** _(obrigatório)_
           *   **valor:** _(obrigatório)_
 * **desconto:** valor do desconto para ser rateado entre os itens. Caso informado, o desconto individual dos itens será ignorado (decimal) _(opcional)_ 
-* **itens:** lista de itens do pedido, contendo:
+* **itens:** lista de itens do pedido _(obrigatório)_
   * **produto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long) _(obrigatório)_
   * **quantidade:** quantidade do item (decimal) _(obrigatório)_
   * **valorUnitario:** valor unitário do item (decimal) _(opcional, padrão: preço de custo referencial)_
