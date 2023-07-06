@@ -12,12 +12,13 @@ Envie um JSON no corpo da requisição, contendo:
 * **dataEmissao:** data de emissão do documento (string dd-MM-yyyy)
 * **dataEntrada:** data de entrada do documento (string dd-MM-yyyy)
 * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) (long)
-* **pedidosCompra":** array (long),
-* **encerrarPedidosCompra":** (boolean),
+* **pedidosCompra:** array (long),
+* **encerrarPedidosCompra:** (boolean),
 * **numeroDocumento:** (String)
 * **serie:** (long)
 * **chaveNfe:** (String)
 * **dadosAdicionais:** (String)
+* **excluirIcmsDaBasePisCofins:** (boolean),
 * **cte:** (opcional)
   *   **numero:** (obrigatório)
   *   **valorTotal:** (obrigatório)
