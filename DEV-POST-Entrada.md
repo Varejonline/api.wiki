@@ -37,14 +37,14 @@ Envie um JSON no corpo da requisição, contendo:
   * **operacao:** (long) _(opcional)_
   * **valorTotal:** 1000 (decimal) _(opcional)_
   * **valorDesconto:** 10 (decimal)
-  * **baseIcms:** 1019.8 (decimal) _(opcional)_
-  * **valorIcms:** 122.38 (decimal) _(opcional)_
-  * **baseIcmsSn:** 0 (decimal) _(opcional)_
-  * **valorIcmsSn:** 0 (decimal) _(opcional)_
-  * **baseIcmsSt:** 0 (decimal) _(opcional)_
-  * **valorIcmsSt:** 0 (decimal) _(opcional)_
-  * **valorIpi:** 0 (decimal) _(opcional)_
-  * **valorPis:** 0 (decimal) _(opcional)_
+  * **baseIcms:** (decimal) _(opcional)_
+  * **valorIcms:**  (decimal) _(opcional)_
+  * **baseIcmsSn:** (decimal) _(opcional)_
+  * **valorIcmsSn:** (decimal) _(opcional)_
+  * **baseIcmsSt:** (decimal) _(opcional)_
+  * **valorIcmsSt:** (decimal) _(opcional)_
+  * **valorIpi:** (decimal) _(opcional)_
+  * **valorPis:** (decimal) _(opcional)_
   * **valorCofins:** (decimal) _(opcional)_
 
 
