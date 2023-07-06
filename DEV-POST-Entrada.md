@@ -15,7 +15,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **encerrarPedidosCompra:** (boolean) _(opcional)_ 
 * **numeroDocumento:** (String) _(obrigatório)_
 * **serie:** (long) _(obrigatório)_
-* **chaveNfe:** (String) _(obrigatório)_
+* **chaveNfe:** (String) _(obrigatório caso tipoNotaFiscal = NOTA_55)_
 * **tipoNotaFiscal:** (enum) _(obrigatório)_
 * **dadosAdicionais:** (String)  _(opcional)_ 
 * **excluirIcmsDaBasePisCofins:** (boolean)  _(opcional, padrão: false)_ 
