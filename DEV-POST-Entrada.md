@@ -18,23 +18,37 @@ Envie um JSON no corpo da requisição, contendo:
 * **serie:** (long) _(obrigatório)_
 * **chaveNfe:** (String) _(obrigatório)_
 * **tipoNotaFiscal:** (enum) _(obrigatório)_
-* **dadosAdicionais:** (String)
-* **excluirIcmsDaBasePisCofins:** (boolean),
+* **dadosAdicionais:** (String)  _(opcional)_ 
+* **excluirIcmsDaBasePisCofins:** (boolean)  _(opcional, padrão: false)_ 
 * **cte:** (opcional)
   *   **numero:** (obrigatório)
-  *   **valorTotal:** (obrigatório)
+  *   **valorTotal:** _(obrigatório)_
   *   **valorIcms:** _(opcional)_
-  *   **data:** (obrigatório)
-  *   **prestadorServico:** id (long) (obrigatório),
+  *   **data:** _(obrigatório)_
+  *   **prestadorServico:** id (long) _(obrigatório)_
       *   **parcelas:** 
-          *   **numero:** (obrigatório),
-          *   **data:** (obrigatório),
-          *   **valor:** (obrigatório)
+          *   **numero:** _(obrigatório)_
+          *   **data:** _(obrigatório)_
+          *   **valor:** _(obrigatório)_
 * **itens:** lista de itens do pedido, contendo:
-  * **idProduto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
-  * **codigoSistema:** código de sistema do produto. (string)
-  * **quantidade:** quantidade do item (decimal)
-  * **valorUnitario:** valor unitário do item (decimal)
+  * **produto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long) _(obrigatório)_
+  * **quantidade:** quantidade do item (decimal) _(obrigatório)_
+  * **valorUnitario:** valor unitário do item (decimal) _(opcional, padrão: preço de custo referencial)_
+  * **operacao:** (long) _(opcional)_
+  * **valorTotal:** 1000 (decimal) _(opcional)_
+  * **valorDesconto:** 10 (decimal)
+  * **baseIcms:** 1019.8 (decimal) _(opcional)_
+  * **valorIcms:** 122.38 (decimal) _(opcional)_
+  * **baseIcmsSn:** 0 (decimal) _(opcional)_
+  * **valorIcmsSn:** 0 (decimal) _(opcional)_
+  * **baseIcmsSt:** 0 (decimal) _(opcional)_
+  * **valorIcmsSt:** 0 (decimal) _(opcional)_
+  * **valorIpi:** 0 (decimal) _(opcional)_
+  * **valorPis:** 0 (decimal) _(opcional)_
+  * **valorCofins:** (decimal) _(opcional)_
+
+
+
 
 * **pagamento:** detalhes do pagamento da entrada  (opcional):
   * **planoPagamento:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento-compras) (long)
