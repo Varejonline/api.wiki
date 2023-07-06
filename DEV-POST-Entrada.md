@@ -16,7 +16,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **numeroDocumento:** (String) _(obrigatório)_
 * **serie:** (long) _(obrigatório)_
 * **chaveNfe:** (String) _(obrigatório)_
-* **tipoNotaFiscal:** (enum) _(obrigatório)_
+* **tipoNotaFiscal:** tipo da [nota fiscal](/Varejonline/api/wiki/Modelos-de-Notas-Fiscais) (enum) _(obrigatório)_ 
 * **dadosAdicionais:** (String)  _(opcional)_ 
 * **excluirIcmsDaBasePisCofins:** (boolean)  _(opcional, padrão: false)_ 
 * **cte:** (opcional)
