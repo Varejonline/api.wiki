@@ -6,7 +6,7 @@
 
 Envie um JSON no corpo da requisição, contendo:
 
-* **codigo:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (string) _(opcional)_
+* **codigo:** código gerencial para o lote (string)
 * **pedidos:** lista de pedidos com as mesmas propriedades do [POST-Pedidos](https://github.com/Varejonline/api/wiki/POST-pedidos)
 
 ### Retorno
