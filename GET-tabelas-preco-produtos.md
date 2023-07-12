@@ -10,6 +10,7 @@
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 * **getHistorico:** Indica se deve ser incluído no JSON o histórico de alterações de preço (boolean opcional)
+* **produtos:** lista de ids dos produtos a serem filtrados, separados por vírgula
 * **arredondar:** Indica se deve ser retornado o valor considerando o arredondamento comercial configurado no sistema (boolean opcional)
 
 ### Retorno
