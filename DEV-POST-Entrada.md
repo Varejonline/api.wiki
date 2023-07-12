@@ -30,7 +30,7 @@ Envie um JSON no corpo da requisição, contendo:
       *   **data:** _(obrigatório)_
       *   **valor:** _(obrigatório)_
 * **desconto:** valor do desconto para ser rateado entre os itens. Caso informado, o desconto individual dos itens será ignorado (decimal) _(opcional)_ 
-* **itens:** lista de itens do pedido _(obrigatório)_
+* **produtos:** lista de itens do pedido _(obrigatório)_
   * **produto:** _(obrigatório)_
      * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long) (opcional)
      * **codigoSistema:** código de sistema do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (string) (opcional)
@@ -48,7 +48,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **valorIpi:** (decimal) _(opcional)_
   * **valorPis:** (decimal) _(opcional)_
   * **valorCofins:** (decimal) _(opcional)_
-* **total:** _(opcional)_
+* **totalProdutos:** _(opcional)_
   * **baseCalculoIcms:** (decimal)
   * **valorIcms:** (decimal)
   * **baseCalculoIcmsSt:** (decimal)
@@ -107,7 +107,7 @@ Requisição inválida:
   "dadosAdicionais": "Valor total de custo adicional R$ 10,00.",
   "excluirIcmsDaBasePisCofins": true,
   "desconto": 0,
-  "itens": [
+  "produtos": [
     {
       "produto": {
           "codigoSistema" : "0082.0005" 
@@ -127,7 +127,7 @@ Requisição inválida:
       "valorCofins": 0
     }
   ],
-  "total": {
+  "totalProdutos": {
       "baseCalculoIcms": 1019.99,
       "valorIcms": 122.4,
       "baseCalculoIcmsSt": 0.00,
