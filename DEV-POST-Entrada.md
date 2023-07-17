@@ -7,7 +7,7 @@
 Envie um JSON no corpo da requisição, contendo:
 
 * **entidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long) _(obrigatório)_
-* **fornecedor:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (long) _(obrigatório)_
+* **fornecedor:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado _(obrigatório)_
   *   **id:** _(opcional)_
   *   **documento:** _(opcional)_
 * **dataEmissao:** data de emissão do documento (string dd-MM-yyyy) _(obrigatório)_
