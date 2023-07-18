@@ -57,6 +57,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **valorIcmsSt:** (decimal)
   * **valorTotalProdutos:** (decimal)
   * **baseCalculoIcmsSn:** (decimal)
+  * **aliquotaIcmsSn:** (decimal)
   * **valorIcmsSn:** (decimal)
   * **valorIpi:** (decimal)
   * **valorPis:** (decimal)
