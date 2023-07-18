@@ -53,7 +53,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **desconto:** valor do desconto para ser rateado entre os itens. Caso informado, o desconto individual dos itens será ignorado (decimal) _(opcional)_ 
   * **frete:**  (decimal) _(opcional)_ 
   * **seguro:**  (decimal) _(opcional)_ 
-  * **outros:** (decimal) _(opcional)_ 
+  * **outrasDespesas:** (decimal) _(opcional)_ 
   * **custoAdicional:** (decimal)_(opcional)_ 
   * **baseCalculoIcms:** (decimal)
   * **valorIcms:** (decimal)
