@@ -31,7 +31,6 @@ Envie um JSON no corpo da requisição, contendo:
       *   **numero:** _(obrigatório)_
       *   **data:** _(obrigatório)_
       *   **valor:** _(obrigatório)_
-* **desconto:** valor do desconto para ser rateado entre os itens. Caso informado, o desconto individual dos itens será ignorado (decimal) _(opcional)_ 
 * **produtos:** lista de itens do pedido _(obrigatório)_
   * **produto:** _(obrigatório)_
      * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long) (opcional)
@@ -51,6 +50,11 @@ Envie um JSON no corpo da requisição, contendo:
   * **valorPis:** (decimal) _(opcional)_
   * **valorCofins:** (decimal) _(opcional)_
 * **totalProdutos:** _(opcional)_
+  * **desconto:** valor do desconto para ser rateado entre os itens. Caso informado, o desconto individual dos itens será ignorado (decimal) _(opcional)_ 
+  * **frete:**  (decimal) _(opcional)_ 
+  * **seguro:**  (decimal) _(opcional)_ 
+  * **outros:** (decimal) _(opcional)_ 
+  * **custoAdicional:** (decimal)_(opcional)_ 
   * **baseCalculoIcms:** (decimal)
   * **valorIcms:** (decimal)
   * **baseCalculoIcmsSt:** (decimal)
