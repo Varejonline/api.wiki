@@ -26,7 +26,9 @@ Envie um JSON no corpo da requisição, contendo:
   *   **valorTotal:** _(obrigatório)_
   *   **valorIcms:** _(opcional)_
   *   **data:** _(obrigatório)_
-  *   **prestadorServico:** id (long) _(obrigatório)_
+  *   **prestadorServico:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) terceiro prestador do serviço _(obrigatório)_
+        *   **id:** _(opcional)_
+        *   **documento:** _(opcional)_
   *   **parcelas:** 
       *   **numero:** _(obrigatório)_
       *   **data:** _(obrigatório)_
