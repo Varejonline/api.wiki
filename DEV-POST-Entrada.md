@@ -31,7 +31,7 @@ Envie um JSON no corpo da requisição, contendo:
         *   **documento:** _(opcional)_
   *   **parcelas:** 
       *   **numero:** _(obrigatório)_
-      *   **data:** _(obrigatório)_
+      *   **dataVencimento:** _(obrigatório)_
       *   **valor:** _(obrigatório)_
 * **produtos:** lista de itens do pedido _(obrigatório)_
   * **produto:** _(obrigatório)_
