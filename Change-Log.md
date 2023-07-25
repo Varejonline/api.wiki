@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
+# 18/07/2023
+## [GET Entradas](/Varejonline/api/wiki/GET-entradas)
+### Adicionado valorTotalFcpSt aos itens disponíveis da entrada.
+
 # 04/07/2023
 ## [ENDPOINTS Usuários](/Varejonline/api/wiki/Endpoints-Usuarios)
 ## [ENDPOINTS Representantes](/Varejonline/api/wiki/Endpoints-Representantes)
