@@ -44,6 +44,8 @@ Envie um JSON no corpo da requisição, contendo:
   * **operacao:** (long) _(opcional)_
   * **valorTotal:** (decimal) _(opcional)_
   * **desconto:** (decimal) _(opcional)_
+  * **ean:** (String) _(opcional)_
+  * **codigoProduto:** (String) _(opcional)_
   * **baseIcms:** (decimal) _(opcional)_
   * **valorIcms:**  (decimal) _(opcional)_
   * **baseIcmsSn:** (decimal) _(opcional)_
