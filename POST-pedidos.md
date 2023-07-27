@@ -70,7 +70,8 @@ Envie um JSON no corpo da requisição, contendo:
   * **codigoANTT:** Código ANTT do transporte (string)
   * **placaVeiculo:** Placa do veiculo de transporte (string)
   * **estadoVeiculo:** Sigla do estado do veiculo de transporte (string)
-  * **especie:** espécie do volume transportado
+  * **quantidade:** quantidade do volume transportado (long)
+  * **especie:** espécie do volume transportado (string)
   * **marca:** marca do volume transportado (decimal)
   * **numero:** número do volume transportado (decimal)
   * **pesoBruto:** peso bruto transportado (decimal)
