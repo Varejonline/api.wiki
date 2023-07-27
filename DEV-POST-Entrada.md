@@ -23,7 +23,6 @@ Envie um JSON no corpo da requisição, contendo:
 * **excluirIcmsDaBasePisCofins:** (boolean)  _(opcional, padrão: false)_ 
 * **cte:** Conhecimento de transporte (opcional)
   *   **numero:** (obrigatório)
-  *   **valorTotal:** _(obrigatório)_
   *   **valorIcms:** _(opcional)_
   *   **data:** _(obrigatório)_
   *   **prestadorServico:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) terceiro prestador do serviço _(obrigatório)_
