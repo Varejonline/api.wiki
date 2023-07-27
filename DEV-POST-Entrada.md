@@ -46,6 +46,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **desconto:** (decimal) _(opcional)_
   * **ean:** (String) _(opcional)_
   * **codigoProduto:** (String) _(opcional)_
+  * **considerarNoValorTotal:** (boolean) _(opcional, padrão: true)_
   * **baseIcms:** (decimal) _(opcional)_
   * **valorIcms:**  (decimal) _(opcional)_
   * **valorIcmsDesonerado:**  (decimal) _(opcional)_
