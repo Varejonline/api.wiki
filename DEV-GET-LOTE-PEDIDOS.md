@@ -1,6 +1,6 @@
 ### URLs
 
-> GET https://integrador.varejonline.com.br/apps/api/pedidos/lote/codigo/:id
+> GET https://integrador.varejonline.com.br/apps/api/pedidos/lote/:id
 
 > GET https://integrador.varejonline.com.br/apps/api/pedidos/lote/codigo/:codigo
 
