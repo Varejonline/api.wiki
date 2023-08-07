@@ -15,7 +15,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) (long) _(obrigatório)_
 * **pedidosCompra:** array (long) _(opcional)_
 * **encerrarPedidosCompra:** (boolean) _(opcional, padrão: false)_ 
-* **numeroDocumento:** número da nota (String) _(obrigatório)_
+* **numeroDocumento:** número da nota (Long) _(obrigatório)_
 * **serie:** série da nota (long) _(obrigatório)_
 * **chaveNfe:** (String) _(obrigatório caso tipoNotaFiscal = NOTA_55)_
 * **tipoNotaFiscal:** (enum) _(obrigatório)_
