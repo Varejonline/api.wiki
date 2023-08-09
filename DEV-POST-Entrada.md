@@ -14,6 +14,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **dataEntrada:** data de entrada do documento (string dd-MM-yyyy) _(obrigatório)_
 * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) (long) _(obrigatório)_
 * **pedidosCompra:** array (long) _(opcional)_
+* **planoPagamentoCompras:** (long) _(opcional)_
 * **encerrarPedidosCompra:** (boolean) _(opcional, padrão: false)_ 
 * **numeroDocumento:** número da nota (Long) _(obrigatório)_
 * **serie:** série da nota (long) _(obrigatório)_
