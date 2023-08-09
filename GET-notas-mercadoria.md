@@ -89,6 +89,7 @@
    * **icmssn:** dados do ICMSSN aplicado ao item (segue a estrutura comum abaixo)
    * **icmsst:** dados do ICMSST aplicado ao item (segue a estrutura comum abaixo)
    * **sequencia:** número de sequência do item na nota (Long iniciando em 1)
+   * **notaOrigemDevolucao:** Caso seja devolução, irá constar o número da nota fiscal de origem da venda (string)
  * **entradas:** lista com os [ids das entradas](https://github.com/Varejonline/api/wiki/GET-entradas) associadas à nota emitida.
  * **saidas:** lista com os [ids das saídas](https://github.com/Varejonline/api/wiki/GET-saidas) associadas à nota emitida.
 * **transporte:** dados do transporte (objeto complexo)
