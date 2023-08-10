@@ -45,6 +45,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) utilizada para o item (long)
   * **reservarEstoque:** indica se deverá ser criada uma reserva de estoque para o item (boolean opcional - Apenas para operação de simples faturamento).
   * **dataEntrega:** indica a data em que será entregue o item ao cliente (Opcional - Apenas para operação de simples faturamento, formato dd-MM-yyyy)
+  * **numerosValesPresentes:** lista de string separada por virgula contendo os números de vales presentes do item
 * **servicos:** lista de serviços do pedido, contendo:
   * **idServico:** id do serviço (long)
   * **quantidade:** quantidade do serviço (long)
