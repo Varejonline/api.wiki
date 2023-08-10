@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
+# 08/08/2023
+## [POST Pedidos](/Varejonline/api/wiki/POST-pedidos)
+### Adicionado numerosValesPresentes aos itens do pedido
+
 # 18/07/2023
 ## [GET Entradas](/Varejonline/api/wiki/GET-entradas)
 ### Adicionado valorTotalFcpSt aos itens disponíveis da entrada.
