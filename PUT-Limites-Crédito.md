@@ -1,3 +1,7 @@
+Você também pode inserir o limite de crédito diretamente no cadastro do cliente (terceiro) pelos endpoints de cadastro e edição de terceiro:
+## [POST Terceiros](/Varejonline/api/wiki/POST-terceiros)
+## [PUT Terceiros](/Varejonline/api/wiki/PUT-terceiros)
+
 ### URL
 
 > POST https://integrador.varejonline.com.br/apps/api/limites-creditos/lote
