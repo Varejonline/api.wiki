@@ -39,6 +39,10 @@ Envie um JSON no corpo da requisição, contendo:
 * **categoria:** Define a categorização do terceiro no Varejonline (string)
 * **autorizaReceberEmail:** Opt-in do terceiro autorizando ou não a comunicação por email (boolean)
 * **autorizaReceberSms:** Opt-in do terceiro autorizando ou não a comunicação por sms (boolean)
+* **limiteCredito:** Define os valores de limite de crédito para o terceiro (objeto complexo).
+  * **valorTotal:** limite de crédito total (long)
+  * **valorMensal:** limite de crédito mensal (long)
+  * **valorRenda:** valor da renda do terceiro (long)
 * **camposCustomizados:** Define os valores da estrutura de [campos customizados](https://github.com/Varejonline/api/wiki/GET-Campos-Customizados) da base.
   * **id:** id do terceiro associado aos valores informados (long)
   * **valoresPrimitivo:** valores dos campos customizados [primitivos](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados)
