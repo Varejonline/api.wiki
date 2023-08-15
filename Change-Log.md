@@ -1,5 +1,14 @@
 Veja abaixo as últimas alteração da API:
 
+# 15/08/2023
+## [GET Terceiros](/Varejonline/api/wiki/GET-Terceiros)
+## [POST Terceiros](/Varejonline/api/wiki/POST-terceiros)
+## [PUT Terceiros](/Varejonline/api/wiki/PUT-terceiros)
+### Adicionadas propriedades para leitura e escrita de limite de crédito
+
+## [PUT Limites Crédito](/Varejonline/api/wiki/PUT-Limites-Cr%C3%A9dito)
+### Escrita de limite de crédito em lote
+
 # 08/08/2023
 ## [POST Pedidos](/Varejonline/api/wiki/POST-pedidos)
 ### Adicionado numerosValesPresentes aos itens do pedido
