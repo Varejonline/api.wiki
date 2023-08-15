@@ -73,6 +73,7 @@ Financeiro
 Controle de crédito
 
  * [GET limite-credito](https://github.com/Varejonline/api/wiki/GET-limite-dispon%C3%ADvel)
+ * [PUT limites-credito](https://github.com/Varejonline/api/wiki/PUT-Limites-Cr%C3%A9dito)
 
 Fiscal
 
