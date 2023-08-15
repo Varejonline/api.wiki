@@ -1,4 +1,5 @@
-Você também pode inserir o limite de crédito diretamente no cadastro do cliente (terceiro) pelos endpoints de cadastro e edição de terceiro:
+Esta API tem como intuito facilitar a manutenção em lote para vários clientes.
+Você também pode inserir o limite de crédito de forma indivual diretamente no cadastro do cliente (terceiro) pelos endpoints de cadastro e edição de terceiros:
 ## [POST Terceiros](/Varejonline/api/wiki/POST-terceiros)
 ## [PUT Terceiros](/Varejonline/api/wiki/PUT-terceiros)
 
