@@ -1,6 +1,6 @@
 ### URL
 
-> POST https://integrador.varejonline.com.br/apps/api/ xxx
+> POST https://integrador.varejonline.com.br/apps/api/entradas/nota
 
 ### Parâmetros
 
@@ -13,14 +13,14 @@ Envie um JSON no corpo da requisição, contendo:
 * **dataEmissao:** data de emissão do documento (string dd-MM-yyyy) _(obrigatório)_
 * **dataEntrada:** data de entrada do documento (string dd-MM-yyyy) _(obrigatório)_
 * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) (long) _(obrigatório)_
-* **pedidosCompra:** array (long) _(opcional)_
-* **encerrarPedidosCompra:** (boolean) _(opcional, padrão: false)_ 
-* **numeroDocumento:** número da nota (Long) _(obrigatório)_
-* **serie:** série da nota (long) _(obrigatório)_
-* **chaveNfe:** (String) _(obrigatório caso tipoNotaFiscal = NOTA_55)_
-* **tipoNotaFiscal:** (enum) _(obrigatório)_
-* **dadosAdicionais:** (String)  _(opcional)_ 
-* **excluirIcmsDaBasePisCofins:** (boolean)  _(opcional, padrão: false)_ 
+* **pedidosCompra:** ids dos [pedidos de compra](https://github.com/Varejonline/api/wiki/GET-pedidos-compra) array (long) _(opcional)_
+* **encerrarPedidosCompra:** (boolean) altera automaticamente o status do(s) pedido(s) vinculados a entrada para encerrado _(opcional, padrão: false)_ 
+* **numeroDocumento:** número da nota (int) _(obrigatório)_
+* **serie:** série da nota (int) _(obrigatório)_
+* **chaveNfe:** chave da nota (String) _(obrigatório caso tipoNotaFiscal = NOTA_55)_
+* **tipoNotaFiscal:** tipo de nota fiscal: NOTA_55, NOTA_1, NOTA_1A ou NOTA_4  (enum) _(obrigatório)_
+* **dadosAdicionais:** dados adicionais da nota (String)  _(opcional)_ 
+* **excluirIcmsDaBasePisCofins:** excluir o ICMS da base de cálculo do PIS e COFINS (boolean)  _(opcional, padrão: false)_ 
 * **cte:** Conhecimento de transporte (opcional)
   *   **numero:** (obrigatório)
   *   **valorIcms:** _(opcional)_
@@ -86,6 +86,10 @@ Envie um JSON no corpo da requisição, contendo:
     * **linhaDigitavel:** (string) _(opcional)_
     * **chavePix:** (string) _(opcional)_
     * **qrCodePix:** (string) _(opcional)_
+
+### Informações gerais:
+
+<em> Somente ao habilitar o [parâmetro Permitir Vincular Pedido de Compra de Outra Entidade na Entrada de Notas](https://varejonline.movidesk.com/kb/article/57114/parametros-entrada-de-nota), será possível selecionar pedidos de compra realizados em entidades diferentes. </em>
 
 ### Retorno
 
