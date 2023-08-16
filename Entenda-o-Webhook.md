@@ -41,7 +41,15 @@ Deve ser utilizado o mesmo procedimento para consumo de qualquer _endpoint_ da A
 <td>POST, PUT</td>
 </tr>
 <tr>
+<td>LOTE_PEDIDO</td>
+<td>POST, PUT</td>
+</tr>
+<tr>
 <td>NOTAFISCAL</td>
+<td>POST, PUT</td>
+</tr>
+<tr>
+<td>NOTAFISCALSERVICO</td>
 <td>POST, PUT</td>
 </tr>
 <tr>
