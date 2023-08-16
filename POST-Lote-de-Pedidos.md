@@ -104,6 +104,7 @@ Requisição inválida:
           }
       ],
       "emitirNotaFiscal": false,
+      "enviarEmailNota": false,
       "origem": "MARKETPLACE",
       "tipo": "NORMAL",
       "pagamento": {
