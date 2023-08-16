@@ -27,7 +27,7 @@ Requisição inválida:
 
 ### Exemplo
 
-> POST https://integrador.varejonline.com.br/apps/api/xxx
+> POST https://integrador.varejonline.com.br/apps/api/pedidos/lote
 
 'Content-Type'='application/json'
 ```javascript
