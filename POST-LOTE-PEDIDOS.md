@@ -1,4 +1,4 @@
-Esta api tem como intuito a recepção de uma lista com múltiplos pedidos e seu processamento é assíncrono.
+Este endpoint tem como intuito a recepção de uma lista com múltiplos pedidos e seu processamento é assíncrono.
 
 ### URL
 
