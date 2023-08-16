@@ -141,7 +141,7 @@ Endpoint para obter um lote gerado pelo [POST de Lote de pedidos](https://github
 
 ### Exemplo de lote processado com erro
 
-> GET https://integrador.varejonline.com.br/apps/api/pedidos/lotes/X
+> GET https://integrador.varejonline.com.br/apps/api/pedidos/lote/2
 
 ```javascript
 {
