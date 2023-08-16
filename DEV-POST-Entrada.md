@@ -12,7 +12,7 @@ Envie um JSON no corpo da requisição, contendo:
   *   **documento:** _(opcional)_
 * **dataEmissao:** data de emissão do documento (string dd-MM-yyyy) _(obrigatório)_
 * **dataEntrada:** data de entrada do documento (string dd-MM-yyyy) _(obrigatório)_
-* **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) (long) _(obrigatório)_
+* **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados). Pode ser alterada em cada produto (long) _(obrigatório)_
 * **pedidosCompra:** ids dos [pedidos de compra](https://github.com/Varejonline/api/wiki/GET-pedidos-compra) array (long) _(opcional)_
 * **encerrarPedidosCompra:** (boolean) altera automaticamente o status do(s) pedido(s) vinculados a entrada para encerrado _(opcional, padrão: false)_ 
 * **numeroDocumento:** número da nota (int) _(obrigatório)_
@@ -33,19 +33,18 @@ Envie um JSON no corpo da requisição, contendo:
       *   **dataVencimento:** _(obrigatório)_
       *   **valor:** _(obrigatório)_
 * **produtos:** lista de itens do pedido _(obrigatório)_
-  * **produto:** É necessário informar um dos critérios para pesquisa do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) _(obrigatório)_
+  * **produto:** informar um dos critérios para pesquisa do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) _(obrigatório. Usa-se o primeiro critério da ordem)_
      * **id:** id do produto (long) (opcional)
      * **codigoSistema:** código de sistema (string) (opcional)
      * **codigoBarras:** código de barras (string) (opcional)
      * **codigoInterno:** código interno (string) (opcional)
   * **quantidade:** quantidade do item (decimal) _(obrigatório)_
-  * **valorUnitario:** valor unitário do item (decimal) _(opcional, padrão: preço de custo referencial)_
-  * **operacao:** (long) _(opcional)_
-  * **valorTotal:** (decimal) _(opcional)_
-  * **desconto:** (decimal) _(opcional)_
+  * **valorUnitario:** valor unitário do item (decimal) _(opcional, padrão: preço de custo referencial do produto.)_
+  * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) (long) _(opcional, padrão: operacao principal)_
+  * **desconto:** desconto individual (decimal) _(opcional)_
   * **ean:** (String) _(opcional)_
   * **codigoProduto:** (String) _(opcional)_
-  * **considerarNoValorTotal:** (boolean) _(opcional, padrão: true)_
+  * **considerarNoValorTotal:** correspondente a tag indTot. Indica se o produto faz parte do somatório do Total (boolean) _(opcional, padrão: true)_
   * **baseIcms:** (decimal) _(opcional)_
   * **valorIcms:**  (decimal) _(opcional)_
   * **valorIcmsDesonerado:**  (decimal) _(opcional)_
