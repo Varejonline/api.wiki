@@ -1,5 +1,16 @@
 Veja abaixo as últimas alteração da API:
 
+# 16/08/2023
+## [GET Lote de Pedidos](/Varejonline/api/wiki/GET-Lote-de-Pedidos)
+## [POST Lote de Pedidos](/Varejonline/api/wiki/POST-Lote-de-Pedidos)
+### Novas apis para criação de pedidos em lote
+
+## [POST Pedidos](/Varejonline/api/wiki/POST-pedidos)
+### Nova propriedade **enviarEmailNota** para envio condicional de nfe
+
+## [Webhook](/Varejonline/api/wiki/Entenda-o-Webhook)
+### Novas eventos de Webhook NOTAFISCALSERVICO e LOTE_PEDIDO
+
 # 15/08/2023
 ## [GET Terceiros](/Varejonline/api/wiki/GET-Terceiros)
 ## [POST Terceiros](/Varejonline/api/wiki/POST-terceiros)
