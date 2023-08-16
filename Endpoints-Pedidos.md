@@ -5,6 +5,11 @@
 ## [POST ajustar-data-entrega](/Varejonline/api/wiki/POST-pedidos-ajustar-data-de-entrega)
 ## [POST adicionar-observacao-entrega](/Varejonline/api/wiki/POST-pedidos-adicionar-observacao-entrega)
 ## [POST atribuir-url-etiqueta](/Varejonline/api/wiki/POST-pedidos-atribuir-url-etiqueta)
+<br>
+
+### Operação em lote (Assíncrona)
+## [GET Lote de Pedidos](/Varejonline/api/wiki/GET-Lote-de-Pedidos)
+## [POST Lote de Pedidos](/Varejonline/api/wiki/POST-Lote-de-Pedidos)
 
 ## Integração de pedidos de ecommerce
 
