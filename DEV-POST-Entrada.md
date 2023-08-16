@@ -68,7 +68,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **valorIcms:** (decimal) _(opcional, alterável até 3 centavos)_
   * **baseCalculoIcmsSt:** (decimal) _(opcional, alterável até 3 centavos)_
   * **valorIcmsSt:** (decimal) _(opcional, alterável até 3 centavos)_
-  * **valorTotalProdutos:** (decimal)
+  * **valorTotalProdutos:** (decimal) _(opcional, alterável até 3 centavos)_
   * **baseCalculoIcmsSn:** (decimal)
   * **aliquotaIcmsSn:** (decimal)
   * **valorIcmsSn:** (decimal)
