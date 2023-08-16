@@ -1,3 +1,5 @@
+Esta api tem como intuito a recepção de uma lista com múltiplos pedidos e seu processamento é assíncrono.
+
 ### URL
 
 > POST https://integrador.varejonline.com.br/apps/api/pedidos/lote
@@ -6,7 +8,7 @@
 
 Envie um JSON no corpo da requisição, contendo:
 
-* **codigo:** código gerencial para o lote (string)
+* **codigo:** código gerencial para o lote (não obrigatório) (string)
 * **pedidos:** lista de pedidos com as mesmas propriedades do [POST-Pedidos](https://github.com/Varejonline/api/wiki/POST-pedidos)
 
 ### Retorno
