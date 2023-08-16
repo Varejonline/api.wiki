@@ -1,6 +1,15 @@
+Endpoint para obter um lote gerado pelo [POST de Lote de pedidos](https://github.com/Varejonline/api/wiki/POST-Lote-Pedidos)
+
 ### URLs
+> Busca pelo ID retornado no [POST de Lote de pedidos](https://github.com/Varejonline/api/wiki/POST-Lote-Pedidos)
 
 > GET https://integrador.varejonline.com.br/apps/api/pedidos/lote/:id
+
+
+<br>
+
+
+> Busca pelo código gerencial enviado no [POST de Lote de pedidos](https://github.com/Varejonline/api/wiki/POST-Lote-Pedidos)
 
 > GET https://integrador.varejonline.com.br/apps/api/pedidos/lote/codigo/:codigo
 
@@ -13,8 +22,10 @@
   * **idPedidoGerado:** id do [pedido gerado](https://github.com/Varejonline/api/wiki/GET-pedidos)(long)
   * **status:** status do processamento (PENDENTE, PEDIDO_GERADO, ERRO) (string)
   * **erro:** em caso de erro de processamento, aqui haverá informações sobre o erro (string)
+  * **erroNota:** em caso de erro de processamento da nota, aqui haverá informações sobre o erro (string)
   * **dataAlteracao:** última data de alteração do processamento, no formato dd-mm-aaaa hh:mi:ss (string)
-  * **jsonRecebido:** json enviado no lote (objeto complexo)
+  * **jsonRecebido:** json enviado no lote (objeto complexo) 
+      > Atenção: a existência deste json não indica que o pedido foi gerado, ele é apenas o JSON enviado no POST do Lote para simples conferência.
   * **notasFiscais:**  lista de notas fiscais do pedido, cada uma contendo:
     * **status:** [status](https://github.com/Varejonline/api/wiki/Status-Documentos-Fiscais) da nota fiscal (string).
     * **idNotaFiscal:** id da [nota fiscal](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria) (long)
@@ -24,7 +35,7 @@
  
 ### Exemplo de lote processado com sucesso
 
-> GET https://integrador.varejonline.com.br/apps/api/pedidos/lotes/X
+> GET https://integrador.varejonline.com.br/apps/api/pedidos/lote/1
 
 ```javascript
 {
