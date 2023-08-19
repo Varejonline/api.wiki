@@ -1,6 +1,6 @@
 ### URL
 
-> POST https://integrador.varejonline.com.br/apps/api/entradas/nota
+> POST https://integrador.varejonline.com.br/apps/api/entradas
 
 ### Parâmetros
 
@@ -9,15 +9,15 @@ Envie um JSON no corpo da requisição, contendo:
 * **entidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long) _(obrigatório)_
 * **fornecedor:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado _(obrigatório)_
   *   **id:** _(opcional)_
-  *   **documento:** _(opcional)_
-* **dataEmissao:** data de emissão do documento (string dd-MM-yyyy) _(obrigatório)_
-* **dataEntrada:** data de entrada do documento (string dd-MM-yyyy) _(obrigatório)_
-* **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados). Pode ser alterada em cada produto (long) _(obrigatório)_
-* **pedidosCompra:** ids dos [pedidos de compra](https://github.com/Varejonline/api/wiki/GET-pedidos-compra) array (long) _(opcional)_
+  *   **documento:** com/sem formatação _(opcional)_
+* **dataEmissao:** (string dd-MM-yyyy) _(obrigatório)_
+* **dataEntrada:** (string dd-MM-yyyy) _(obrigatório)_
+* **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados), considerada como operação principal. Pode ser alterada em cada produto (long) _(obrigatório)_
+* **pedidosCompra:** ids dos [pedidos de compra](https://github.com/Varejonline/api/wiki/GET-pedidos-compra) (array[long]) _(opcional)_
 * **encerrarPedidosCompra:** (boolean) altera automaticamente o status do(s) pedido(s) vinculados a entrada para encerrado _(opcional, padrão: false)_ 
 * **numeroDocumento:** número da nota (int) _(obrigatório)_
-* **serie:** série da nota (int) _(obrigatório)_
-* **chaveNfe:** chave da nota (String) _(obrigatório caso tipoNotaFiscal = NOTA_55)_
+* **serie:** (int) _(obrigatório)_
+* **chaveNfe:** (String) _(obrigatório caso tipoNotaFiscal = NOTA_55)_
 * **tipoNotaFiscal:** tipo de nota fiscal: NOTA_55, NOTA_1, NOTA_1A ou NOTA_4  (enum) _(obrigatório)_
 * **dadosAdicionais:** dados adicionais da nota (String)  _(opcional)_ 
 * **excluirIcmsDaBasePisCofins:** excluir o ICMS da base de cálculo do PIS e COFINS (boolean)  _(opcional, padrão: false)_ 
@@ -30,7 +30,7 @@ Envie um JSON no corpo da requisição, contendo:
   *   **data:** _(obrigatório)_
   *   **prestadorServico:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) terceiro prestador do serviço _(obrigatório)_
         *   **id:** _(opcional)_
-        *   **documento:** _(opcional)_
+        *   **documento:**  com/sem formatação _(opcional)_
   *   **parcelas:** 
       *   **numero:** _(obrigatório)_
       *   **dataVencimento:** _(obrigatório)_
@@ -44,52 +44,53 @@ Envie um JSON no corpo da requisição, contendo:
   * **quantidade:** quantidade do item (decimal) _(obrigatório)_
   * **valorUnitario:** valor unitário do item (decimal) _(opcional, padrão: preço de custo referencial do produto.)_
   * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) (long) _(opcional, padrão: operacao principal)_
-  * **desconto:** desconto individual (decimal) _(opcional)_
-  * **ean:** (String) _(opcional)_
-  * **codigoProduto:** (String) _(opcional)_
+  * **desconto:** desconto individual. Ignorado caso exista desconto total (decimal) _(opcional)_
+  * **ean:** código ean na nota (String) _(opcional)_
+  * **codigoProduto:** código do produto na nota (String) _(opcional)_
   * **considerarNoValorTotal:** correspondente a tag indTot. Indica se o produto faz parte do somatório do Total (boolean) _(opcional, padrão: true)_
-  * **baseIcms:** (decimal) _(opcional, alterável até 3 centavos)_
-  * **valorIcms:**  (decimal) _(opcional, alterável até 3 centavos)_
+  * **baseIcms:** (decimal) _(opcional**)_
+  * **valorIcms:**  (decimal) _(opcional**)_
   * **valorIcmsDesonerado:**  (decimal) _(opcional)_
-  * **baseIcmsSn:** (decimal) _(opcional)_
-  * **valorIcmsSn:** (decimal) _(opcional)_
-  * **baseIcmsSt:** (decimal) _(opcional, alterável até 3 centavos)_
-  * **valorIcmsSt:** (decimal) _(opcional, alterável até 3 centavos)_
-  * **valorIpi:** (decimal) _(opcional, alterável até 3 centavos)_
-  * **valorPis:** (decimal) _(opcional, alterável até 3 centavos)_
-  * **valorCofins:** (decimal) _(opcional, alterável até 3 centavos)_
+  * **baseIcmsSn:** (decimal) _(opcional**)_
+  * **valorIcmsSn:** (decimal) _(opcional**)_
+  * **baseIcmsSt:** (decimal) _(opcional**)_
+  * **valorIcmsSt:** (decimal) _(opcional**)_
+  * **valorIpi:** (decimal) _(opcional**)_
+  * **valorPis:** (decimal) _(opcional**)_
+  * **valorCofins:** (decimal) _(opcional**)_
 * **totalProdutos:** _(opcional)_
-  * **desconto:** valor do desconto para ser rateado entre os itens. Caso informado, o desconto individual dos itens será ignorado (decimal) _(opcional)_ 
+  * **desconto:** valor total de desconto para ser rateado entre os itens. Caso informado, o desconto individual dos itens será ignorado (decimal) _(opcional)_ 
   * **frete:**  (decimal) _(opcional)_ 
   * **seguro:**  (decimal) _(opcional)_ 
   * **outrasDespesas:** (decimal) _(opcional)_ 
-  * **custoAdicional:** (decimal) _(opcional)_ 
-  * **baseCalculoIcms:** (decimal ) _(opcional, alterável até 3 centavos)_
-  * **valorIcms:** (decimal) _(opcional, alterável até 3 centavos)_
-  * **baseCalculoIcmsSt:** (decimal) _(opcional, alterável até 3 centavos)_
-  * **valorIcmsSt:** (decimal) _(opcional, alterável até 3 centavos)_
-  * **valorTotalProdutos:** (decimal) _(opcional, alterável até 3 centavos)_
-  * **baseCalculoIcmsSn:** (decimal)
-  * **aliquotaIcmsSn:** (decimal)
-  * **valorIcmsSn:** (decimal)
-  * **valorIpi:** (decimal) _(opcional, alterável até 3 centavos)_
-  * **valorPis:** (decimal) _(opcional, alterável até 3 centavos)_
-  * **valorCofins:** (decimal) _(opcional, alterável até 3 centavos)_
-  * **valorTotal:** (decimal) _(opcional, alterável até 3 centavos)_
+  * **custoAdicional:** custo adicional será rateado entre os itens e somado ao custo do produto, para posteriormente ser considerado no custo médio. O valor do item na entrada não será afetado (decimal) _(opcional)_ 
+  * **baseCalculoIcms:** (decimal ) _(opcional**)_
+  * **valorIcms:** (decimal) _(opcional**)_
+  * **baseCalculoIcmsSt:** (decimal) _(opcional**)_
+  * **valorIcmsSt:** (decimal) _(opcional**)_
+  * **valorTotalProdutos:** (decimal) _(opcional**)_
+  * **baseCalculoIcmsSn:** (decimal) _(opcional**)_
+  * **aliquotaIcmsSn:** (decimal) _(opcional)_
+  * **valorIcmsSn:** valor IcmsSn para ser distribuído proporcionalmente entre os produtos que permitem crédito Icms (decimal) _(opcional)_ 
+  * **valorIpi:** (decimal) _(opcional**)_
+  * **valorPis:** (decimal) _(opcional**)_
+  * **valorCofins:** (decimal) _(opcional**)_
+  * **valorTotal:** (decimal) _(opcional**)_
 * **pagamento:** detalhes do pagamento da entrada _(obrigatório)_
   * **planoPagamento:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento-compras) (long) _(obrigatório)_
   * **formaPagamentoBancario:** (long) _(opcional)_
   * **contaDestinatario:** (long) _(opcional)_
   * **parcelas:** lista de parcelas da entrada _(obrigatório)_
     * **numero:** (long) _(obrigatório)_
-    * **dataVencimento:** data de vencimento da parcela (string dd-MM-yyyy) _(obrigatório)_
-    * **valor:** valor da parcela (decimal) _(obrigatório)_
-    * **dataPagamento:** data de pagamento da parcela (string dd-MM-yyyy) _(opcional)_
+    * **dataVencimento:** (string dd-MM-yyyy) _(obrigatório)_
+    * **valor:** (decimal) _(obrigatório)_
+    * **dataPagamento:** (string dd-MM-yyyy) _(opcional)_
     * **linhaDigitavel:** (string) _(opcional)_
     * **chavePix:** (string) _(opcional)_
     * **qrCodePix:** (string) _(opcional)_
 
 ### Informações gerais:
+<em> _opcional**_: Para corrigir algum eventual problema de arredondamento, valores gerados pelo calculador de tributos podem ser alterados em até 3 centavos.</em>
 
 <em> Somente ao habilitar o [parâmetro Permitir Vincular Pedido de Compra de Outra Entidade na Entrada de Notas](https://varejonline.movidesk.com/kb/article/57114/parametros-entrada-de-nota), será possível selecionar pedidos de compra realizados em entidades diferentes. </em>
 
@@ -109,7 +110,7 @@ Requisição inválida:
 
 ### Exemplo
 
-> POST https://integrador.varejonline.com.br/apps/api/xxx
+> POST https://integrador.varejonline.com.br/apps/api/entradas
 
 'Content-Type'='application/json'
 ```javascript
