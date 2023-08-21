@@ -72,7 +72,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **valorTotalProdutos:** (decimal) _(opcional**)_
   * **baseCalculoIcmsSn:** (decimal) _(opcional**)_
   * **aliquotaIcmsSn:** (decimal) _(opcional)_
-  * **valorIcmsSn:** valor IcmsSn para ser distribuído proporcionalmente entre os produtos que permitem crédito Icms (decimal) _(opcional)_ 
+  * **valorIcmsSn:** valor IcmsSn para ser distribuído proporcionalmente entre produtos em que a cfop permite crédito Icms (decimal) _(opcional)_ 
   * **valorIpi:** (decimal) _(opcional**)_
   * **valorPis:** (decimal) _(opcional**)_
   * **valorCofins:** (decimal) _(opcional**)_
