@@ -47,7 +47,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **desconto:** desconto individual. Ignorado caso exista desconto total (decimal) _(opcional)_
   * **ean:** código ean na nota (String) _(opcional)_
   * **codigoProduto:** código do produto na nota (String) _(opcional)_
-  * **considerarNoValorTotal:** correspondente a tag indTot. Indica se o produto faz parte do somatório do Total (boolean) _(opcional, padrão: true)_
+  * **considerarNoValorTotal:** correspondente a tag indTot. Indica se o valor do produto faz parte do valor total da nota (boolean) _(opcional, padrão: true)_
   * **aliquotaIcms:** Ao informar a aliquotaIcms, os valores baseIcms e valorIcms serão obrigatórios (decimal) _(opcional*)_
   * **baseIcms:** (decimal) _(opcional**)_
   * **valorIcms:**  (decimal) _(opcional**)_
