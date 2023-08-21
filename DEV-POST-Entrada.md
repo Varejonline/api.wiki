@@ -43,7 +43,7 @@ Envie um JSON no corpo da requisição, contendo:
      * **codigoInterno:** código interno (string) (opcional)
   * **quantidade:** quantidade do item (decimal) _(obrigatório)_
   * **valorUnitario:** valor unitário do item (decimal) _(opcional, padrão: preço de custo referencial do produto.)_
-  * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) (long) _(opcional, padrão: operacao principal)_
+  * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) (long) _(opcional, padrão: operação principal)_
   * **desconto:** desconto individual. Ignorado caso exista desconto total (decimal) _(opcional)_
   * **ean:** código ean na nota (String) _(opcional)_
   * **codigoProduto:** código do produto na nota (String) _(opcional)_
