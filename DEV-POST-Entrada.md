@@ -48,6 +48,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **ean:** código ean na nota (String) _(opcional)_
   * **codigoProduto:** código do produto na nota (String) _(opcional)_
   * **considerarNoValorTotal:** correspondente a tag indTot. Indica se o produto faz parte do somatório do Total (boolean) _(opcional, padrão: true)_
+  * **aliquotaIcms:** Ao informar a aliquotaIcms, os valores baseIcms e valorIcms serão obrigatórios (decimal) _(opcional*)_
   * **baseIcms:** (decimal) _(opcional**)_
   * **valorIcms:**  (decimal) _(opcional**)_
   * **valorIcmsDesonerado:**  (decimal) _(opcional)_
