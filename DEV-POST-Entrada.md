@@ -52,7 +52,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **baseIcms:** (decimal) _(opcional**)_
   * **valorIcms:**  (decimal) _(opcional**)_
   * **aliquotaDiferimentoIcms:** Ao informar a aliquotaDiferimentoIcms, o valorDiferimentoIcms será obrigatório (decimal) _(opcional*)_
-  * **valorDiferimentoIcms :**  (decimal) _(opcional**)_
+  * **valorDiferimentoIcms :**  (decimal) _(opcional*)_
   * **valorIcmsDesonerado:**  (decimal) _(opcional)_
   * **baseIcmsSn:** (decimal) _(opcional**)_
   * **valorIcmsSn:** (decimal) _(opcional**)_
