@@ -135,7 +135,7 @@ Envie um JSON no corpo da requisição, contendo:
     * **qrCodePix:** (string) _(opcional)_
 
 ### Observações gerais:
-<em> _opcional**_: Para corrigir algum eventual problema de arredondamento, valores gerados pelo calculador de tributos podem ser alterados em até 3 centavos.</em>
+<em> _opcional**_: Para corrigir algum eventual problema de arredondamento, valores calculados podem ser alterados em até 3 centavos.</em>
 
 <em> Somente ao habilitar o [parâmetro Permitir Vincular Pedido de Compra de Outra Entidade na Entrada de Notas](https://varejonline.movidesk.com/kb/article/57114/parametros-entrada-de-nota), será possível selecionar pedidos de compra realizados em entidades diferentes. </em>
 
