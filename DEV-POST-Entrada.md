@@ -51,44 +51,44 @@ Envie um JSON no corpo da requisição, contendo:
 
   * **valorIcmsDesonerado:**  (decimal) _(opcional)_
 
-  * **aliquotaIcms:** caso informado, baseIcms, valorIcms, total.baseIcms e total.valorIcms serão obrigatórios (decimal) _(opcional*)_
-  * **baseIcms:** (decimal) _(opcional*)_
-  * **valorIcms:**  (decimal) _(opcional*)_
+  * **aliquotaIcms:** caso informado, baseIcms, valorIcms, total.baseIcms e total.valorIcms serão obrigatórios (decimal) _(opcional)_
+  * **baseIcms:** (decimal) _(opcional)_
+  * **valorIcms:**  (decimal) _(opcional)_
   
-  * **aliquotaIcmsSn:** caso informado, baseIcmsSn, valorIcmsSn, total.baseIcmsSn e total.valorIcmsSn serão obrigatórios (decimal) _(opcional*)_
-  * **baseIcmsSn:** (decimal) _(opcional*)_
-  * **valorIcmsSn:** (decimal) _(opcional*)_
+  * **aliquotaIcmsSn:** caso informado, baseIcmsSn, valorIcmsSn, total.baseIcmsSn e total.valorIcmsSn serão obrigatórios (decimal) _(opcional)_
+  * **baseIcmsSn:** (decimal) _(opcional)_
+  * **valorIcmsSn:** (decimal) _(opcional)_
 
-  * **aliquotaIcmsSt:** caso informado, baseIcmsSt, valorIcmsSt, total.baseIcmsSt e total.valorIcmsSt serão obrigatórios (decimal) _(opcional*)_
-  * **baseIcmsSt:** (decimal) _(opcional*)_
-  * **valorIcmsSt:** (decimal) _(opcional*)_
+  * **aliquotaIcmsSt:** caso informado, baseIcmsSt, valorIcmsSt, total.baseIcmsSt e total.valorIcmsSt serão obrigatórios (decimal) _(opcional)_
+  * **baseIcmsSt:** (decimal) _(opcional)_
+  * **valorIcmsSt:** (decimal) _(opcional)_
 
-  * **aliquotaDiferencialIcms:** caso informado, baseDiferencialIcms, valorDiferencialIcms e total.valorDiferencialIcms serão obrigatórios (decimal) _(opcional*)_
-  * **baseDiferencialIcms:** (decimal) _(opcional*)_
-  * **valorDiferencialIcms :** (decimal) _(opcional*)_
+  * **aliquotaDiferencialIcms:** caso informado, baseDiferencialIcms, valorDiferencialIcms e total.valorDiferencialIcms serão obrigatórios (decimal) _(opcional)_
+  * **baseDiferencialIcms:** (decimal) _(opcional)_
+  * **valorDiferencialIcms :** (decimal) _(opcional)_
 
-  * **aliquotaDiferimentoIcms:** caso informado, valorDiferimentoIcms e total.valorDiferimentoIcms serão obrigatórios (decimal) _(opcional*)_
-  * **valorDiferimentoIcms :** (decimal) _(opcional*)_
+  * **aliquotaDiferimentoIcms:** caso informado, valorDiferimentoIcms e total.valorDiferimentoIcms serão obrigatórios (decimal) _(opcional)_
+  * **valorDiferimentoIcms :** (decimal) _(opcional)_
 
-  * **aliquotaIpi:** caso informado, baseIpi, valorIpi, total.valorIpi serão obrigatórios (decimal) _(opcional*)_
-  * **baseIpi:** (decimal) _(opcional*)_
-  * **valorIpi:** (decimal) _(opcional*)_
+  * **aliquotaIpi:** caso informado, baseIpi, valorIpi, total.valorIpi serão obrigatórios (decimal) _(opcional)_
+  * **baseIpi:** (decimal) _(opcional)_
+  * **valorIpi:** (decimal) _(opcional)_
 
-  * **aliquotaPis:** caso informado, basePis, valorPis, total.valorPis serão obrigatórios (decimal) _(opcional*)_
-  * **basePis:** (decimal) _(opcional*)_
-  * **valorPis:** (decimal) _(opcional*)_
+  * **aliquotaPis:** caso informado, basePis, valorPis, total.valorPis serão obrigatórios (decimal) _(opcional)_
+  * **basePis:** (decimal) _(opcional)_
+  * **valorPis:** (decimal) _(opcional)_
 
-  * **aliquotaCofins:** caso informado, baseCofins, valorCofins, total.valorCofins serão obrigatórios (decimal) _(opcional*)_
-  * **baseCofins:** (decimal) _(opcional*)_
-  * **valorCofins:** (decimal) _(opcional*)_
+  * **aliquotaCofins:** caso informado, baseCofins, valorCofins, total.valorCofins serão obrigatórios (decimal) _(opcional)_
+  * **baseCofins:** (decimal) _(opcional)_
+  * **valorCofins:** (decimal) _(opcional)_
 
-  * **aliquotaFcp:** caso informado, baseFcp, valorFcp, total.baseFcp e total.valorFcp serão obrigatórios (decimal) _(opcional*)_
-  * **baseFcp:** (decimal) _(opcional*)_
-  * **valorFcp:** (decimal) _(opcional*)_
+  * **aliquotaFcp:** caso informado, baseFcp, valorFcp, total.baseFcp e total.valorFcp serão obrigatórios (decimal) _(opcional)_
+  * **baseFcp:** (decimal) _(opcional)_
+  * **valorFcp:** (decimal) _(opcional)_
 
-  * **aliquotaFcpSt:** caso informado, baseFcpSt, valorFcpSt, total.baseFcpSt e total.valorFcpSt serão obrigatórios (decimal) _(opcional*)_
-  * **baseFcpSt:** (decimal) _(opcional*)_
-  * **valorFcpSt:** (decimal) _(opcional*)_
+  * **aliquotaFcpSt:** caso informado, baseFcpSt, valorFcpSt, total.baseFcpSt e total.valorFcpSt serão obrigatórios (decimal) _(opcional)_
+  * **baseFcpSt:** (decimal) _(opcional)_
+  * **valorFcpSt:** (decimal) _(opcional)_
 
 * **totalProdutos:** _(opcional)_
   * **desconto:** valor total de desconto para ser rateado entre os itens. Caso informado, o desconto individual dos itens será ignorado (decimal) _(opcional)_ 
@@ -97,21 +97,21 @@ Envie um JSON no corpo da requisição, contendo:
   * **outrasDespesas:** (decimal) _(opcional)_ 
   * **custoAdicional:** custo adicional será rateado entre os itens e somado ao custo do produto, para posteriormente ser considerado no custo médio. O valor do item na entrada não será afetado (decimal) _(opcional)_ 
   
-  * **baseIcms:** (decimal ) _(opcional*)_
-  * **valorIcms:** (decimal) _(opcional*)_
+  * **baseIcms:** (decimal ) _(opcional)_
+  * **valorIcms:** (decimal) _(opcional)_
 
-  * **baseIcmsSn:** (decimal) _(opcional*)_
+  * **baseIcmsSn:** (decimal) _(opcional)_
   * **valorIcmsSn:** (decimal) _(opcional)_ 
 
-  * **baseIcmsSt:** (decimal) _(opcional*)_
-  * **valorIcmsSt:** (decimal) _(opcional*)_
+  * **baseIcmsSt:** (decimal) _(opcional)_
+  * **valorIcmsSt:** (decimal) _(opcional)_
 
-  * **valorDiferimentoIcms:** (decimal) _(opcional*)_
-  * **valorDiferencialIcms:** (decimal) _(opcional*)_
+  * **valorDiferimentoIcms:** (decimal) _(opcional)_
+  * **valorDiferencialIcms:** (decimal) _(opcional)_
 
-  * **valorIpi:** (decimal) _(opcional**)_
-  * **valorPis:** (decimal) _(opcional**)_
-  * **valorCofins:** (decimal) _(opcional*)_
+  * **valorIpi:** (decimal) _(opcional)_
+  * **valorPis:** (decimal) _(opcional)_
+  * **valorCofins:** (decimal) _(opcional)_
 
   * **valorFcp:** (decimal) _(opcional)_ 
   * **baseFcp:** (decimal) _(opcional)_ 
