@@ -44,10 +44,13 @@ Envie um JSON no corpo da requisição, contendo:
   * **quantidade:** quantidade do item (decimal) _(obrigatório)_
   * **valorUnitario:** valor unitário do item (decimal) _(opcional, padrão: preço de custo referencial do produto.)_
   * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) (long) _(opcional, padrão: operação principal)_
-  * **desconto:** desconto individual. Ignorado caso exista desconto total (decimal) _(opcional)_
   * **ean:** código ean na nota (String) _(opcional)_
   * **codigoProduto:** código do produto na nota (String) _(opcional)_
   * **considerarNoValorTotal:** correspondente a tag indTot. Indica se o valor do produto faz parte do valor total da nota (boolean) _(opcional, padrão: true)_
+  * **desconto:**  (decimal) _(opcional)_
+  * **frete:**  (decimal) _(opcional)_
+  * **seguro:**  (decimal) _(opcional)_
+  * **outros:**  (decimal) _(opcional)_
 
   * **valorIcmsDesonerado:**  (decimal) _(opcional)_
 
@@ -94,7 +97,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **desconto:** valor total de desconto para ser rateado entre os itens. Caso informado, o desconto individual dos itens será ignorado (decimal) _(opcional)_ 
   * **frete:**  (decimal) _(opcional)_ 
   * **seguro:**  (decimal) _(opcional)_ 
-  * **outrasDespesas:** (decimal) _(opcional)_ 
+  * **outros:** (decimal) _(opcional)_ 
   * **custoAdicional:** custo adicional será rateado entre os itens e somado ao custo do produto, para posteriormente ser considerado no custo médio. O valor do item na entrada não será afetado (decimal) _(opcional)_ 
   
   * **baseIcms:** (decimal ) _(opcional)_
