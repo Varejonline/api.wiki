@@ -107,7 +107,8 @@ Envie um JSON no corpo da requisição, contendo:
   * **valorIcmsSt:** (decimal) _(opcional)_
 
   * **valorDiferimentoIcms:** (decimal) _(opcional)_
-  * **valorDiferencialIcms:** (decimal) _(opcional)_
+  * **valorDiferencialIcms:** (decimal) _(opcional)_ 
+  * **valorDesoneradoIcms:** (decimal) _(opcional)_
 
   * **valorIpi:** (decimal) _(opcional)_
   * **valorPis:** (decimal) _(opcional)_
