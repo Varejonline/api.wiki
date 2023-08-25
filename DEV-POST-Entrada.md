@@ -52,6 +52,11 @@ Envie um JSON no corpo da requisição, contendo:
   * **seguro:** (decimal) _(opcional)_
   * **outros:** (decimal) _(opcional)_
 
+  * **cstIcms:** (string) _(obrigatório)_
+  * **cstIpi:** (string) _(obrigatório)_
+  * **cstPis:** (string) _(obrigatório)_
+  * **cstCofins:** (string) _(obrigatório)_
+
   * **valorIcmsDesonerado:**  (decimal) _(opcional)_
 
   * **aliquotaIcms:** (decimal) _(opcional)_
@@ -65,6 +70,9 @@ Envie um JSON no corpo da requisição, contendo:
   * **aliquotaIcmsSt:** (decimal) _(opcional)_
   * **baseIcmsSt:** (decimal) _(opcional)_
   * **valorIcmsSt:** (decimal) _(opcional)_
+  * **baseIcmsStAjustado:** (decimal) _(opcional)_
+  * **valorIcmsStAjustado:** (decimal) _(opcional)_
+
 
   * **aliquotaDiferencialIcms:** (decimal) _(opcional)_
   * **baseDiferencialIcms:** (decimal) _(opcional)_
@@ -72,6 +80,10 @@ Envie um JSON no corpo da requisição, contendo:
 
   * **aliquotaDiferimentoIcms:** (decimal) _(opcional)_
   * **valorDiferimentoIcms :** (decimal) _(opcional)_
+
+  * **aliquotaDiferencialIcmsInter:** (decimal) _(opcional)_
+  * **aliquotaDiferencialIcmsIntra:** (decimal) _(opcional)_
+  * **valorIvaAjustado:** (decimal) _(opcional)_
 
   * **aliquotaIpi:** (decimal) _(opcional)_
   * **baseIpi:** (decimal) _(opcional)_
