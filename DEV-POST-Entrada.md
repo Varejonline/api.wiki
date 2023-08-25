@@ -47,10 +47,10 @@ Envie um JSON no corpo da requisição, contendo:
   * **ean:** código ean na nota (String) _(opcional)_
   * **codigoProduto:** código do produto na nota (String) _(opcional)_
   * **considerarNoValorTotal:** correspondente a tag indTot. Indica se o valor do produto faz parte do valor total da nota (boolean) _(opcional, padrão: true)_
-  * **desconto:**  (decimal) _(opcional)_
-  * **frete:**  (decimal) _(opcional)_
-  * **seguro:**  (decimal) _(opcional)_
-  * **outros:**  (decimal) _(opcional)_
+  * **desconto:** (decimal) _(opcional)_
+  * **frete:** (decimal) _(opcional)_
+  * **seguro:** (decimal) _(opcional)_
+  * **outros:** (decimal) _(opcional)_
 
   * **valorIcmsDesonerado:**  (decimal) _(opcional)_
 
@@ -94,7 +94,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **valorFcpSt:** (decimal) _(opcional)_
 
 * **totalProdutos:** _(opcional)_
-  * **desconto:** valor total de desconto para ser rateado entre os itens. Caso informado, o desconto individual dos itens será ignorado (decimal) _(opcional)_ 
+  * **desconto:** (decimal) _(opcional)_ 
   * **frete:**  (decimal) _(opcional)_ 
   * **seguro:**  (decimal) _(opcional)_ 
   * **outros:** (decimal) _(opcional)_ 
