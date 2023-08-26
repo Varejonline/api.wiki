@@ -52,11 +52,6 @@ Envie um JSON no corpo da requisição, contendo:
   * **seguro:** (decimal) _(opcional)_
   * **outros:** (decimal) _(opcional)_
 
-  * **cstIcms:** (string) _(obrigatório)_
-  * **cstIpi:** (string) _(obrigatório)_
-  * **cstPis:** (string) _(obrigatório)_
-  * **cstCofins:** (string) _(obrigatório)_
-
   * **valorIcmsDesonerado:**  (decimal) _(opcional)_
 
   * **aliquotaIcms:** (decimal) _(opcional)_
