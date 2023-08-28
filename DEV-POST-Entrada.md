@@ -130,7 +130,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **valorFcpSt:** (decimal)_(opcional)_ 
   * **baseFcpSt:** (decimal) _(opcional)_ 
 
-  * **valorTotalProdutos:** (decimal) _(opcional**)_
+  * **valorProdutos:** (decimal) _(opcional**)_
   * **valorTotal:** (decimal) _(opcional**)_
 * **pagamento:** detalhes do pagamento da entrada _(obrigatório)_
   * **planoPagamento:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento-compras) (long) _(obrigatório)_
