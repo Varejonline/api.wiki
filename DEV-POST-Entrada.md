@@ -101,7 +101,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **baseFcpSt:** (decimal) _(opcional)_
   * **valorFcpSt:** (decimal) _(opcional)_
 
-* **totalProdutos:** _(opcional)_
+* **totalProdutos:** _(obrigatório se entradaManual = true)_
   * **desconto:** (decimal) _(opcional)_ 
   * **frete:**  (decimal) _(opcional)_ 
   * **seguro:**  (decimal) _(opcional)_ 
@@ -131,8 +131,8 @@ Envie um JSON no corpo da requisição, contendo:
   * **valorFcpSt:** (decimal)_(opcional)_ 
   * **baseFcpSt:** (decimal) _(opcional)_ 
 
-  * **valorProdutos:** (decimal) _(opcional**)_
-  * **valorTotal:** (decimal) _(opcional**)_
+  * **valorProdutos:** (decimal) _(obrigatório se entradaManual = true)_
+  * **valorTotal:** (decimal) _(obrigatório se entradaManual = true)_
 * **pagamento:** detalhes do pagamento da entrada _(obrigatório)_
   * **planoPagamento:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento-compras) (long) _(obrigatório)_
   * **formaPagamentoBancario:** (long) _(opcional)_
@@ -147,9 +147,15 @@ Envie um JSON no corpo da requisição, contendo:
     * **qrCodePix:** (string) _(opcional)_
 
 ### Observações gerais:
-<em> Caso o valor da propriedade entradaManual seja true, qualquer valor relativo a tributação que não for informado será considerado como zero. Caso  false, os valores serão calculados de acordo com o configurado na operação e não será possível alterar qualquer valor de tributação. </em>
+#### Caso o valor da propriedade entradaManual true:
+* Qualquer valor relativo a tributação que não for informado será considerado como zero.
 
-<em> _opcional**_: Para corrigir algum eventual problema de arredondamento, valores calculados podem ser alterados em até 3 centavos.</em>
+
+#### Caso o valor da propriedade entradaManual false:
+* Os valores de tributação serão calculados de acordo com o configurado na operação.
+* Frete, seguro e outros devem ser informados no total. Cada um desses valores será distribuído proporcionalmente entre os produtos.
+* Caso seja informado um desconto total, o valor dos descontos individuais será ignorado.
+* Para corrigir algum eventual problema de arredondamento, total.valorProdutos e total.valorTotal podem informados para serem alterados em até 3 centavos.</em>
 
 <em> Somente ao habilitar o [parâmetro Permitir Vincular Pedido de Compra de Outra Entidade na Entrada de Notas](https://varejonline.movidesk.com/kb/article/57114/parametros-entrada-de-nota), será possível selecionar pedidos de compra realizados em entidades diferentes. </em>
 
