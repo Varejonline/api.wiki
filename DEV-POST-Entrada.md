@@ -2,6 +2,18 @@
 
 > POST https://integrador.varejonline.com.br/apps/api/entradas
 
+### Observações gerais:
+#### Caso o valor da propriedade entradaManual true:
+* Qualquer valor relativo a tributação que não for informado será considerado como zero.
+
+#### Caso o valor da propriedade entradaManual false:
+* Os valores de tributação serão calculados de acordo com o configurado na operação.
+* Frete, seguro e outros devem ser informados no total. Cada um desses valores será distribuído proporcionalmente entre os produtos.
+* Caso seja informado um desconto total, o valor dos descontos individuais será ignorado.
+* Para corrigir algum eventual problema de arredondamento, total.valorProdutos e total.valorTotal podem informados para serem alterados em até 3 centavos.</em>
+
+<em> Somente ao habilitar o [parâmetro Permitir Vincular Pedido de Compra de Outra Entidade na Entrada de Notas](https://varejonline.movidesk.com/kb/article/57114/parametros-entrada-de-nota), será possível selecionar pedidos de compra realizados em entidades diferentes. </em>
+
 ### Parâmetros
 
 Envie um JSON no corpo da requisição, contendo:
@@ -145,19 +157,6 @@ Envie um JSON no corpo da requisição, contendo:
     * **linhaDigitavel:** (string) _(opcional)_
     * **chavePix:** (string) _(opcional)_
     * **qrCodePix:** (string) _(opcional)_
-
-### Observações gerais:
-#### Caso o valor da propriedade entradaManual true:
-* Qualquer valor relativo a tributação que não for informado será considerado como zero.
-
-
-#### Caso o valor da propriedade entradaManual false:
-* Os valores de tributação serão calculados de acordo com o configurado na operação.
-* Frete, seguro e outros devem ser informados no total. Cada um desses valores será distribuído proporcionalmente entre os produtos.
-* Caso seja informado um desconto total, o valor dos descontos individuais será ignorado.
-* Para corrigir algum eventual problema de arredondamento, total.valorProdutos e total.valorTotal podem informados para serem alterados em até 3 centavos.</em>
-
-<em> Somente ao habilitar o [parâmetro Permitir Vincular Pedido de Compra de Outra Entidade na Entrada de Notas](https://varejonline.movidesk.com/kb/article/57114/parametros-entrada-de-nota), será possível selecionar pedidos de compra realizados em entidades diferentes. </em>
 
 ### Retorno
 
