@@ -6,7 +6,7 @@
 
 Envie um JSON no corpo da requisição, contendo:
 
-* **entradaManual:** Indica se a entrada deve ignorar os cálculos de tributação  _(opcional, padrão: false)_
+* **entradaManual:** Indica se a entrada deve ignorar os cálculos de tributação (boolean) _(opcional, padrão: false)_
 * **entidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long) _(obrigatório)_
 * **fornecedor:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado _(obrigatório)_
   *   **id:** _(opcional)_
@@ -15,7 +15,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **dataEntrada:** (string dd-MM-yyyy) _(obrigatório)_
 * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados), considerada como operação principal. Pode ser alterada em cada produto (long) _(obrigatório)_
 * **pedidosCompra:** ids dos [pedidos de compra](https://github.com/Varejonline/api/wiki/GET-pedidos-compra) (array[long]) _(opcional)_
-* **encerrarPedidosCompra:** (boolean) altera automaticamente o status do(s) pedido(s) vinculados a entrada para encerrado _(opcional, padrão: false)_ 
+* **encerrarPedidosCompra:** altera automaticamente o status do(s) pedido(s) vinculados a entrada para encerrado (boolean) _(opcional, padrão: false)_ 
 * **numeroDocumento:** número da nota (int) _(obrigatório)_
 * **serie:** (int) _(obrigatório)_
 * **chaveNfe:** (String) _(obrigatório caso tipoNotaFiscal = NOTA_55)_
