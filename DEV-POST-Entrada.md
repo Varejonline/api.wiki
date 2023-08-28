@@ -18,7 +18,7 @@
 
 Envie um JSON no corpo da requisição, contendo:
 
-* **entradaManual:** Indica se a entrada deve ignorar cálculos de tributação (boolean) _(opcional, padrão: false)_
+* **entradaManual:** Indica se a entrada deve ignorar cálculos de tributação, frete, seguro, desconto e outros. Todos esses valores devem ser informados manualmente em cada item e no total. (boolean) _(opcional, padrão: false)_
 * **entidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long) _(obrigatório)_
 * **fornecedor:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado _(obrigatório)_
   *   **id:** _(opcional)_
