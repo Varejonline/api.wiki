@@ -19,8 +19,8 @@ Envie um JSON no corpo da requisição, contendo:
 * **numeroDocumento:** número da nota (int) _(obrigatório)_
 * **serie:** (int) _(obrigatório)_
 * **chaveNfe:** (String) _(obrigatório caso tipoNotaFiscal = NOTA_55)_
-* **tipoNotaFiscal:** tipo de nota fiscal: NOTA_55, NOTA_1, NOTA_1A ou NOTA_4  (enum) _(obrigatório)_
-* **dadosAdicionais:** dados adicionais da nota (String)  _(opcional)_ 
+* **tipoNotaFiscal:** tipo de nota fiscal: NOTA_55, NOTA_1, NOTA_1A ou NOTA_4  (string) _(obrigatório)_
+* **dadosAdicionais:** dados adicionais da nota (string)  _(opcional)_ 
 * **excluirIcmsDaBasePisCofins:** excluir o ICMS da base de cálculo do PIS e COFINS (boolean)  _(opcional, padrão: false)_ 
 * **cte:** Conhecimento de transporte (opcional)
   *   **numero:** (obrigatório)
