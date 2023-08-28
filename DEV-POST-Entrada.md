@@ -6,6 +6,7 @@
 
 Envie um JSON no corpo da requisição, contendo:
 
+* **entradaManual:** Indica se a entrada deve ignorar os cálculos de tributação  _(opcional, padrão: false)_
 * **entidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long) _(obrigatório)_
 * **fornecedor:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado _(obrigatório)_
   *   **id:** _(opcional)_
