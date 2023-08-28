@@ -6,7 +6,7 @@
 
 Envie um JSON no corpo da requisição, contendo:
 
-* **entradaManual:** Indica se a entrada deve ignorar os cálculos de tributação (boolean) _(opcional, padrão: false)_
+* **entradaManual:** Indica se a entrada deve ignorar cálculos de tributação (boolean) _(opcional, padrão: false)_
 * **entidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (long) _(obrigatório)_
 * **fornecedor:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado _(obrigatório)_
   *   **id:** _(opcional)_
@@ -147,6 +147,8 @@ Envie um JSON no corpo da requisição, contendo:
     * **qrCodePix:** (string) _(opcional)_
 
 ### Observações gerais:
+<em> Caso o valor da propriedade entradaManual seja true, qualquer valor relativo a tributação que não for informado será considerado como zero. Caso  false, os valores serão calculados de acordo com o configurado na operação e não será possível alterar qualquer valor de tributação. </em>
+
 <em> _opcional**_: Para corrigir algum eventual problema de arredondamento, valores calculados podem ser alterados em até 3 centavos.</em>
 
 <em> Somente ao habilitar o [parâmetro Permitir Vincular Pedido de Compra de Outra Entidade na Entrada de Notas](https://varejonline.movidesk.com/kb/article/57114/parametros-entrada-de-nota), será possível selecionar pedidos de compra realizados em entidades diferentes. </em>
