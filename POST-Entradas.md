@@ -186,7 +186,7 @@ Requisição inválida:
   "entidade": 4,
   "dataEmissao": "02-08-2023",
   "dataEntrada": "02-08-2023",
-  "numeroDocumento": 131333331,
+  "numeroDocumento": 1,
   "serie": 15,
   "operacao": 20,
   "tipoNotaFiscal": "NOTA_1",
