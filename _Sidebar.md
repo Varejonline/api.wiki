@@ -108,6 +108,7 @@ Operacional
  * [GET custo-produtos](/Varejonline/api/wiki/GET-Custo-Produtos)
  * [GET devolucoes](/Varejonline/api/wiki/GET-devolucoes)
  * [GET entradas](/Varejonline/api/wiki/GET-entradas)
+ * [POST entradas](/Varejonline/api/wiki/POST-entradas)
  * [GET Niveis Categoria](/Varejonline/api/wiki/GET-niveis-categoria)
  * [GET Orcamentos](/Varejonline/api/wiki/GET-Orcamentos)
  * [PUT Orcamentos](/Varejonline/api/wiki/PUT-Orcamentos)
