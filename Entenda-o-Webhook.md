@@ -203,6 +203,16 @@ Ao serem disparadas ocorrências sobre os objetos associados aos eventos configu
 
 **Lembre-se:** Com o uuid é possível saber de qual base Varejonline é o evento, pois no momento do seu cadastro e atualização, um token de acesso de uma base específica foi utilizado, e um webhook tem escopo de uma base. Portando, caso queira receber notificações de certo evento de todas as bases dos clientes que utilizam seu aplicativo, cadastre um webhook para cada base Varejonline, utilizando o respectivo token de acesso.
 
+As notificações são realizadas por meio de retransmissão em caso de falhas. Elas ocorrem da seguinte forma:
+
+* Primeira retransmissão em 5 minutos
+* Segunda retransmissão em 45 minutos
+* Terceira retransmissão em 90 minutos
+* Quarta retransmissão em 120 minutos
+
+Se persistir a falha, o evento é descartado.
+
+
 **Estrutura da Notificação**
 
 * **object:** URL da API Varejonline do objeto modificado.
