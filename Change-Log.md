@@ -1,7 +1,7 @@
 Veja abaixo as últimas alteração da API:
 
 # 29/08/2023
-## [POST Entrada](/Varejonline/api/wiki/POST-Entradas)
+## [POST Entradas](/Varejonline/api/wiki/POST-Entradas)
 ### Novo endpoint para criação de entradas
 
 # 16/08/2023
