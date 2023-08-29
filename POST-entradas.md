@@ -178,41 +178,71 @@ Requisição inválida:
 
 'Content-Type'='application/json'
 ```javascript
-
-  "pedidosCompra": [162,121,141],
-  "fornecedor":{
-      "id": 217
+{
+  "pedidosCompra": [
+    1,
+    2,
+    3
+  ],
+  "fornecedor": {
+    "id": 10
   },
-  "entidade": 4,
+  "entidade": 1,
   "dataEmissao": "02-08-2023",
   "dataEntrada": "02-08-2023",
   "numeroDocumento": 1,
   "serie": 15,
   "operacao": 20,
   "tipoNotaFiscal": "NOTA_1",
-  "dadosAdicionais": "exemplo",
+  "dadosAdicionais": "daos adicionais da nota",
   "pagamento": {
     "parcelas": [
       {
         "numero": 1,
-        "data": "28-07-2023",
-        "valor": 100,
-        "dataPagamento": "17-07-2023",
-        "dataVencimento": "17-07-2023",
+        "data": "02-08-2023",
+        "valor": 50,
+        "dataPagamento": "02-08-2023",
+        "dataVencimento": "02-08-2023"
+      },
+      {
+        "numero": 2,
+        "data": "02-09-2023",
+        "valor": 50,
+        "dataPagamento": "02-09-2023",
+        "dataVencimento": "02-09-2023"
       }
     ],
-    "planoPagamento": 2,
-    "quantidadeParcelas": 1
+    "planoPagamento": 5,
+    "quantidadeParcelas": 2
   },
-    "produtos": [
+  "produtos": [
     {
-      "produto":{ 
+      "produto": {
         "id": 24
       },
       "quantidade": 100
     }
   ],
-  "totalProdutos":{
-  }
+  "cte": {
+    "numero": 10,
+    "valorTotal": 20,
+    "data": "02-08-2023",
+    "prestadorServico": {
+      "id": 12
+    },
+    "parcelas": [
+      {
+        "numero": 1,
+        "dataVencimento": "02-08-2023",
+        "valor": 10
+      },
+      {
+        "numero": 2,
+        "dataVencimento": "02-09-2023",
+        "valor": 10
+      }
+    ]
+  },
+  "totalProdutos": {}
 }
 ```
