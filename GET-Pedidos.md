@@ -70,6 +70,9 @@
   * **valoresPix:** Lista de pagamentos utilizando PIX. Lista de:
     * **valor:** valor do PIX (decimal)
     * **nsu:** Número sequêncial único do PIX (string)
+  * **valoresBoleto:** Lista de pagamentos utilizando BOLETO. Lista de:
+    * **valor:** valor do BOLETO(decimal)
+    * **identificacao:** Identificacao do BOLETO (string)
   * **valoresCartao:** Lista de pagamentos em cartão. Lista de:
     * **valor:** valor do cartão (decimal)
     * **bandeira:** bandeira do cartão (string)
