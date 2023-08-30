@@ -68,6 +68,12 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
      * **agencia:** número da agência (string)
      * **conta:** número da conta (string)
      * **banco:** número do banco (string)
+  * **boleto:** detalhes do pagamento utilizando BOLETO. Lista de:
+     * **valor:** valor pago em BOLETO(decimal)
+     * **historico:** Histórico contendo a identificação do BOLETO (string)
+     * **agencia:** número da agência (string)
+     * **conta:** número da conta (string)
+     * **banco:** número do banco (string)
   * **cartoes:** detalhes do pagamento em cartão. Lista de:
      * **valor:** valor pago com cartão (decimal)
      * **idNegociacao:** id da [negociação](https://github.com/Varejonline/api/wiki/GET-negociacoes-cartao) do cartão (long)
@@ -275,8 +281,17 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
          "dinheiro":0,
          "pix":[
             {
-               "valor":30.9,
+               "valor":20.9,
                "historico":"PIX 000550002",
+               "agencia":"3176-1",
+               "banco":"033",
+               "conta":"8732482-5"
+            }
+         ],
+         "boleto":[
+            {
+               "valor":10,
+               "historico":"BOLETO 0000002",
                "agencia":"3176-1",
                "banco":"033",
                "conta":"8732482-5"
