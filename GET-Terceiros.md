@@ -56,7 +56,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
   * **siglaEstado:** UF do endereço (string)
   * **pais:** [País do Endereço](https://github.com/Varejonline/api/wiki/Paises) (string).
   * **tipoEndereco:** [Tipo do Endereço](https://github.com/Varejonline/api/wiki/Tipos-de-endereço) (string)
-  * **codigoIBGECidade:** Código da cidade conforme tabela IBGE (String).
+  * **codigoIBGECidade:** Código da cidade conforme tabela IBGE (Long).
 * **telefones:** lista de telefones do terceiro, contendo:
   * **ddd:** Código do DDD (integer)
   * **ddi:** Código do DDI (integer)
