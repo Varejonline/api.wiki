@@ -13,37 +13,25 @@
 
 ### Retorno
 
-* **id:** id da tabela de preços (long). A tabela de ID "1" é sempre a tabela padrão do sistema.
-* **disponivel:** indica se a configuração de preços está disponível para uso no momento da consulta. As tabelas de preços podem ter uma vigência configurável, podendo estar disponíveis apenas entre datas específicas ou durante um período específico do dia (boolean)
-* **ativa:** indica se a tabela pode (true) ou não (false) ser aplicada (boolean).
+* **id:** id da configuração de preços (long). 
+* **disponivel:** indica se a configuração de preços está disponível para uso no momento da consulta. As configurações de preços podem ter uma vigência configurável, podendo estar disponíveis apenas entre datas específicas ou durante um período específico do dia (boolean)
+* **ativa:** indica se a configuração pode (true) ou não (false) ser aplicada (boolean).
 * **tipoCalculo:** indica o modo de cálculo do preço final.
     * DESCONTO
     * ACRESCIMO
     * MARKUP
     * Para instruções sobre como o cálculo é realizado, leia esse [material](https://varejonline.movidesk.com/kb/article/21813/tabela-de-preco?ticketId=&q=tabela)
 * **valor:** parâmetro de cálculo do preco final (decimal).
-* **idsClassificacoesClientes:** [classificações](https://github.com/Varejonline/api/wiki/GET-classificacoes-clientes) de cliente para as quais a tabela de preços é válida (array). Quando vazio, significa que é válida para todas as classificações.
-* **idsEntidades:** ids das [entidades](https://github.com/Varejonline/api/wiki/GET-entidades) para as quais a tabela de preços é válida (array). 
-Quando vazio, significa que a tabela é válida para todas as entidades.
+* **idsClassificacoesClientes:** [classificações](https://github.com/Varejonline/api/wiki/GET-classificacoes-clientes) de cliente para as quais os preços são aplicáveis (array). Quando vazio, significa que são aplicáveis para todas as classificações.
+* **idsEntidades:** ids das [entidades](https://github.com/Varejonline/api/wiki/GET-entidades) para as quais a configuração de preços é válida (array). 
+Quando vazio, significa que é válida para todas as entidades.
 * **nome:** nome da configuração de preço (String)
-* **permanente:** indica se a tabela é (true) ou não (false) permanente (boolean).
-* **promocao:** indica se a tabela é (true) ou não (false) promocional (boolean).
-* **excluido:** indica se a tabela foi (true) ou não (false) excluída no sistema (boolean).
-* **inicioVigencia:** data inicial na qual a tabela pode ser aplicada, no formato dd-mm-aaaa hh:mi:ss (string).
-* **fimVigencia:** data final na qual a tabela pode ser aplicada, no formato dd-mm-aaaa hh:mi:ss (string).
-* **peso:** indica o peso para que a tabela seja aplicada, quando não informado, é usado o seguinte critério:
-    * Tabela padrão: Peso 0
-    * Tabela permanente não promocional sem classificação de cliente: Peso 1
-    * Tabela com vigência não promocional sem classificação de cliente: Peso 2
-    * Tabela permanente não promocional com classificação de cliente: Peso 3
-    * Tabela com vigência não promocional com classificação de cliente: Peso 4
-    * Tabela permanente promocional sem classificação de cliente: Peso 5
-    * Tabela com vigência promocional sem classificação de cliente: Peso 6
-    * Tabela permanente promocional com classificação de cliente: Peso 7
-    * Tabela com vigência promocional com classificação de cliente: Peso 8
-
-    * O maior peso define o preço que será aplicado na venda do item.
-    * Deve ser informado um valor maior que 8 para que o peso informado tenha efeito.
+* **permanente:** indica se a configuração é (true) ou não (false) permanente (boolean).
+* **promocao:** indica se a configuração é (true) ou não (false) promocional (boolean).
+* **excluido:** indica se a configuração foi (true) ou não (false) excluída no sistema (boolean).
+* **inicioVigencia:** data inicial na qual a configuração pode ser aplicada, no formato dd-mm-aaaa hh:mi:ss (string).
+* **fimVigencia:** data final na qual a configuração pode ser aplicada, no formato dd-mm-aaaa hh:mi:ss (string).
+* **peso:** indica o peso para que a configuração seja aplicada, vide doc da API de [tabelas de preço](https://github.com/Varejonline/api/wiki/GET-tabelas-preco)
 
 ### Exemplo
 
