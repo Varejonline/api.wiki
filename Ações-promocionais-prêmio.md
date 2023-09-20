@@ -8,9 +8,9 @@ Cada prêmio pode possuir nenhuma ou apenas uma das propriedades: categoriasProd
 * **categoriasProduto:** Lista de ids de [categorias](https://github.com/Varejonline/api/wiki/GET-categorias-produto) (List(Long)) 
   * **produtos:** Lista de [produtos](https://github.com/Varejonline/api/wiki/GET-Produtos). _(Obrigatório um identificador para o produto)_
     * **id:**
-      * **codigoSistema:**
-      * **codigoInterno:**
-      * **codigoBarras:** 
+    * **codigoSistema:**
+    * **codigoInterno:**
+    * **codigoBarras:** 
 * **combinacao:** 
   * **combinacoesProdutos:** Lista de objetos complexos
     * **produtos:** Lista de [produtos](https://github.com/Varejonline/api/wiki/GET-Produtos). _(Obrigatório um identificador para o produto)_
