@@ -26,11 +26,12 @@ Envie um JSON no corpo da requisição, contendo:
     * **usoUnicoCliente:** possível true somente se documentoObrigatorio = true _(opcional, padrão: false)_
     * **utilizarAtivador:** _(opcional, padrão: false)_
     * **permiteAcumuloComOutrasAcoes:** _(opcional, padrão: false)_
+  * **As propriedades faixaFixa e faixas são mutualmente exclusivas. Obrigatórias para modalidades QUANTIDADE e VALOR. Não podem ser informadas quando COMBINACAO.** 
   * **faixaFixa:** objeto complexo
       * **valorBase:** (decimal)
       * **premios:** Lista de [prêmios](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-pr%C3%AAmio)
       * **ativador:** deve conter uma lista de produtos ou uma lista de categorias _(obrigatório se utilizarAtivador = true)_
-        * **produto:** Lista de [produtos](https://github.com/Varejonline/api/wiki/GET-Produtos). _(Obrigatório um identificador para o produto)_
+        * **produto:** [produto](https://github.com/Varejonline/api/wiki/GET-Produtos). _(Obrigatório um identificador para o produto)_
           * **id:**
           * **codigoSistema:**
           * **codigoInterno:**
@@ -40,16 +41,26 @@ Envie um JSON no corpo da requisição, contendo:
     * **valorInicial:** (decimal)
     * **valorFinal:** (decimal)
     * **tipo:** MENOR_IGUAL_QUE, DE_ATE, MAIOR_IGUAL_QUE;
-    * **premios:**
-    * **ativador:** deve conter uma lista de produtos ou uma lista de categorias _(obrigatório se utilizarAtivador = true)_
-      * **produto:** Lista de [produtos](https://github.com/Varejonline/api/wiki/GET-Produtos). _(Obrigatório um identificador para o produto)_
-        * **id:**
-        * **codigoSistema:**
-        * **codigoInterno:**
-        * **codigoBarras:**
-      * **categoriasProduto:** Lista de ids de [categorias](https://github.com/Varejonline/api/wiki/GET-categorias-produto) (List(Long))
+    * **ativador:** [ativador](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-ativador) _(obrigatório se utilizarAtivador = true)_
     * **premios:** Lista de [prêmios](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-pr%C3%AAmio)
-* **item:** ()
-  * **--:** todo  ()
-* **combinacoes:** ()
-  * **--:** todo ()
+* **item:** objeto complexo
+  * **produtos:** Lista de [produtos](https://github.com/Varejonline/api/wiki/GET-Produtos). _(Obrigatório um identificador para cada produto)_
+    * **id:**
+    * **codigoSistema:**
+    * **codigoInterno:**
+    * **codigoBarras:** 
+  * **estruturaCategorias:** Lista de uma lista de ids de [categorias](https://github.com/Varejonline/api/wiki/GET-categorias-produto) (List(List(Long)))
+* **combinacoes:** 
+  * **combinacaoProdutos:** Lista de objetos complexos
+    * **produtos:** Lista de [produtos](https://github.com/Varejonline/api/wiki/GET-Produtos). _(Obrigatório um identificador para cada produto)_
+      * **id:**
+      * **codigoSistema:**
+      * **codigoInterno:**
+      * **codigoBarras:** 
+    * **quantidade:** (decimal)
+  * **combinacaoEstruturas:** Lista de objetos complexos
+    * **categoriasProduto:** Lista de ids de [categorias](https://github.com/Varejonline/api/wiki/GET-categorias-produto) (List(Long))
+    * **quantidade:** (decimal)
+  * **premios:** Lista de [prêmios](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-pr%C3%AAmio)
+
+
