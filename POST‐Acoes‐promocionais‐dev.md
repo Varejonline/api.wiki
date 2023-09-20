@@ -25,19 +25,28 @@ Envie um JSON no corpo da requisição, contendo:
 
   * **faixaFixa:** 
       * **valorBase:** (decimal)
-      * **premios:** 
+      * **premios:** Lista de objetos complexos. Cada prêmio pode possuir nenhuma ou apenas uma das propriedades: categoriasProduto, produtos, combinacao. 
         * **tipoPremio:** [tipo de prêmio](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%A3o-promocional-tipos-pr%C3%AAmio) _(obrigatório)_ (String)
         * **tipoConfiguracao:** [tipo de configuração do prêmio](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%A3o-promocional-configura%C3%A7%C3%A3o-tipo-pr%C3%AAmio) _(obrigatório)_ (String)
-        * **produtos:** 
-        * **desconto:** 
-        * **tipoDesconto:** 
-        * **pontoFidelidade:** 
-        * **categoriasCliente:** 
-        * **categoriasProduto:** 
-        * **combinacao:**
-
-      * **ativador:**
-        * **produto:**
+        * **tipoDesconto:** PERCENTUAL, VALOR (String) _(obrigatório de acordo com o tipoPremio)_
+        * **desconto:** (decimal) _(obrigatório se tipoDesconto.VALOR)_
+        * **categoriasCliente:** (List<Long>)) _(Opcional)_
+        * **categoriasProduto:** Lista de ids de [categorias](https://github.com/Varejonline/api/wiki/GET-categorias-produto) (List(Long)) 
+        * **produtos:** Lista de [produtos](https://github.com/Varejonline/api/wiki/GET-Produtos). _(Obrigatório um identificador para o produto)_
+          * **id:**
+          * **codigoSistema:**
+          * **codigoInterno:**
+          * **codigoBarras:** 
+        * **combinacao:** 
+          * **combinacoesProdutos:** Lista de objetos complexos
+            * **produtos:** Lista de [produtos](https://github.com/Varejonline/api/wiki/GET-Produtos). _(Obrigatório um identificador para o produto)_
+              * **id:**
+              * **codigoSistema:**
+              * **codigoInterno:**
+               * **codigoBarras:**
+             * **quantidade:** (decimal) _(obrigatório)_
+      * **ativador:** deve conter uma lista de produtos ou uma lista de categorias _(obrigatório se utilizarAtivador = true)_
+        * **produto:** Lista de [produtos](https://github.com/Varejonline/api/wiki/GET-Produtos). _(Obrigatório um identificador para o produto)_
           * **id:**
           * **codigoSistema:**
           * **codigoInterno:**
