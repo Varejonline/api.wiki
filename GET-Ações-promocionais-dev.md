@@ -13,8 +13,8 @@
 * **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 * **descricao:**
-* **localizador:** informar o número do pedido de compra que deseja buscar
-* **vigenciaInicio:** informar o id do usuário do pedido de compra que deseja buscar, se for vários usuários informar os ids separado por vírgula.
-* **vigenciaFim:** informar o id do fornecedor do pedido de compra que deseja buscar
+* **localizador:** 
+* **vigenciaInicio:** deve ser usado junto com vigenciaFim
+* **vigenciaFim:** 
 * **modalidades:** QUANTIDADE, VALOR, COMBINACAO Lista
 * **objetivos:** [objetivos](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-objetivos) Lista
