@@ -26,17 +26,11 @@ Envie um JSON no corpo da requisição, contendo:
     * **usoUnicoCliente:** possível true somente se documentoObrigatorio = true _(opcional, padrão: false)_
     * **utilizarAtivador:** _(opcional, padrão: false)_
     * **permiteAcumuloComOutrasAcoes:** _(opcional, padrão: false)_
-  * **As propriedades faixaFixa e faixas são mutualmente exclusivas. Obrigatórias para modalidades QUANTIDADE e VALOR. Não podem ser informadas quando COMBINACAO.** 
+  * **As propriedades faixaFixa e faixas são mutualmente exclusivas. Uma delas é obrigatória para modalidades QUANTIDADE e VALOR e não podem ser informadas quando COMBINACAO.** 
   * **faixaFixa:** objeto complexo
       * **valorBase:** (decimal)
       * **premios:** Lista de [prêmios](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-pr%C3%AAmio)
-      * **ativador:** deve conter uma lista de produtos ou uma lista de categorias _(obrigatório se utilizarAtivador = true)_
-        * **produto:** [produto](https://github.com/Varejonline/api/wiki/GET-Produtos). _(Obrigatório um identificador para o produto)_
-          * **id:**
-          * **codigoSistema:**
-          * **codigoInterno:**
-          * **codigoBarras:**
-        * **categoriasProduto:** Lista de ids de [categorias](https://github.com/Varejonline/api/wiki/GET-categorias-produto) (List(Long))
+      * **ativador:** [ativador](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-ativador) _(obrigatório se utilizarAtivador = true)_
   * **faixas:** Lista de objetos complexos
     * **valorInicial:** (decimal)
     * **valorFinal:** (decimal)
