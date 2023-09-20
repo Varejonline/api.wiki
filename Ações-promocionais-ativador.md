@@ -1,3 +1,5 @@
+produto e categoriasProduto são mutuamente exclusivos.
+
 * **produto:** [produto](https://github.com/Varejonline/api/wiki/GET-Produtos). _(Obrigatório um identificador para o produto)_
   * **id:**
   * **codigoSistema:**
