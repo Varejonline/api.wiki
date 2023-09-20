@@ -1,3 +1,5 @@
+Cada prêmio pode possuir nenhuma ou apenas uma das propriedades: categoriasProduto, produtos, combinacao. 
+
 * **tipoPremio:** [tipo de prêmio](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%A3o-promocional-tipos-pr%C3%AAmio) _(obrigatório)_ (String)
 * **tipoConfiguracao:** [tipo de configuração do prêmio](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%A3o-promocional-configura%C3%A7%C3%A3o-tipo-pr%C3%AAmio) _(obrigatório)_ (String)
 * **tipoDesconto:** PERCENTUAL, VALOR (String) _(obrigatório de acordo com o tipoPremio)_
