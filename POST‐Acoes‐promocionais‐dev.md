@@ -58,4 +58,4 @@ Envie um JSON no corpo da requisição, contendo:
   * **premios:** Lista de [prêmios](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-pr%C3%AAmio) _(obrigatório)_
 
 
-### [Exemplos](https://github.com/Varejonline/api/wiki/GET-A%C3%A7%C3%B5es-promocionais-dev/_edit#exemplo-1)
+### [Clique aqui para ver Exemplos](https://github.com/Varejonline/api/wiki/GET-A%C3%A7%C3%B5es-promocionais-dev/_edit#exemplo-1)
