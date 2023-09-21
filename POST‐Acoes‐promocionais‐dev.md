@@ -5,7 +5,7 @@
 
 Envie um JSON no corpo da requisição, contendo:
 
-* **nome:** (String) _(obrigatório)_
+* **descricao:** (String) _(obrigatório)_
 * **localizador:** (String) _(obrigatório)_
 * **objetivo:** [objetivo](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-objetivos) da ação promocional (String) _(obrigatório)_
 * **vigenciaInicial:** (string dd-MM-yyyy) _(obrigatório)_
@@ -58,3 +58,4 @@ Envie um JSON no corpo da requisição, contendo:
   * **premios:** Lista de [prêmios](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-pr%C3%AAmio) _(obrigatório)_
 
 
+### [Exemplos](https://github.com/Varejonline/api/wiki/GET-A%C3%A7%C3%B5es-promocionais-dev/_edit#exemplo-1)
