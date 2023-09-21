@@ -20,7 +20,7 @@
 * **objetivos:** [objetivos](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-objetivos) Lista
 
 
-### Exemplo 1
+### Exemplo
 
 Neste exemplo, a ação tem como alvo combinações de categorias de produtos, cada combinação possui seus prêmios.
 
@@ -113,66 +113,5 @@ Neste exemplo, a ação tem como alvo combinações de categorias de produtos, c
     "localizador": "exemplo localizador",
     "objetivo": "BAIXAR_EXCESSO_ESTOQUE"
 }
-```
-
-### Exemplo 2
-Neste exemplo, a ação tem como alvo uma lista de produtos, onde a cada 2 quantidades vendidas (faixa fixa), premia-se R$ 10,00 de desconto no total dos itens da ação promocional.
-
-> GET https://integrador.varejonline.com.br/apps/api/acoes-promocionais?modalidades=QUANTIDADE&quantidade=1
-
-```javascript
- {
-        "id": 301,
-        "nome": "Exemplo modalidade quantidade com faixa fixa",
-        "objetivo": "ELEVAR_VENDAS_CURTO_PRAZO",
-        "item": {
-            "produtos": [
-                {
-                    "id": 25,
-                    "descricao": "JOGO VIDEO GAME NOVO",
-                    "codigoBarras": "7891033760398",
-                    "codigoSistema": "0062"
-                },
-                {
-                    "id": 26,
-                    "descricao": "JOGO VIDEO GAME SEMINOVO",
-                    "codigoBarras": "7891000248768",
-                    "codigoSistema": "0063"
-                }
-            ]
-        },
-        "entidades": [
-            {
-                "id": 3,
-                "nome": "DÉPOSITO CENTRAL",
-                "documento": "00.000.000/0000-02"
-            }
-        ],
-        "ativa": true,
-        "considerarTodoEstoque": false,
-        "integraRedeFranquia": false,
-        "vigenciaInicial": "01-09-2023",
-        "vigenciaFinal": "02-09-2023",
-        "regra": {
-            "modalidade": "QUANTIDADE",
-            "restricao": {
-                "permiteAcumuloComOutrasAcoes": true,
-                "documentoObrigatorio": true,
-                "somentePagamentoDinheiro": false,
-                "usoUnicoCliente": true,
-                "utilizarAtivador": false
-            },
-            "faixaFixa": {
-                "valorBase": 2,
-                "premios": [
-                    {
-                        "desconto": 10,
-                        "tipoDesconto": "VALOR",
-                        "tipoPremio": "DESCONTO_ITENS_ACAOPROMOCIONAL"
-                    }
-                ]
-            }
-        }
-    }
 ```
 
