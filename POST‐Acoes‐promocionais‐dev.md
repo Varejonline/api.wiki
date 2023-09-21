@@ -66,7 +66,7 @@ Neste exemplo, a ação tem como alvo combinações de categorias de produtos, c
 ```javascript
 {
     "id": 281,
-    "nome": "Exemplo combinação de itens com estrutura mercadológica",
+    "descricao": "Exemplo combinação de itens com estrutura mercadológica",
     "entidades": [
         {
             "id": 3,
@@ -160,7 +160,7 @@ Neste exemplo, a ação tem como alvo uma lista de produtos, onde a cada 2 quant
 ```javascript
  {
         "id": 301,
-        "nome": "Exemplo modalidade quantidade com faixa fixa",
+        "descricao": "Exemplo modalidade quantidade com faixa fixa",
         "objetivo": "ELEVAR_VENDAS_CURTO_PRAZO",
         "item": {
             "produtos": [
