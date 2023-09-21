@@ -29,7 +29,7 @@ Neste exemplo, a ação tem como alvo combinações de categorias de produtos, c
 ```javascript
 {
     "id": 281,
-    "nome": "Exemplo combinação de itens com estrutura mercadológica",
+    "descricao": "Exemplo combinação de itens com estrutura mercadológica",
     "entidades": [
         {
             "id": 3,
