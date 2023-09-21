@@ -11,7 +11,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **vigenciaInicial:** (string dd-MM-yyyy) _(obrigatório)_
 * **vigenciaFinal:**  (string dd-MM-yyyy) _(obrigatório)_
 * **considerarTodoEstoque:**  (boolean) _(opcional, padrão: false)_
-* **entidades:**  (Lista de objetos complexos) _(obrigatório)_
+* **entidades:**  Lista de objetos complexos das entidades que farão parte da ação _(obrigatório)_
   * **id:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (Long) _(obrigatório)_
 * **ativa :** (boolean)  _(opcional, padrão: true)_
 * **motivoDesconto:** (string) _(opcional)_
@@ -26,35 +26,35 @@ Envie um JSON no corpo da requisição, contendo:
     * **usoUnicoCliente:** possível true somente se documentoObrigatorio = true _(opcional, padrão: false)_
     * **utilizarAtivador:** _(opcional, padrão: false)_
     * **permiteAcumuloComOutrasAcoes:** _(opcional, padrão: false)_
-  * **As propriedades faixaFixa e faixas são mutualmente exclusivas. Uma delas é obrigatória para modalidades QUANTIDADE e VALOR e não podem ser informadas quando COMBINACAO.** 
+  * _As propriedades faixaFixa e faixas são mutuamente exclusivas. Uma delas é obrigatória para modalidades QUANTIDADE e VALOR e não podem ser informadas quando COMBINACAO_ 
   * **faixaFixa:** objeto complexo
       * **valorBase:** (decimal)
       * **premios:** Lista de [prêmios](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-pr%C3%AAmio)
       * **ativador:** [ativador](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-ativador) _(obrigatório se utilizarAtivador = true)_
   * **faixas:** Lista de objetos complexos
-    * **valorInicial:** (decimal)
-    * **valorFinal:** (decimal)
-    * **tipo:** MENOR_IGUAL_QUE, DE_ATE, MAIOR_IGUAL_QUE;
+    * **valorInicial:** (decimal) _(obrigatório)_
+    * **valorFinal:** (decimal) _(obrigatório)_
+    * **tipo:** MENOR_IGUAL_QUE, DE_ATE ou MAIOR_IGUAL_QUE _(obrigatório)_
     * **ativador:** [ativador](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-ativador) _(obrigatório se utilizarAtivador = true)_
-    * **premios:** Lista de [prêmios](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-pr%C3%AAmio)
-* **item:** objeto complexo
+    * **premios:** Lista de [prêmios](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-pr%C3%AAmio) _(obrigatório)_
+* **item:** objeto complexo. Deve conter uma estrutura de categorias ou uma lista de produtos que irão ativar a ação promocional _(Obrigatório e usado somente quando a modalidade é QUANTIDADE ou VALOR). As propriedades produtos e estruturaCategorias são mutuamente exclusivas_  
   * **produtos:** Lista de [produtos](https://github.com/Varejonline/api/wiki/GET-Produtos). _(Obrigatório um identificador para cada produto)_
     * **id:**
     * **codigoSistema:**
     * **codigoInterno:**
     * **codigoBarras:** 
-  * **estruturaCategorias:** Lista de uma lista de ids de [categorias](https://github.com/Varejonline/api/wiki/GET-categorias-produto) (List(List(Long)))
-* **combinacoes:** 
+  * **estruturaCategorias:** Lista de uma lista de ids de [categorias](https://github.com/Varejonline/api/wiki/GET-categorias-produto). Uma categoria não pode ser repetida em uma lista. Cada lista deve ser única. (List(List(Long)))
+* **combinacoes:** objeto complexo. Deve conter uma lista de combinação de estruturas ou uma lista de combinação de produtos que irão ativar a ação promocional e os prêmios de cada combinação _(Obrigatório e usado somente quando a modalidade é COMBINACAO). As propriedades combinacaoProdutos e combinacaoEstruturas são mutuamente exclusivas_
   * **combinacaoProdutos:** Lista de objetos complexos
     * **produtos:** Lista de [produtos](https://github.com/Varejonline/api/wiki/GET-Produtos). _(Obrigatório um identificador para cada produto)_
       * **id:**
       * **codigoSistema:**
       * **codigoInterno:**
       * **codigoBarras:** 
-    * **quantidade:** (decimal)
+    * **quantidade:** (decimal) _(obrigatório)_
   * **combinacaoEstruturas:** Lista de objetos complexos
-    * **categoriasProduto:** Lista de ids de [categorias](https://github.com/Varejonline/api/wiki/GET-categorias-produto) (List(Long))
-    * **quantidade:** (decimal)
-  * **premios:** Lista de [prêmios](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-pr%C3%AAmio)
+    * **categoriasProduto:** Lista de ids de [categorias](https://github.com/Varejonline/api/wiki/GET-categorias-produto) (List(Long)) _(obrigatório)_
+    * **quantidade:** (decimal) _(obrigatório)_
+  * **premios:** Lista de [prêmios](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-pr%C3%AAmio) _(obrigatório)_
 
 
