@@ -8,6 +8,9 @@ Preparamos um roteiro para direcionamento da construção de integrações com p
 1. Integração da posição de estoque da VO para o Ecom
 1. Integração dos clientes do Ecom para a VO
 1. Integração das vendas do Ecom para a VO
+1. Integração das notas fiscais do VO para o Ecom
+1. Integração das transições de status dos pedidos do VO para o Ecom
+1. Integração da etiqueta de transporte do Ecom (TMS) para a VO
 
 ## 1 - Integração dos produtos VO para Ecom
 
@@ -103,3 +106,16 @@ Ao gravar um pedido que será um presente para uma pessoa diferente do comprador
 ### Comunicação de notas por email
 
 Caso o ecom já envie as notas fiscais para o email dos clientes, pode ser desejável evitar que o VarejOnline também envie a mesma nota. Isso pode ser feito informando false no atributo "enviarEmailNota" no post do pedido.
+
+## 5 - Integração das notas fiscais do VO para o Ecom
+
+Objetivo: Após emitidas as notas fiscais de venda no ERP, precisa ser enviado o documento ao Ecom.
+
+Endpoints e fluxo:
+
+* [GET Notas fiscais](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria)
+* [GET XML Notas fiscais](https://github.com/Varejonline/api/wiki/GET-XML-notas-mercadoria)
+
+Existem duas formas de obter o doc fiscal. O primeiro é obter os dados da nota fiscal pelo GET de notas fiscais. Todas as informações relevantes da nota estão presentes no objeto retornado. A segunda opção é coletar o XML do documento (Mais utilizado).
+
+Como os pedidos colocados no ERP, quando alterados, operam no sistema de webhooks, é possível criar um listener de pedidos e assim que uma nota fiscal for associada ao pedido, o atributo "notasFiscais" do corpo do pedido retornado informará o ID na nota fiscal associada e com esse ID é possível coletar os dados da nota pelos dois endpoints anteriores. Como ao salvar um novo pedido foi informado o número do pedido no ecom dentro do atributo "numeroPedidoCliente", é possível filtrar apenas os pedidos relevantes no fluxo de ecom.
