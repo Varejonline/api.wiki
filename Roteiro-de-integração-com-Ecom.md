@@ -15,7 +15,7 @@ Aplicável nos cenários em que o cadastro do produto do ecommerce será aliment
 
 Endpoint e fluxo:
 
-[GET Produtos](https://github.com/Varejonline/api/wiki/GET-Produtos)
+* [GET Produtos](https://github.com/Varejonline/api/wiki/GET-Produtos)
 
 Utilize este endpoint para coletar os produtos novos e alterados no ERP VO.
 
@@ -34,7 +34,7 @@ Objetivo: Manter a posição de estoque do ecom alinhado ao saldo em estoque dis
 
 Endpoint e fluxo:
 
-[GET Saldos Líquidos](https://github.com/Varejonline/api/wiki/GET-saldos-liquidos-mercadorias)
+* [GET Saldos Líquidos](https://github.com/Varejonline/api/wiki/GET-saldos-liquidos-mercadorias)
 
 Utilize este endpoint para coletar as atualizações de estoque das mercadorias no ERP VO.
 
@@ -45,3 +45,36 @@ Sugerimos o uso dos seguintes filtros:
 Lembrando que para utilizar esse recurso é necessário que o cliente informe quais produtos fazem parte do seu catálogo online.
 
 Visto que o controle de estoques não opera no sistema de webhooks, sugerimos o uso da [coleta incremental](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Altera%C3%A7%C3%A3o).
+
+## 3 - Integração dos clientes do Ecom para a VO
+
+Objetivo: Integrar o cliente associado aos pedidos para viabilizar a integração dos pedidos.
+
+Endpoints e fluxo:
+
+* [GET Terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros)
+* [POST Terceiro](https://github.com/Varejonline/api/wiki/POST-terceiros)
+* [PUT Terceiro](https://github.com/Varejonline/api/wiki/PUT-terceiros)
+
+Utilize o GET para verificar se o cadastro do cliente jé existe no VO. Isso pode ser feito de forma simples utilizando o parâmetro de consulta "documento".
+
+Caso o retorno da API seja vazio, indicando que o cadastro é inexistente, utilize o POST para gravar o novo cadastro.
+
+Caso o retorno da API seja o cadastro do cliente previamente realizado no ERP, atualize os dados do cliente e efetue o PUT do cadastro.
+
+## 4 - Integração das vendas do Ecom para a VO
+
+Objetivo: Integrar as vendas realizadas no ecom para o ERP efetuar o faturamento.
+
+Endpoints e fluxo:
+
+Para cenários de estoque compartilhado entre loja física e virtual, sugerimos a criação da reserva do estoque durante o período de autorização de pagamento da venda no ecom, para assegurar que a peça não seja vendida na loja física. 
+
+Este mecanismo de reserva só opera se o ERP do cliente está parametrizado para trabalhar apenas com estoque positivo, impedindo a venda de peças sem estoque.
+
+Para executar o fluxo, assim que o pedido for colocado no e-commerce, antes mesmo da confirmação do pagamento, inclua no VarejOnline um orçamento de venda com reserva de estoque pelo endpoint [POST Orçamento](https://github.com/Varejonline/api/wiki/POST-Orcamentos). Lembre-se de informar true no atributo "reservarEstoque". Isso marcará o saldo consumido na venda pendente do ecom como reservado na loja física, impedindo sua venda no PDV.
+
+Uma vez confirmado o pagamento no ecom, faça a deleção do orçamento pelo endpoint [DELETE Orçamentos](https://github.com/Varejonline/api/wiki/DELETE-Orcamentos) e logo em seguida, cadastre o pedido associado à venda no VO pelo endpoin [POST Pedido](https://github.com/Varejonline/api/wiki/POST-pedidos).
+
+Uma boa prática ao colocar o orçamento e o pedido é utilizar o atributo "numeroPedidoCliente" nos dois endpoints. Utilize esse campo para informar o número do pedido no ecommerce. Dessa forma, antes de realizar o POST, pode ser realizado um GET com o parâmetro de consulta "numeroPedidoCliente" para checar se o pedido já foi previamente integrado, impedindo a integração em duplicidade.
+
