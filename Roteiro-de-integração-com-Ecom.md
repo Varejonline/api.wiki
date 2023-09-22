@@ -132,3 +132,7 @@ Caso sua integração tenha o recurso de integração da etiqueta de transporte,
 ## 8 - Cancelamento de pedidos
 
 Para cancelar pedidos dentro do prazo de cancelamento legal, utilize o endpoint [POST Cancelar pedidos](https://github.com/Varejonline/api/wiki/POST-pedidos-cancelar)
+
+# Outras informações
+
+Consulte a página [Endpoints Pedidos](https://github.com/Varejonline/api/wiki/Endpoints-Pedidos) para capturar mais algumas dicas relevantes.
