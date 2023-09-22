@@ -1,5 +1,11 @@
 Veja abaixo as últimas alteração da API:
 
+
+
+# 22/09/2023
+## [Integração ecom](https://github.com/Varejonline/api/wiki/Roteiro-de-integra%C3%A7%C3%A3o-com-Ecom)
+### Manual de direcionamento para integração com ecommerces
+
 # 29/08/2023
 ## [POST Entradas](/Varejonline/api/wiki/POST-Entradas)
 ### Novo endpoint para criação de entradas
