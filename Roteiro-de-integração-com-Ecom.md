@@ -9,7 +9,7 @@ Preparamos um roteiro para direcionamento da construção de integrações com p
 1. Integração dos clientes do Ecom para a VO
 1. Integração das vendas do Ecom para a VO
 1. Integração das notas fiscais do VO para o Ecom
-1. Integração das transições de status dos pedidos do VO para o Ecom e do Ecom para o VO
+1. Integração das transições de status dos pedidos entre os sistemas
 1. Integração da etiqueta de transporte do Ecom (TMS) para a VO
 1. Cancelamento de pedidos
 
@@ -121,7 +121,7 @@ Existem duas formas de obter o doc fiscal. O primeiro é obter os dados da nota 
 
 Como os pedidos colocados no ERP, quando alterados, operam no sistema de webhooks, é possível criar um listener de pedidos e assim que uma nota fiscal for associada ao pedido, o atributo "notasFiscais" do corpo do pedido retornado informará o ID na nota fiscal associada e com esse ID é possível coletar os dados da nota pelos dois endpoints anteriores. Como ao salvar um novo pedido foi informado o número do pedido no ecom dentro do atributo "numeroPedidoCliente", é possível filtrar apenas os pedidos relevantes no fluxo de ecom.
 
-## 6 - Integração das transições de status dos pedidos do VO para o Ecom e do Ecom para o VO
+## 6 - Integração das transições de status dos pedidos entre os sistemas
 
 Um pedido no VO pode ter seu status constantemente alterado, com base na posição do pedido dentro do workflow de pedidos de ecommerce. Da mesma forma, algumas mudanças de status no ecom podem ser informadas em pedidos já colocados no ERP. Para isso, utilize o endpoint [POST Pedidos alterar status](https://github.com/Varejonline/api/wiki/POST-pedidos-alterar-status) para alterar o status de um pedido já integrado no ERP ou ao obter um webhook de alteração de pedidos do ERP, analise o atributo "statusVenda" do corpo do pedido lido para atualizar o status do pedido no ECOM
 
