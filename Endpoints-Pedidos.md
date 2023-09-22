@@ -13,6 +13,8 @@
 
 ## Integração de pedidos de ecommerce
 
+Documentação completa: [Roteiro de integração com Ecom](https://github.com/Varejonline/api/wiki/Roteiro-de-integra%C3%A7%C3%A3o-com-Ecom)
+
 Caro parceiro, para realizar a integração de pedidos de ecom, algumas recomendações são indicadas. Separamos esse tópico para auxiliar na orientação desses itens.
 
 **Ponto 1:** Para facilitar o rastreio do usuário e o controle na integração, sugerimos a utilização do atributo **numeroPedidoCliente**, onde o integrador deve informar o nr do pedido no ecommerce. Com isso, facilmente o usuário consegue encontrar o pedido no sistema e a integração, antes de tentar uma retransmissão de pedido por falha de comunicação, pode consultar no [GET Pedidos](https://github.com/Varejonline/api/wiki/GET-pedidos) se o pedido com o respectivo já existe ou não no sistema.
