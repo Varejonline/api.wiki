@@ -145,6 +145,7 @@ Operacional
 
 ### Dicas Gerais
 
+ * [Integração com Ecom](https://github.com/Varejonline/api/wiki/Roteiro-de-integra%C3%A7%C3%A3o-com-Ecom)
  * [Coleta de Alterações](/Varejonline/api/wiki/Filtro-de-Data-Alteração)
  * [Paginação de Resultados](/Varejonline/api/wiki/Paginação-de-resultados)
  * [Obter Pagamento de Vendas](/Varejonline/api/wiki/Capturar-Pagamento-de-Vendas)
