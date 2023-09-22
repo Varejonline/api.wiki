@@ -40,7 +40,7 @@ Sucesso HTTP 201 CREATED:
 
 Retorna um JSON com informações do resultado da operação realizada, contendo:
 
-* **idRecurso:** ID da reserva gerado.
+* **idRecurso:** ID do voucher gerado.
 * **codigoMensagem:** Código de identificação da operação realizada. [veja a lista de Códigos](https://github.com/Varejonline/api/wiki/Retorno-API)
 * **mensagem:** Mensagem da operação realizada
 
@@ -50,12 +50,12 @@ Requisição inválida:
 
 ### Exemplo
 
-> POST https://integrador.varejonline.com.br/apps/api/vouchers/omnichannel/reserva
+> POST https://integrador.varejonline.com.br/apps/api/vouchers
 
 'Content-Type'='application/json'
 ```javascript
 {
-    "valor": 29,90,
+    "valor": 29.90,
     "promocional": {
         "codigo": "SUMMER-X5665ZY"
     },
