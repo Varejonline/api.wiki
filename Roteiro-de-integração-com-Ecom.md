@@ -11,6 +11,7 @@ Preparamos um roteiro para direcionamento da construção de integrações com p
 1. Integração das notas fiscais do VO para o Ecom
 1. Integração das transições de status dos pedidos do VO para o Ecom e do Ecom para o VO
 1. Integração da etiqueta de transporte do Ecom (TMS) para a VO
+1. Cancelamento de pedidos
 
 ## 1 - Integração dos produtos VO para Ecom
 
@@ -127,3 +128,7 @@ Um pedido no VO pode ter seu status constantemente alterado, com base na posiç�
 ## 7 - Integração da etiqueta de transporte do Ecom (TMS) para a VO
 
 Caso sua integração tenha o recurso de integração da etiqueta de transporte, é possível informar a URL para impressão da etiqueta por meio do endpoint [POST Pedido atribuir etiqueta](https://github.com/Varejonline/api/wiki/POST-pedidos-atribuir-url-etiqueta). Dessa forma, ao detalhar um pedido no VO com a etiqueta vinculada, o usuário pode clicar no link que levará para a impressão da etiqueta de transporte daquele pedido.
+
+## 8 - Cancelamento de pedidos
+
+Para cancelar pedidos dentro do prazo de cancelamento legal, utilize o endpoint [POST Cancelar pedidos](https://github.com/Varejonline/api/wiki/POST-pedidos-cancelar)
