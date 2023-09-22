@@ -78,3 +78,28 @@ Uma vez confirmado o pagamento no ecom, faça a deleção do orçamento pelo end
 
 Uma boa prática ao colocar o orçamento e o pedido é utilizar o atributo "numeroPedidoCliente" nos dois endpoints. Utilize esse campo para informar o número do pedido no ecommerce. Dessa forma, antes de realizar o POST, pode ser realizado um GET com o parâmetro de consulta "numeroPedidoCliente" para checar se o pedido já foi previamente integrado, impedindo a integração em duplicidade.
 
+No POST do pedido, algumas opções são relevantes e precisam ser observadas. 
+
+### Emissão automática da nota fiscal
+
+Caso todos os dados necessários para emissão da nota fiscal estejam presentes no pedido colocado no ERP, é possível solicitar a emissão automática da nota fiscal informando true no atributo "emitirNotaFiscal". Isso fará com que assim que o pedido for salvo, o sistema já emita a nota fiscal e efetue uma consulta de status depois de alguns segundos. Dessa forma, todo o fluxo de emissão da nota é automatizado.
+
+### Dados adicionais de controle nos pedidos
+
+Ao colocar um pedido no ERP é possível informar alguns campos úteis para o gestor controlar suas vendas no ecom, como:
+
+* origem: origem da venda (ECOMMERCE ou MARKETPLACE)
+* tipo: tipo da venda (NORMAL, SHIP_FROM_STORE, CLICK_COLLECT)
+* intermediador: intermediador da venda (informar id ou documento)
+
+Essas informações vão auxiliar a loja nos processos seguintes de preparação, separação e envio das mercadorias.
+
+O endpoint também conta com o campo "enderecoEntrega", para casos de vendas onde o endereço do comprador (Informado no endpoint de cadastro e atualização do Terceiro) é diferente do endereço de entrega das mercadorias.
+
+### Pedidos que são presentes para terceiros
+
+Ao gravar um pedido que será um presente para uma pessoa diferente do comprador, é possível marcar o atributo "emitirNotaFiscalPresente". Dessa forma será possível emitir a nota fiscal de presente para entrega para o destinário final.
+
+### Comunicação de notas por email
+
+Caso o ecom já envie as notas fiscais para o email dos clientes, pode ser desejável evitar que o VarejOnline também envie a mesma nota. Isso pode ser feito informando false no atributo "enviarEmailNota" no post do pedido.
