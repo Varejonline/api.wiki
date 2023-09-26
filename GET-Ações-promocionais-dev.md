@@ -16,8 +16,8 @@
 * **localizador:** (String)
 * **vigenciaInicio:** deve ser usado junto com vigenciaFim (String dd-mm-yyyy ou dd/mm/yyyy)
 * **vigenciaFim:** (String dd-mm-yyyy ou dd/mm/yyyy)
-* **ativa:** (Boolean)
-* **excluida:** (Boolean)
+* **ativa:** true: ativas, false: inativas, null: todas (Boolean)
+* **excluida:** true: excluídas, false: não excluídas, null: todas  (Boolean)
 * **modalidades:** QUANTIDADE, VALOR ou COMBINACAO. separados por vírgula (List String)
 * **objetivos:** [objetivos](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-objetivos) separados por vírgula (List String)
 
