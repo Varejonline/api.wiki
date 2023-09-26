@@ -17,6 +17,8 @@
 * **vigenciaInicio:** deve ser usado junto com vigenciaFim
 * **vigenciaFim:** 
 * **modalidades:** QUANTIDADE, VALOR, COMBINACAO Lista
+* **ativa:** Boolean
+* **excluida:** Boolean
 * **objetivos:** [objetivos](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-objetivos) Lista
 
 
@@ -31,6 +33,7 @@ Neste exemplo, a ação tem como alvo combinações de categorias de produtos, c
     "id": 281,
     "descricao": "Exemplo combinação de itens com estrutura mercadológica",
     "ativa": true,
+    "excluida": false,
     "considerarTodoEstoque": false,
     "integraRedeFranquia": false,
     "vigenciaInicial": "02-10-2023",
