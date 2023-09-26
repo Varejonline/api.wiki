@@ -30,6 +30,16 @@ Neste exemplo, a ação tem como alvo combinações de categorias de produtos, c
 {
     "id": 281,
     "descricao": "Exemplo combinação de itens com estrutura mercadológica",
+    "ativa": true,
+    "considerarTodoEstoque": false,
+    "integraRedeFranquia": false,
+    "vigenciaInicial": "02-10-2023",
+    "motivoDesconto": "exemplo desconto",
+    "vigenciaFinal": "02-11-2023",
+    "dataAlteracao": "26-09-2023 09:47:58",
+    "dataCriacao": "26-09-2023 09:39:01",
+    "localizador": "exemplo localizador",
+    "objetivo": "BAIXAR_EXCESSO_ESTOQUE",
     "entidades": [
         {
             "id": 3,
@@ -42,12 +52,6 @@ Neste exemplo, a ação tem como alvo combinações de categorias de produtos, c
             "documento": "00.000.000/0000-02"
         }
     ],
-    "ativa": true,
-    "considerarTodoEstoque": false,
-    "integraRedeFranquia": false,
-    "vigenciaInicial": "01-09-2023",
-    "motivoDesconto": "exemplo desconto",
-    "vigenciaFinal": "02-09-2023",
     "combinacoes": [
         {
             "combinacaoEstruturas": [
@@ -109,9 +113,7 @@ Neste exemplo, a ação tem como alvo combinações de categorias de produtos, c
             "usoUnicoCliente": false,
             "utilizarAtivador": false
         }
-    },
-    "localizador": "exemplo localizador",
-    "objetivo": "BAIXAR_EXCESSO_ESTOQUE"
+    }
 }
 ```
 
