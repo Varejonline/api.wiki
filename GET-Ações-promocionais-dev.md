@@ -18,8 +18,8 @@
 * **vigenciaFim:** (String dd-mm-yyyy ou dd/mm/yyyy)
 * **ativa:** (Boolean)
 * **excluida:** (Boolean)
-* **modalidades:** QUANTIDADE, VALOR, COMBINACAO (List String)
-* **objetivos:** [objetivos](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-objetivos) (List String)
+* **modalidades:** QUANTIDADE, VALOR ou COMBINACAO. separados por vírgula (List String)
+* **objetivos:** [objetivos](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-objetivos) separados por vírgula (List String)
 
 
 ### Exemplo
