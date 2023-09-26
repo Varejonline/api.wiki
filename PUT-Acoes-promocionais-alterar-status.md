@@ -23,6 +23,6 @@ Requisição inválida:
 * HTTP STATUS 400 – BAD REQUEST
 * Body: mensagem de erro
 
-Status atual da ação é igual ao novo status da requisição: 
+Status atual da Ação Promocional é igual ao novo status da requisição: 
 * HTTP STATUS 409 – CONFLICT
 * Body: mensagem de erro
