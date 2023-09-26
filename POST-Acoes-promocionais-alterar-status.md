@@ -8,7 +8,7 @@
 
 Envie um JSON no corpo da requisição, contendo:
 
-* **ativa:** novo status para a Ação Promocional. (boolean) (obrigatório)
+* **ativa:** novo status para a Ação Promocional. (boolean)
 
 ### Retorno
 
