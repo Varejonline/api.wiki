@@ -13,7 +13,6 @@ Envie um JSON no corpo da requisição, contendo:
 * **considerarTodoEstoque:**  (boolean) _(opcional, padrão: false)_
 * **entidades:**  Lista de objetos complexos das entidades que farão parte da ação _(obrigatório)_
   * **id:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (Long) _(obrigatório)_
-* **ativa :** (boolean)  _(opcional, padrão: true)_
 * **motivoDesconto:** (string) _(opcional)_
 * **franquias:**  (Lista de objetos complexos) _(opcional)_
   *   **id:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) _(opcional)_
