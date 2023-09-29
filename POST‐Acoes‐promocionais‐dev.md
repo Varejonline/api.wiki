@@ -84,6 +84,14 @@ Neste exemplo, a ação tem como alvo combinações de categorias de produtos, c
     "vigenciaInicial": "01-09-2023",
     "motivoDesconto": "exemplo desconto",
     "vigenciaFinal": "02-09-2023",
+    "franquias": [
+        {
+            "id": 111
+        },
+        {
+            "documento": "00.000.000/0000-03"
+        },
+    ],
     "combinacoes": [
         {
             "combinacaoEstruturas": [
