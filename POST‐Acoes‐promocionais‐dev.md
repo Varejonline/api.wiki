@@ -80,7 +80,6 @@ Neste exemplo, a ação tem como alvo combinações de categorias de produtos, c
     ],
     "ativa": true,
     "considerarTodoEstoque": false,
-    "integraRedeFranquia": false,
     "vigenciaInicial": "01-09-2023",
     "motivoDesconto": "exemplo desconto",
     "vigenciaFinal": "02-09-2023",
