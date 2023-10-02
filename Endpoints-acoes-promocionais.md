@@ -1,0 +1,5 @@
+## [GET pedidos](/Varejonline/api/wiki/GET-acoes-promocionais)
+## [GET pedidos](/Varejonline/api/wiki/POST-acoes-promocionais)
+## [GET pedidos](/Varejonline/api/wiki/PUT-acoes-promocionais-alterar-status)
+## [GET pedidos](/Varejonline/api/wiki/PUT-acoes-promocionais)
+## [GET pedidos](/Varejonline/api/wiki/DELETE-acoes-promocionais)
