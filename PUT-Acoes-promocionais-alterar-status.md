@@ -4,7 +4,7 @@
 
 ### Parâmetros
 
-* **id:** ID da [Ação promocional](https://github.com/Varejonline/api/wiki/GET-ações-promocionais-dev) para alteração de status (Long - Path Param)
+* **id:** ID da [Ação promocional](https://github.com/Varejonline/api/wiki/GET-Acoes-promocionais) para alteração de status (Long - Path Param)
 
 Envie um JSON no corpo da requisição, contendo:
 
