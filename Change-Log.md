@@ -1,6 +1,14 @@
 Veja abaixo as últimas alteração da API:
 
+# 03/10/2023
+## [POST Voucher](/Varejonline/api/wiki/POST-Voucher)
+### Novo endpoint para criação de voucher
 
+## [PUT Voucher](/Varejonline/api/wiki/PUT-Voucher)
+### Novo endpoint para edição de voucher
+
+## [DELETE Voucher](/Varejonline/api/wiki/DELETE-Voucher)
+### Novo endpoint para exclusão de voucher
 
 # 22/09/2023
 ## [Integração ecom](https://github.com/Varejonline/api/wiki/Roteiro-de-integra%C3%A7%C3%A3o-com-Ecom)
