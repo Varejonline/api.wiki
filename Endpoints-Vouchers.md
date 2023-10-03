@@ -21,11 +21,16 @@ Para manutenção de vouchers, são disponibilizados alguns endpoints. Cada endp
 <br />
 
 
-# APIs para reserva e consumo
+# APIs para reserva
 
 ## [POST Reserva de voucher](https://github.com/Varejonline/api/wiki/POST-Reserva-de-voucher) - Reservar um voucher
 
 ## [DELETE Reserva de voucher](https://github.com/Varejonline/api/wiki/DELETE-Cancelar-reserva-de-voucher) - Cancelar uma reserva de voucher criada anteriormente
+
+<br />
+<br />
+
+# APIs para consumo
 
 ## [POST Consumo de voucher](https://github.com/Varejonline/api/wiki/POST-Consumo-de-voucher) - Registar o consumo do voucher
 
