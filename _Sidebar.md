@@ -25,12 +25,7 @@ Administrativo
 Comercial
 
  * [GET comissao](/Varejonline/api/wiki/GET-comissao)
- * [GET Vouchers](/Varejonline/api/wiki/GET-vouchers)
- * [POST Reserva de voucher](/Varejonline/api/wiki/POST-Reserva-de-voucher)
- * [DELETE Cancelar reserva de voucher](/Varejonline/api/wiki/DELETE-Cancelar-reserva-de-voucher)
- * [POST Consumo de voucher](/Varejonline/api/wiki/POST-Consumo-de-voucher)
- * [DELETE Cancelar consumo de voucher](/Varejonline/api/wiki/DELETE-Cancelar-consumo-de-voucher)
- * [GET Consultar vouchers](/Varejonline/api/wiki/GET-Consultar-vouchers)
+ * [ENDPOINTS Vouchers](/Varejonline/api/wiki/Endpoints-Vouchers)
  * [ENDPOINTS Representantes](/Varejonline/api/wiki/Endpoints-Representantes)
 
 Compras
