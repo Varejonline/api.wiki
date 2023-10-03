@@ -12,7 +12,8 @@ Para manutenção de vouchers, são disponibilizados alguns endpoints. Cada endp
 
 ## [DELETE Voucher](https://github.com/Varejonline/api/wiki/DELETE-Voucher) - Deletar um voucher criado anteriormente
 
-
+#
+#
 
 # APIs para reserva e consumo
 
