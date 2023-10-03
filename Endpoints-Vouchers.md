@@ -1,6 +1,10 @@
 # Funcionamento dos Endpoints
 
-Para manutenção de vouchers, são disponibilizados alguns endpoints. Cada endpoint possui particularidades e funções específicas:
+Para manutenção de vouchers, são disponibilizados alguns endpoints. Cada endpoint possui particularidades e funções específicas.
+
+> Observação: Existem dois tipos de vouchers (Promocionais ou Nominais), no objeto de criação e edição existem duas propriedades com os respectivos nomes, nunca pode ser enviado um voucher com ambos os tipos preenchidos, do contrário o request será recusado.
+
+<br />
 
 # APIs para manutenção do cadastro do voucher
 
@@ -12,8 +16,10 @@ Para manutenção de vouchers, são disponibilizados alguns endpoints. Cada endp
 
 ## [DELETE Voucher](https://github.com/Varejonline/api/wiki/DELETE-Voucher) - Deletar um voucher criado anteriormente
 
-#
-#
+
+<br />
+<br />
+
 
 # APIs para reserva e consumo
 
