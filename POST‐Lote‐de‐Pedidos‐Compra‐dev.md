@@ -9,7 +9,7 @@ Este endpoint tem como intuito a recepção de uma lista com múltiplos pedidos 
 Envie um JSON no corpo da requisição, contendo:
 
 * **codigo:** código gerencial para o lote (não obrigatório, único) (string)
-* **pedidos:** lista de pedidos com as mesmas propriedades do [POST-Pedidos](https://github.com/Varejonline/api/wiki/POST-pedidos-compra)
+* **pedidos:** lista de pedidos com as mesmas propriedades do [POST-Pedidos-compra](https://github.com/Varejonline/api/wiki/POST-pedidos-compra)
 
 ### Retorno
 
