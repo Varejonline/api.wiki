@@ -9,8 +9,8 @@ Este endpoint tem como intuito a recepção de uma lista com múltiplos pedidos 
 Envie um JSON no corpo da requisição, contendo:
 
 * **codigo:** código gerencial para o lote (não obrigatório, único) (string)
-* **pedidos:** lista de pedidos com as mesmas propriedades do [POST-Pedidos-compra](https://github.com/Varejonline/api/wiki/POST-pedidos-compra)
-
+* **pedidosCompra:** lista de pedidos com as mesmas propriedades do [POST-Pedidos-compra](https://github.com/Varejonline/api/wiki/POST-pedidos-compra)
+* **validarPedidosAntesDoProcessamento:** caso true: executa a validação de cada pedido de compra e, em caso de erro, o processamento não é executado. É retornado uma string com a descrição de cada erro. Caso false: O processamento dos pedidos é iniciado. Em caso de erros, o processamento dos pedidos seguintes não é interrompido. Após o processamento, a mensagem de erro poderá ser visualizada no [GET Lote de pedidos de compra](https://github.com/Varejonline/api/wiki/GET-Lote-de-Pedidos) _(opcional, padrão: false)_
 ### Retorno
 
 Sucesso HTTP 201 CREATED:
@@ -19,11 +19,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 
 * **idRecurso:** id do lote gerado.
 * **codigoMensagem:** Código de identificação da operação realizada. [veja a lista de Códigos](https://github.com/Varejonline/api/wiki/Retorno-API)
-* **mensagem:** Mensagem da operação realizada
 
-Requisição inválida: 
-* HTTP STATUS 400 – BAD REQUEST
-* Body: mensagem de erro
 
 ### Exemplo
 
@@ -33,7 +29,7 @@ Requisição inválida:
 ```javascript
 {
  "codigo": "PRS-152-Z",
- "pedidos": [
+ "pedidosCompra": [
   {
      "dataCompra":"07-05-2021",
      "dataLimiteEntrega":"07-07-2021",
@@ -75,5 +71,21 @@ Requisição inválida:
      "dataPrevisaoEntrega":"07-06-2021"
   }
  ]
+}
+```
+
+### Exemplo de retorno com erros ao usar a propriedade validarPedidosAntesDoProcessamento:
+
+Requisição inválida: 
+* HTTP STATUS 400 – BAD REQUEST
+
+'Content-Type'='application/json'
+```javascript
+{
+   "mensagem": "pedidosCompra[0]: Pedido sem fornecedor.\r\npedidosCompra[1]: Pedido sem data de compra.",
+   "detalhes": "",
+   "codigoMensagem": 1,
+   "idRecurso": "0"
+
 }
 ```
