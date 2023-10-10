@@ -1,7 +1,6 @@
 Endpoint para obter um lote gerado pelo [POST de Lote de pedidos de compra](https://github.com/Varejonline/api/wiki/POST-Lote-de-Pedidos-Compra)
 
 ### URLs
-> Busca pelo ID retornado no [POST de Lote de pedidos de compra](https://github.com/Varejonline/api/wiki/POST-Lote-de-Pedidos-Compra)
 
 > GET https://integrador.varejonline.com.br/apps/api/pedidos-compra/lotes
 
