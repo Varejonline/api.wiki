@@ -35,7 +35,8 @@
 * **dataCriacao:** data em que o produto foi criado no sistema, no formato dd-mm-aaaa hh:mi:ss (string)
 * **cnpjFornecedores:** Lista com o CNPJ dos fornecedores associados ao produto (String[]).
 * **idFabricante:** lista com os id dos terceiros que fabrica o produto, se existir (long)
-* **descricao:** descrição do produto, contendo nome e sigla da unidade (string)
+* **descricao:** descrição do produto (string)
+* **descricaoSimplificada:** descrição simplificada do produto (string)
 * **especificacao:** especificação do produto (string)
 * **peso:** peso do produto (decimal)
 * **altura:** altura do produto (decimal)
