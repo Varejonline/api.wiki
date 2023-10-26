@@ -46,6 +46,7 @@
 * **modeloDocumentoFiscal:** [modelo](https://github.com/Varejonline/api/wiki/Modelos-de-Notas-Fiscais) do documento.
 * **chave:** Chave de acesso do documento fiscal (string).
 * **protocolo:** Protocolo de processamento do documento fiscal (string).
+* **naturezaOperacao:** Texto do campo natureza da operação na nota fiscal (String).
 * **dataAutorizacao:** Data da autorização do documento fiscal (dd-MM-yyyy).
 * **horaAutorizacao:** Hora da autorização do documento fiscal (HH:mm:ss).
 * **serie:** número de série associado com o documento da nota fiscal de mercadoria. (string)
