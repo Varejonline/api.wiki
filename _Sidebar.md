@@ -136,7 +136,7 @@ Operacional
  * [PUT unidades](/Varejonline/api/wiki/PUT-unidades)
  * [POST transferencia](/Varejonline/api/wiki/POST-Transferencia)
  * [GET atributos de produto](/Varejonline/api/wiki/GET-atributos-de-produtos)
-
+ * [ENDPOINTS ações promocionais](/Varejonline/api/wiki/Endpoints-acoes-promocionais)
 
 ### Dicas Gerais
 
