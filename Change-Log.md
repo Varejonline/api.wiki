@@ -1,5 +1,12 @@
 Veja abaixo as últimas alteração da API:
 
+# 31/10/2023
+## [ENDPOINTS acoes promocionais](/Varejonline/api/wiki/Endpoints-acoes-promocionais)
+### Novas rotas para obtenção, edição e criação de ações promocionais.
+
+## [GET devoluções](/Varejonline/api/wiki/GET-devolucoes)
+### Novo parâmetro carregarImpostosNota, que quando true irá carregar os valores de impostos da nfe vinculada.
+
 # 03/10/2023
 ## [POST Voucher](/Varejonline/api/wiki/POST-Voucher)
 ### Novo endpoint para criação de voucher
