@@ -13,6 +13,7 @@
 * **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas) Data da Entrada Associada ([Vide Observações](https://github.com/Varejonline/api/wiki/GET-devolucoes#observações-importantes))
 * **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas) Data da Entrada Associada ([Vide Observações](https://github.com/Varejonline/api/wiki/GET-devolucoes#observações-importantes))
 * **produto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) devolvido (long)
+* **carregarImpostosNota:** indica se os impostos devem ser carregados no pedidos a partir da nota fiscal vinculada (boolean)
 
 ### Retorno
 
@@ -41,6 +42,11 @@
     * **valor:** valor devolvido do produto (decimal)
     * **idPedidoOrigem:** id do pedido de venda do item que foi devolvido (long)
     * **idSaidaMercadoria:** id do item vendido (Id do item na [saída](https://github.com/Varejonline/api/wiki/GET-Saidas))
+    * **valorPIS:** valor do PIS aplicado ao item (decimal)
+    * **valorICMS:** valor do ICMS aplicado ao item (decimal)
+    * **valorCOFINS:** valor do CONFINS aplicado ao item (decimal)
+    * **valorICMSST:** valor do ICMS ST aplicado ao item (decimal)
+    * **valorIPI:** valor do IPI aplicado ao item (decimal)
 
 ### Observações Importantes
 
