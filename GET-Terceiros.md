@@ -95,6 +95,13 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
         * **id:** id do campo customizado (long)
         * **value:** valor do campo customizado (object - varia conforme tipagem do campo)
         * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string)
+* **marcas:** lista de marcas do terceiro, contendo:
+  * **autorizaReceberSms:** limite de crédito total (long)
+  * **autorizaReceberEmail:** limite de crédito total (long)
+  * **autorizaReceberWhatsapp:** limite de crédito total (long)
+  * **marca:** informações da marca
+    * **id:** id da marca (long)
+    * **nome:** nome da marca (long)
 
 ### Exemplo
 
@@ -145,7 +152,27 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
       "classes":[
          "PRESTADOR_SERVICO"
       ],
-      "categoria":"PADRÃO"
+      "categoria":"PADRÃO",
+      "marcas": [
+        {
+            "autorizaReceberSms": false,
+            "autorizaReceberEmail": false,
+            "autorizaReceberWhatsapp": true,
+            "marca": {
+                "id": 283,
+                "nome": "TESTE"
+            }
+        },
+        {
+            "autorizaReceberSms": true,
+            "autorizaReceberEmail": false,
+            "autorizaReceberWhatsapp": false,
+            "marca": {
+                "id": 0,
+                "nome": "SEM MARCA"
+            }
+        }
+      ]
    },
    {
       "id":2,
