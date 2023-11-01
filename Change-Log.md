@@ -10,9 +10,9 @@ Veja abaixo as últimas alteração da API:
 ## [GET marcas](/Varejonline/api/wiki/GET-marcas)
 ### API para obtenção de marcas.
 
-## [GET marcas](/Varejonline/api/wiki/GET-terceiros)
-## [GET marcas](/Varejonline/api/wiki/POST-terceiros)
-## [GET marcas](/Varejonline/api/wiki/PUT-terceiros)
+## [GET terceiros](/Varejonline/api/wiki/GET-terceiros)
+## [POST terceiros](/Varejonline/api/wiki/POST-terceiros)
+## [PUT terceiros](/Varejonline/api/wiki/PUT-terceiros)
 ### Leitura e escrita de marcas de terceiros
 
 # 03/10/2023
