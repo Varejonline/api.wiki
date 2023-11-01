@@ -21,6 +21,7 @@ Administrativo
  * [GET classificacoes-clientes](/Varejonline/api/wiki/GET-classificacoes-clientes)
  * [ENDPOINTS Usuários](/Varejonline/api/wiki/Endpoints-Usuarios)
  * [GET permissao-usuario](/Varejonline/api/wiki/GET-permissao-usuario)
+ * [GET marcas](/Varejonline/api/wiki/GET-marcas)
 
 Comercial
 
