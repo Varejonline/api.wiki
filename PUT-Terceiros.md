@@ -65,6 +65,13 @@ Envie um JSON no corpo da requisição, contendo:
         * **id:** id do campo customizado (long)
         * **value:** valor do campo customizado (object - varia conforme tipagem do campo)
         * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string)
+* **marcas:** lista de marcas do terceiro, contendo:
+  * **autorizaReceberSms:** limite de crédito total (long)
+  * **autorizaReceberEmail:** limite de crédito total (long)
+  * **autorizaReceberWhatsapp:** limite de crédito total (long)
+  * **marca:** informações da marca
+    * **id:** id da marca (long)
+    * **nome:** nome da marca (long)
 
 _Sucesso:_
 * HTTP STATUS 201 – CREATED
@@ -147,6 +154,26 @@ _Requisição inválida:_
    ],
    "categoria": "CLIENTES VIP",
    "autorizaReceberEmail": false,
-   "autorizaReceberSms": true
+   "autorizaReceberSms": true,
+   "marcas": [
+        {
+            "autorizaReceberSms": false,
+            "autorizaReceberEmail": false,
+            "autorizaReceberWhatsapp": true,
+            "marca": {
+                "id": 283,
+                "nome": "TESTE"
+            }
+        },
+        {
+            "autorizaReceberSms": true,
+            "autorizaReceberEmail": false,
+            "autorizaReceberWhatsapp": false,
+            "marca": {
+                "id": 0,
+                "nome": "SEM MARCA"
+            }
+        }
+   ]
 }
 ```
