@@ -37,6 +37,8 @@
    * **id:** id do grupo de entidades (long)
    * **ativo:** indica se o grupo está ativo (boolean)
    * **nome:** nome do grupo de entidades (string)
+* **marcaId: Id da Marca vinculada a entidade (Integer)
+
 
 ### Exemplo
 
