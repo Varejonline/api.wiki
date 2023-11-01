@@ -7,6 +7,14 @@ Veja abaixo as últimas alteração da API:
 ## [GET devoluções](/Varejonline/api/wiki/GET-devolucoes)
 ### Novo parâmetro carregarImpostosNota, que quando true irá carregar os valores de impostos da nfe vinculada.
 
+## [GET marcas](/Varejonline/api/wiki/GET-marcas)
+### API para obtenção de marcas.
+
+## [GET marcas](/Varejonline/api/wiki/GET-terceiros)
+## [GET marcas](/Varejonline/api/wiki/POST-terceiros)
+## [GET marcas](/Varejonline/api/wiki/PUT-terceiros)
+### Leitura e escrita de marcas de terceiros
+
 # 03/10/2023
 ## [POST Voucher](/Varejonline/api/wiki/POST-Voucher)
 ### Novo endpoint para criação de voucher
