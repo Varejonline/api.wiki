@@ -191,6 +191,7 @@ Estrutura comum para tributos:
             "sequencia":1,
             "valorTotal":14000,
             "valorDesconto":0,
+            "valorIpiDevolvido":0,
             "icms":{
                "base":14000,
                "valor":2520,
