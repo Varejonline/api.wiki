@@ -83,6 +83,7 @@
    * **valorSeguro:** valor de seguro do item (decimal)
    * **valorTotal:** valor total do item (decimal)
    * **valorDesconto:** valor do desconto do item (decimal)
+   * **valorIpiDevolvido:** valor do ipi devolvido (decimal)
    * **icms:** dados do ICMS aplicado ao item (segue a estrutura comum abaixo)
    * **cofins:** dados do COFINS aplicado ao item (segue a estrutura comum abaixo)
    * **pis:** dados do PIS aplicado ao item (segue a estrutura comum abaixo)
