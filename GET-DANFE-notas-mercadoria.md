@@ -1,5 +1,7 @@
-### URL
+> ### ATENÇÃO: 
+> Nunca deve-ser exposta a url de nossa api para consulta de danfe dentro de ecommerces ou marketplaces, caso a api seja utilizada para essa finalidade, o DANFE deve ser baixado, hospedado em algum local publico e então divulgado a url pública dessa hospedagem, do contrário o TOKEN de acesso a base ficará visível à terceiros.
 
+### URL
 Para obter o DANFE em pdf de uma nota fiscal autorizado:
 > GET https://integrador.varejonline.com.br/apps/api/notas-mercadoria/danfe/:id
 
