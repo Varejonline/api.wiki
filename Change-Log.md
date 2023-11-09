@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
+# 09/11/2023
+## [GET DANFE notas mercadoria](/Varejonline/api/wiki/GET-DANFE-notas-mercadoria)
+### Nova rota para obtenção do danfe da nfe.
+
 # 31/10/2023
 ## [ENDPOINTS acoes promocionais](/Varejonline/api/wiki/Endpoints-acoes-promocionais)
 ### Novas rotas para obtenção, edição e criação de ações promocionais.
