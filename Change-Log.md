@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
+# 21/11/2023
+## [GET Pedidos](/Varejonline/api/wiki/GET-pedidos)
+### Novo filtra para buscar pedidos pelo statusVenda.
+
 # 09/11/2023
 ## [GET DANFE notas mercadoria](/Varejonline/api/wiki/GET-DANFE-notas-mercadoria)
 ### Nova rota para obtenção do danfe da nfe.
