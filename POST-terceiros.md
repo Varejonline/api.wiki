@@ -19,31 +19,32 @@ Envie um JSON no corpo da requisição, contendo:
 * **ativo:** indica se o terceiro está ativo ou não (boolean) _(opcional, padrão: true)_
 * **entidadeCadastro:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) de cadastro do terceiro (long) _(opcional)_
 * **enderecos:** endereços do terceiro (Lista de objetos complexos) _(opcional)_
-   * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro)
-   * **logradouro:** nome do logradouro (string)
-   * **numero:** número do endereço (string)
-   * **bairro:** bairro do endereço (string)
-   * **complemento:** complemento do endereço (string)
-   * **cep:** CEP do endereço sem máscara (string) 
-   * **codigoIBGECidade:** código do IBGE da cidade (string) (Não incluir o atributo quando seu conteúdo for vazio)
-   * **uf:** sigla em caixa alta da UF do endereço (string)
-   * **tipoEndereco:** [Tipo do Endereço](https://github.com/Varejonline/api/wiki/Tipos-de-endereço) (string)
-   * **pais:** [País do Endereço](https://github.com/Varejonline/api/wiki/Paises) (string)
+   * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro) _(obrigatório)_
+   * **logradouro:** nome do logradouro (string) _(opcional)_
+   * **numero:** número do endereço (string) _(opcional)_
+   * **bairro:** bairro do endereço (string) _(obrigatório caso informado o codigoIBGECidade)_
+   * **complemento:** complemento do endereço (string) _(opcional)_
+   * **cep:** CEP do endereço sem máscara (string) _(obrigatório)_
+   * **codigoIBGECidade:** código do IBGE da cidade (string) (Não incluir o atributo quando seu conteúdo for vazio) _(opcional)_
+   * **pais:** [País do Endereço](https://github.com/Varejonline/api/wiki/Paises) (string) _(opcional, padrão: BRASIL)_
+   * **uf:** sigla em caixa alta da UF do endereço (string) (apenas para pais diferente do BRASIL) _(opcional)_
+   * **cidade:** nome da cidade (string) (apenas para pais diferente do BRASIL) _(opcional)_
+   * **tipoEndereco:** [Tipo do Endereço](https://github.com/Varejonline/api/wiki/Tipos-de-endereço) (string) _(opcional, padrão: ENDERECO_SEDE)_
 * **telefones:** telefones do terceiro (Lista de objetos complexos) _(opcional)_
-   * **ddd:** Código do DDD (string)
-   * **ddi:** Código do DDI (string)
-   * **numero:** Número do telefone (string)
-   * **ramal:** Número do ramal (string)
-   * **tipoTelefone:** CELULAR, RESIDENCIAL, COMERCIAL, RECADO (string)
+   * **ddd:** Código do DDD (string) _(obrigatório)_
+   * **ddi:** Código do DDI (string) _(obrigatório)_
+   * **numero:** Número do telefone (string) _(obrigatório)_
+   * **ramal:** Número do ramal (string) _(obrigatório)_
+   * **tipoTelefone:** CELULAR, RESIDENCIAL, COMERCIAL, RECADO (string) _(opcional)_
 * **classes:** lista de [classes](https://github.com/Varejonline/api/wiki/Classes-de-Terceiro) às quais o terceiro pertence _(opcional)_
 * **categoria:** Define a categorização do terceiro no Varejonline (string) _(opcional)_
 * **autorizaReceberEmail:** Opt-in do terceiro autorizando ou não a comunicação por email (boolean) _(opcional, padrão: false)_
 * **autorizaReceberSms:** Opt-in do terceiro autorizando ou não a comunicação por sms (boolean) _(opcional, padrão: false)_
-* **limiteCredito:** Define os valores de limite de crédito para o terceiro (objeto complexo)
-  * **valorTotal:** limite de crédito total (long)
-  * **valorMensal:** limite de crédito mensal (long)
-  * **valorRenda:** valor da renda do terceiro (long)
-* **camposCustomizados:** Define os valores da estrutura de [campos customizados](https://github.com/Varejonline/api/wiki/GET-Campos-Customizados) da base.
+* **limiteCredito:** Define os valores de limite de crédito para o terceiro (objeto complexo) _(opcional)_
+  * **valorTotal:** limite de crédito total (Decimal) _(opcional)_
+  * **valorMensal:** limite de crédito mensal (Decimal) _(opcional)_
+  * **valorRenda:** valor da renda do terceiro (Decimal) _(opcional)_
+* **camposCustomizados:** Define os valores da estrutura de [campos customizados](https://github.com/Varejonline/api/wiki/GET-Campos-Customizados) da base. _(opcional)_
   * **id:** id do terceiro associado aos valores informados (long)
   * **valoresPrimitivo:** valores dos campos customizados [primitivos](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados)
     * **id:** id do campo customizado (long)
