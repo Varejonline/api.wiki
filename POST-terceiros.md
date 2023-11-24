@@ -25,7 +25,7 @@ Envie um JSON no corpo da requisição, contendo:
    * **bairro:** bairro do endereço (string) _(obrigatório caso informado o codigoIBGECidade)_
    * **complemento:** complemento do endereço (string) _(opcional)_
    * **cep:** CEP do endereço sem máscara (string) _(obrigatório)_
-   * **codigoIBGECidade:** código do IBGE da cidade (string) (Não incluir o atributo quando seu conteúdo for vazio) _(opcional)_
+   * **codigoIBGECidade:** código do IBGE da cidade (long) _(opcional)_
    * **pais:** [País do Endereço](https://github.com/Varejonline/api/wiki/Paises) (string) _(opcional, padrão: BRASIL)_
    * **uf:** sigla em caixa alta da UF do endereço (string) (apenas para pais diferente do BRASIL) _(opcional)_
    * **cidade:** nome da cidade (string) (apenas para pais diferente do BRASIL) _(opcional)_
