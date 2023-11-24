@@ -7,18 +7,18 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 ### Parâmetros
 
 Envie um JSON no corpo da requisição, contendo:
-* **nome:** nome do terceiro (string) _(obrigatório)_
-* **nomeFantasia:** nome fantasia da empresa, utilizado apenas para pessoa jurídica (string) _(obrigatório)_
-* **padraoNome:** informar "NOME_FANTASIA" ou "RAZAO_SOCIAL" para indicar ao sistema qual nome convencionar na apresentação em tela (string)
-* **documento:** cpf ou cnpj do terceiro com/sem formatação (string) _(obrigatório)_
-* **emails:** lista de emails do terceiro (string)
-* **rg:** número do RG do terceiro. Apenas para terceiro com documento de Pessoa Física (string)
-* **tipoPessoa:** Define se a Pessoa é Física (PF), Jurídica (PJ), Física Estrangeiro (PF_ESTRANGEIRO) ou Jurídica Estrangeiro (PJ_ESTRANGEIRO)
-* **dataNascimento:** data de nascimento do terceiro quando Pessoa Física (dd-mm-aaaa)
-* **ie:** número da Inscrição Estadual do terceiro. Apenas para terceiro com documento de Pessoa Jurídica (string)
-* **ativo:** indica se o terceiro está ativo ou não (boolean) (caso não informado assume valor "true")
-* **entidadeCadastro:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) de cadastro do terceiro(long)
-* **enderecos:** lista de endereços do terceiro, contendo:
+* **nome:** nome do terceiro (considerado razão social para PJ) (string) _(obrigatório)_
+* **nomeFantasia:** nome fantasia da empresa (apenas para PJ) (string) _(obrigatório caso padraoNome NOME_FANTASIA)_
+* **padraoNome:** "NOME_FANTASIA" ou "RAZAO_SOCIAL". Indica ao sistema qual nome convencionar na apresentação em tela (apenas para PJ) (string) _(opcional, padrão: RAZAO_SOCIAL)_
+* **documento:** CPF ou CNPJ do terceiro com/sem formatação (string) _(obrigatório)_
+* **emails:** lista de emails do terceiro (string) _(opcional)_
+* **rg:** número do RG do terceiro. (Apenas PF) (string) _(opcional)_
+* **tipoPessoa:** Define se a Pessoa é Física (PF), Jurídica (PJ), Física Estrangeiro (PF_ESTRANGEIRO) ou Jurídica Estrangeiro (PJ_ESTRANGEIRO) _(opcional. Caso não informado, assume PF ou PJ de acordo com o documento informado)_
+* **dataNascimento:** data de nascimento do terceiro (apenas PF) (dd-mm-aaaa) _(opcional)_
+* **ie:** número da Inscrição Estadual do terceiro. (Apenas PJ) (string) _(opcional)_
+* **ativo:** indica se o terceiro está ativo ou não (boolean) _(opcional, padrão: true)_
+* **entidadeCadastro:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) de cadastro do terceiro (long) _(opcional)_
+* **enderecos:** endereços do terceiro (Lista de objetos complexos) _(opcional)_
    * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro)
    * **logradouro:** nome do logradouro (string)
    * **numero:** número do endereço (string)
@@ -27,19 +27,19 @@ Envie um JSON no corpo da requisição, contendo:
    * **cep:** CEP do endereço sem máscara (string) 
    * **codigoIBGECidade:** código do IBGE da cidade (string) (Não incluir o atributo quando seu conteúdo for vazio)
    * **uf:** sigla em caixa alta da UF do endereço (string)
-   * **tipoEndereco:** [Tipo do Endereço](https://github.com/Varejonline/api/wiki/Tipos-de-endereço) (string).
-   * **pais:** [País do Endereço](https://github.com/Varejonline/api/wiki/Paises) (string).
-* **telefones:** lista de telefones do terceiro, contendo:
+   * **tipoEndereco:** [Tipo do Endereço](https://github.com/Varejonline/api/wiki/Tipos-de-endereço) (string)
+   * **pais:** [País do Endereço](https://github.com/Varejonline/api/wiki/Paises) (string)
+* **telefones:** telefones do terceiro (Lista de objetos complexos) _(opcional)_
    * **ddd:** Código do DDD (string)
    * **ddi:** Código do DDI (string)
    * **numero:** Número do telefone (string)
    * **ramal:** Número do ramal (string)
    * **tipoTelefone:** CELULAR, RESIDENCIAL, COMERCIAL, RECADO (string)
-* **classes:** lista de [classes](https://github.com/Varejonline/api/wiki/Classes-de-Terceiro) às quais o terceiro pertence.
-* **categoria:** Define a categorização do terceiro no Varejonline (string)
-* **autorizaReceberEmail:** Opt-in do terceiro autorizando ou não a comunicação por email (boolean)
-* **autorizaReceberSms:** Opt-in do terceiro autorizando ou não a comunicação por sms (boolean)
-* **limiteCredito:** Define os valores de limite de crédito para o terceiro (objeto complexo).
+* **classes:** lista de [classes](https://github.com/Varejonline/api/wiki/Classes-de-Terceiro) às quais o terceiro pertence _(opcional)_
+* **categoria:** Define a categorização do terceiro no Varejonline (string) _(opcional)_
+* **autorizaReceberEmail:** Opt-in do terceiro autorizando ou não a comunicação por email (boolean) _(opcional, padrão: false)_
+* **autorizaReceberSms:** Opt-in do terceiro autorizando ou não a comunicação por sms (boolean) _(opcional, padrão: false)_
+* **limiteCredito:** Define os valores de limite de crédito para o terceiro (objeto complexo)
   * **valorTotal:** limite de crédito total (long)
   * **valorMensal:** limite de crédito mensal (long)
   * **valorRenda:** valor da renda do terceiro (long)
@@ -67,13 +67,13 @@ Envie um JSON no corpo da requisição, contendo:
         * **id:** id do campo customizado (long)
         * **value:** valor do campo customizado (object - varia conforme tipagem do campo)
         * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string)
-* **marcas:** lista de marcas do terceiro, contendo:
-  * **autorizaReceberSms:** limite de crédito total (long)
-  * **autorizaReceberEmail:** limite de crédito total (long)
-  * **autorizaReceberWhatsapp:** limite de crédito total (long)
+* **marcas:** lista de marcas do terceiro, contendo: _(opcional)_
+  * **autorizaReceberSms:** (boolean) _(opcional, padrão: false)_
+  * **autorizaReceberEmail:** (boolean) _(opcional, padrão: false)_
+  * **autorizaReceberWhatsapp:** (boolean) _(opcional, padrão: false)_
   * **marca:** informações da marca
     * **id:** id da marca (long)
-    * **nome:** nome da marca (long)
+    * **nome:** nome da marca (string)
 
 ### Exemplo de retorno:
 
