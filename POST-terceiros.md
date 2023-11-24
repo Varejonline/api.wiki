@@ -14,7 +14,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **emails:** lista de emails do terceiro (string) _(opcional)_
 * **rg:** número do RG do terceiro. (Apenas PF) (string) _(opcional)_
 * **tipoPessoa:** Define se a Pessoa é Física (PF), Jurídica (PJ), Física Estrangeiro (PF_ESTRANGEIRO) ou Jurídica Estrangeiro (PJ_ESTRANGEIRO) _(opcional. Caso não informado, assume PF ou PJ de acordo com o documento informado)_
-* **dataNascimento:** data de nascimento do terceiro (apenas PF) (dd-mm-aaaa) _(opcional)_
+* **dataNascimento:** data de nascimento do terceiro (apenas PF ou PF_ESTRANGEIRO) (dd-mm-aaaa) _(opcional)_
 * **ie:** número da Inscrição Estadual do terceiro. (Apenas PJ) (string) _(opcional)_
 * **ativo:** indica se o terceiro está ativo ou não (boolean) _(opcional, padrão: true)_
 * **entidadeCadastro:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) de cadastro do terceiro (long) _(opcional)_
