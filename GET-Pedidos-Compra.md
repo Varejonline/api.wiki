@@ -28,8 +28,10 @@
 * **status:** [Status](https://github.com/Varejonline/api/wiki/Status-de-pedido-de-compra) do pedido de compras (string)
 * **previsaoEntrega:** data de previsão de entrega do pedido, no formato dd-mm-aaaa (string)
 * **limiteEntrega:** data de limite de entrega do pedido, no formato dd-mm-aaaa (string)
-* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o pedido pertence (long)
-* **nomeEntidade:** nome da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) do pedido de compra (string)
+* **entidade:** entidade do pedido 
+  * **id:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) à qual o pedido pertence (long)
+  * **nome:** nome da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) do pedido de compra (string)
+  * **documento:** documento da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) do pedido de compra (string)
 * **fornecedor:** fornecedor do pedido 
   * **id:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) fornecedor do pedido de compra (long)
   * **documento:** documento do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) fornecedor do pedido de compra (string)
