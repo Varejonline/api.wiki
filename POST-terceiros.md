@@ -35,7 +35,7 @@ Envie um JSON no corpo da requisição, contendo:
    * **ddi:** Código do DDI (string) _(obrigatório)_
    * **numero:** Número do telefone (string) _(obrigatório)_
    * **ramal:** Número do ramal (string) _(obrigatório)_
-   * **tipoTelefone:** CELULAR, RESIDENCIAL, COMERCIAL, RECADO (string) _(opcional)_
+   * **tipoTelefone:** CELULAR, RESIDENCIAL, COMERCIAL, RECADO (string) _(opcional, padrão: COMERCIAL)_
 * **classes:** lista de [classes](https://github.com/Varejonline/api/wiki/Classes-de-Terceiro) às quais o terceiro pertence _(opcional)_
 * **categoria:** Define a categorização do terceiro no Varejonline (string) _(opcional)_
 * **autorizaReceberEmail:** Opt-in do terceiro autorizando ou não a comunicação por email (boolean) _(opcional, padrão: false)_
