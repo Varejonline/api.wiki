@@ -44,19 +44,19 @@ Envie um JSON no corpo da requisição, contendo:
   * **valorTotal:** limite de crédito total (Decimal) _(opcional)_
   * **valorMensal:** limite de crédito mensal (Decimal) _(opcional)_
   * **valorRenda:** valor da renda do terceiro (Decimal) _(opcional)_
-* **camposCustomizados:** Define os valores da estrutura de [campos customizados](https://github.com/Varejonline/api/wiki/GET-Campos-Customizados) da base. _(opcional)_
+* **camposCustomizados:** Define os valores da estrutura de [campos customizados](https://github.com/Varejonline/api/wiki/GET-Campos-Customizados) da base. _(opcional. Caso não vazio, id, value e type são obrigatórios para cada item)_
   * **id:** id do terceiro associado aos valores informados (long)
-  * **valoresPrimitivo:** valores dos campos customizados [primitivos](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados)
+  * **valoresPrimitivo:** valores dos campos customizados [primitivos](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) _(opcional)_
     * **id:** id do campo customizado (long)
     * **value:** valor do campo customizado (object - varia conforme tipagem do campo)
     * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string)
-  * **valoresComposicao:** valores dos campos customizados do [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) COMPOSICAO
+  * **valoresComposicao:** valores dos campos customizados do [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) COMPOSICAO _(opcional)_
     * **id:** id do campo customizado (long)
     * **valores:** lista de valores primitivos 
       * **id:** id do campo customizado (long)
       * **value:** valor do campo customizado (object - varia conforme tipagem do campo)
       * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string)
-  * **valoresLista:** valores dos campos customizados do [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) LISTA 
+  * **valoresLista:** valores dos campos customizados do [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) LISTA _(opcional)_
     * **campoId:** id do campo customizado retornado pela lista (long)
     * **valoresPrimitivo:** lista de valores primitivos 
       * **id:** id do campo customizado (long)
