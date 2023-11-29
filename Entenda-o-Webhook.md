@@ -219,7 +219,6 @@ Se persistir a falha, o evento é descartado.
 * **webhookEvent:** Evento disparado.
 * **eventType:** Tipo do gatilho disparado. Define se foi uma criação, atualização ou remoção do objeto.
 * **contractId:** UUID do cadastro do webhook para o evento disparado.
-* **token:** Token utilizado no cadastro do listener do webhook (apenas para listeners cadastrados após Set/23).
 
 ## Observações Gerais
 
