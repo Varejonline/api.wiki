@@ -76,9 +76,9 @@
     * **identificacao:** Identificacao do BOLETO (string)
   * **valoresCartao:** Lista de pagamentos em cartão. Lista de:
     * **valor:** valor do cartão (decimal)
-    * **bandeira:** bandeira do cartão (string)
+    * **bandeira:** [bandeira](https://github.com/Varejonline/api/wiki/Cartao-bandeiras) do cartão (string)
     * **tipoCartao:** tipo do cartão (string CREDITO, DEBITO ou OUTROS)
-    * **operadora:** adquirente do cartão (string)
+    * **operadora:** [operadora](https://github.com/Varejonline/api/wiki/Cartao-operadoras) do cartão (string)
     * **numeroParcelas:** número de parcelas aplicadas no cartão (inteiro)
     * **nsu:** NSU da transação (string)
     * **autorizacao:** Autorização da transação (string)
