@@ -1,4 +1,4 @@
-Endpoint para obter um lote gerado pelo [POST de Lote de pedidos de compra](https://github.com/Varejonline/api/wiki/POST-Lote-de-Pedidos-Compra)
+Endpoint para obter um lote gerado pelo [POST de Lote de pedidos de compra](https://github.com/Varejonline/api/wiki/POST-Lotes-de-Pedidos-Compra)
 
 ### URLs
 
