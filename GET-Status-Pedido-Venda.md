@@ -1,6 +1,8 @@
-### URL
+### URLs
 
 > GET https://integrador.varejonline.com.br/apps/api/status-pedido-venda
+
+> GET https://integrador.varejonline.com.br/apps/api/status-pedido-venda/:id
 
 ### Retorno
 
