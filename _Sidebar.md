@@ -141,6 +141,7 @@ Operacional
  * [POST transferencia](/Varejonline/api/wiki/POST-Transferencia)
  * [GET atributos de produto](/Varejonline/api/wiki/GET-atributos-de-produtos)
  * [ENDPOINTS ações promocionais](/Varejonline/api/wiki/Endpoints-acoes-promocionais)
+ * [GET Status Pedido Venda](/Varejonline/api/wiki/GET-Status-Pedido-Venda)
 
 ### Dicas Gerais
 
