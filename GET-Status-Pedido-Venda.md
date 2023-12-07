@@ -1,0 +1,125 @@
+### URL
+
+> GET https://integrador.varejonline.com.br/apps/api/status-pedido-venda
+
+### Retorno
+
++ id: identificador do status (long)
++ nome: nome do status (string)
++ dataCriacao: data de criação do status, no formato dd-mm-aaaa (string)
++ dataAlteracao: última data de alteração do status, no formato dd-mm-aaaa (string)
++ ativo: indica se o status se encontra ativo (boolean)
++ deletado: indica se o status se encontra deletado (boolean)
+
+### Exemplo
+
+> GET https://integrador.varejonline.com.br/apps/api/status-pedido-venda
+
+```javascript
+[
+    {
+        "id": 1,
+        "nome": "Pendente",
+        "dataAlteracao": "06-11-2023",
+        "dataCriacao": "06-11-2023",
+        "ativo": true,
+        "deletado": false
+    },
+    {
+        "id": 2,
+        "nome": "Recusado",
+        "dataAlteracao": "06-11-2023",
+        "dataCriacao": "06-11-2023",
+        "ativo": true,
+        "deletado": false
+    },
+    {
+        "id": 3,
+        "nome": "Cancelado",
+        "dataAlteracao": "06-11-2023",
+        "dataCriacao": "06-11-2023",
+        "ativo": true,
+        "deletado": false
+    },
+    {
+        "id": 4,
+        "nome": "Em preparação",
+        "dataAlteracao": "06-11-2023",
+        "dataCriacao": "06-11-2023",
+        "ativo": true,
+        "deletado": false
+    },
+    {
+        "id": 5,
+        "nome": "Aguardando entrega",
+        "dataAlteracao": "06-11-2023",
+        "dataCriacao": "06-11-2023",
+        "ativo": true,
+        "deletado": false
+    },
+    {
+        "id": 6,
+        "nome": "Finalizado",
+        "dataAlteracao": "06-11-2023",
+        "dataCriacao": "06-11-2023",
+        "ativo": true,
+        "deletado": false
+    },
+    {
+        "id": 7,
+        "nome": "Pedido criado",
+        "dataAlteracao": "06-11-2023",
+        "dataCriacao": "06-11-2023",
+        "ativo": true,
+        "deletado": false
+    },
+    {
+        "id": 8,
+        "nome": "Coletado",
+        "dataAlteracao": "06-11-2023",
+        "dataCriacao": "06-11-2023",
+        "ativo": true,
+        "deletado": false
+    },
+    {
+        "id": 9,
+        "nome": "Documento emitido",
+        "dataAlteracao": "06-11-2023",
+        "dataCriacao": "06-11-2023",
+        "ativo": true,
+        "deletado": false
+    },
+    {
+        "id": 10,
+        "nome": "Separado",
+        "dataAlteracao": "06-11-2023",
+        "dataCriacao": "06-11-2023",
+        "ativo": true,
+        "deletado": false
+    },
+    {
+        "id": 11,
+        "nome": "Retirado pelo cliente",
+        "dataAlteracao": "06-11-2023",
+        "dataCriacao": "06-11-2023",
+        "ativo": true,
+        "deletado": false
+    },
+    {
+        "id": 12,
+        "nome": "Em entrega",
+        "dataAlteracao": "06-11-2023",
+        "dataCriacao": "06-11-2023",
+        "ativo": true,
+        "deletado": false
+    },
+    {
+        "id": 13,
+        "nome": "Entregue",
+        "dataAlteracao": "06-11-2023",
+        "dataCriacao": "06-11-2023",
+        "ativo": true,
+        "deletado": false
+    }
+]
+```
