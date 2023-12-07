@@ -1,4 +1,4 @@
-Listagem dos possíveis tipos de status de venda
+Listagem dos tipos de status de venda existentes por padrão no sistema:
 
 <table>
 <tr><th>Status</th></tr>
@@ -16,3 +16,5 @@ Listagem dos possíveis tipos de status de venda
 <tr><td>EM_ENTREGA</td></tr>
 <tr><td>ENTREGUE</td></tr>
 </table>
+
+**Obs:** É possível excluir, editar e adicionar novos status de venda no sistema.
