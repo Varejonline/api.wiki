@@ -47,6 +47,8 @@
    * **produto:**
        * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
        * **codigoSistema:** código de sistema do produto.
+       * **codigoBarras:** código de barras do produto.
+       * **codigoInterno:** código interno do produto.
        * **descricao:** descrição do produto.
    * **codigo:** código do produto levando em consideração a lógica de precedência (string)
    * **quantidade:** quantidade total do produto solicitada no pedido de compras, na unidade informada (decimal)
