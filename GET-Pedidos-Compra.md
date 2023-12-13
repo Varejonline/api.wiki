@@ -39,10 +39,10 @@
 * **idUsuario:** id do usuário do pedido de compra (long)
 * **nomeUsuario:** nome do usuário do pedido de compra (string)
 * **observacao:** observações incluídas no pedido de compra (string)
-* **valorSeguro:** valor do seguro do pedido de compra(decimal)
-* **valorFrete:** valor do frete do pedido de compra(decimal)
-* **valorOutros:** valor do outros do pedido de compra(decimal)
-* **valorTotal:** valor total do pedido de compra(decimal)
+* **valorSeguro:** valor do seguro do pedido de compra (decimal)
+* **valorFrete:** valor do frete do pedido de compra (decimal)
+* **valorOutros:** valor do outros do pedido de compra (decimal)
+* **valorTotal:** valor líquido total do pedido de compra (decimal)
 * **itens:** lista de itens do pedido, cada um contendo:
    * **produto:**
        * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
