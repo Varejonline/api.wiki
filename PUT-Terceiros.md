@@ -7,41 +7,42 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 ### Parâmetros
 Envie um JSON no corpo da requisição, contendo:
 
-* **nome:** nome do terceiro (string) _(obrigatório)_
-* **nomeFantasia:** nome fantasia da empresa, utilizado apenas para pessoa jurídica (string) _(obrigatório)_
 * **padraoNome:** informar "NOME_FANTASIA" ou "RAZAO_SOCIAL" para indicar ao sistema qual nome convencionar na apresentação em tela (string)
+* **nome:** nome do terceiro (string) _(obrigatório)_ _(max 255 char)_
+* **nomeFantasia:** nome fantasia da empresa, utilizado apenas para pessoa jurídica (string) _(obrigatório)_ _(max 255 char)_
 * **documento:** cpf ou cnpj do terceiro formatado (string) _(obrigatório)_
-* **emails:** lista de emails do terceiro (string)
-* **rg:** número do RG do terceiro. Apenas para terceiro com documento de Pessoa Física (string)
+* **emails:** emails do terceiro (List string) _(max 255 char)_
+* **rg:** número do RG do terceiro. Apenas para terceiro com documento de Pessoa Física (string) _(max 50 char)_
 * **dataNascimento** data de nascimento do terceiro quando Pessoa Física (dd-mm-aaaa)
-* **ie:** número da Inscrição Estadual do terceiro. Apenas para terceiro com documento de Pessoa Jurídica (string)
+* **ie:** número da Inscrição Estadual do terceiro. Apenas para terceiro com documento de Pessoa Jurídica (string) _(max 255 char)_
 * **entidadeCadastro:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) de cadastro do terceiro(long)
 * **ativo:** indica se o terceiro está ativo ou não (boolean) (caso não informado assume valor "true")
 * **enderecos:** lista de endereços do terceiro, contendo:
    * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro)
-   * **logradouro:** nome do logradouro (string)
-   * **numero:** número do endereco (string)
-   * **bairro:** bairro do endereco (string)
+   * **logradouro:** nome do logradouro (string) _(max 255 char)_
+   * **numero:** número do endereco (string) _(max 400 char)_
+   * **bairro:** bairro do endereco (string) _(max 255 char)_
    * **cep:** CEP do endereco sem máscara (string)
    * **codigoIBGECidade:** código do IBGE da cidade (string) (Não incluir o atributo quando seu conteúdo for vazio)
-   * **tipoEndereco:** [Tipo do Endereço](https://github.com/Varejonline/api/wiki/Tipos-de-endereço) (string).
-   * **uf:** sigla em caixa alta da UF do endereço (string) (Se estrangeiro enviar "EX")
-   * **pais:** [País do Endereço](https://github.com/Varejonline/api/wiki/Paises) (string).
-* **telefones:** lista de telefones do terceiro, contendo:
-   * **ddd:** Código do DDD (string)
-   * **ddi:** Código do DDI (string)
-   * **numero:** Número do telefone (string)
-   * **ramal:** Número do ramal (string)
-   * **tipoTelefone:** CELULAR, RESIDENCIAL, COMERCIAL, RECADO (string)
-* **classes:** lista de [classes](https://github.com/Varejonline/api/wiki/Classes-de-Terceiro) às quais o terceiro pertence.
-* **categoria:** Define a categorização do terceiro no Varejonline (string)
-* **autorizaReceberEmail:** Opt-in do terceiro autorizando ou não a comunicação por email (boolean)
-* **autorizaReceberSms:** Opt-in do terceiro autorizando ou não a comunicação por sms (boolean)
-* **limiteCredito:** Define os valores de limite de crédito para o terceiro (objeto complexo).
-  * **valorTotal:** limite de crédito total (long)
-  * **valorMensal:** limite de crédito mensal (long)
-  * **valorRenda:** valor da renda do terceiro (long)
-* **camposCustomizados:** Define os valores da estrutura de [campos customizados](https://github.com/Varejonline/api/wiki/GET-Campos-Customizados) da base.
+   * **tipoEndereco:** [Tipo do Endereço](https://github.com/Varejonline/api/wiki/Tipos-de-endereço) (string)
+   * **pais:** [País do Endereço](https://github.com/Varejonline/api/wiki/Paises) (string)
+   * **uf:** sigla em caixa alta da UF do endereço (string) (Se estrangeiro enviar "EX") (apenas para pais diferente do BRASIL) _(opcional)_
+   * **cidade:** nome da cidade (string) (apenas para pais diferente do BRASIL) _(opcional)_ _(max 255 char)_
+* **telefones:** lista de telefones do terceiro, contendo: _(opcional)_
+   * **ddd:** Código do DDD (int) _(obrigatório)_ _(max 10 char)_
+   * **ddi:** Código do DDI (int) _(obrigatório)_ _(max 10 char)_
+   * **numero:** Número do telefone (string) _(obrigatório)_ _(max 255 char)_
+   * **ramal:** Número do ramal (int) _(obrigatório)_ _(max 10 char)_
+   * **tipoTelefone:** CELULAR, RESIDENCIAL, COMERCIAL, RECADO (string) _(opcional, padrão: COMERCIAL)_
+* **classes:** lista de [classes](https://github.com/Varejonline/api/wiki/Classes-de-Terceiro) às quais o terceiro pertence. _(opcional)_
+* **categoria:** Define a categorização do terceiro no Varejonline (string) _(opcional)_
+* **autorizaReceberEmail:** Opt-in do terceiro autorizando ou não a comunicação por email (boolean) _(opcional, padrão: false)_
+* **autorizaReceberSms:** Opt-in do terceiro autorizando ou não a comunicação por sms (boolean) _(opcional, padrão: false)_
+* **limiteCredito:** Define os valores de limite de crédito para o terceiro (objeto complexo) _(opcional)_
+  * **valorTotal:** limite de crédito total (Decimal) _(opcional)_
+  * **valorMensal:** limite de crédito mensal (Decimal) _(opcional)_
+  * **valorRenda:** valor da renda do terceiro (Decimal) _(opcional)_
+* **camposCustomizados:** Define os valores da estrutura de [campos customizados](https://github.com/Varejonline/api/wiki/GET-Campos-Customizados) da base.  _(opcional. Caso não vazio, id, value e type são obrigatórios para cada item)_
   * **id:** id do terceiro associado aos valores informados (long)
   * **valoresPrimitivo:** valores dos campos customizados [primitivos](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados)
     * **id:** id do campo customizado (long)
@@ -65,13 +66,13 @@ Envie um JSON no corpo da requisição, contendo:
         * **id:** id do campo customizado (long)
         * **value:** valor do campo customizado (object - varia conforme tipagem do campo)
         * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string)
-* **marcas:** lista de marcas do terceiro, contendo:
-  * **autorizaReceberSms:** limite de crédito total (long)
-  * **autorizaReceberEmail:** limite de crédito total (long)
-  * **autorizaReceberWhatsapp:** limite de crédito total (long)
+* **marcas:** lista de marcas do terceiro, contendo: _(opcional)_
+  * **autorizaReceberSms:** limite de crédito total (boolean) _(opcional, padrão: false)_
+  * **autorizaReceberEmail:** limite de crédito total (boolean) _(opcional, padrão: false)_
+  * **autorizaReceberWhatsapp:** limite de crédito total (boolean) _(opcional, padrão: false)_
   * **marca:** informações da marca
     * **id:** id da marca (long)
-    * **nome:** nome da marca (long)
+    * **nome:** nome da marca  (string) _(max 255 char)_
 
 _Sucesso:_
 * HTTP STATUS 201 – CREATED
