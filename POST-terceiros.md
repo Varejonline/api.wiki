@@ -7,13 +7,13 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 ### Parâmetros
 
 Envie um JSON no corpo da requisição, contendo:
-* **nome:** nome do terceiro (considerado razão social para PJ) (string) _(obrigatório)_
-* **nomeFantasia:** nome fantasia da empresa (apenas para PJ) (string) _(obrigatório caso padraoNome NOME_FANTASIA)_
-* **padraoNome:** "NOME_FANTASIA" ou "RAZAO_SOCIAL". Indica ao sistema qual nome convencionar na apresentação em tela (apenas para PJ) (string) _(opcional, padrão: RAZAO_SOCIAL)_
-* **documento:** CPF ou CNPJ do terceiro com/sem formatação (string) _(obrigatório)_
-* **emails:** lista de emails do terceiro (string) _(opcional)_
-* **rg:** número do RG do terceiro. (Apenas PF) (string) _(opcional)_
 * **tipoPessoa:** Define se a Pessoa é Física (PF), Jurídica (PJ), Física Estrangeiro (PF_ESTRANGEIRO) ou Jurídica Estrangeiro (PJ_ESTRANGEIRO) _(opcional para PF e PJ. Caso não informado, assume PF ou PJ de acordo com o documento informado)_
+* **padraoNome:** "NOME_FANTASIA" ou "RAZAO_SOCIAL". Indica ao sistema qual nome convencionar na apresentação em tela (apenas para PJ e PJ_ESTRANGEIRO) (string) _(opcional, padrão: RAZAO_SOCIAL)_
+* **nome:** nome do terceiro (considerado razão social para PJ) (string) _(obrigatório)_ _(max 255 char)_
+* **nomeFantasia:** nome fantasia da empresa (apenas para PJ e PJ_ESTRANGEIRO) (string) _(obrigatório caso padraoNome NOME_FANTASIA)_ _(max 255 char)_
+* **documento:** CPF ou CNPJ do terceiro com/sem formatação (string) _(obrigatório)_ _(max 255 char)_
+* **emails:** Emails do terceiro (List<String>) _(opcional)_ _(max 255 char)_
+* **rg:** número do RG do terceiro. (Apenas PF) (string) _(opcional)_
 * **dataNascimento:** data de nascimento do terceiro (apenas PF ou PF_ESTRANGEIRO) (dd-mm-aaaa) _(opcional)_
 * **ie:** número da Inscrição Estadual do terceiro. (Apenas PJ) (string) _(opcional)_
 * **ativo:** indica se o terceiro está ativo ou não (boolean) _(opcional, padrão: true)_
