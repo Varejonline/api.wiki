@@ -12,7 +12,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **nome:** nome do terceiro (considerado razão social para PJ) (string) _(obrigatório)_ _(max 255 char)_
 * **nomeFantasia:** nome fantasia da empresa (apenas para PJ e PJ_ESTRANGEIRO) (string) _(obrigatório caso padraoNome NOME_FANTASIA)_ _(max 255 char)_
 * **documento:** CPF ou CNPJ do terceiro com/sem formatação (string) _(obrigatório)_ _(max 255 char)_
-* **emails:** Emails do terceiro (List<String>) _(opcional)_ _(max 255 char)_
+* **emails:** Emails do terceiro (List String) _(opcional)_ _(max 255 char)_
 * **rg:** número do RG do terceiro. (Apenas PF) (string) _(opcional)_ _(max 50 char)_
 * **dataNascimento:** data de nascimento do terceiro (apenas PF ou PF_ESTRANGEIRO) (dd-mm-aaaa) _(opcional)_
 * **ie:** número da Inscrição Estadual do terceiro. (Apenas PJ) (string) _(opcional)_ _(max 255 char)_
