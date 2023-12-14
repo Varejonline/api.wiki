@@ -32,7 +32,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 * **id**: id do terceiro (long)
 * **ativo:** indica se o terceiro está ativo ou não (boolean)
 * **excluido:** indica se o terceiro foi excluído (boolean)
-* **dataAlteracao:** última data de alteração do terceiro, no formato dd-mm-aaaa hh:mi:ss 
+* **dataAlteracao:** última data de alteração do terceiro (string) (dd-mm-aaaa hh:mi:ss)
 * **nome:** nome do terceiro Pessoa Física ou Razão Social da Pessoa Jurídica (string) _(max 255 char)_
 * **nomeFantasia:** nome fantasia do terceiro. Retornado apenas para terceiros Pessoa Jurídica (string) _(max 255 char)_
 * **padraoNome:** indica qual é o campo de nome usando na apresentação do cliente em tela. Opções: "NOME_FANTASIA" ou "RAZAO_SOCIAL" (string)
