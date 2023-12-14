@@ -52,7 +52,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
   * **complemento:** complemento do endereço (string) _(max 255 char)_
   * **bairro:** bairro do endereço (string) _(max 255 char)_
   * **cep:** CEP do endereço (string)
-  * **cidade:** cidade do endereço (string)
+  * **cidade:** cidade do endereço (string) _(max 255 char)_
   * **siglaEstado:** UF do endereço (string)
   * **pais:** [País do Endereço](https://github.com/Varejonline/api/wiki/Paises) (string).
   * **tipoEndereco:** [Tipo do Endereço](https://github.com/Varejonline/api/wiki/Tipos-de-endereço) (string)
