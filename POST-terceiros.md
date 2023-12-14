@@ -34,7 +34,7 @@ Envie um JSON no corpo da requisição, contendo:
    * **ddd:** Código do DDD (int) _(obrigatório)_ _(max 10 char)_
    * **ddi:** Código do DDI (int) _(obrigatório)_ _(max 10 char)_
    * **numero:** Número do telefone (string) _(obrigatório)_ _(max 255 char)_
-   * **ramal:** Número do ramal (string) _(obrigatório)_
+   * **ramal:** Número do ramal (int) _(obrigatório)_ _(max 10 char)_
    * **tipoTelefone:** CELULAR, RESIDENCIAL, COMERCIAL, RECADO (string) _(opcional, padrão: COMERCIAL)_
 * **classes:** lista de [classes](https://github.com/Varejonline/api/wiki/Classes-de-Terceiro) às quais o terceiro pertence _(opcional)_
 * **categoria:** Define a categorização do terceiro no Varejonline (string) _(opcional)_
