@@ -33,24 +33,24 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 * **ativo:** indica se o terceiro está ativo ou não (boolean)
 * **excluido:** indica se o terceiro foi excluído (boolean)
 * **dataAlteracao:** última data de alteração do terceiro, no formato dd-mm-aaaa hh:mi:ss 
-* **nome:** nome do terceiro Pessoa Física ou Razão Social da Pessoa Jurídica (string)
-* **nomeFantasia:** nome fantasia do terceiro. Retornado apenas para terceiros Pessoa Jurídica (string)
+* **nome:** nome do terceiro Pessoa Física ou Razão Social da Pessoa Jurídica (string) _(max 255 char)_
+* **nomeFantasia:** nome fantasia do terceiro. Retornado apenas para terceiros Pessoa Jurídica (string) _(max 255 char)_
 * **padraoNome:** indica qual é o campo de nome usando na apresentação do cliente em tela. Opções: "NOME_FANTASIA" ou "RAZAO_SOCIAL" (string)
-* **documento:** cpf ou cnpj do terceiro formatado (string)
+* **documento:** cpf ou cnpj do terceiro formatado (string) _(max 255 char)_
 * **entidadeCadastro:** [Entidade](https://github.com/Varejonline/api/wiki/GET-entidades) na qual o terceiro foi cadastrado (long)
-* **emails:** lista de emails do terceiro (string)
-* **rg:** número do RG do terceiro. Retornado apenas para terceiros Pessoa Física, se existir (string)
+* **emails:** emails do terceiro (List<string>) _(max 255 char)_
+* **rg:** número do RG do terceiro. Retornado apenas para terceiros Pessoa Física, se existir (string) _(max 50 char)_
 * **tipoPessoa:** Define se a Pessoa é Física (PF), Jurídica (PJ), Física Estrangeiro (PF_ESTRANGEIRO) ou Jurídica Estrangeiro (PJ_ESTRANGEIRO)
 * **dataNascimento:** data de nascimento do terceiro. Retornado apenas para terceiros Pessoa Fisica, no formato dd-mm-aaaa hh:mi:ss.
-* **ie:** número da Inscrição Estadual do terceiro. Retornado apenas para terceiros Pessoa Jurídica, se existir (string)
-* **inscricaoMunicipal:** número da inscrição municipal do terceiro. Retornado apenas para terceiros Pessoa Jurídica, se existir (string)
+* **ie:** número da Inscrição Estadual do terceiro. Retornado apenas para terceiros Pessoa Jurídica, se existir (string) _(max 255 char)_
+* **inscricaoMunicipal:** número da inscrição municipal do terceiro. Retornado apenas para terceiros Pessoa Jurídica, se existir (string) _(max 255 char)_
 * **modalidadeTributacao:** indica qual é a [modalidade de tributação](https://github.com/Varejonline/api/wiki/Modalidades-de-tributa%C3%A7%C3%A3o) do terceiro, aplicado apenas para Pessoa Jurídica, se existir (string)
 * **enderecos:** lista de endereços do terceiro, contendo:
   * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro)
-  * **logradouro:** logradouro do endereço (string)
-  * **numero:** número do endereço (string)
-  * **complemento:** complemento do endereço (string)
-  * **bairro:** bairro do endereço (string)
+  * **logradouro:** logradouro do endereço (string) _(max 255 char)_
+  * **numero:** número do endereço (string) _(max 400 char)_
+  * **complemento:** complemento do endereço (string) _(max 255 char)_
+  * **bairro:** bairro do endereço (string) _(max 255 char)_
   * **cep:** CEP do endereço (string)
   * **cidade:** cidade do endereço (string)
   * **siglaEstado:** UF do endereço (string)
@@ -58,10 +58,10 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
   * **tipoEndereco:** [Tipo do Endereço](https://github.com/Varejonline/api/wiki/Tipos-de-endereço) (string)
   * **codigoIBGECidade:** Código da cidade conforme tabela IBGE (Long).
 * **telefones:** lista de telefones do terceiro, contendo:
-  * **ddd:** Código do DDD (integer)
-  * **ddi:** Código do DDI (integer)
-  * **numero:** Número do telefone (string)
-  * **ramal:** Número do ramal (string)
+  * **ddd:** Código do DDD (integer) _(max 10 char)_
+  * **ddi:** Código do DDI (integer) _(max 10 char)_
+  * **numero:** Número do telefone (string) _(max 255 char)_
+  * **ramal:** Número do ramal (string) _(max 10 char)_
   * **tipoTelefone:** Opções: CELULAR, RESIDENCIAL, COMERCIAL, RECADO (string)
 * **classes:** lista de [classes](https://github.com/Varejonline/api/wiki/Classes-de-Terceiro) às quais o terceiro pertence. 
 * **categoria:** Define a categorização do terceiro no Varejonline (string)
@@ -96,12 +96,12 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
         * **value:** valor do campo customizado (object - varia conforme tipagem do campo)
         * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string)
 * **marcas:** lista de marcas do terceiro, contendo:
-  * **autorizaReceberSms:** limite de crédito total (long)
-  * **autorizaReceberEmail:** limite de crédito total (long)
-  * **autorizaReceberWhatsapp:** limite de crédito total (long)
+  * **autorizaReceberSms:** limite de crédito total (boolean)
+  * **autorizaReceberEmail:** limite de crédito total (boolean)
+  * **autorizaReceberWhatsapp:** limite de crédito total (boolean)
   * **marca:** informações da marca
     * **id:** id da marca (long)
-    * **nome:** nome da marca (long)
+    * **nome:** nome da marca (string) _(max 255 char)_
 
 ### Exemplo
 
