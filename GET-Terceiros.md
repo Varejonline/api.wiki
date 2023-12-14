@@ -38,7 +38,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 * **padraoNome:** indica qual é o campo de nome usando na apresentação do cliente em tela. Opções: "NOME_FANTASIA" ou "RAZAO_SOCIAL" (string)
 * **documento:** cpf ou cnpj do terceiro formatado (string) _(max 255 char)_
 * **entidadeCadastro:** [Entidade](https://github.com/Varejonline/api/wiki/GET-entidades) na qual o terceiro foi cadastrado (long)
-* **emails:** emails do terceiro (List<string>) _(max 255 char)_
+* **emails:** emails do terceiro (List string) _(max 255 char)_
 * **rg:** número do RG do terceiro. Retornado apenas para terceiros Pessoa Física, se existir (string) _(max 50 char)_
 * **tipoPessoa:** Define se a Pessoa é Física (PF), Jurídica (PJ), Física Estrangeiro (PF_ESTRANGEIRO) ou Jurídica Estrangeiro (PJ_ESTRANGEIRO)
 * **dataNascimento:** data de nascimento do terceiro. Retornado apenas para terceiros Pessoa Fisica, no formato dd-mm-aaaa hh:mi:ss.
