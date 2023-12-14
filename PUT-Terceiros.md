@@ -10,7 +10,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **padraoNome:** informar "NOME_FANTASIA" ou "RAZAO_SOCIAL" para indicar ao sistema qual nome convencionar na apresentação em tela (string)
 * **nome:** nome do terceiro (string) _(obrigatório)_ _(max 255 char)_
 * **nomeFantasia:** nome fantasia da empresa, utilizado apenas para pessoa jurídica (string) _(obrigatório)_ _(max 255 char)_
-* **documento:** cpf ou cnpj do terceiro formatado (string) _(obrigatório)_
+* **documento:** CPF ou CNPJ do terceiro com/sem formatação (string) _(obrigatório)_
 * **emails:** emails do terceiro (List string) _(max 255 char)_
 * **rg:** número do RG do terceiro. Apenas para terceiro com documento de Pessoa Física (string) _(max 50 char)_
 * **dataNascimento** data de nascimento do terceiro quando Pessoa Física (dd-mm-aaaa)
