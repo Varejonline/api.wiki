@@ -27,7 +27,7 @@ Envie um JSON no corpo da requisição, contendo:
    * **cep:** CEP do endereço sem máscara (string) _(obrigatório)_
    * **codigoIBGECidade:** código do IBGE da cidade (long) _(opcional)_
    * **pais:** [País do Endereço](https://github.com/Varejonline/api/wiki/Paises) (string) _(opcional, padrão: BRASIL)_
-   * **uf:** sigla em caixa alta da UF do endereço (string) (apenas para pais diferente do BRASIL) _(opcional)_
+   * **uf:** sigla em caixa alta da UF do endereço (string) (Se estrangeiro enviar "EX") (apenas para pais diferente do BRASIL) _(opcional)_
    * **cidade:** nome da cidade (string) (apenas para pais diferente do BRASIL) _(opcional)_ _(max 255 char)_
    * **tipoEndereco:** [Tipo do Endereço](https://github.com/Varejonline/api/wiki/Tipos-de-endereço) (string) _(opcional, padrão: ENDERECO_SEDE)_
 * **telefones:** telefones do terceiro (Lista de objetos complexos) _(opcional)_
