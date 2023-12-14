@@ -54,20 +54,20 @@ Envie um JSON no corpo da requisição, contendo:
     * **id:** id do campo customizado (long)
     * **valores:** lista de valores primitivos 
       * **id:** id do campo customizado (long)
-      * **value:** valor do campo customizado (object - varia conforme tipagem do campo)
+      * **value:** valor do campo customizado (object - varia conforme tipagem do campo) _(max para string 255 BYTE)_
       * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string)
   * **valoresLista:** valores dos campos customizados do [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) LISTA _(opcional)_
     * **campoId:** id do campo customizado retornado pela lista (long)
     * **valoresPrimitivo:** lista de valores primitivos 
       * **id:** id do campo customizado (long)
-      * **value:** valor do campo customizado (object - varia conforme tipagem do campo)
+      * **value:** valor do campo customizado (object - varia conforme tipagem do campo) _(max para string 255 BYTE)_
       * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string)
     * **valoresComposicao:** valores dos campos customizados do [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) COMPOSICAO
       * **id:** id do campo customizado (long)
       * **valores:** lista de valores primitivos 
         * **id:** id do campo customizado (long)
-        * **value:** valor do campo customizado (object - varia conforme tipagem do campo)
-        * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string)
+        * **value:** valor do campo customizado (object - varia conforme tipagem do campo)  _(max para string 255 BYTE)_
+        * **type:** [tipo](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados) do campo customizado (string) 
 * **marcas:** lista de marcas do terceiro, contendo: _(opcional)_
   * **autorizaReceberSms:** (boolean) _(opcional, padrão: false)_
   * **autorizaReceberEmail:** (boolean) _(opcional, padrão: false)_
