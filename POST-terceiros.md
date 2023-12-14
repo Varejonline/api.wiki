@@ -13,27 +13,27 @@ Envie um JSON no corpo da requisição, contendo:
 * **nomeFantasia:** nome fantasia da empresa (apenas para PJ e PJ_ESTRANGEIRO) (string) _(obrigatório caso padraoNome NOME_FANTASIA)_ _(max 255 char)_
 * **documento:** CPF ou CNPJ do terceiro com/sem formatação (string) _(obrigatório)_ _(max 255 char)_
 * **emails:** Emails do terceiro (List<String>) _(opcional)_ _(max 255 char)_
-* **rg:** número do RG do terceiro. (Apenas PF) (string) _(opcional)_
+* **rg:** número do RG do terceiro. (Apenas PF) (string) _(opcional)_ _(max 50 char)_
 * **dataNascimento:** data de nascimento do terceiro (apenas PF ou PF_ESTRANGEIRO) (dd-mm-aaaa) _(opcional)_
-* **ie:** número da Inscrição Estadual do terceiro. (Apenas PJ) (string) _(opcional)_
+* **ie:** número da Inscrição Estadual do terceiro. (Apenas PJ) (string) _(opcional)_ _(max 255 char)_
 * **ativo:** indica se o terceiro está ativo ou não (boolean) _(opcional, padrão: true)_
 * **entidadeCadastro:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) de cadastro do terceiro (long) _(opcional)_
 * **enderecos:** endereços do terceiro (Lista de objetos complexos) _(opcional)_
    * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro) _(obrigatório)_
-   * **logradouro:** nome do logradouro (string) _(opcional)_
+   * **logradouro:** nome do logradouro (string) _(opcional)_ _(max 255 char)_
    * **numero:** número do endereço (string) _(opcional)_
-   * **bairro:** bairro do endereço (string) _(obrigatório caso informado o codigoIBGECidade)_
+   * **bairro:** bairro do endereço (string) _(obrigatório caso informado o codigoIBGECidade)_ _(max 255 char)_
    * **complemento:** complemento do endereço (string) _(opcional)_
    * **cep:** CEP do endereço sem máscara (string) _(obrigatório)_
    * **codigoIBGECidade:** código do IBGE da cidade (long) _(opcional)_
    * **pais:** [País do Endereço](https://github.com/Varejonline/api/wiki/Paises) (string) _(opcional, padrão: BRASIL)_
    * **uf:** sigla em caixa alta da UF do endereço (string) (apenas para pais diferente do BRASIL) _(opcional)_
-   * **cidade:** nome da cidade (string) (apenas para pais diferente do BRASIL) _(opcional)_
+   * **cidade:** nome da cidade (string) (apenas para pais diferente do BRASIL) _(opcional)_ _(max 255 char)_
    * **tipoEndereco:** [Tipo do Endereço](https://github.com/Varejonline/api/wiki/Tipos-de-endereço) (string) _(opcional, padrão: ENDERECO_SEDE)_
 * **telefones:** telefones do terceiro (Lista de objetos complexos) _(opcional)_
-   * **ddd:** Código do DDD (string) _(obrigatório)_
-   * **ddi:** Código do DDI (string) _(obrigatório)_
-   * **numero:** Número do telefone (string) _(obrigatório)_
+   * **ddd:** Código do DDD (int) _(obrigatório)_ _(max 10 char)_
+   * **ddi:** Código do DDI (int) _(obrigatório)_ _(max 10 char)_
+   * **numero:** Número do telefone (string) _(obrigatório)_ _(max 255 char)_
    * **ramal:** Número do ramal (string) _(obrigatório)_
    * **tipoTelefone:** CELULAR, RESIDENCIAL, COMERCIAL, RECADO (string) _(opcional, padrão: COMERCIAL)_
 * **classes:** lista de [classes](https://github.com/Varejonline/api/wiki/Classes-de-Terceiro) às quais o terceiro pertence _(opcional)_
@@ -74,7 +74,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **autorizaReceberWhatsapp:** (boolean) _(opcional, padrão: false)_
   * **marca:** informações da marca
     * **id:** id da marca (long)
-    * **nome:** nome da marca (string)
+    * **nome:** nome da marca (string) _(max 255 char)_
 
 ### Exemplo de retorno:
 
