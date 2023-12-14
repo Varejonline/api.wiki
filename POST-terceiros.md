@@ -21,9 +21,9 @@ Envie um JSON no corpo da requisição, contendo:
 * **enderecos:** endereços do terceiro (Lista de objetos complexos) _(opcional)_
    * **tipo:** tipo do logradouro (string). Exemplos: RUA, AVENIDA, RODOVIA. [Veja a lista completa](Tipos-de-Logradouro) _(obrigatório)_
    * **logradouro:** nome do logradouro (string) _(opcional)_ _(max 255 char)_
-   * **numero:** número do endereço (string) _(opcional)_
+   * **numero:** número do endereço (string) _(opcional)_ _(max 400 char)_
    * **bairro:** bairro do endereço (string) _(obrigatório caso informado o codigoIBGECidade)_ _(max 255 char)_
-   * **complemento:** complemento do endereço (string) _(opcional)_
+   * **complemento:** complemento do endereço (string) _(opcional)_ _(max 255 char)_
    * **cep:** CEP do endereço sem máscara (string) _(obrigatório)_
    * **codigoIBGECidade:** código do IBGE da cidade (long) _(opcional)_
    * **pais:** [País do Endereço](https://github.com/Varejonline/api/wiki/Paises) (string) _(opcional, padrão: BRASIL)_
