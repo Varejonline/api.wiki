@@ -13,7 +13,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **fornecedor:** fornecedor do pedido (obrigatório)
   * **id:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) fornecedor do pedido de compra (long) (opcional)
   * **documento:** documento do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) fornecedor do pedido de compra (string) (opcional)
-* **referenciaPedidoFornecedor:** número do referência do pedido no fornecedor (string) (opcional)
+* **referenciaPedidoFornecedor:** número da referência do pedido no fornecedor (string) (opcional)
 * **valorSeguro:** valor de seguro do pedido de compra (decimal) (obrigatório)
 * **valorFrete:** valor de frete do pedido de compra (decimal) (obrigatório)
 * **valorOutros:** valor de outros do pedido de compra (decimal) (obrigatório)
