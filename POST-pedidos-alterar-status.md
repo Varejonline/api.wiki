@@ -8,10 +8,14 @@
 Envie um JSON no corpo da requisição, contendo:
 
 * **idPedido:** id do pedido que deseja ajustar (long) (obrigatório)
-* **status:** [novo status para o pedido](https://github.com/Varejonline/api/wiki/Status-de-venda) (string) (obrigatório)
-* **statusId:** id do novo status para o pedido (long) (opcional)
+* **status:** [novo status para o pedido](https://github.com/Varejonline/api/wiki/Status-de-venda) (string) (opcional)
+* **statusPedidoVenda:** novo status de pedido de venda utilizado (opcional)
+  * **id:** id do novo status para o pedido (long) (opcional)
+  * **nome:** nome do novo status para o pedido (string) (opcional)
 
-**Obs:** O [novo status para o pedido](https://github.com/Varejonline/api/wiki/Status-de-venda) precisa estar cadastrado no sistema para ser válido. 
+**Obs:** 
+* O [novo status para o pedido](https://github.com/Varejonline/api/wiki/Status-de-venda) precisa estar cadastrado no sistema para ser válido.
+* As propriedades **status** e **statusPedidoVenda** são opcionais, porém ao menos um status deve ser inserido.
 
 ### Retorno
 
@@ -36,9 +40,12 @@ Status atual do pedido é igual ao novo status da requisição:
 
 'Content-Type'='application/json'
 ```javascript
-{ 
+{
     "idPedido": 1,
     "status": "AGUARDANDO_ENTREGA",
-    "statusId": 5
+    "statusPedidoVenda": {
+        "id": 5,
+        "nome": "Aguardando entrega"
+    }
 }
 ```
