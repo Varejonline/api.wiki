@@ -46,7 +46,7 @@
    }
    {
       "codigo":"137-2",
-      "idEntidade":1,
+      "idEntidade":2,
       "nome":"APLIC - APLICAÇÃO BB",
       "valor":100.0,
       "tipo":"APLIC FINANCEIRA"
