@@ -22,6 +22,7 @@
     {
         "id": 1,
         "nome": "Pendente",
+        "descricao": "Pendente",
         "dataAlteracao": "06-11-2023",
         "dataCriacao": "06-11-2023",
         "ativo": true,
@@ -30,6 +31,7 @@
     {
         "id": 2,
         "nome": "Recusado",
+        "descricao": "Recusado",
         "dataAlteracao": "06-11-2023",
         "dataCriacao": "06-11-2023",
         "ativo": true,
@@ -38,6 +40,7 @@
     {
         "id": 3,
         "nome": "Cancelado",
+        "descricao": "Cancelado",
         "dataAlteracao": "06-11-2023",
         "dataCriacao": "06-11-2023",
         "ativo": true,
@@ -46,6 +49,7 @@
     {
         "id": 4,
         "nome": "Em preparação",
+        "descricao": "Em preparação",
         "dataAlteracao": "06-11-2023",
         "dataCriacao": "06-11-2023",
         "ativo": true,
@@ -54,6 +58,7 @@
     {
         "id": 5,
         "nome": "Aguardando entrega",
+        "descricao": "Aguardando entrega",
         "dataAlteracao": "06-11-2023",
         "dataCriacao": "06-11-2023",
         "ativo": true,
@@ -62,6 +67,7 @@
     {
         "id": 6,
         "nome": "Finalizado",
+        "descricao": "Finalizado",
         "dataAlteracao": "06-11-2023",
         "dataCriacao": "06-11-2023",
         "ativo": true,
@@ -70,6 +76,7 @@
     {
         "id": 7,
         "nome": "Pedido criado",
+        "descricao": "Pedido criado",
         "dataAlteracao": "06-11-2023",
         "dataCriacao": "06-11-2023",
         "ativo": true,
@@ -78,6 +85,7 @@
     {
         "id": 8,
         "nome": "Coletado",
+        "descricao": "Coletado",
         "dataAlteracao": "06-11-2023",
         "dataCriacao": "06-11-2023",
         "ativo": true,
@@ -86,6 +94,7 @@
     {
         "id": 9,
         "nome": "Documento emitido",
+        "descricao": "Documento emitido",
         "dataAlteracao": "06-11-2023",
         "dataCriacao": "06-11-2023",
         "ativo": true,
@@ -94,6 +103,7 @@
     {
         "id": 10,
         "nome": "Separado",
+        "descricao": "Separado",
         "dataAlteracao": "06-11-2023",
         "dataCriacao": "06-11-2023",
         "ativo": true,
@@ -102,6 +112,7 @@
     {
         "id": 11,
         "nome": "Retirado pelo cliente",
+        "descricao": "Retirado pelo cliente",
         "dataAlteracao": "06-11-2023",
         "dataCriacao": "06-11-2023",
         "ativo": true,
@@ -110,6 +121,7 @@
     {
         "id": 12,
         "nome": "Em entrega",
+        "descricao": "Em entrega",
         "dataAlteracao": "06-11-2023",
         "dataCriacao": "06-11-2023",
         "ativo": true,
@@ -118,6 +130,7 @@
     {
         "id": 13,
         "nome": "Entregue",
+        "descricao": "Entregue",
         "dataAlteracao": "06-11-2023",
         "dataCriacao": "06-11-2023",
         "ativo": true,
