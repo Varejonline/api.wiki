@@ -11,10 +11,10 @@ Envie um JSON no corpo da requisição, contendo:
 * **status:** [novo status para o pedido](https://github.com/Varejonline/api/wiki/Status-de-venda) (string) (opcional)
 * **statusPedidoVenda:** novo status de pedido de venda utilizado (opcional)
   * **id:** id do novo status para o pedido (long) (opcional)
-  * **nome:** nome do novo status para o pedido (string) (opcional)
+  * **nome:** nome do status que deseja ajustar (string) (opcional)
 
 **Obs:** 
-* O [novo status para o pedido](https://github.com/Varejonline/api/wiki/Status-de-venda) precisa estar cadastrado no sistema para ser válido.
+* O [novo status para o pedido](https://github.com/Varejonline/api/wiki/GET-Status-Pedido-Venda) precisa estar cadastrado no sistema para ser válido.
 * As propriedades **status** e **statusPedidoVenda** são opcionais, porém ao menos um status deve ser inserido.
 
 ### Retorno
