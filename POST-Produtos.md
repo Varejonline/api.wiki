@@ -15,6 +15,9 @@ Envie um JSON no corpo da requisição, contendo:
 * **urlsFotosProduto:** lista com as URLs das fotos do produto (lista - string) (opcional)
 * **disponivelEcommerce:** Define se o produto pode ser disponibilizado no ecommerce (boolean) _(opcional)_
 * **disponivelMarketplace:** Define se o produto pode ser disponibilizado no marketplace (boolean) _(opcional)_
+
+      disponivelEcommerce e disponivelMarketplace não podem ser informados para produtos de grade. Tais valores serão provenientes do produto base.
+
 * **codigoNcm:** código do NCM( Nomenclatura Comum Mercosul) que identifica a natureza do produto (string) _(obrigatório)_
 * **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (string) _(obrigatório)_
 * **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string) _(obrigatório)_
