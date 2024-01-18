@@ -29,7 +29,7 @@
   * **0** retorna apenas registros não marcados como coletados pelo integrador
 * **[integrador](https://github.com/Varejonline/api/wiki/Controle-de-registros-integrados):** Nome utilizado pelo integrador para registrar o registro como integrado (String)
 * **ignorarSimplesFaturamento:** indica se lançamentos de simples faturamento devem ser ignorados (boolean)
-* **statusVenda:** [Status da venda](https://github.com/Varejonline/api/wiki/Status-de-venda) (lista de string separado por virgula)
+* **statusPedidoVenda:** [Status da venda](https://github.com/Varejonline/api/wiki/GET-Status-Pedido-Venda) (lista de status pedido venda)
 
 ### Retorno
     
@@ -178,7 +178,7 @@
 
 * **origem:** origem da venda (ECOMMERCE, MARKETPLACE, LOJA_FISICA) (string)
 * **tipo:** tipo da venda (NORMAL, SHIP_FROM_STORE, CLICK_COLLECT) (string)
-* **statusVenda:** [Status da venda](https://github.com/Varejonline/api/wiki/Status-de-venda) (string)
+* **statusPedidoVenda:** [Status da venda](https://github.com/Varejonline/api/wiki/GET-Status-Pedido-Venda) (string)
 * **intermediador:** intermediador da venda (informar id ou documento)
   * **id:** id do [intermediador](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
   * **documento:** documento do intermediador (string)
@@ -333,7 +333,7 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
           "descricao":"A VISTA"
        }
     },
-    "statusVenda": "FINALIZADO",
+    "statusPedidoVenda": "Finalizado",
     "origem": "MARKETPLACE",
     "tipo": "NORMAL",
     "enderecoEntrega": {
