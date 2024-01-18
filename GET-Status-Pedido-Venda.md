@@ -8,6 +8,7 @@
 
 + id: identificador do status (long)
 + nome: nome do status (string)
++ descricao: descrição do status (string)
 + dataCriacao: data de criação do status, no formato dd-mm-aaaa (string)
 + dataAlteracao: última data de alteração do status, no formato dd-mm-aaaa (string)
 + ativo: indica se o status se encontra ativo (boolean)
