@@ -29,7 +29,7 @@
   * **0** retorna apenas registros não marcados como coletados pelo integrador
 * **[integrador](https://github.com/Varejonline/api/wiki/Controle-de-registros-integrados):** Nome utilizado pelo integrador para registrar o registro como integrado (String)
 * **ignorarSimplesFaturamento:** indica se lançamentos de simples faturamento devem ser ignorados (boolean)
-* **statusPedidoVenda:** [Status da venda](https://github.com/Varejonline/api/wiki/GET-Status-Pedido-Venda) (lista de status pedido venda)
+* **statusPedidoVendaIds:** lista de ids de status de pedido de venda. Retorna as saídas associadas aos status pedido venda (long, separado por vírgula)
 
 ### Retorno
     
