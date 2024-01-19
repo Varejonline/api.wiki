@@ -333,7 +333,15 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
           "descricao":"A VISTA"
        }
     },
-    "statusPedidoVenda": "Finalizado",
+    "statusPedidoVenda": {
+        "id": 6,
+        "nome": "Finalizado",
+        "descricao": "Finalizado",
+        "dataAlteracao": "06-11-2023",
+        "dataCriacao": "06-11-2023",
+        "ativo": true,
+        "deletado": false
+    },
     "origem": "MARKETPLACE",
     "tipo": "NORMAL",
     "enderecoEntrega": {
