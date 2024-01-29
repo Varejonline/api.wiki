@@ -91,7 +91,7 @@
                 "permiteVendaEstoqueNegativo": false,
                 "grupos": [],
                 "modalidadeTributacao": "LUCRO_REAL",
-                "idEmpresa": 2,
+                "idEmpresa": 1,
                 "ativa": false
             }
         ],
