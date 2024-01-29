@@ -144,7 +144,7 @@
     * **operacao:** Operação do movimento (long)
       * **descricao:** descrição da operação (string)
       * **id:** id da operação (long)
-    * **numerosValesPresentes:** lista de string separada por virgula contendo os números de vales presentes do item
+    * **numerosValesPresentes:** lista de string contendo os números de vales presentes do item
 * **servicos:** lista de servicos vendidos no pedido, cada um contendo:
     * **idServico:** id do [serviço](https://github.com/Varejonline/api/wiki/GET-servicos)(long)
     * **unidade:** unidade utilizada na venda (string)
