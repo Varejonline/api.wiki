@@ -34,4 +34,4 @@ Para manutenção de vouchers, são disponibilizados alguns endpoints. Cada endp
 
 ## [POST Consumo de voucher](https://github.com/Varejonline/api/wiki/POST-Consumo-de-voucher) - Registar o consumo do voucher
 
-## [DELETE Consumo de voucher](https://github.com/Varejonline/api/wiki/POST-Consumo-de-voucher) - Cancelar um consumo de voucher criado anteriormente
+## [DELETE Consumo de voucher](https://github.com/Varejonline/api/wiki/DELETE-Cancelar-consumo-de-voucher) - Cancelar um consumo de voucher criado anteriormente
