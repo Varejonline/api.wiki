@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
+# 30/01/2024
+## [POST baixas](/Varejonline/api/wiki/POST-baixas)
+### Nova propriedade opcional: historico
+
 # 21/11/2023
 ## [GET Pedidos](/Varejonline/api/wiki/GET-pedidos)
 ### Novo filtra para buscar pedidos pelo statusVenda.
