@@ -55,6 +55,7 @@ Requisição inválida:
    "idContaBaixar":6,
    "codigoContaDisponibilidade":"947-1",
    "data":"30-08-2013",
+   "historico":"baixa API",
    "entidade": {
       "id": 3
    },
