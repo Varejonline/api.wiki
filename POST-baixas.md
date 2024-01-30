@@ -11,7 +11,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) entidade _(obrigatório quando não informado a conta disponibilidade)_ (objeto complexo)
     * **id:** id da entidade onde será realizada a baixa (long) 
 * **data:**  data da baixa (string) _(obrigatório)_
-* **historico:**  quando não informado, será gerado automaticamente (string) _(opcional)_
+* **historico:**  quando não informado, será gerado automaticamente (string) _(opcional, max: 255 chars)_ 
 * **formaPagamento:** indica como o pagamento será dividido entre cartão, cheque, dinheiro ou adiantamento
     * **dinheiro:** forma de pagamento em dinheiro 
         * **valor:** valor da baixa em dinheiro (decimal)
