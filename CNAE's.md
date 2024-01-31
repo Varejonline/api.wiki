@@ -1,6 +1,7 @@
 Listagem dos possíveis CNAE's
 
 <table>
+<tr><th>   Código   </th><th>Descrição</th></tr>
 <tr><td>0111-3/03</td><td>Cultivo de trigo</td></tr>
 <tr><td>0111-3/99</td><td>Cultivo de outros cereais não especificados anteriormente</td></tr>
 <tr><td>0112-1/01</td><td>Cultivo de algodão herbáceo</td></tr>
