@@ -1,6 +1,7 @@
 Listagem das possíveis Naturezas de rendimento
 
 <table>
+<tr><th>ID</th><th>Nome</th></tr>
 <tr><td>1</td><td>Rendimento decorrente do trabalho com vínculo empregatício</td></tr>
 <tr><td>2</td><td>Rendimento decorrente do trabalho sem vínculo empregatício</td></tr>
 <tr><td>3</td><td>Rendimento decorrente do trabalho pago a trabalhador avulso</td></tr>
