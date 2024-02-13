@@ -8,7 +8,7 @@ Este endpoint tem como intuito a recepção de uma lista com múltiplos pedidos 
 
 Envie um JSON no corpo da requisição, contendo:
 
-* **codigo:** código gerencial para o lote (opcional, único) (string)
+* **codigo:** código gerencial para o lote _(opcional, único)_ (string)
 * **pedidosCompra:** lista de pedidos com as mesmas propriedades do [POST-Pedidos-compra](https://github.com/Varejonline/api/wiki/POST-pedidos-compra)
 * **validarPedidosAntesDoProcessamento:** caso true: executa a validação de cada pedido de compra e, em caso de erro, o processamento não é executado. É retornado uma string com a descrição de cada erro. Caso false: O processamento dos pedidos é iniciado. Em caso de erros, o processamento dos pedidos seguintes não é interrompido. Após o processamento, a mensagem de erro poderá ser visualizada no [GET Lote de pedidos de compra](https://github.com/Varejonline/api/wiki/GET-Lote-de-Pedidos-compra) _(opcional, padrão: false)_
 ### Retorno
