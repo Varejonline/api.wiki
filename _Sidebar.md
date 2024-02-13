@@ -31,11 +31,7 @@ Comercial
 
 Compras
 
- * [GET pedidos-compra](/Varejonline/api/wiki/GET-pedidos-compra)
- * [POST pedidos-compra](/Varejonline/api/wiki/POST-pedidos-compra)
- * [PUT pedidos-compra](/Varejonline/api/wiki/PUT-pedidos-compra)
- * [POST Lote de Pedidos Compra](/Varejonline/api/wiki/POST‐Lote‐de‐Pedidos‐Compra)
- * [GET Lote de Pedidos Compra](/Varejonline/api/wiki/GET-Lote-de-Pedidos-compra)
+ * [ENDPOINTS pedidos-compra](/Varejonline/api/wiki/Endpoints-Pedidos-Compra)
  * [GET plano-pagamento](/Varejonline/api/wiki/GET-planos-pagamento-compras)
  * [POST plano-pagamento](/Varejonline/api/wiki/POST-planos-pagamento-compras)
  * [PUT plano-pagamento](/Varejonline/api/wiki/PUT-planos-pagamento-compras)
