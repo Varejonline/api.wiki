@@ -93,7 +93,7 @@ Operacional
  * [POST balancos-estoque](/Varejonline/api/wiki/POST-balancos-estoque)
  * [POST ajuste-estoque](/Varejonline/api/wiki/POST-Ajuste-de-estoque)
  * [GET canais-digitais](/Varejonline/api/wiki/GET-canais-digitais)
- * [Endpoints Categorias](/Varejonline/api/wiki/Endpoints-Categorias)
+ * [ENDPOINTS Categorias](/Varejonline/api/wiki/Endpoints-Categorias)
  * [GET conferencias-caixa](/Varejonline/api/wiki/GET-conferencias-caixa)
  * [GET custo-produtos](/Varejonline/api/wiki/GET-Custo-Produtos)
  * [GET devolucoes](/Varejonline/api/wiki/GET-devolucoes)
