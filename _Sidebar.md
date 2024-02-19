@@ -15,9 +15,7 @@ Administrativo
  * [GET entidades](/Varejonline/api/wiki/GET-entidades)
  * [GET Grupo entidades](/Varejonline/api/wiki/Get-grupo-entidades)
  * [GET Campos Custom.](/Varejonline/api/wiki/GET-Campos-Customizados)
- * [GET terceiros](/Varejonline/api/wiki/GET-terceiros)
- * [POST terceiros](/Varejonline/api/wiki/POST-terceiros)
- * [PUT terceiros](/Varejonline/api/wiki/PUT-terceiros)
+ * [ENDPOINTS terceiros](/Varejonline/api/wiki/Endpoints-Terceiros)
  * [GET classificacoes-clientes](/Varejonline/api/wiki/GET-classificacoes-clientes)
  * [ENDPOINTS Usuários](/Varejonline/api/wiki/Endpoints-Usuarios)
  * [GET permissao-usuario](/Varejonline/api/wiki/GET-permissao-usuario)
@@ -32,18 +30,13 @@ Comercial
 Compras
 
  * [ENDPOINTS pedidos-compra](/Varejonline/api/wiki/Endpoints-Pedidos-Compra)
- * [GET plano-pagamento](/Varejonline/api/wiki/GET-planos-pagamento-compras)
- * [POST plano-pagamento](/Varejonline/api/wiki/POST-planos-pagamento-compras)
- * [PUT plano-pagamento](/Varejonline/api/wiki/PUT-planos-pagamento-compras)
+ * [ENDPOINTS planos-pagamentos](/Varejonline/api/wiki/Endpoints-planos-pagamento-compras)
  * [POST XML Entrada](/Varejonline/api/wiki/POST-XML-Entrada)
  * [POST vincular-epcs](/Varejonline/api/wiki/POST-vincular-epcs)
 
 Financeiro
 
- * [GET adiantamento-pagos](/Varejonline/api/wiki/GET-adiantamentos-pagos)
- * [POST adiantamento-pagos](/Varejonline/api/wiki/POST-adiantamentos-pagos)
- * [GET adiantamento-receb.](/Varejonline/api/wiki/GET-adiantamentos-recebidos)
- * [POST adiantamento-receb.](/Varejonline/api/wiki/POST-adiantamentos-recebidos)
+ * [ENDPOINTS adiantamentos](/Varejonline/api/wiki/Endpoints-adiantamentos)
  * [POST baixas](/Varejonline/api/wiki/POST-baixas)
  * [POST estorno baixa](/Varejonline/api/wiki/POST-Estorno-Baixa)
  * [GET boletos](/Varejonline/api/wiki/GET-boletos)
