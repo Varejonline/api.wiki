@@ -88,6 +88,8 @@
     * **valorTotalPis:** valor total PIS (decimal)
     * **valorTotalIcmsSt:** valor total ICMSST (decimal)
     * **valorTotalDesconto:** valor total desconto (decimal)
+* **idDevolucaoOnline:** Id da devolução de [venda online vinculada](https://github.com/Varejonline/api/wiki/GET-devolucoes)
+* **idDevolucaoOffline:** Id da devolução de [venda offline vinculada](https://github.com/Varejonline/api/wiki/GET-devolucoes)
 
 ### Exemplo
 
