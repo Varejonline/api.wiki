@@ -33,6 +33,10 @@
 * **operacao:** dados da operação do movimento
     * **descricao:** descrição da operação
     * **idOperacao:** id da operação
+* **notasFiscais:**  lista de notas fiscais vinculadas a entrada, cada uma contendo:
+  * **status:** [status](https://github.com/Varejonline/api/wiki/Status-Documentos-Fiscais) da nota fiscal (string).
+  * **idNotaFiscal:** id da [nota fiscal](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria) (long)
+  * **tipoNotaFiscal:** tipo da nota fiscal (string)
 * **itensDisponiveis:** lista de itens disponíveis da entrada, cada um contendo:
     * **id:** identificador do item disponível na entrada (long)
     * **produto:** dados do produto devolvido (objeto complexo)
@@ -109,6 +113,11 @@
           "nome": "DIVERSOS",
           "documento": "000.000.000-00"
       },
+      "notasFiscais":[{  
+          "status":"EMITIDO",
+          "idNotaFiscal":193306,
+          "tipoNotaFiscal":"MERCADORIA"
+      }],
       "tipoEntrada": "COMPRA",
       "data":”01-01-2013 23:59:59”,
       "dataAlteracao": "21-11-2017 16:19:54",
@@ -192,6 +201,11 @@
           "nome": "DIVERSOS",
           "documento": "000.000.000-00"
       },
+      "notasFiscais":[{  
+          "status":"EMITIDO",
+          "idNotaFiscal":193303,
+          "tipoNotaFiscal":"MERCADORIA"
+      }],
       "data":”15-12-2012 23:59:59”,
       "dataAlteracao": "21-11-2017 16:19:54",
       "tipoEntrada": "TRANSFERENCIA",
