@@ -1,5 +1,10 @@
 Veja abaixo as últimas alteração da API:
 
+# 22/02/2024
+## [GETentradas](/Varejonline/api/wiki/GET-Entradas)
+### Incluído atributo que indica o ID da devolução de venda online ou offline vinculada à entrada
+### Incluído array de notas fiscais vinculadas à entrada
+
 # 30/01/2024
 ## [POST baixas](/Varejonline/api/wiki/POST-baixas)
 ### Nova propriedade opcional: historico
