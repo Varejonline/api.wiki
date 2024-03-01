@@ -33,9 +33,11 @@ Envie um JSON no corpo da requisição, contendo:
 * **valorSeguro:** valor de seguro do pedido (decimal)
 * **vendaConsumidorFinal:** indica se a venda é para consumidor final. Se não informado, será considerado true. (boolean) (opcional)
 * **itens:** lista de itens do pedido, contendo:
-  * **produto:** (obrigatório se existir itens, informar o id e/ou código sistema do item)
+  * **produto:** (obrigatório se existir itens. Informar um dos critérios para busca do produto. Utiliza-se o primeiro critério da ordem)
        * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
        * **codigoSistema:** código de sistema do produto. (string)
+       * **codigoInterno:** código interno do produto. (string)
+       * **codigoBarras:** código de barras do produto. (string)
   * **quantidade:** quantidade do item (decimal)
   * **valorDesconto:** valor de desconto do item (decimal)
   * **descontoDetalhes:** lista de detalhes do desconto, contendo:
