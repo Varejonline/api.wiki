@@ -30,7 +30,7 @@ Comercial
 Compras
 
  * [ENDPOINTS pedidos-compra](/Varejonline/api/wiki/Endpoints-Pedidos-Compra)
- * [ENDPOINTS planos-pagamentos](/Varejonline/api/wiki/Endpoints-planos-pagamento-compras)
+ * [ENDPOINTS planos-pagamentos-compras](/Varejonline/api/wiki/Endpoints-planos-pagamento-compras)
  * [POST XML Entrada](/Varejonline/api/wiki/POST-XML-Entrada)
  * [POST vincular-epcs](/Varejonline/api/wiki/POST-vincular-epcs)
 
