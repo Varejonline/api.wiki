@@ -18,9 +18,9 @@
     * **codigoInterno:** Código Interno da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
     * **codigoBarras:** Código de Barras da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
 * **entidade:** dados da entidade onde foi realizado o pedido
-  * **id:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades)(long)
-  * **nome:** nome da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades)(string)
-  * **documento:** CNPJ formatado da loja associada a [entidade](https://github.com/Varejonline/api/wiki/GET-entidades)(string)
+  * **id:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (Long)
+  * **nome:** nome da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (string)
+  * **documento:** CNPJ formatado da loja associada a [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (string)
 * **custoMedio:** custo médio do produto na entidade e data retornada (decimal)
 * **data:** data do custo (string)
 * **dataAlteracao:** data em que o registro foi calculado ou atualizado (string)
