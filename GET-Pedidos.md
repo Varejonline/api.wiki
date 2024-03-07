@@ -330,6 +330,13 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
              "autorizacao": "01838164871"
           }
        ],
+       "valoresPix": [
+         {
+             "nsu": "500003",
+             "autorizacao": "11111111",
+             "valor": 164.9
+          }
+       ],
        "plano":{  
           "id":1,
           "descricao":"A VISTA"
