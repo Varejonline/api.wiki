@@ -140,7 +140,7 @@ Envie um JSON no corpo da requisição, contendo:
     * **dataPagamento** data de pagamento do boleto (string dd-MM-yyyy)
     * **valor** valor da parcela (decimal)
     * **nsu:** NSU da transação (string)
-    * **autorizacao:** autorização do PIX (string)
+    * **autorizacao:** autorização da transação(string)
 * **urlEtiqueta:** url de impressão da etiqueta (string) (opcional)
 
 ### Retorno
