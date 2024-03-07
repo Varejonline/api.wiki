@@ -50,7 +50,10 @@ Envie um JSON no corpo da requisição, contendo:
   * **dataEntrega:** indica a data em que será entregue o item ao cliente (Opcional - Apenas para operação de simples faturamento, formato dd-MM-yyyy)
   * **numerosValesPresentes:** lista de string separada por virgula contendo os números de vales presentes do item
 * **servicos:** lista de serviços do pedido, contendo:
-  * **idServico:** id do serviço (long)
+  * **servico:** Informar um dos critérios para busca do serviço. Utiliza-se o primeiro critério da ordem
+       * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Servicos) (long)
+       * **codigoSistema:** código de sistema do serviço (string)
+       * **codigoInterno:** código interno do serviço (string)
   * **quantidade:** quantidade do serviço (long)
   * **valorDesconto:** valor de desconto do serviço (decimal)
   * **descontoDetalhes:** lista de detalhes do desconto, contendo:
@@ -226,7 +229,9 @@ Requisição inválida:
     ],
     "servicos": [
         {
-            "idServico": 18,
+            "servico": {
+                "codigoSistema": "00010002"
+            },
             "quantidade": 10,
             "valorUnitario": 11.50,
             "valorDesconto": 0.10
