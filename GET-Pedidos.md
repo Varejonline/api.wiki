@@ -71,7 +71,7 @@
   * **valoresPix:** Lista de pagamentos utilizando PIX. Lista de:
     * **valor:** valor do PIX (decimal)
     * **nsu:** Número sequêncial único do PIX (string)
-    * **autorizacao:** autorização do PIX (string)
+    * **autorizacao:** autorização da transação (string)
   * **valoresBoleto:** Lista de pagamentos utilizando BOLETO. Lista de:
     * **valor:** valor do BOLETO(decimal)
     * **identificacao:** Identificacao do BOLETO (string)
