@@ -147,7 +147,11 @@
       * **id:** id da operação (long)
     * **numerosValesPresentes:** lista de string contendo os números de vales presentes do item
 * **servicos:** lista de servicos vendidos no pedido, cada um contendo:
-    * **idServico:** id do [serviço](https://github.com/Varejonline/api/wiki/GET-servicos)(long)
+    * **servico:** dados do [serviço](https://github.com/Varejonline/api/wiki/GET-servicos) (objeto complexo)
+        * **id:** (Long)
+        * **descricao:** (string)
+        * **codigoSistema:** (string)
+        * **codigoInterno:** (string)
     * **unidade:** unidade utilizada na venda (string)
     * **quantidade:** quantidade vendida do serviço na unidade informada (decimal)
     * **valorTotal:** valor total do serviço (decimal)
