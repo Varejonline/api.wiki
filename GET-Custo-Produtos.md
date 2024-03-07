@@ -11,12 +11,12 @@
 
 ### Retorno
 
-* **produto:** dados do produto devolvido (objeto complexo)
-    * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
-    * **descricao:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
-    * **codigoSistema:** Código Sistema da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
-    * **codigoInterno:** Código Interno da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
-    * **codigoBarras:** Código de Barras da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+* **produto:** dados do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (objeto complexo)
+    * **id:** (Long)
+    * **descricao:** (string)
+    * **codigoSistema:** (string)
+    * **codigoInterno:** (string)
+    * **codigoBarras:** (string)
 * **entidade:** dados da entidade onde foi realizado o pedido
   * **id:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (Long)
   * **nome:** nome da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (string)
