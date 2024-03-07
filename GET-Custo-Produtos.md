@@ -11,8 +11,16 @@
 
 ### Retorno
 
-* **idProduto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
-* **idEntidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long)
+* **produto:** dados do produto devolvido (objeto complexo)
+    * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+    * **descricao:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+    * **codigoSistema:** Código Sistema da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+    * **codigoInterno:** Código Interno da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+    * **codigoBarras:** Código de Barras da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+* **entidade:** dados da entidade onde foi realizado o pedido
+  * **id:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades)(long)
+  * **nome:** nome da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades)(string)
+  * **documento:** CNPJ formatado da loja associada a [entidade](https://github.com/Varejonline/api/wiki/GET-entidades)(string)
 * **custoMedio:** custo médio do produto na entidade e data retornada (decimal)
 * **data:** data do custo (string)
 * **dataAlteracao:** data em que o registro foi calculado ou atualizado (string)
@@ -24,15 +32,35 @@
 ```javascript
 [
     {
-        "idProduto": 1,
-        "idEntidade": 1,
+        "entidade":{  
+            "id":1,
+            "nome":"NOME DA ENTIDADE",
+            "documento":"21.097.764/0001-45"
+         },
+         "produto":{  
+            "id":5299,
+            "descricao":"PRODUTO 1",
+            "codigoBarras":"78970859143465",
+            "codigoInterno":"AAAAAA",
+            "codigoSistema":"0001"
+        },
         "custoMedio": 88.78,
         "data": "20-02-2018",
         "dataAlteracao": "06-01-2018 14:13:38"
     },
     {
-        "idProduto": 1,
-        "idEntidade": 2,
+        "entidade":{  
+            "id":1,
+            "nome":"NOME DA ENTIDADE",
+            "documento":"21.097.764/0001-45"
+         },
+         "produto":{  
+            "id":5300,
+            "descricao":"PRODUTO 2",
+            "codigoBarras":"78970859143464",
+            "codigoInterno":"",
+            "codigoSistema":"0001"
+        },
         "custoMedio": 79.4,
         "data": "20-02-2018",
         "dataAlteracao": "27-09-2017 20:17:07"
