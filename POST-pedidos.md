@@ -139,7 +139,8 @@ Envie um JSON no corpo da requisição, contendo:
   * **pixes:** lista de pix
     * **dataPagamento** data de pagamento do boleto (string dd-MM-yyyy)
     * **valor** valor da parcela (decimal)
-    * **nsu:** NSU da transação
+    * **nsu:** NSU da transação (string)
+    * **autorizacao:** autorização do PIX (string)
 * **urlEtiqueta:** url de impressão da etiqueta (string) (opcional)
 
 ### Retorno
@@ -324,7 +325,9 @@ Requisição inválida:
             {
                 "valor": 1,
                 "dataPagamento": "07-02-2022 08:50:50",
-                "nsu": 15000000
+                "nsu": "15000000",
+                "autorizacao": "111111"
+
             }
         ]
     },
