@@ -220,6 +220,17 @@ Se persistir a falha, o evento é descartado.
 * **eventType:** Tipo do gatilho disparado. Define se foi uma criação, atualização ou remoção do objeto.
 * **contractId:** UUID do cadastro do webhook para o evento disparado.
 
+**Exemplo de Notificação:**
+
+```javascript
+{
+  "object": "https://erp.varejonline.com.br/apps/api/produtos/24",
+  "webhookEvent": "PRODUTOS",
+  "eventType": "PUT",
+  "contractId": "7c338e4e-da84-45c5-93db-cadac036c5e0"
+}
+```
+
 ## Observações Gerais
 
 Após registrar ou alterar o endereço de um webhook, aguarde 30 minutos para sua atualização no barramento.
