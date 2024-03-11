@@ -8,3 +8,4 @@
 * **5:** Nacional, mercadoria ou bem com Conteúdo de Importação inferior ou igual a 40% (quarenta por cento).
 * **6:** Estrangeira - Importação direta, sem similar nacional, constante em lista de Resolução CAMEX.
 * **7:** Estrangeira - Adquirida no mercado interno, sem similar nacional, constante em lista de Resolução CAMEX.
+* **8:** Nacional -  mercadoria ou bem com Conteúdo de Importação superior a 70% (setenta por cento).
