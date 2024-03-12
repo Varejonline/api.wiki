@@ -6,8 +6,8 @@ O saldo de uma mercadoria representa a quantidade disponível em estoque de um p
 
 ### Parâmetros
 
-* **produtos:** lista de ids dos produtos cujos saldos se deseja obter, (Long, separados por vírgula)
-* **codigosInternos:** lista de códigos internos dos produtos, (String, separados por vírgula)
+* **produtos:** lista de ids dos produtos cujos saldos se deseja obter (Long, separados por vírgula)
+* **codigosInternos:** lista de códigos internos dos produtos (String, separados por vírgula)
 * **entidades:** [Veja como Funciona este Filtro](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
 * **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
