@@ -4,7 +4,6 @@ Veja abaixo as últimas alteração da API:
 ## [GET pedidos](/Varejonline/api/wiki/GET-pedidos)
 ### Incluído filtro para tipos de venda (NORMAL, SHIP_FROM_STORE, CLICK_COLLECT).
 
-# 12/03/2024
 ## [GET saldos líquidos mercadorias](/Varejonline/api/wiki/GET-saldos-liquidos-mercadorias)
 ### Incluído filtro de codigosInternos.
 ### Incluído filtros para tornar carregamentos de estoqueEmTransito, EstoqueMinimoMaximo e QuantidadeReservada opcionais.
