@@ -1,7 +1,16 @@
 Veja abaixo as últimas alteração da API:
 
+# 12/03/2024
+## [GET pedidos](/Varejonline/api/wiki/GET-pedidos)
+### Incluído filtro para tipos de venda (NORMAL, SHIP_FROM_STORE, CLICK_COLLECT).
+
+# 12/03/2024
+## [GET saldos líquidos mercadorias](/Varejonline/api/wiki/GET-saldos-liquidos-mercadorias)
+### Incluído filtro de codigosInternos.
+### Incluído filtros para tornar carregamentos de estoqueEmTransito, EstoqueMinimoMaximo e QuantidadeReservada opcionais.
+
 # 22/02/2024
-## [GETentradas](/Varejonline/api/wiki/GET-Entradas)
+## [GET entradas](/Varejonline/api/wiki/GET-Entradas)
 ### Incluído atributo que indica o ID da devolução de venda online ou offline vinculada à entrada
 ### Incluído array de notas fiscais vinculadas à entrada
 
