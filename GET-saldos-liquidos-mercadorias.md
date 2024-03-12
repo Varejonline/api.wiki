@@ -6,17 +6,23 @@ O saldo de uma mercadoria representa a quantidade disponível em estoque de um p
 
 ### Parâmetros
 
-* **produtos:** lista de ids dos produtos cujos saldos se deseja obter, separados por vírgula
+* **produtos:** lista de ids dos produtos cujos saldos se deseja obter, (Long, separados por vírgula)
+* **codigosInternos:** lista de códigos internos dos produtos, (String, separados por vírgula)
 * **entidades:** [Veja como Funciona este Filtro](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
 * **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)  **(obrigatório)**
 * **somenteEcommerce:** Permite filtrar somente produtos integráveis no ecommerce (true) ou todos (false) (Boolean Opcional)
 * **somenteMarketplace:** Permite filtrar somente produtos integráveis no marketplace (true) ou todos (false) (Boolean Opcional)
+* **carregarEstoqueEmTransito:** Indica se o estoque em trânsito deve ser carregado (boolean, padrão: true)
+* **carregarEstoqueMinimoMaximo:** Indica se o estoque mínimo e máximo deve ser carregado (boolean, padrão: true)
+* **carregarQuantidadeReservada:** Indica se quantidade reservada deve ser carregada (boolean, padrão: true)
 
 **Observações**
 
 O parâmetro **alteradoApos** é **obrigatório**.
+
+**carregarEstoqueEmTransito**, **carregarEstoqueMinimoMaximo** e **carregarQuantidadeReservada** podem aumentar consideravelmente o tempo para o retorno. Considere diminuir **quantidade** de itens por página e carregar somente se necessário.
 
 ### Retorno
 
