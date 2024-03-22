@@ -22,6 +22,7 @@
   * **nome:** (string)
   * **documento:** CNPJ formatado da loja associada (string)
 * **custoMedio:** custo médio do produto na entidade e data retornada (decimal)
+* **custoUltimaCompra:** custo da última compra do produto na entidade e data retornada (decimal)
 * **data:** data do custo (string)
 * **dataAlteracao:** data em que o registro foi calculado ou atualizado (string)
 
@@ -45,6 +46,7 @@
             "codigoSistema":"0001"
         },
         "custoMedio": 88.78,
+        "custoUltimaCompra": 109.90,
         "data": "20-02-2018",
         "dataAlteracao": "06-01-2018 14:13:38"
     },
@@ -62,6 +64,7 @@
             "codigoSistema":"0001"
         },
         "custoMedio": 79.4,
+        "custoUltimaCompra": 109.90,
         "data": "20-02-2018",
         "dataAlteracao": "27-09-2017 20:17:07"
     }
