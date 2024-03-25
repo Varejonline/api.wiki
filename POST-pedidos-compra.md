@@ -6,7 +6,7 @@
 
 Envie um JSON no corpo da requisição, contendo:
 * **dataCompra:** data do pedido de compra (string) (obrigatório)
-* **dataLimiteEntrega:** data de limite de entrga do pedido de compra (string) (obrigatório)
+* **dataLimiteEntrega:** data de limite de entrega do pedido de compra (string) (obrigatório)
 * **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utlizada (obrigatório informar um dos critérios para a busca da entidade. Utiliza-se o primeiro critério da ordem)
   * **id:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long)
   * **documento:** documento da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (string)
@@ -31,6 +31,10 @@ Envie um JSON no corpo da requisição, contendo:
    * **valorUnitario:** valor unitário do produto (decimal) (obrigatório)
    * **idOperacao:** valor que indica o id da [operação](/Varejonline/api/wiki/Operações-de-Compra) de compra do produto. (obrigatório)
 * **dataPrevisaoEntrega:** data de previsão de entrega do pedido de compra (string) (opcional)
+
+### Observações 
+
+Formatos aceitos na string de data: dd-mm-aaaa ou dd-mm-aaaa hh:mm:ss
 
 ### Retorno
 
