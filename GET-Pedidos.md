@@ -14,7 +14,7 @@
 * **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 * **terceiro:** [Veja o filtro de Terceiro](https://github.com/Varejonline/api/wiki/Filtro-de-Terceiro)
 * **carregarPagamentos:** indica se "composicaoPagamento" deve ser carregado (boolean)
-* **carregarImpostosNota:** indica se os impostos devem ser carregados no pedidos a partir da nota fiscal vinculada (boolean)
+* **carregarImpostosNota:** indica se os impostos devem ser carregados no pedidos a partir da nota fiscal vinculada. Necessário para exibir os valores de tributação no itens em pedidos realizados no PDV. (boolean)
 * **numeros:** lista de números dos pedidos de venda gerado pelo sistema (string, separada por vírgula)
 * **numeroPedidoCliente:** número do referência do pedido de venda utilizado pelo cliente (string)
 * **idsOrcamentos:** lista de ids de orçamentos. Retorna as saídas associadas aos orçamentos (long, separado por vírgula)
@@ -31,6 +31,10 @@
 * **[integrador](https://github.com/Varejonline/api/wiki/Controle-de-registros-integrados):** Nome utilizado pelo integrador para registrar o registro como integrado (String)
 * **ignorarSimplesFaturamento:** indica se lançamentos de simples faturamento devem ser ignorados (boolean)
 * **statusPedidoVendaIds:** lista de ids de status pedido venda. Retorna as saídas associadas aos [Status Pedido Venda](https://github.com/Varejonline/api/wiki/GET-Status-Pedido-Venda) (long, separado por vírgula)
+
+**Observações**
+
+**carregarImpostosNota** pode aumentar consideravelmente o tempo para o retorno. Considere carregar somente se necessário.
 
 ### Retorno
     
