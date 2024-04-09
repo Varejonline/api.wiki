@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
+# 09/04/2024
+## [GET pedidos](/Varejonline/api/wiki/GET-pedidos)
+### Novas informações disponíveis nos itens: valorFreteRateado, valorICMSItem e valorICMSFrete.
+
 # 12/03/2024
 ## [GET pedidos](/Varejonline/api/wiki/GET-pedidos)
 ### Incluído filtro para tipos de venda (NORMAL, SHIP_FROM_STORE, CLICK_COLLECT).
