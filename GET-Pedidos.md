@@ -124,6 +124,9 @@
       * **descricao:** Nome original de referência (Ex, nome da **tabela de preço** ou nome da **ação promocional** )
     * **valorDescontoItem:** valor de desconto oferecido no item (decimal)
     * **valorDescontoRateado:** valor de desconto oferecido na venda, rateado no item (decimal)
+    * **valorFreteRateado:** valor rateado do frete para o produto (decimal)
+    * **valorICMSItem:** valor do ICMS considerando apenas valorTotal X ICMS% (decimal)
+    * **valorICMSFrete:** valor do ICMS considerando apenas o valor do frete rateado X ICMS% (decimal)
     * **valorPIS:** valor do PIS aplicado ao item (decimal)
     * **valorICMS:** valor do ICMS aplicado ao item (decimal)
     * **valorCOFINS:** valor do CONFINS aplicado ao item (decimal)
@@ -269,6 +272,9 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
        {  
           "quantidade":1,
           "valorDescontoRateado":0.00,
+          "valorFreteRateado":0.00,
+          "valorICMSItem":0.00,
+          "valorICMSFrete":0.00,
           "representante":{  
              "id":30,
              "nome":"VENDEDOR DO ITEM",
