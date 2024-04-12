@@ -22,7 +22,7 @@ O saldo de uma mercadoria representa a quantidade disponível em estoque de um p
 
 O parâmetro **alteradoApos** é **obrigatório**.
 
-**carregarEstoqueEmTransito**, **carregarEstoqueMinimoMaximo** e **carregarQuantidadeReservada** podem aumentar consideravelmente o tempo para o retorno. Considere carregar somente se necessário.
+**carregarEstoqueEmTransito**, **carregarEstoqueMinimoMaximo** e **carregarQuantidadeReservada** podem aumentar notadamente o tempo para o retorno. Considere carregar somente se necessário.
 
 ### Retorno
 
