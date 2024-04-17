@@ -68,12 +68,12 @@ Envie um JSON no corpo da requisição, contendo:
 * **origem:** origem da venda (ECOMMERCE, MARKETPLACE, LOJA_FISICA) (string opcional)
 * **tipo:** tipo da venda (NORMAL, SHIP_FROM_STORE, CLICK_COLLECT) (string opcional)
 * **intermediador:** intermediador da venda (informar id ou documento) (opcional)
-  * **id:** id do [intermediador](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
+  * **id:** id do [intermediador](https://github.com/Varejonline/api/wiki/GET-terceiros) (Long)
   * **documento:** documento do intermediador (string)
 * **transporte:** dados de transporte
-  * **modalidade:** [Modalidade do transporte](/Varejonline/api/wiki/Modalidade-transporte) (EMITENTE, DESTINATARIO_REMETENTE, TERCEIRO, PROPRIO_REMETENTE, PROPRIO_DESTINATARIO) (string)
-  * **transportador:**
-    * **id:** id do [transportador](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
+  * **modalidade:** [Modalidade do transporte](/Varejonline/api/wiki/Modalidade-transporte) (enum)
+  * **transportador:** (não pode ser informado na modalidade PROPRIO_DESTINATARIO. Obrigatório ID ou Documento para outras modalidades)
+    * **id:** id do [transportador](https://github.com/Varejonline/api/wiki/GET-terceiros) (Long)
     * **documento:** documento do transportador (string)
   * **codigoANTT:** Código ANTT do transporte (string)
   * **placaVeiculo:** Placa do veiculo de transporte (string)
