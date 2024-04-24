@@ -29,6 +29,7 @@
     * PESSOA_FISICA
 * **ativa:** indica se a entidade está ativa (boolean)
 * **excluida:** indica se a entidade foi excluída (boolean)
+* **entidadeEcommerce:** indica se são os dados dessa entidade que estão associados aos faturamentos de ecom (boolean)
 * **idEmpresa:** id da [empresa](https://github.com/Varejonline/api/wiki/GET-empresas) à qual a entidade pertence (long)
 * **permiteVendaEstoqueNegativo:** boolean que indica se a entidade permite (true) ou não (false) a venda de produtos sem estoque
 * **grupoEntidade:** nome do grupo em que está a entidade (string) `deprecated`
@@ -53,6 +54,7 @@
       "modalidadeTributacao": "SIMPLES_NACIONAL",
       "ativa": true,
       "excluida": false,
+      "entidadeEcommerce": false,
       "idEmpresa": 1,
       "permiteVendaEstoqueNegativo": true,
       "grupoEntidade": "GE2",
@@ -72,6 +74,7 @@
       "modalidadeTributacao": "LUCRO_ARBITRADO",
       "ativa": false,
       "excluida": false,
+      "entidadeEcommerce": false,
       "idEmpresa": 1,
       "permiteVendaEstoqueNegativo": false,
       "grupoEntidade": "GE2",
@@ -91,6 +94,7 @@
       "modalidadeTributacao": "LUCRO_PRESUMIDO",
       "ativa": true,
       "excluida": false,
+      "entidadeEcommerce": false,
       "idEmpresa": 8,
       "permiteVendaEstoqueNegativo": true,
       "grupoEntidade":"GE2",
@@ -113,6 +117,7 @@
       "grupos": [],
       "ativa": false,
       "excluida": true,
+      "entidadeEcommerce": false,
       "idEmpresa": 5,
       "nome": "ESTOQUE SP",
       "modalidadeTributacao": "LUCRO_PRESUMIDO",
