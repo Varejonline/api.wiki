@@ -28,6 +28,7 @@
 * **tokenLinkPagamentoJusta:** token do serviço, se utilizado (string)
 
 * **idEntidadePrincipal:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) principal (long)
+* **idEntidadeEcommerce:** indica para essa empresa, qual é o [id da entidade](https://github.com/Varejonline/api/wiki/GET-entidades) associada ao faturamento de ecommerce (long)
 * **camposCustomizados:** Define os valores da estrutura de [campos customizados](https://github.com/Varejonline/api/wiki/GET-Campos-Customizados) da base.
   * **id:** id do terceiro associado aos valores informados (long)
   * **valoresPrimitivo:** valores dos campos customizados [primitivos](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados)
@@ -67,6 +68,7 @@
       "excluida": false,
       "idTerceiro": 12,
       "idEntidadePrincipal": 1,
+      "idEntidadeEcommerce": 1,
       "camposCustomizados": {
           "id": 1,
           "valoresPrimitivo": [],
@@ -78,6 +80,7 @@
                 "id": 1,
                 "principal": true,
                 "nome": "Varejonline LTDA",
+                "entidadeEcommerce": true,
                 "permiteVendaEstoqueNegativo": true,
                 "grupos": [],
                 "modalidadeTributacao": "SIMPLES_NACIONAL",
@@ -87,6 +90,7 @@
             {
                 "id": 2,
                 "principal": false,
+                "entidadeEcommerce": false,
                 "nome": "LETÍCIA LUCRO REAL",
                 "permiteVendaEstoqueNegativo": false,
                 "grupos": [],
@@ -114,6 +118,7 @@
             {
                 "id": 2,
                 "principal": false,
+                "entidadeEcommerce": false,
                 "nome": "LETÍCIA LUCRO REAL",
                 "permiteVendaEstoqueNegativo": false,
                 "grupos": [],
