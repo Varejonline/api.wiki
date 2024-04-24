@@ -22,6 +22,9 @@
 * **classificacao:** classificacao da categoria a ser sugerida a seus produtos, que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
 * **categoriaPai:** lista de ids das categorias de produtos pai, caso houverem categorias em um nível hierárquico acima (long)
 * **nivel:** número no nível da categoria de produto (int)
+* **Filtro de categoria:** Busca de uma categoria específica filtrando por nome e nível de categorias
+  * **nomeCategoria:** Nome da categoria buscada
+  * **nomeNivel:** Nome do nível da categoria buscada
 
 
 ### Exemplo
