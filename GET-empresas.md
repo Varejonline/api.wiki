@@ -11,6 +11,7 @@
 * **status:** filtra pelo status da empresa (enum: ATIVO, INATIVO, EXCLUIDO), separados por vírgula
 * **campoCustomizadoNome:** Nome de um campo customizado que pode ser encontrando no endpoint [GET Campos Customizados](https://github.com/Varejonline/api/wiki/GET-Campos-Customizados)
 * **campoCustomizadoValor:** Irá filtrar o valor do campo informado na propriedade **campoCustomizadoNome** (Só filtra valores contidos na estrutura de **valoresPrimitivo**)
+* **cnpj:** filtra os resultados pelo CNPJ da empresa
 
 <em> Obs.: Empresas excluídas são exibidas apenas se incluso o parâmetro status EXCLUIDO e não exibem nem são filtradas por campo customizado.</em>
 
