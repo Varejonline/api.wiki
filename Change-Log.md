@@ -1,5 +1,15 @@
 Veja abaixo as últimas alteração da API:
 
+# 24/04/2024
+## [GET Empresas](/Varejonline/api/wiki/GET-empresas)
+### Indicação da entidade que está associada aos faturamentos de ecommerce.
+
+## [GET Entidades](/Varejonline/api/wiki/GET-entidades)
+### Indicação da entidade que está associada aos faturamentos de ecommerce.
+
+## [GET Categorias produto](/Varejonline/api/wiki/GET-categorias-produto)
+### Permitir filtrar uma categoria pelo nome do seu nível e pelo nome da própria categoria.
+
 # 09/04/2024
 ## [GET pedidos](/Varejonline/api/wiki/GET-pedidos)
 ### Novas informações disponíveis nos itens: valorFreteRateado, valorICMSItem e valorICMSFrete.
