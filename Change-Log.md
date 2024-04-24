@@ -10,6 +10,9 @@ Veja abaixo as últimas alteração da API:
 ## [GET Categorias produto](/Varejonline/api/wiki/GET-categorias-produto)
 ### Permitir filtrar uma categoria pelo nome do seu nível e pelo nome da própria categoria.
 
+## [GET Terceiros](/Varejonline/api/wiki/GET-terceiros)
+### inclusão dos filtros desde-ate.
+
 # 09/04/2024
 ## [GET pedidos](/Varejonline/api/wiki/GET-pedidos)
 ### Novas informações disponíveis nos itens: valorFreteRateado, valorICMSItem e valorICMSFrete.
