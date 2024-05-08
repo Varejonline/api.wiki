@@ -19,7 +19,7 @@ Dentro de um token existem diversas empresas cadastradas e cada empresa, possui 
 
 ## Exemplo prático
 
-Ao chamar uma coleta de [posição de estoque](https://github.com/Varejonline/api/wiki/GET-saldos-liquidos-mercadorias), informe o parâmetro de consulta entidades=<id da entidade>.
+Ao chamar uma coleta de [posição de estoque](https://github.com/Varejonline/api/wiki/GET-saldos-liquidos-mercadorias), informe o parâmetro de consulta entidades=id_da_entidade
 
 ## 1 - Integração dos produtos VO para Ecom
 
