@@ -15,7 +15,9 @@ Preparamos um roteiro para direcionamento da construção de integrações com p
 
 # Regras gerais
 
-Dentro de um token existem diversas empresas cadastradas e cada empresa, possui subdivisões chamadas **entidades**. Tanto as vendas quanto o saldo em estoque, estará sempre associado a uma entidade e por consequência, a um CNPJ. Para conhecer qual é a entidade que está associada ao faturamento do ecommerce, pode ser chamada a [API de empresas](https://github.com/Varejonline/api/wiki/GET-empresas) e a partir do seu retorno, verificar o campo "idEntidadeEcommerce" que determinará qual será o [id de entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizado na integração dos dados.
+Dentro de um token existem diversas empresas cadastradas e cada empresa, possui subdivisões chamadas **entidades**. Tanto vendas quanto posição de estoque, estarão sempre associados a uma entidade e por consequência, a um CNPJ. 
+
+Para conhecer qual é a entidade que está associada ao faturamento do ecommerce, pode ser chamada a [API de empresas](https://github.com/Varejonline/api/wiki/GET-empresas) e a partir do seu retorno, verificar o campo "idEntidadeEcommerce" que determinará qual será o [id de entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizado na integração dos dados.
 
 ## Exemplo prático
 
