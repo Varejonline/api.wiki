@@ -54,6 +54,8 @@ Visto que o controle de estoques não opera no sistema de webhooks, sugerimos o 
 
 Objetivo: Integrar o cliente associado aos pedidos para viabilizar a integração dos pedidos.
 
+Nota: A chave de integração nesse fluxo deve ser o CPF/CNPJ do cliente, aqui nessa documentação, generalizado com o termo "documento".
+
 Endpoints e fluxo:
 
 * [GET Terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros)
