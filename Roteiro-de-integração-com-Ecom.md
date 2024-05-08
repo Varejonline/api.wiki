@@ -13,6 +13,14 @@ Preparamos um roteiro para direcionamento da construção de integrações com p
 1. Integração da etiqueta de transporte do Ecom (TMS) para a VO
 1. Cancelamento de pedidos
 
+# Regras gerais
+
+Dentro de um token existem diversas empresas cadastradas e cada empresa, possui subdivisões chamadas entidades. Tanto as vendas quanto o saldo em estoque, estará sempre associado a uma entidade e por consequência, a um CNPJ. Para conhecer qual é a entidade que está associada ao faturamento do ecommerce, pode ser chamada a [API de empresas](https://github.com/Varejonline/api/wiki/GET-empresas) e a partir do seu retorno, verificar o campo "idEntidadeEcommerce" que determinará qual será o [id de entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizado na integração dos dados.
+
+## Exemplo prático
+
+Ao chamar uma coleta de [posição de estoque](https://github.com/Varejonline/api/wiki/GET-saldos-liquidos-mercadorias), informe o parâmetro de consulta entidades=<id da entidade>.
+
 ## 1 - Integração dos produtos VO para Ecom
 
 Aplicável nos cenários em que o cadastro do produto do ecommerce será alimentado pelo ERP VO.
