@@ -14,12 +14,12 @@ Envie um JSON no corpo da requisição, contendo:
 * **perfilVendedor :** perfil do representante: CAIXA, GERENTE ou VENDEDOR (string) _(obrigatório)_
 * **contaCaixa:** para perfil CAIXA ou GERENTE, id da conta caixa para vincular registros financeiro do novo PDV _(opcional)_
 * **liberarCreditoExcedente:** se o representante pode liberar crédito excedente (boolean) _(opcional, padrão: false)_
-* **valorCreditoExcedente:** percentual de liberação, entre 0 e 100, com no máximo 2 casas de precisão (BigDecimal) _(obrigatório se liberarCreditoExcedente)_
+* **valorCreditoExcedente:** percentual de liberação, de 0 até 99.99, com no máximo 2 casas de precisão (BigDecimal) _(obrigatório se liberarCreditoExcedente)_
 * **isentaJurosMulta:** se o representante pode isentar juros e multa na baixa de parcelas (boolean) _(opcional, padrão: false)_
-* **maximoDesconto:** o desconto máximo que o representante poderá conceder na venda, entre 0 e 100, com no máximo 2 casas de precisão (BigDecimal) _(opcional, padrão: 0%)_
+* **maximoDesconto:** o desconto máximo que o representante poderá conceder na venda, de 0 até 99.99, com no máximo 2 casas de precisão (BigDecimal) _(opcional, padrão: 0%)_
 * **comissaoSuasVendas:** se o representante terá comissão sobre as vendas próprias (boolean) _(opcional, padrão: false)_
 * **comissaoVendasLoja:** se o representante terá comissão sobre as vendas da loja (boolean) _(opcional, padrão: false)_
-* **porcentagemComissao:** o percentual de comissão que o vendedor terá sobre as vendas, entre 0 e 100, com no máximo 2 casas de precisão (BigDecimal) _(opcional, padrão: 0%)_
+* **porcentagemComissao:** o percentual de comissão que o vendedor terá sobre as vendas, de 0 até 99.99, com no máximo 2 casas de precisão (BigDecimal) _(opcional, padrão: 0%)_
 * **tipoComissao:** se o percentual de comissão se aplicará sobre o valor FATURADO ou REALIZADO (string) _(obrigatório)_
 * **diaVencimento:** dia de vencimento da provisão de contas a pagar de comissão, de 1 a 31 (int) _(obrigatório)_
 * **competenciaVencimento:** se o vencimento da provisão de contas a pagar será no MES_CORRENTE ou MES_SEGUINTE _(obrigatório)_
