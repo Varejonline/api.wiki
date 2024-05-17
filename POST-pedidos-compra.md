@@ -34,7 +34,10 @@ Envie um JSON no corpo da requisição, contendo:
 
 ### Observações 
 
-Formatos aceitos na string de data: dd-mm-aaaa ou dd-mm-aaaa hh:mm:ss
+Formatos aceitos na string de data: "dd-mm-aaaa" ou "dd-mm-aaaa hh:mm:ss".
+
+É possível ajustar um parâmetro no ERP para rejeitar pedidos de compras duplicados, de acordo com a referenciaPedidoFornecedor e outros critérios.
+Detalhes em: [Configuração de pedido de compra](https://varejonline.movidesk.com/kb/pt-br/article/187660/parametros-integracao).
 
 ### Retorno
 
