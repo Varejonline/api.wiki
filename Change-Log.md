@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
+# 23/05/2024
+## [GET Empresas](/Varejonline/api/wiki/GET-empresas)
+### Retornar data de alteração e criação no endpoint, bem como permitir filtrar pela data de alteração.
+
 # 24/04/2024
 ## [GET Empresas](/Varejonline/api/wiki/GET-empresas)
 ### Indicação da entidade que está associada aos faturamentos de ecommerce.
