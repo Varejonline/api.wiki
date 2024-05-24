@@ -9,9 +9,8 @@
 * **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
-* **Filtro de categoria:** Busca de uma categoria específica filtrando por nome e nível de categorias
-  * **nomeCategoria:** Nome da categoria buscada
-  * **nomeNivel:** Nome do nível da categoria buscada
+* **nomeCategoria:** Busca de uma categoria específica a partir do nome da categoria (String)
+* **nomeNivel:** Busca de uma categoria específica a partir nome do nível da categoria buscada (String)
 
 
 ### Retorno
