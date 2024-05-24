@@ -16,20 +16,19 @@
 
 ### Retorno
 
-* **id:** id da categoria de produto (long)
+* **id:** id da categoria de produto (Long)
 * **ativo:** indica se a categoria de produto está ativa ou não (boolean)
-* **dataAlteracao:** última data de alteração da categoria de produto, no formato dd-mm-aaaa hh:mm:ss (string)
-* **nome:** nome da categoria de produto (string)
-* **origem:** número de 0 a 7 que representa a origem do produto segundo a receita federal (long) [veja a lista de Origens] (Origens)
-* **unidade:** sigla da unidade de venda sugerida aos produtos associados com a categoria (string)
-* **metodoControle:** método de controle de estoque do produto, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (string)
-* **classificacao:** classificacao da categoria a ser sugerida a seus produtos, que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string)
-* **categoriaPai:** lista de ids das categorias de produtos pai, caso houverem categorias em um nível hierárquico acima (long)
-* **nivel:** número no nível da categoria de produto (int)
+* **dataAlteracao:** última data de alteração da categoria de produto, no formato dd-mm-aaaa hh:mm:ss (String)
+* **nome:** nome da categoria de produto (String)
+* **origem:** número de 0 a 7 que representa a origem do produto segundo a receita federal (Long) [veja a lista de Origens] (Origens)
+* **unidade:** sigla da unidade de venda sugerida aos produtos associados com a categoria (String)
+* **metodoControle:** método de controle de estoque do produto, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (String)
+* **classificacao:** classificacao da categoria a ser sugerida a seus produtos, que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (String)
+* **nivel:** número no nível da categoria de produto (Long)
 
 ### Exemplo
 
-> GET https://integrador.varejonline.com.br/apps/api/niveis-categoria-produto
+> GET https://integrador.varejonline.com.br/apps/api/categorias-produto
 
 ```javascript
 [
@@ -51,7 +50,6 @@
       "metodoControle":"ESTOCAVEL",
       "classificacao":"REVENDA",
       "unidade":"UN",
-      "categoriaPai": [1],
       "ativo": true,
       "dataAlteracao": "31-07-2011 10:10:00",
       "nivel": 2
@@ -63,7 +61,6 @@
       "metodoControle":"ESTOCAVEL",
       "classificacao":"REVENDA",
       "unidade":"UN",
-      "categoriaPai": [1],
       "ativo": false,
       "dataAlteracao": "01-01-2013 02:55:14",
       "nivel": 2
@@ -75,7 +72,6 @@
       "metodoControle":"LOTE",
       "classificacao":"REVENDA",
       "unidade":"UN",
-      "categoriaPai": [2,3],
       "ativo": true,
       "dataAlteracao": "01-01-2013 02:55:13",
       "nivel": 3
