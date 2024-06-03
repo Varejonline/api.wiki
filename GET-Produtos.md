@@ -90,6 +90,7 @@
 * **disponivelMarketplace:** Define se o produto pode ser disponibilizado no marketplace (boolean)
 * **custoUnitarioRoyalties:** custo unitário em royalties do produto (decimal)
 * **precoVariavel:** Define se o preço de venda do produto é definido somente no momento da venda (boolean)
+* **amostraGratis:** Indica se o produto pode ser utilizado como amostra grátis (boolean)
 * **componentes:** Dados dos itens que compõem a ficha técnica do produto
   * **produto:** Produto presente na ficha técnica
     * **id:** id do produto (long)
@@ -155,6 +156,7 @@
       "permiteVenda":false,
       "preco":65,
       "precoVariavel":false,
+      "amostraGratis":false,
       "descontoMaximo":10.0,
       "comissao":0,
       "margemLucro":30.0,
@@ -245,6 +247,7 @@
       "permiteVenda":true,
       "preco":0,
       "precoVariavel":true,
+      "amostraGratis":true,
       "descontoMaximo":0,
       "comissao":5.0,
       "codigoCest":"22.001.00",
