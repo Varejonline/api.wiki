@@ -1,5 +1,12 @@
 Veja abaixo as últimas alteração da API:
 
+# 03/06/2024
+## [GET Produtos](/Varejonline/api/wiki/GET-produtos)
+### Adicionado ao retorno a propriedade amostraGratis.
+
+## [POST Pedidos](/Varejonline/api/wiki/POST-pedidos)
+### Agora é possível indicar se um item é amostraGratis.
+
 # 23/05/2024
 ## [GET Empresas](/Varejonline/api/wiki/GET-empresas)
 ### Retornar data de alteração e criação no endpoint, bem como permitir filtrar pela data de alteração.
