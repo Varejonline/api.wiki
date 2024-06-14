@@ -4,6 +4,7 @@
 
 ### Parâmetros
 
+* **token:** token da base franqueadora (obrigatório)
 * **propriedades:** lista de propriedades de pontos exibir
 * **filtarPontosPropriedades:** lista de propriedades de pontos filtrar (exibe qualquer ponto que contenha ao menos uma das propriedades)
 
