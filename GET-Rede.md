@@ -1,0 +1,27 @@
+### URLs
+
+> GET https://apps.varejonline.com.br/gestor_integracao/api/external/networks/get
+
+### Parâmetros
+
+* **propriedades:** lista de propriedades de pontos exibir
+* **filtarPontosPropriedades:** lista de propriedades de pontos filtrar (exibe qualquer ponto que contenha ao menos uma das propriedades)
+
+Observações
+- Um ponto refere-se a uma empresa/loja
+
+### Retorno
+
+* **nome:** nome da rede
+* **bases:** lista de bases
+* **entidade:** dados da entidade onde foi realizado o pedido
+  * **token:** token da base (pode ser utilizado para consultar qualquer outra api)
+  * **pontos:** lista de pontos dessa base
+    * **dataCriacao:** data em que esse ponto foi cadastrado na rede
+    * **cnpj:** cnpj da empresa
+    * **nomeEmpresa:** nome da empresa
+    * **empresaId:** id da empresa [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/GET-empresas)
+    * **empresaAtiva:** empresa ativa
+    * **propriedades:** lista de propriedades desse ponto
+      * **propriedade:** chave/nome da propriedade
+      * **valor:** valor da propriedade
