@@ -14,7 +14,6 @@ Observações
 
 * **nome:** nome da rede
 * **bases:** lista de bases
-* **entidade:** dados da entidade onde foi realizado o pedido
   * **token:** token da base (pode ser utilizado para consultar qualquer outra api)
   * **pontos:** lista de pontos dessa base
     * **dataCriacao:** data em que esse ponto foi cadastrado na rede
