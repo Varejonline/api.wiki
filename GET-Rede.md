@@ -25,3 +25,7 @@ Observações
     * **propriedades:** lista de propriedades desse ponto
       * **propriedade:** chave/nome da propriedade
       * **valor:** valor da propriedade
+    * **entidades:** lista de entidades desse ponto
+      * **id:** id da entidade
+      * **nome:** nome da entidade
+      * **ativa:** entidade ativa
