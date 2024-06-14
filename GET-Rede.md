@@ -19,12 +19,12 @@ Observações
     * **dataCriacao:** data em que esse ponto foi cadastrado na rede
     * **cnpj:** cnpj da empresa
     * **nomeEmpresa:** nome da empresa
-    * **empresaId:** id da empresa [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/GET-empresas)
+    * **empresaId:** id da [empresa](https://github.com/Varejonline/api/wiki/GET-empresas)
     * **empresaAtiva:** empresa ativa
     * **propriedades:** lista de propriedades desse ponto
       * **propriedade:** chave/nome da propriedade
       * **valor:** valor da propriedade
     * **entidades:** lista de entidades desse ponto
-      * **id:** id da entidade
+      * **id:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades)
       * **nome:** nome da entidade
       * **ativa:** entidade ativa
