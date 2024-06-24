@@ -17,6 +17,7 @@ Informar o número do acesso da conta desejada.
 * **classificador:** classificador completo da conta (string)
 * **acesso:** número de acesso da conta contábil (string)
 * **natureza:** natureza da conta contábil (string "CREDITO" ou "DEBITO")
+* **tipoConta:** ANALITICA, SINTETICA, SUBCONTA (string)
 * **contaAcessoExterna:** número de acesso da conta externa (string)
 
 ### Exemplo
@@ -29,6 +30,7 @@ Informar o número do acesso da conta desejada.
     "nome": "13802 CRÉDITOS C/C ENTIDADES",
     "acesso": "13802",
     "natureza": "CREDITO",
+    "tipoConta": "SINTETICA",
     "classificador": "1.01.20.80.02.00.00",
     "contaAcessoExterna" "99-55"
 }
