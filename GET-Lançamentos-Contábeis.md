@@ -35,6 +35,7 @@ Endpoint para coleta de lançamentos contábeis.
     * **classificador:** classificador completo da conta (string)
     * **acesso:** número de acesso da conta contábil (string)
     * **natureza:** natureza da conta contábil (string "CREDITO" ou "DEBITO")
+    * **tipoConta:** ANALITICA, SINTETICA, SUBCONTA (string)
     * **contaAcessoExterna:** número de acesso da conta externa (string)
 * **tipoDocumento:** [Tipo do Documento](https://github.com/Varejonline/api/wiki/Tipos-de-Documentos-Financeiros) que gerou a operação contábil (string)
 
@@ -68,6 +69,7 @@ Endpoint para coleta de lançamentos contábeis.
                 "classificador": "1.01.20.50.01.00.00",
                 "acesso": "13501",
                 "natureza": "DEBITO",
+                "tipoConta": "ANALITICA",
                 "contaAcessoExterna": "19-555"
             },
             {
@@ -76,6 +78,7 @@ Endpoint para coleta de lançamentos contábeis.
                 "classificador": "1.01.20.90.70.00.00",
                 "acesso": "13970",
                 "natureza": "CREDITO",
+                "tipoConta": "ANALITICA",
                 "contaAcessoExterna": "12892"
             }
         ],
