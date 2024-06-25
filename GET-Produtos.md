@@ -46,6 +46,8 @@
 * **codigosBarraAdicionais:** lista de códigos de barras adicionais do produto (Lista de string)
 * **codigoInterno:** código interno do produto na empresa (string)
 * **codigoSistema:** código do sistema gerado para o produto (string)
+* **produtoEquivalente:** Retorna Id do produto equivalente (long)
+* **produtoBaseSeminovo:** retorna Id do produto original (long) 
 * **tags:** Strings concatenadas por vírgula que permitem consulta de produtos no sistema (string)
 * **unidade:** sigla da unidade do produto (string)
 * **unidadesProporcao:** Lista de Unidades Proporcionais da Mercadoria
