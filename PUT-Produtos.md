@@ -12,6 +12,8 @@ Envie um JSON no corpo da requisição, contendo:
 * **fci:** número de controle da Ficha de Conteúdo de Importação. (string)
 * **codigoCest:** Código Especificador da Substituição Tributária. (String)
 * **codigoNcm:** código do NCM( Nomenclatura Comum Mercosul) que identifica a natureza do produto (string)
+* **produtoEquivalente:** Id do produto que será vinculado como equivalente ao produto criado (long) _(opcional)_
+* **produtoBaseSeminovo:** Id do produto original que será vinculado ao produto criado (long) _(opcional)_
 * **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (string) _(obrigatório)_
 * **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string) _(obrigatório)_
 * **unidadesProporcao:** Lista de Unidades Proporcionais da Mercadoria _(opcional)_
