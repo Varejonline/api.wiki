@@ -20,6 +20,8 @@ Envie um JSON no corpo da requisição, contendo:
       Tais valores serão provenientes do produto base.
 
 * **codigoNcm:** código do NCM( Nomenclatura Comum Mercosul) que identifica a natureza do produto (string) _(obrigatório)_
+* **produtoEquivalente:** Id do produto que será vinculado como equivalente ao produto criado (long) _(opcional)_
+* **produtoBaseSeminovo:** Id do produto original que será vinculado ao produto criado (long) _(opcional)-
 * **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (string) _(obrigatório)_
 * **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string) _(obrigatório)_
 * **unidadesProporcao:** Lista de Unidades Proporcionais da Mercadoria _(opcional)_
@@ -64,8 +66,7 @@ Envie um JSON no corpo da requisição, contendo:
     * **codigoSistema:** Código sistema do produto (string) _(opcional se id for informado)_
   * **quantidade:** Quantidade de peças do item na ficha técnica (decimal) _(obrigatório)_
   * **unidade:** Sigla da unidade de medida que representa a quantidade (string) _(obrigatório)_
-  * **produtoEquivalente:** Id do produto que será vinculado como equivalente ao produto criado (long) _(opcional)_
-  * **produtoBaseSeminovo:** Id do produto original que será vinculado ao produto criado (long) _(opcional)-
+ 
 
 * **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto. _(obrigatório)_
   * **nivel:** **Nome** do [nível](https://github.com/Varejonline/api/wiki/GET-niveis-categoria) onde está localizada a categoria (string) _(obrigatório)_
