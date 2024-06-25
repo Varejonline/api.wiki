@@ -21,7 +21,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 * **codigoNcm:** código do NCM( Nomenclatura Comum Mercosul) que identifica a natureza do produto (string) _(obrigatório)_
 * **produtoEquivalente:** Id do produto que será vinculado como equivalente ao produto criado (long) _(opcional)_
-* **produtoBaseSeminovo:** Id do produto original que será vinculado ao produto criado (long) _(opcional)-
+* **produtoBaseSeminovo:** Id do produto original que será vinculado ao produto criado (long) _(opcional)_
 * **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (string) _(obrigatório)_
 * **unidade:** sigla da unidade de medida utilizada pelo produto, por exemplo "UN" ou "KG" (string) _(obrigatório)_
 * **unidadesProporcao:** Lista de Unidades Proporcionais da Mercadoria _(opcional)_
