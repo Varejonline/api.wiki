@@ -7,3 +7,9 @@ Nossos servidores de integração possuem uma política de aceitação de solici
 **A regra atual da Varejonline para Rate Limit é de:**
 
 30 requests a cada 2 segundos, por IP. Requests adicionais ao limite serão bloqueados por até 3 minutos contados a partir do inicio do bloqueio.
+
+***
+
+**Regra específica para endpoint de produtos:**
+
+Incluindo o limite geral acima definido, o endpoint de atualização de produto possui um limite de 6 atualizações a cada 6 horas para um mesmo SKU (id de produto). Ao atualizar pela sétima vez o mesmo id de produtos dentro de 6 horas de janela, será retornado um erro "429 - Too Many Requests
