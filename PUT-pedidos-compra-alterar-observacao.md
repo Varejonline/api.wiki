@@ -16,6 +16,6 @@ Envie um JSON no corpo da requisição, contendo:
 'Content-Type'='application/json'
 ```javascript
 {
-   "observacao":"Está é uma nova observação. Ela irá substituir a observação existente no pedido de compra."
+   "observacao":"Esta é uma nova observação. Ela irá substituir a observação existente no pedido de compra."
 }
 ```
