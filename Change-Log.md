@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
+# 23/07/2024
+## [PUT Pedidos de compra - Alterar observação](/Varejonline/api/wiki/PUT-pedidos-compra-alterar-observacao)
+### Adicionado ENDPOINT para alteração da observação do pedido de compra;
+
 # 03/06/2024
 ## [GET Produtos](/Varejonline/api/wiki/GET-produtos)
 ### Adicionado ao retorno a propriedade amostraGratis.
