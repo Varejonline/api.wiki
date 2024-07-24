@@ -19,6 +19,7 @@
 * **somenteComFotos:** Filtra somente produtos com fotos (true) ou todos (false)
 * **somenteEcommerce:** Filtra somente produtos integráveis no ecommerce (true) ou todos (false)
 * **somenteMarketplace:** Filtra somente produtos integráveis no marketplace (true) ou todos (false)
+* **amostraGratis:** Filtra somente produtos com amostra gratis (true) ou todos (false)
 * **alteracaoDesde:** Produtos alterados a partir da data informada (String dd-mm-aaaa hh:mm:ss ou dd/mm/aaaa hh:mm:ss)
 * **alteracaoAte:** Produtos alterados até a data informada (String dd-mm-aaaa hh:mm:ss ou dd/mm/aaaa hh:mm:ss)
 * **criacaoDesde:** Produtos criados a partir da data informada (String dd-mm-aaaa hh:mm:ss ou dd/mm/aaaa hh:mm:ss)
