@@ -27,6 +27,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **urlsFotosProduto:** lista com as URLs das fotos do produto (lista - string) _(opcional)_
 * **disponivelEcommerce:** Define se o produto pode ser disponibilizado no ecommerce (boolean) _(opcional)_
 * **disponivelMarketplace:** Define se o produto pode ser disponibilizado no marketplace (boolean) _(opcional)_
+* **amostraGratis:** Define se o produto vai ser amostra gratis (boolean) _(opcional)_
 * **especificacao:** texto contendo uma especificação para o produto (string) _(opcional)_
 * **codigoBarras:** código de barras do produto (string) _(opcional)_
 * **codigosBarraAdicionais:** lista de códigos de barras adicionais do produto (Lista de string) _(opcional)_
