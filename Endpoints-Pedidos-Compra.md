@@ -3,6 +3,7 @@
 ### [PUT Pedido de compra](/Varejonline/api/wiki/PUT-pedidos-compra)
 ### [PUT Pedido de compra - Alterar observação](/Varejonline/api/wiki/PUT-pedidos-compra-alterar-observacao)
 ### [PUT Pedido de compra - Alterar referência pedido fornecedor](/Varejonline/api/wiki/PUT-pedidos-compra-alterar-referencia-pedido-fornecedor)
+### PUT Pedido de compra - Alterar status (em desenvolvimento)
 
 <br>
 
