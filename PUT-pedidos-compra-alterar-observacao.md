@@ -6,7 +6,7 @@
 
 Envie um JSON no corpo da requisição, contendo:
 
-* **observacao:** observações do pedido de compra (string) (max. 1000 chars)
+* **observacao:** observações do pedido de compra (string) (max. 4000 chars)
 
 
 ### Exemplo
