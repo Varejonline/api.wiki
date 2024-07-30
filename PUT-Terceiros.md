@@ -38,6 +38,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **categoria:** Define a categorização do terceiro no Varejonline (string) _(opcional)_
 * **autorizaReceberEmail:** Opt-in do terceiro autorizando ou não a comunicação por email (boolean) _(opcional, padrão: false)_
 * **autorizaReceberSms:** Opt-in do terceiro autorizando ou não a comunicação por sms (boolean) _(opcional, padrão: false)_
+* **autorizaReceberWhatsapp:** Opt-in do terceiro autorizando ou não a comunicação por whatsapp (boolean) _(opcional, padrão: false)_
 * **limiteCredito:** Define os valores de limite de crédito para o terceiro (objeto complexo) _(opcional)_
   * **valorTotal:** limite de crédito total (Decimal) _(opcional)_
   * **valorMensal:** limite de crédito mensal (Decimal) _(opcional)_
