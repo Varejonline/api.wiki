@@ -71,6 +71,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 * **categoria:** Define a categorização do terceiro no Varejonline (string)
 * **autorizaReceberEmail:** Opt-in do terceiro autorizando ou não a comunicação por email (boolean)
 * **autorizaReceberSms:** Opt-in do terceiro autorizando ou não a comunicação por sms (boolean)
+* **autorizaReceberWhatsapp:** Opt-in do terceiro autorizando ou não a comunicação por whatsapp (boolean)
 * **limiteCredito:** Define os valores de limite de crédito para o terceiro (objeto complexo).
   * **valorTotal:** limite de crédito total (long)
   * **valorMensal:** limite de crédito mensal (long)
