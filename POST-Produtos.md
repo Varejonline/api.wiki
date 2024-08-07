@@ -11,7 +11,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **classificacao:** classificação que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string) _(obrigatório)_
 * **origem:** número de 0 a 7 que representa a [origem](https://github.com/Varejonline/api/wiki/Origens-de-Mercadoria) a ser sugerida aos produtos da categoria, segundo a tabela da receita federal (long) _(obrigatório)_
 * **fci:**  número de controle da Ficha de Conteúdo de Importação (string) _(obrigatório para origens 3, 5 e 8)_
-* **codigoCest:** Código Especificador da Substituição Tributária. (String) _(opcional)_
+* **codigoCest:** Código Especificador da Substituição Tributária. (string com/sem formatação) _(opcional)_
 * **urlsFotosProduto:** lista com as URLs das fotos do produto (lista - string) (opcional)
 * **disponivelEcommerce:** Define se o produto pode ser disponibilizado no ecommerce (boolean) _(opcional)_
 * **disponivelMarketplace:** Define se o produto pode ser disponibilizado no marketplace (boolean) _(opcional)_
@@ -21,7 +21,7 @@ Envie um JSON no corpo da requisição, contendo:
       disponivelEcommerce, amostraGratis e disponivelMarketplace não podem ser informados para produtos de grade. 
       Tais valores serão provenientes do produto base.
 
-* **codigoNcm:** código do NCM( Nomenclatura Comum Mercosul) que identifica a natureza do produto (string) _(obrigatório)_
+* **codigoNcm:** código do NCM( Nomenclatura Comum Mercosul) que identifica a natureza do produto (string com/sem formatação) _(obrigatório)_
 * **produtoEquivalente:** Id do produto que será vinculado como equivalente ao produto criado (long) _(opcional)_
 * **produtoBaseSeminovo:** Id do produto original que será vinculado ao produto criado (long) _(opcional)_
 * **metodoControle:** ESTOCAVEL, NAO_ESTOCAVEL, LOTE, SERIE (string) _(obrigatório)_
