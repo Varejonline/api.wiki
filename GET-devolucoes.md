@@ -40,6 +40,7 @@
         * **codigoBarras:** Código de Barras da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
     * **quantidade:** quantidade devolvida do produto (decimal)
     * **valor:** valor devolvido do produto (decimal)
+    * **motivo:** motivo da troca (string) (Valores possíveis: SIMPLES, DEVOLUCAO, DEFEITO)
     * **idPedidoOrigem:** id do pedido de venda do item que foi devolvido (long)
     * **idSaidaMercadoria:** id do item vendido (Id do item na [saída](https://github.com/Varejonline/api/wiki/GET-Saidas))
     * **valorPIS:** valor do PIS aplicado ao item (decimal)
