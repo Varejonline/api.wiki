@@ -4,7 +4,7 @@ Veja abaixo as últimas alteração da API:
 
 **Atualização**: Novo certificado root para consumo da API
 
-Caro parceiro, para continuar utilizando a API VO, é necessário instalar o novo certificado root da GlobalSign em seu servidor/sistema
+Caro parceiro, para continuar utilizando a API VO, é necessário instalar o novo certificado root da GlobalSign em seu servidor/sistema.
 O certificado pode ser baixado diretamente no site da [GlobalSign](https://support.globalsign.com/ca-certificates/root-certificates/globalsign-root-certificates). **Atenção, deve ser instalado o Root R6**.
 
 # 23/07/2024
