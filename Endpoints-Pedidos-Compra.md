@@ -15,4 +15,4 @@
 
 ## Operação em lote 
 ### [GET Lote de Pedidos compra](/Varejonline/api/wiki/GET-Lote-de-Pedidos-compra)
-### [POST Lote de Pedidos compra](/Varejonline/api/wiki/POST‐Lote‐de‐Pedidos‐Compra) (Assíncrona) (Recomendado para criação de pedidos de compra com grandes quantidades de itens)
+### [POST Lote de Pedidos compra](/Varejonline/api/wiki/POST‐Lote‐de‐Pedidos‐Compra) (Assíncrona) (Recomendado para criação de pedidos de compra com grandes quantidades de produtos)
