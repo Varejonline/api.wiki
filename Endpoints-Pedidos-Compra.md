@@ -14,5 +14,8 @@
 <br>
 
 ## Operação em lote 
+
+Recomendado para criação de pedidos de compra quando a lista de produtos no pedido é extensa, pois nesse caso, na operação síncrona, o tempo para resposta pode ser bastante elevado.
+
 ### [GET Lote de Pedidos compra](/Varejonline/api/wiki/GET-Lote-de-Pedidos-compra)
-### [POST Lote de Pedidos compra](/Varejonline/api/wiki/POST‐Lote‐de‐Pedidos‐Compra) (Assíncrona) (Recomendado para criação de pedidos de compra)
+### [POST Lote de Pedidos compra](/Varejonline/api/wiki/POST‐Lote‐de‐Pedidos‐Compra) (Assíncrona) 
