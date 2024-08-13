@@ -6,7 +6,7 @@ Listagem dos possíveis tipos de status de pedidos de compra
 <tr><td>PARCIALMENTE_ATENDIDO</td><td>false</td></tr>
 <tr><td>CANCELADO</td><td>true</td></tr>
 <tr><td>EM_ANDAMENTO</td><td>false</td></tr>
-<tr><td>ABERTO</td><td>false</td></tr>
+<tr><td>ABERTO</td><td>true</td></tr>
 <tr><td>BLOQUEADO_INTEGRACAO</td><td>true</td></tr>
 <tr><td>PENDENTE_APROVACAO</td><td>false</td></tr>
 <tr><td>PARCIALMENTE_APROVADO</td><td>false</td></tr>
