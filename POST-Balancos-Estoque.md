@@ -4,6 +4,8 @@ Balanço de estoque é o aferimento da quantidade em estoque físico real com a 
 
 > POST https://integrador.varejonline.com.br/apps/api/balancos-estoque
 
+> ATENÇÃO: ENDPOINT OBSOLETO
+
 ### Parâmetros
 
 * **id:** identificador do balanço de estoque (long)
