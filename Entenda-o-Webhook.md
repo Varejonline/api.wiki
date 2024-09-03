@@ -234,3 +234,7 @@ Se persistir a falha, o evento é descartado.
 ## Observações Gerais
 
 Após registrar ou alterar o endereço de um webhook, aguarde 30 minutos para sua atualização no barramento.
+
+O sistema de webhooks evita notificações duplicadas agrupando webhooks com a mesma URL e evento. Se um novo webhook for criado com a mesma URL e evento de um já existente, o antigo é substituído pelo novo.  
+Além disso, se webhooks com a mesma URL e evento forem cadastrados com diferentes tipos de notificações (POST, PUT, etc.), eles são agrupados em um único webhook que consolida todos os tipos.  
+O webhook anterior será removido, e o novo UUID retornado será de um webhook com agrupamento dos eventTypes.
