@@ -4,6 +4,8 @@ Balanço de estoque é o aferimento da quantidade em estoque físico real com a 
 
 > GET https://integrador.varejonline.com.br/apps/api/balancos-estoque
 
+> ATENÇÃO: ENDPOINT OBSOLETO
+
 ### Parâmetros
 
 * **entidade:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) da qual se deseja obter os balanços de estoque.
