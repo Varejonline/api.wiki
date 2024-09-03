@@ -82,8 +82,6 @@ Contábil
 
 Operacional
 
- * [GET balancos-estoque](/Varejonline/api/wiki/GET-balancos-estoque)
- * [POST balancos-estoque](/Varejonline/api/wiki/POST-balancos-estoque)
  * [POST ajuste-estoque](/Varejonline/api/wiki/POST-Ajuste-de-estoque)
  * [GET canais-digitais](/Varejonline/api/wiki/GET-canais-digitais)
  * [ENDPOINTS Categorias](/Varejonline/api/wiki/Endpoints-Categorias)
