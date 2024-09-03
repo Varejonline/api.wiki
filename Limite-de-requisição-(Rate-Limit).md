@@ -12,4 +12,4 @@ Nossos servidores de integração possuem uma política de aceitação de solici
 
 **Regra específica para endpoint de produtos:**
 
-Incluindo o limite geral acima definido, o endpoint de atualização de produto possui um limite de 6 atualizações a cada 6 horas para um mesmo SKU (id de produto). Ao atualizar pela sétima vez o mesmo id de produtos dentro de 6 horas de janela, será retornado um erro "429 - Too Many Requests
+Incluindo o limite geral acima definido, o endpoint de atualização de produto possui um limite de 3 atualizações a cada 6 horas para um mesmo SKU (id de produto). Ao atualizar pela quarta vez o mesmo id de produtos dentro de 6 horas de janela, será retornado um erro "429 - Too Many Requests
