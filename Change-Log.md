@@ -1,6 +1,6 @@
 Veja abaixo as últimas alteração da API:
 
-### 🗓️ 08/08/2024
+### 📅 08/08/2024
 **⚠️ Atualização Importante:** Novo certificado root para consumo da API.
 
 Caro parceiro, para continuar utilizando a API VO, é necessário instalar o novo certificado root da GlobalSign em seu servidor/sistema.  
@@ -10,19 +10,19 @@ O certificado pode ser baixado diretamente no site da [GlobalSign](https://suppo
 
 ---
 
-### 🗓️ 09/09/2024
+### 📅 09/09/2024
 #### 🌐 [GET Terceiros](/Varejonline/api/wiki/GET-terceiros)
 - Adicionado ao retorno a propriedade `dependentes`.
 
 ---
 
-### 🗓️ 23/07/2024
+### 📅 23/07/2024
 #### 🌐 [PUT Pedidos de compra - Alterar observação](/Varejonline/api/wiki/PUT-pedidos-compra-alterar-observacao)
 - Adicionado ENDPOINT para alteração da observação do pedido de compra.
 
 ---
 
-### 🗓️ 03/06/2024
+### 📅 03/06/2024
 #### 🌐 [GET Produtos](/Varejonline/api/wiki/GET-produtos)
 - Adicionado ao retorno a propriedade `amostraGratis`.
 
@@ -31,13 +31,13 @@ O certificado pode ser baixado diretamente no site da [GlobalSign](https://suppo
 
 ---
 
-### 🗓️ 23/05/2024
+### 📅 23/05/2024
 #### 🌐 [GET Empresas](/Varejonline/api/wiki/GET-empresas)
 - Retornar data de alteração e criação no endpoint, bem como permitir filtrar pela data de alteração.
 
 ---
 
-### 🗓️ 24/04/2024
+### 📅 24/04/2024
 ## [GET Empresas](/Varejonline/api/wiki/GET-empresas)
 ### Indicação da entidade que está associada aos faturamentos de ecommerce.
 
@@ -50,11 +50,11 @@ O certificado pode ser baixado diretamente no site da [GlobalSign](https://suppo
 ## [GET Terceiros](/Varejonline/api/wiki/GET-terceiros)
 ### inclusão dos filtros desde-ate.
 
-### 🗓️ 09/04/2024
+### 📅 09/04/2024
 ## [GET pedidos](/Varejonline/api/wiki/GET-pedidos)
 ### Novas informações disponíveis nos itens: valorFreteRateado, valorICMSItem e valorICMSFrete.
 
-### 🗓️ 12/03/2024
+### 📅 12/03/2024
 ## [GET pedidos](/Varejonline/api/wiki/GET-pedidos)
 ### Incluído filtro para tipos de venda (NORMAL, SHIP_FROM_STORE, CLICK_COLLECT).
 
@@ -62,16 +62,16 @@ O certificado pode ser baixado diretamente no site da [GlobalSign](https://suppo
 ### Incluído filtro de codigosInternos.
 ### Incluído filtros para tornar carregamentos de estoqueEmTransito, EstoqueMinimoMaximo e QuantidadeReservada opcionais.
 
-### 🗓️ 22/02/2024
+### 📅 22/02/2024
 ## [GET entradas](/Varejonline/api/wiki/GET-Entradas)
 ### Incluído atributo que indica o ID da devolução de venda online ou offline vinculada à entrada
 ### Incluído array de notas fiscais vinculadas à entrada
 
-### 🗓️  30/01/2024
+### 📅  30/01/2024
 ## [POST baixas](/Varejonline/api/wiki/POST-baixas)
 ### Nova propriedade opcional: historico
 
-### 🗓️ 21/11/2023
+### 📅 21/11/2023
 ## [GET Pedidos](/Varejonline/api/wiki/GET-pedidos)
 ### Novo filtra para buscar pedidos pelo statusVenda.
 
