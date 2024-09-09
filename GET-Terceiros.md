@@ -107,6 +107,13 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
   * **marca:** informações da marca
     * **id:** id da marca (long)
     * **nome:** nome da marca (string) _(max 255 char)_
+* **dependentes**: lista de dependentes do terceiro, contendo:
+  * **observacao**: (string) _(max 255 byte)_
+  * **nome**: (string)  _(max 100 byte)_
+  * **documento**: documento formatado (string)
+  * **parentesco**: (string)  _(max 100 byte)_
+  * **dataNascimento**: (string) (dd-mm-aaaa hh:mm:ss)
+
 
 ### Exemplo
 
@@ -305,7 +312,23 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
       "participaProgramaFidelidade": false,
       "autorizaReceberSms": false,
       "categoria": "PADRÃO"
-    }
+    },
+    "dependentes": [
+        {
+            "observacao": "obs",
+            "nome": "dependente 1 ",
+            "documento": "402.325.670-69",
+            "parentesco": "parentesco",
+            "dataNascimento": "04-09-1999 00:00:00"
+        },
+        {
+            "observacao": "obs",
+            "nome": "dependente 2",
+            "documento": "523.792.490-59",
+            "parentesco": "parentesco",
+            "dataNascimento": "01-07-2000 00:00:00"
+        }
+    ],
 ]
 ```
 
