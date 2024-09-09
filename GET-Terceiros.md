@@ -184,7 +184,23 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
                 "nome": "SEM MARCA"
             }
         }
-      ]
+      ],
+      "dependentes": [
+        {
+            "observacao": "obs",
+            "nome": "dependente 1 ",
+            "documento": "402.325.670-69",
+            "parentesco": "parentesco",
+            "dataNascimento": "04-09-1999 00:00:00"
+        },
+        {
+            "observacao": "obs",
+            "nome": "dependente 2",
+            "documento": "523.792.490-59",
+            "parentesco": "parentesco",
+            "dataNascimento": "01-07-2000 00:00:00"
+        }
+    ]
    },
    {
       "id":2,
@@ -312,23 +328,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
       "participaProgramaFidelidade": false,
       "autorizaReceberSms": false,
       "categoria": "PADRÃO"
-    },
-    "dependentes": [
-        {
-            "observacao": "obs",
-            "nome": "dependente 1 ",
-            "documento": "402.325.670-69",
-            "parentesco": "parentesco",
-            "dataNascimento": "04-09-1999 00:00:00"
-        },
-        {
-            "observacao": "obs",
-            "nome": "dependente 2",
-            "documento": "523.792.490-59",
-            "parentesco": "parentesco",
-            "dataNascimento": "01-07-2000 00:00:00"
-        }
-    ],
+    }
 ]
 ```
 
