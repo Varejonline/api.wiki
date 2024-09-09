@@ -27,7 +27,7 @@ O certificado pode ser baixado diretamente no site da [GlobalSign](https://suppo
 - Adicionado ao retorno a propriedade `amostraGratis`.
 
 #### 🌐 [POST Pedidos](/Varejonline/api/wiki/POST-pedidos)
-- Agora é possível indicar se um item é amostraGratis.
+- Agora é possível indicar se um item é `amostraGratis`.
 
 ---
 
