@@ -11,29 +11,31 @@ O certificado pode ser baixado diretamente no site da [GlobalSign](https://suppo
 ---
 
 ### 🗓️ 09/09/2024
-#### 🟢 [GET Terceiros](/Varejonline/api/wiki/GET-terceiros)
+#### 🌐 [GET Terceiros](/Varejonline/api/wiki/GET-terceiros)
 - Adicionado ao retorno a propriedade `dependentes`.
 
 ---
 
 ### 🗓️ 23/07/2024
-#### 🔵 [PUT Pedidos de compra - Alterar observação](/Varejonline/api/wiki/PUT-pedidos-compra-alterar-observacao)
+#### 🌐 [PUT Pedidos de compra - Alterar observação](/Varejonline/api/wiki/PUT-pedidos-compra-alterar-observacao)
 - Adicionado ENDPOINT para alteração da observação do pedido de compra.
 
 ---
 
 ### 🗓️ 03/06/2024
-#### 🟢 [GET Produtos](/Varejonline/api/wiki/GET-produtos)
+#### 🌐 [GET Produtos](/Varejonline/api/wiki/GET-produtos)
 - Adicionado ao retorno a propriedade `amostraGratis`.
+
+#### 🌐 [POST Pedidos](/Varejonline/api/wiki/POST-pedidos)
+- Agora é possível indicar se um item é amostraGratis.
 
 ---
 
-## [POST Pedidos](/Varejonline/api/wiki/POST-pedidos)
-### Agora é possível indicar se um item é amostraGratis.
-
 ### 🗓️ 23/05/2024
-## [GET Empresas](/Varejonline/api/wiki/GET-empresas)
-### Retornar data de alteração e criação no endpoint, bem como permitir filtrar pela data de alteração.
+#### 🌐 [GET Empresas](/Varejonline/api/wiki/GET-empresas)
+- Retornar data de alteração e criação no endpoint, bem como permitir filtrar pela data de alteração.
+
+---
 
 ### 🗓️ 24/04/2024
 ## [GET Empresas](/Varejonline/api/wiki/GET-empresas)
