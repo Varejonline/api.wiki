@@ -1,6 +1,6 @@
 Veja abaixo as últimas alteração da API:
 
-### :date: 08/08/2024
+### 📅 08/08/2024
 **⚠️ Atualização Importante:** Novo certificado root para consumo da API.
 
 Caro parceiro, para continuar utilizando a API VO, é necessário instalar o novo certificado root da GlobalSign em seu servidor/sistema.  
