@@ -12,7 +12,7 @@
 Sucesso HTTP 200 OK:
 
 Retorna uma lista JSONs com informações do resultado da operação realizada, contendo:
-* **id:** id do voucher (long)
+* **id:** id do [voucher](https://github.com/Varejonline/api/wiki/GET-Vouchers) (long)
 * **valorDisponivel:** valor disponível para consumo do voucher (long)
 * **observacao:** observação do voucher (long)
 * **valorUtilizadoCliente:** valor consumido do voucher (float)
