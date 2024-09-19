@@ -5,6 +5,7 @@
 * [Integrando com o Varejonline](/Varejonline/api/wiki/Cadastro)
 * [Webhook](/Varejonline/api/wiki/Entenda-o-Webhook)
 * [Limite de requisição (Rate Limit)](/Varejonline/api/wiki/Limite-de-requisição-(Rate-Limit))
+* [Uso do Token](/Varejonline/api/wiki/OAuth-2.0#usando-o-token)
 
 ### Endpoints de Integração
 
