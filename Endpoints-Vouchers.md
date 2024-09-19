@@ -15,3 +15,5 @@ Para manutenção de vouchers, são disponibilizados alguns endpoints. Cada endp
 ## [PUT Voucher](https://github.com/Varejonline/api/wiki/PUT-Voucher) - Editar um voucher criado anteriormente
 
 ## [DELETE Voucher](https://github.com/Varejonline/api/wiki/DELETE-Voucher) - Deletar um voucher criado anteriormente
+
+## [GET Saldo Vouchers](https://github.com/Varejonline/api/wiki/GET-Saldo-Vouchers) - Api para obtenção dos saldos de vouchers
