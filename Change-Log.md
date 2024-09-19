@@ -1,5 +1,11 @@
 Veja abaixo as últimas alteração da API:
 
+### 📅 19/09/2024
+#### 🌐 [GET Saldo Vouchers](/Varejonline/api/wiki/GET-Saldo-Vouchers)
+- Nova api para consulta de saldos disponíveis de vouchers.
+
+---
+
 ### 📅 08/08/2024
 **⚠️ Atualização Importante:** Novo certificado root para consumo da API.
 
