@@ -153,12 +153,9 @@
     * **operacao:** Operação do movimento (long)
       * **descricao:** descrição da operação (string)
       * **id:** id da operação (long)
-    * **numerosValesPresentes:** lista de string contendo os números de vales presentes do item
-   * **ValesPesentes:** vale presente do item, contendo
-        * **id:** id do vale presente(long)
-        * **numerosValesPresentes:** numero do vale presente(string)
-     
-       
+    * **valesPresentes:** Lista de vale presente do item, contendo
+      * **id:** id do vale presente (long)
+      * **numeroValePresente:** numero do vale presente (string)     
 * **servicos:** lista de servicos vendidos no pedido, cada um contendo:
     * **servico:** dados do [serviço](https://github.com/Varejonline/api/wiki/GET-servicos) (objeto complexo)
         * **id:** (Long)
