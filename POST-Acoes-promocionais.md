@@ -59,25 +59,19 @@ Envie um JSON no corpo da requisição, contendo:
 
 Neste exemplo, a ação tem como alvo combinações de categorias de produtos, cada combinação possui seus prêmios.
 
-> GET https://integrador.varejonline.com.br/apps/api/acoes-promocionais/?modalidades=COMBINACAO&quantidade=1
+> POST https://integrador.varejonline.com.br/apps/api/acoes-promocionais
 
 ```javascript
 {
-    "id": 281,
     "descricao": "Exemplo combinação de itens com estrutura mercadológica",
     "entidades": [
         {
-            "id": 3,
-            "nome": "DÉPOSITO CENTRAL",
-            "documento": "00.000.000/0000-01"
+            "id": 3
         },
         {
-            "id": 7,
-            "nome": "TESTE AUTOMATIZADO - REAL",
-            "documento": "00.000.000/0000-02"
+            "id": 7
         }
     ],
-    "ativa": true,
     "considerarTodoEstoque": false,
     "vigenciaInicial": "01-09-2023",
     "motivoDesconto": "exemplo desconto",
@@ -160,11 +154,10 @@ Neste exemplo, a ação tem como alvo combinações de categorias de produtos, c
 ### Exemplo 2
 Neste exemplo, a ação tem como alvo uma lista de produtos, onde a cada 2 quantidades vendidas (faixa fixa), premia-se R$ 10,00 de desconto no total dos itens da ação promocional.
 
-> GET https://integrador.varejonline.com.br/apps/api/acoes-promocionais?modalidades=QUANTIDADE&quantidade=1
+> POST https://integrador.varejonline.com.br/apps/api/acoes-promocionais
 
 ```javascript
  {
-        "id": 301,
         "descricao": "Exemplo modalidade quantidade com faixa fixa",
         "objetivo": "ELEVAR_VENDAS_CURTO_PRAZO",
         "item": {
@@ -185,12 +178,9 @@ Neste exemplo, a ação tem como alvo uma lista de produtos, onde a cada 2 quant
         },
         "entidades": [
             {
-                "id": 3,
-                "nome": "DÉPOSITO CENTRAL",
-                "documento": "00.000.000/0000-02"
+                "id": 3
             }
         ],
-        "ativa": true,
         "considerarTodoEstoque": false,
         "integraRedeFranquia": false,
         "vigenciaInicial": "01-09-2023",
