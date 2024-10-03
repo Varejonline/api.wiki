@@ -152,7 +152,7 @@
     "servicos": [
         {
             "id": 1003,
-            "serviço": {
+            "servico": {
                 "id": 15,
                 "descricao": "Limpeza de artefatos",
                 "codigoSistema": "S099.0003"
