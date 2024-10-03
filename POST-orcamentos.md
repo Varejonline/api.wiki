@@ -115,7 +115,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
    ],
    "servicos":[
       {
-         "serviço": {
+         "servico": {
              "id" : 245,
              "codigoSistema" : "S001.0099" 
          },
