@@ -54,11 +54,11 @@ Envie um JSON no corpo da requisição, contendo:
   * **estoqueMinimo:** Estoque mínimo referencial do produto na entidade (decimal) _(obrigatório)_
   * **estoqueMaximo:** Estoque máximo referencial do produto na entidade (decimal) _(obrigatório)_
   * **codBeneficioFiscal:** Código do benefício fiscal do produto na entidade (string) _(opcional)_
-* **produtoBase:** Dados do produto pai do SKU que será criado. _(Obrigatório para itens de grade.)_
+* **produtoBase:** Dados do produto pai do SKU que será criado. _(Obrigatório para itens de grade)_
   * **id:** id do produto pai (Long) _(opcional se codigoSistema for informado)_
   * **codigoSistema:** Código do sistema para o produto pai (string)_(opcional se id for informado)_
   * **nome:** Nome do produto pai (string) _(obrigatório)_
-* **valorAtributos:** combinação de atributos da grade que geraram este produto. Obrigatório para itens de grade. _(opcional)_
+* **valorAtributos:** combinação de atributos da grade que geraram este produto. _(Obrigatório para itens de grade)_
   * **nome:** nome do atributo da grade (string) _(obrigatório)_
   * **valor:** valor do atributo para este produto (string) _(obrigatório)_
   * **codigo:** código do valor do atributo (string) _(opcional)_
