@@ -35,6 +35,9 @@
 * **dataAlteracao:** última data de alteração do produto, no formato dd-mm-aaaa hh:mi:ss (string)
 * **dataCriacao:** data em que o produto foi criado no sistema, no formato dd-mm-aaaa hh:mi:ss (string)
 * **cnpjFornecedores:** Lista com o CNPJ dos fornecedores associados ao produto (String[]).
+* **fornecedores:** Lista de fornecedores com código
+  * **cnpj:** CNPJ do fornecedor
+  * **codigo:** Código do fornecedor
 * **idFabricante:** lista com os id dos terceiros que fabrica o produto, se existir (long)
 * **descricao:** descrição do produto (string)
 * **descricaoSimplificada:** descrição simplificada do produto (string)
