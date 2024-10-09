@@ -24,6 +24,9 @@ Envie um JSON no corpo da requisição, contendo:
   * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long) _(obrigatório)_
   * **precoCusto:** Custo do produto na [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (decimal) _(obrigatório)_
 * **cnpjFornecedores:** lista com o CNPJ dos [terceiros](https://github.com/Varejonline/api/wiki/GET-terceiros) que são fornecedores do produto  (lista - String) _(opcional)_ - O fornecedor deve estar previamente cadastrado no sistema.
+* **fornecedores:** Lista de fornecedores com código
+  * **cnpj:** CNPJ do fornecedor
+  * **codigo:** Código do fornecedor
 * **urlsFotosProduto:** lista com as URLs das fotos do produto (lista - string) _(opcional)_
 * **disponivelEcommerce:** Define se o produto pode ser disponibilizado no ecommerce (boolean) _(opcional)_
 * **disponivelMarketplace:** Define se o produto pode ser disponibilizado no marketplace (boolean) _(opcional)_
