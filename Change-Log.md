@@ -1,5 +1,11 @@
 Veja abaixo as últimas alteração da API:
 
+### 📅 15/00/2024
+#### 🌐 [EndPoints nota fiscal devolução](/Varejonline/api/wiki/Endpoints-nota‐fiscal‐devolucao)
+- Nova api para as notas fiscal de devoluções.
+
+---
+
 ### 📅 19/09/2024
 #### 🌐 [GET Saldo Vouchers](/Varejonline/api/wiki/GET-Saldo-Vouchers)
 - Nova api para consulta de saldos disponíveis de vouchers.
