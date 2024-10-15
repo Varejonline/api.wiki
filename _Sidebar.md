@@ -74,7 +74,7 @@ Fiscal
  * [GET DANFE notas mercadoria](/Varejonline/api/wiki/GET-DANFE-notas-mercadoria)
  * [GET notas-servico](/Varejonline/api/wiki/GET-notas-servico)
  * [GET reducoes-z](/Varejonline/api/wiki/GET-reducoes-z)
- * [endpoints nota-devolucao-z](/Varejonline/api/wiki/Endpoints-nota‐fiscal‐devolucao)
+ * [endpoints nota-devolucao](/Varejonline/api/wiki/Endpoints-nota‐fiscal‐devolucao)
 
 Contábil
 
