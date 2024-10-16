@@ -8,7 +8,7 @@ DELETE https://integrador.varejonline.com.br/apps/api/nota-fiscal-devolucao/:id
 
 **Retorno**
 
-* **Sucesso ** HTTP 200 OK:
+* **Sucesso**  HTTP 200 OK:
 
 Retorna um Json com informações do resultado da operação realizada, contendo:
 
@@ -17,7 +17,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 **mensagem**: Mensagem da operação realizada
 
 * **id**:
- * **id **da nota excluida
+ * **id** da nota excluida
 
 **Requisição inválida:**
 
