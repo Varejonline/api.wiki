@@ -1,4 +1,5 @@
 **URLs**
+
 **GET** https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao
 
 **GET** https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao/:id
