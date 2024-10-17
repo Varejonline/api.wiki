@@ -1,12 +1,12 @@
-**URLs**
+### URLs
 
 DELETE https://integrador.varejonline.com.br/apps/api/nota-fiscal-devolucao/:id
 
-**Parâmetros**
+### Parâmetros
 
 * **id**: ID da nota fiscal devolução que deve ser excluída (Long - Path Param)
 
-**Retorno**
+### Retorno
 
 * **Sucesso**  HTTP 200 OK:
 
