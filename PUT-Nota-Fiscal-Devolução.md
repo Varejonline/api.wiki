@@ -4,7 +4,7 @@
 
 * **Idproduto:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos).
 
-**quantidadeDevolvida:** quantidade de produto devolvido.
+* **quantidadeDevolvida:** quantidade de produto devolvido.
 
 
 **EXEMPLO**
