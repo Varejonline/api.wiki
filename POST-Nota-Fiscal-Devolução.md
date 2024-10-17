@@ -6,16 +6,16 @@
 
 Envie um JSON no corpo da requisição, contendo:
 
-**fornecedor:** 
+**fornecedor** 
    * **id**: id de identificação do fornecedor (long)
 
-**emitente:**
+**emitente**
    * **id**: id de identificação do emitente da nota (long)
 
 * **destinatario**
    * **id**: id do destinatario da nota
 
-**entidade:**
+**entidade**
    * **id**: id da entidade da nota (long) (caso não seja preenchida será salvo a entidade principal do destinatário)
   
 * **numeroNotaFiscal**: numero da nota fiscal (long)
