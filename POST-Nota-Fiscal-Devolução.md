@@ -64,7 +64,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 * **produtos**: lista de produtos da nota
 
- * **produto**:(obrigatório informar um dos critérios para a busca do produto. Utiliza-se o primeiro critério da ordem)
+  * **produto**:(obrigatório informar um dos critérios para a busca do produto. Utiliza-se o primeiro critério da ordem)
 
     * **id**: id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
 
