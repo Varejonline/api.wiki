@@ -13,6 +13,7 @@ Envie um JSON no corpo da requisição, contendo:
    * **id**: id de identificação do emitente da nota (long)
 
 **destinatario:** 
+
     * **id**: id da empresa destinatária (long)
 
 **entidade:**
