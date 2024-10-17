@@ -24,7 +24,8 @@
 
 * **numeroNotaFiscal**: número do documento fiscal da nota de mercadoria. (long)
 
-[entidade](https://github.com/Varejonline/api/wiki/GET-entidades): entidade da nota (objeto complexo)
+* **entidade** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades): entidade da nota (objeto complexo)
+
 * **id**: id da entidade (long)
 
 * **nome**: nome da entidade (string)
