@@ -8,8 +8,7 @@ PUT https://integrador.varejonline.com.br/apps/api/nota-fiscal-devolucao/:id
 
 
 **EXEMPLO**
-
-* **PUT:**   https://integrador.varejonline.com.br/apps/api/nota-fiscal-devolucao/:id
+PUT  https://integrador.varejonline.com.br/apps/api/nota-fiscal-devolucao/:id
 ``` javascript
 { 
    "idProduto" : 2,
