@@ -7,7 +7,7 @@
 Envie um JSON no corpo da requisição, contendo:
 
 **fornecedor:** nome do fornecedor da nota 
-    id: id de identificação do fornecedor (long)
+    * **id**: id de identificação do fornecedor (long)
 
 **emitente:**
    * **id**: id de identificação do emitente da nota (long)
@@ -18,51 +18,51 @@ Envie um JSON no corpo da requisição, contendo:
 **entidade:**
    * **id**: id da entidade da nota (long) (caso não seja preenchida será salvo a entidade principal do destinatário)
   
-numeroNotaFiscal: numero da nota fiscal (long)
+* **numeroNotaFiscal**: numero da nota fiscal (long)
 
-chaveNotaFiscal: numero da chave da nota fiscal (long)
+* **chaveNotaFiscal**: numero da chave da nota fiscal (long)
 
-dataEmissão: data de emissão da nota (string)
+* **dataEmissão**: data de emissão da nota (string)
 
-idUsuario: id do usuario (long)
+* **idUsuario**: id do usuario (long)
 
-valorTotalProduto: valor total dos produtos da nota (decimal)
+* **valorTotalProduto**: valor total dos produtos da nota (decimal)
 
-valorFrete: valor do frete da nota (decimal)
+* **valorFrete**: valor do frete da nota (decimal)
 
-valorSeguro: valor do seguro da nota (decimal)
+* **valorSeguro**: valor do seguro da nota (decimal)
 
-valorDesconto: valor do desconto da nota (decimal)
+* **valorDesconto**: valor do desconto da nota (decimal)
 
-valorTotalIpi: valor total do ipi da nota (decimal)
+* **valorTotalIpi**: valor total do ipi da nota (decimal)
 
-valorIpiDevolvido: valor ipi devolvido (decimal)
+* **valorIpiDevolvido**: valor ipi devolvido (decimal)
 
-valorTotalPis: valor total do pis da nota (decimal)
+* **valorTotalPis**: valor total do pis da nota (decimal)
 
-valorOutros: outros valores contido na nota (decimal)
+* **valorOutros**: outros valores contido na nota (decimal)
 
-valorTotalNota: valor total da nota (decimal)
+* **valorTotalNota**: valor total da nota (decimal)
 
-valorBaseCalculoTotal: valor total base de calculo (decimal)
+* **valorBaseCalculoTotal**: valor total base de calculo (decimal)
 
-valorTotalProdutos: valor total dos produtos (decimal)
+* **valorTotalProdutos**: valor total dos produtos (decimal)
 
-valorTotalCofins: valor total do cofins da nota (decimal)
+* **valorTotalCofins**: valor total do cofins da nota (decimal)
 
-valorTotalII: valor total II da nota (decimal)
+* **valorTotalII**: valor total II da nota (decimal)
 
-valorTotalIof: valor total Iof da nota (decimal)
+* **valorTotalIof**: valor total Iof da nota (decimal)
 
-valorTotalDespesasAduaneiras: valor das despesas aduaneiras da nota (decimal)
+* **valorTotalDespesasAduaneiras**: valor das despesas aduaneiras da nota (decimal)
 
-valorTotalFcpSt : valor total do FcpSt da nota (decimal)
+* **valorTotalFcpSt **: valor total do FcpSt da nota (decimal)
 
-baseII: valor base II da nota (decimal)
+* **baseII**: valor base II da nota (decimal)
 
-produtos: lista de produtos da nota
+* **produtos**: lista de produtos da nota
 
-produto:(obrigatório informar um dos critérios para a busca do produto. Utiliza-se o primeiro critério da ordem)
+* **produto**:(obrigatório informar um dos critérios para a busca do produto. Utiliza-se o primeiro critério da ordem)
 
    * **id**: id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
 
