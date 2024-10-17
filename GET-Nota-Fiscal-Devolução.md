@@ -64,91 +64,91 @@
 
  * **produto**: dados do produto (objeto complexo)
 
- * **id**: id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+    * **id**: id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
 
- * **descricao**: id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+   * **descricao**: id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
 
- * **codigoSistema**: Código Sistema da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+   * **codigoSistema**: Código Sistema da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+ 
+   * **codigoInterno**: Código Interno da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
 
- * **codigoInterno**: Código Interno da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+   * **codigoBarras**: Código de Barras da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
 
- * **codigoBarras**: Código de Barras da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+   * **cstPis**: Cstpis da nota (decimal)
 
- * **cstPis**: Cstpis da nota (decimal)
+   * **quantidade**: quantidade do produto (decimal)
 
- * **quantidade**: quantidade do produto (decimal)
+   * **valorUnitario**: valor unitário do produto na nota (decimal)
 
- * **valorUnitario**: valor unitário do produto na nota (decimal)
+   * **valorFrete**: valor de frete do item (decimal)
 
- * **valorFrete**: valor de frete do item (decimal)
+   * **valorOutros**: outros valores do item (decimal)
 
- * **valorOutros**: outros valores do item (decimal)
+   * **valorSeguro**: valor de seguro do item (decimal)
 
- * **valorSeguro**: valor de seguro do item (decimal)
+   * **valorUnitario**: valor unitario do item (decimal)
 
- * **valorUnitario**: valor unitario do item (decimal)
+   * **valorDesconto**: valor do desconto do item (decimal)
 
- * **valorDesconto**: valor do desconto do item (decimal)
+   * **percentualIpi**: valor percentual do ipi (decimal)
 
- * **percentualIpi**: valor percentual do ipi (decimal)
+   * **Csticms**: CstICMS da nota (decimal)
 
- * **Csticms**: CstICMS da nota (decimal)
+   * **Cstcofins**: CstConfins da nota (decimal)
 
- * **Cstcofins**: CstConfins da nota (decimal)
+   * **Cstipi**: CstIpi da nota (decimal)
 
- * **Cstipi**: CstIpi da nota (decimal)
+   * **valorFcpSt**: valorFcpSt da nota (decimal)
 
- * **valorFcpSt**: valorFcpSt da nota (decimal)
+   * **valorIcms**: valorIcms da nota (decimal)
 
- * **valorIcms**: valorIcms da nota (decimal)
+   * **aliquotaFcpSt**: aliquotaFcpSt da nota (decimal)
 
- * **aliquotaFcpSt**: aliquotaFcpSt da nota (decimal)
+   * **percentualPartilha**: percentualPartilha da nota (decimal)
 
- * **percentualPartilha**: percentualPartilha da nota (decimal)
+   * **percentualIpi**: percentualIpi da nota (decimal)
 
- * **percentualIpi**: percentualIpi da nota (decimal)
+   * **valorBaseCst**: valorBaseCst da nota (decimal)
 
- * **valorBaseCst**: valorBaseCst da nota (decimal)
+   * **origemProduto**: numero de origem do produto na nota (long)
 
- * **origemProduto**: numero de origem do produto na nota (long)
+   * **valorFcp**: valorFcp da nota (decimal)
 
- * **valorFcp**: valorFcp da nota (decimal)
+   * **valorSt**: valorSt da nota (decimal)
 
- * **valorSt**: valorSt da nota (decimal)
+   * **percentualPis**: percentualPis da nota (decimal)
 
- * **percentualPis**: percentualPis da nota (decimal)
+   * **valorII**: valorII da nota (decimal)
 
- * **valorII**: valorII da nota (decimal)
+   * **percentualReducaoCofins**: percentualReducaoCofins da nota  decimal)
 
- * **percentualReducaoCofins**: percentualReducaoCofins da nota  decimal)
+   * **percentualIcms**: percentualIcms da nota  (decimal)
 
- * **percentualIcms**: percentualIcms da nota  (decimal)
+   * **quantidadeDevolvida**: quantidade de produto devolvida (long)
 
- * **quantidadeDevolvida**: quantidade de produto devolvida (long)
+   * **percentualReducaoIcms**: percentualReducaoIcms da nota (decimal)
 
- * **percentualReducaoIcms**: percentualReducaoIcms da nota (decimal)
+   * **valorPercentualIva**: valorPercentualIva da nota  (decimal)
 
- * **valorPercentualIva**: valorPercentualIva da nota  (decimal)
+   * **valorBaseCalculoCofins**: valorBaseCalculoCofins da nota (decimal)
 
- * **valorBaseCalculoCofins**: valorBaseCalculoCofins da nota (decimal)
+   * **valorBaseCalculoIpi**: valorBaseCalculopi da nota (decimal)
 
- * **valorBaseCalculoIpi**: valorBaseCalculopi da nota (decimal)
+   * **valorFcpStRest**: valorFcpStRest da nota (decimal)
 
- * **valorFcpStRest**: valorFcpStRest da nota (decimal)
+   * **valorBaseCalculoFcpSt**: valorBaseCalculoFcpSt da nota (decimal)
 
- * **valorBaseCalculoFcpSt**: valorBaseCalculoFcpSt da nota (decimal)
+   * **aliquotaIcmsSn**: aliquotaIcmsSn da nota (decimal)
 
- * **aliquotaIcmsSn**: aliquotaIcmsSn da nota (decimal)
+   * **valorIcmsDesoneracao**: valorIcmsDesinaracao da nota (decimal)
 
- * **valorIcmsDesoneracao**: valorIcmsDesinaracao da nota (decimal)
+   * **valorBaseCalculoPis**: valorBaseCalculoPis da nota (decimal)
 
- * **valorBaseCalculoPis**: valorBaseCalculoPis da nota (decimal)
-
- * **aliquotaInterestadual**: aliquotaInterestadual da nota (decimal)
+   * **aliquotaInterestadual**: aliquotaInterestadual da nota (decimal)
               
- * **valorPis**: valorPis da nota valorPis (decimal)
+   * **valorPis**: valorPis da nota valorPis (decimal)
 
- * **valorCofins**: valorConfins da nota (decimal)
+   * **valorCofins**: valorConfins da nota (decimal)
 
 **EXEMPLO**
 
