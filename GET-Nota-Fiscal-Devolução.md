@@ -62,7 +62,7 @@ GET https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao/:id
 
 * **itens**: lista de itens da nota
 
-   * **produto**: dados do produto (objeto complexo)
+  * **produto**: dados do produto (objeto complexo)
 
     * **id**: id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
 
