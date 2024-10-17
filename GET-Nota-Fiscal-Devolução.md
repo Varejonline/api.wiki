@@ -18,7 +18,7 @@ GET https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao/:id
 
 * **ate**: [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 
-**Retorno**
+### Retorno
 
 * **id**: id da nota (long)
 
@@ -150,7 +150,7 @@ GET https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao/:id
 
    * **valorCofins**: valorConfins da nota (decimal)
 
-**EXEMPLO**
+### EXEMPLO
 
 ``` javascript
 
