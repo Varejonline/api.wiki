@@ -147,11 +147,11 @@ Envie um JSON no corpo da requisição, contendo:
     * **percentualReducaoIcms**: percentual redução icms (decimal)
 
 
-**Observações**
+### Observações
 
  Formatos aceitos na string de data: "dd-mm-aaaa" ou "dd-mm-aaaa hh:mm:ss".
 
-**Retorno**
+### Retorno
 
  * **Sucesso**:
 
@@ -163,7 +163,7 @@ Requisição inválida:
 HTTP STATUS 400 – BAD REQUEST
 * **Body**: mensagem de erro
 
-**Exemplo**
+### Exemplo
 
 ``` javascript
 
