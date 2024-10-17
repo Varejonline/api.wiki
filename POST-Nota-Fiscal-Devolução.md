@@ -1,6 +1,6 @@
 **URL**
 
-**POST**  https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao
+POST https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao
 
 **PARÂMETROS**
 
