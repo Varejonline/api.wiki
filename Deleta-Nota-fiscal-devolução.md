@@ -7,7 +7,7 @@ URLs
 
 **Retorno**
 
-* **Sucesso **HTTP 200 OK:
+* **Sucesso** HTTP 200 OK:
 
 Retorna um Json com informações do resultado da operação realizada, contendo:
 
