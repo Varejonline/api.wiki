@@ -9,7 +9,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **fornecedor:**
    * **id**: id do fornecedor da nota
 
-* **emitente:**
+* **emitente:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente da nota (objeto complexo)
    * **id**: id do emitente da nota
 
 * **destinatario:**
