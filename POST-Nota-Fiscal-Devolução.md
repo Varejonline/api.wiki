@@ -15,8 +15,9 @@ Envie um JSON no corpo da requisição, contendo:
 * **destinatario:**
    * **id**: id do destinatario da nota
 
-**entidade**
-   * **id**: id da entidade da nota (long) (caso não seja preenchida será salvo a entidade principal do destinatário)
+* **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (obrigatório) (objeto complexo)
+    * **id:** id da entidade (opcional) (long)
+    * **documento:** documento da entidade (opcional) (string)
 
   
 * **numeroNotaFiscal**: numero da nota fiscal (long)
