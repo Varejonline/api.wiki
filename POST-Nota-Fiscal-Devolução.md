@@ -56,7 +56,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 * **valorTotalDespesasAduaneiras**: valor das despesas aduaneiras da nota (decimal)
 
-* **valorTotalFcpSt **: valor total do FcpSt da nota (decimal)
+* **valorTotalFcpSt**: valor total do FcpSt da nota (decimal)
 
 * **baseII**: valor base II da nota (decimal)
 
