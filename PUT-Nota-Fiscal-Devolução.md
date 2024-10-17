@@ -1,4 +1,4 @@
-**_URL_**
+### URL
 
 PUT https://integrador.varejonline.com.br/apps/api/nota-fiscal-devolucao/:id
 
@@ -7,7 +7,7 @@ PUT https://integrador.varejonline.com.br/apps/api/nota-fiscal-devolucao/:id
 * **quantidadeDevolvida:** quantidade de produto devolvido.
 
 
-**EXEMPLO**
+### EXEMPLO
 
 PUT  https://integrador.varejonline.com.br/apps/api/nota-fiscal-devolucao/:id
 ``` javascript
