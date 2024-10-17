@@ -6,60 +6,60 @@
 
 **Parâmetros**
 
-entidades: [Veja como Funciona este Filtro](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
+* **entidades**: [Veja como Funciona este Filtro](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
 
-inicio: [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Pagina%C3%A7%C3%A3o-de-resultados)
+* **inicio**: [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Pagina%C3%A7%C3%A3o-de-resultados)
 
-quantidade: [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Pagina%C3%A7%C3%A3o-de-resultados)
+* **quantidade**: [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Pagina%C3%A7%C3%A3o-de-resultados)
 
-alteradoApos: [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Altera%C3%A7%C3%A3o)
+* **alteradoApos**: [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Altera%C3%A7%C3%A3o)
 
-desde: [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
+* **desde**: [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 
-ate: [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
+* **ate**: [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 
 **Retorno**
 
-id: id da nota (long)
+* **id**: id da nota (long)
 
-numeroNotaFiscal: número do documento fiscal da nota de mercadoria. (long)
+* **numeroNotaFiscal**: número do documento fiscal da nota de mercadoria. (long)
 
 [entidade](https://github.com/Varejonline/api/wiki/GET-entidades): entidade da nota (objeto complexo)
-id: id da entidade (long)
+* **id**: id da entidade (long)
 
-nome: nome da entidade (string)
+* **nome**: nome da entidade (string)
 
-emitente: [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente da nota (objeto complexo)
+* **emitente**: [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente da nota (objeto complexo)
 
-id: id do emitente(long)
+* **id**: id do emitente(long)
 
-nome: nome do emitente(string)
+* **nome**: nome do emitente(string)
 
-documento: documento do emitente(string)
+* **documento**: documento do emitente(string)
 
-valorTotalProdutos: valor total da nota (decimal)
+* **valorTotalProdutos**: valor total da nota (decimal)
 
-valorTotalCofins: valor total cofins da nota (decimal)
+* **valorTotalCofins**: valor total cofins da nota (decimal)
 
-valorTotalFcpSt: valor total FcpSt da nota (decimal)
+* **valorTotalFcpSt**: valor total FcpSt da nota (decimal)
 
-valorTotalNota: valor total da nota (decimal)
+* **valorTotalNota**: valor total da nota (decimal)
 
-BaseII: valor BaseII da nota (decimal)
+* **BaseII**: valor BaseII da nota (decimal)
 
-valorTotalII: valor total II da nota (decimal)
+* **valorTotalII**: valor total II da nota (decimal)
 
-valorTotalIof: valor total Iofda nota (decimal)
+* **valorTotalIof**: valor total Iofda nota (decimal)
 
-dataCadastro: data cadastro da nora (string)
+* **dataCadastro**: data cadastro da nora (string)
 
-idUsuario: id so usuario (long)
+* **idUsuario**: id so usuario (long)
 
-valorTotalPis: valor total Pis da nota (decimal)
+* **valorTotalPis**: valor total Pis da nota (decimal)
 
-valorTotalIpi: valor total Ipi da nota (decimal)
+* **valorTotalIpi**: valor total Ipi da nota (decimal)
 
-itens: lista de itens da nota
+* **itens**: lista de itens da nota
 
 * **produto**: dados do produto (objeto complexo)
 
