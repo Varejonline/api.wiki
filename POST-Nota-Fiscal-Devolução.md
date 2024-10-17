@@ -6,7 +6,7 @@
 
 Envie um JSON no corpo da requisição, contendo:
 
-* **fornecedor:**
+* **fornecedor:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) fornecedor da nota (objeto complexo)
    * **id**: id do fornecedor da nota
 
 * **emitente:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente da nota (objeto complexo)
