@@ -7,8 +7,7 @@
 Envie um JSON no corpo da requisição, contendo:
 
 **fornecedor:** 
-
-    * **id**: id de identificação do fornecedor (long)
+   * **id**: id de identificação do fornecedor (long)
 
 **emitente:**
    * **id**: id de identificação do emitente da nota (long)
