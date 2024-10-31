@@ -1,6 +1,12 @@
 Veja abaixo as últimas alteração da API:
 
-### 📅 15/00/2024
+### 📅 30/10/2024
+#### 🌐 [GET Pedidos](/Varejonline/api/wiki/GET-Pedidos)
+- Novas informações de pagamentos: valoresAdiantamento, valoresVoucher e valoresValePresente.
+
+---
+
+### 📅 15/09/2024
 #### 🌐 [EndPoints nota fiscal devolução](/Varejonline/api/wiki/Endpoints-nota‐fiscal‐devolucao)
 - Nova api para as notas fiscal de devoluções.
 
