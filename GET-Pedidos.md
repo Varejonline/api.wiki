@@ -73,6 +73,16 @@
   * **valorValePresente:** valor pago com vale presente (decimal)
   * **valorTroca:** valor pago com troca (decimal)
   * **valorAdiantamento:** valor pago utilizando adiantamentos (decimal)
+  * **valoresValePresente:** Lista de pagamentos utilizando Vale Presente. Lista de:
+    * **valorUtilizado:** valor do PIX (decimal)
+    * **voucherId:** Id do [voucher](https://github.com/Varejonline/api/wiki/GET-Vouchers) (long)
+    * **numeroValePresente:** número do vale presente (string)
+  * **valoresVoucher:** Lista de pagamentos utilizando Voucher. Lista de:
+    * **valorUtilizado:** valor utilizado do voucher (decimal)
+    * **voucherId:** Id do [voucher](https://github.com/Varejonline/api/wiki/GET-Vouchers) (long)
+  * **valoresAdiantamento:** Lista de pagamentos utilizando Adiantamento. Lista de:
+    * **valorUtilizado:** valor utilizado do adiantamento (decimal)
+    * **adiantamentoId:** Id do [adiantamento](https://github.com/Varejonline/api/wiki/GET-adiantamentos-recebidos) (long)
   * **valoresPix:** Lista de pagamentos utilizando PIX. Lista de:
     * **valor:** valor do PIX (decimal)
     * **nsu:** Número sequêncial único do PIX (string)
