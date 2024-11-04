@@ -130,8 +130,6 @@ Envie um JSON no corpo da requisição, contendo:
 
     * **valorIcmsDesoneracao**: valor icms desoneração (decimal)
 
-    * **valorBaseCst**: valor base cst (decimal)
-
     * **valorSt**: valor st (decimal)
 
     * **valorFcpSt**: valor FcpSt (decimal)
