@@ -124,7 +124,7 @@ GET https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao/:id
 
     * **percentualIcms**: percentualIcms da nota  (decimal)
 
-    * **quantidadeDevolvida**: quantidade de produto devolvida (long)
+    * **quantidadeDevolvida**: quantidade já devolvida do item (long)
 
     * **percentualReducaoIcms**: percentualReducaoIcms da nota (decimal)
 
