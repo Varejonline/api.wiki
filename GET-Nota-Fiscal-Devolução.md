@@ -108,8 +108,6 @@ GET https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao/:id
 
     * **percentualIpi**: percentualIpi da nota (decimal)
 
-    * **valorBaseCst**: valorBaseCst da nota (decimal)
-
     * **origemProduto**: numero de origem do produto na nota (long)
 
     * **valorFcp**: valorFcp da nota (decimal)
