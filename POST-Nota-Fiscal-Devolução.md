@@ -76,7 +76,7 @@ Envie um JSON no corpo da requisição, contendo:
 
     * **valorUnitario**: valor unitário do produto (decimal)
 
-    * **quantidadeDevolvida**: quantidade de produtos a ser devolvida (long)
+    * **quantidadeDevolvida**: quantidade já devolvida do item (long)
 
     * **origemProduto**: origem do produto (long)
 
