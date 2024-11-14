@@ -1,6 +1,6 @@
 ### URLs
 
-> GET https://apps.varejonline.com.br/gestor_integracao/api/external/networks/get
+> GET https://apps.varejonline.com.br/gestor_integracao/api/external/networks/get-all
 
 ### Parâmetros
 
@@ -12,6 +12,8 @@ Observações
 - Um ponto refere-se a uma empresa/loja
 
 ### Retorno
+
+Uma lista de objetos complexos com as seguintes propriedades
 
 * **nome:** nome da rede
 * **bases:** lista de bases
