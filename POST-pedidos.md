@@ -63,8 +63,8 @@ Envie um JSON no corpo da requisição, contendo:
     * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-detalhe-de-Desconto) do desconto
   * **valorUnitario:** valor unitário do serviço antes de ser aplicado desconto (decimal)
 
-* **emitirNotaFiscal:** indica se a emissão da nota será feita automáticamente (boolean opcional)
-* **emitirNotaFiscalPresente:** indica se a emissão da nota de presente será feita automáticamente (boolean opcional, só funciona se emitirNotaFiscal também for true pois a nota de presente depende da nota de venda para referência)
+* **emitirNotaFiscal:** indica se a emissão da nota será feita automaticamente (boolean opcional)
+* **emitirNotaFiscalPresente:** indica se a emissão da nota de presente será feita automaticamente (boolean opcional, só funciona se emitirNotaFiscal também for true pois a nota de presente depende da nota de venda para referência)
 * **enviarEmailNota:** indica se após autorização da nota, será enviado Email com Danfe e XML ao destinatário (boolean opcional) (se não informado irá seguir padrão configurado pelo cliente)
 * **origem:** origem da venda (ECOMMERCE, MARKETPLACE, LOJA_FISICA) (string opcional)
 * **tipo:** tipo da venda (NORMAL, SHIP_FROM_STORE, CLICK_COLLECT) (string opcional)
