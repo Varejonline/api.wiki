@@ -8,7 +8,7 @@
 Envie um JSON no corpo da requisição, contendo:
 
 * **idPedido:** id do pedido que deseja ajustar (long) (obrigatório)
-* **statusPedidoVenda:** novo status de pedido de venda utilizado (opcional)
+* **statusPedidoVenda:** novo status de pedido de venda utilizado (obrigatório)
   * **id:** id do novo status para o pedido (long) (opcional)
   * **nome:** nome do status que deseja ajustar (string) (opcional)
 
