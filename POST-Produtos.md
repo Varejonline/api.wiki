@@ -36,7 +36,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **cnpjFornecedores:** lista com o CNPJ dos [terceiros](https://github.com/Varejonline/api/wiki/GET-terceiros) que são fornecedores do produto  (lista de string) _(opcional)_
         
       O fornecedor deve estar previamente cadastrado no sistema.
-* **valePresente:** Informações para vale presente
+* **valePresente:** Informações para vale presente (objeto complexo)
   * **controleNumeracao:** tipo do controle de numeração (AUTOMATICO, MANUAL) (string)
   * **usoUnico:** uso único (booleano)
   * **controlaValidade:** controle de validade (booleano)
