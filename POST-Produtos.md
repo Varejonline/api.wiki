@@ -37,11 +37,12 @@ Envie um JSON no corpo da requisição, contendo:
         
       O fornecedor deve estar previamente cadastrado no sistema.
 * **valePresente:** Informações para vale presente
-  * **cnpj:** CNPJ do fornecedor
-  * **cnpj:** CNPJ do fornecedor
-  * **cnpj:** CNPJ do fornecedor
-  * **cnpj:** CNPJ do fornecedor
-  * **cnpj:** CNPJ do fornecedor
+  * **controleNumeracao:** tipo do controle de numeração (AUTOMATICO, MANUAL) (string)
+  * **usoUnico:** uso único (booleano)
+  * **controlaValidade:** controle de validade (booleano)
+  * **periodoValidadeTipo:** tipo do periodo de validade (DIAS, MESES, ANOS) (string)
+  * **periodoValidadeValor:** tempo do periodo de validade (numerico)
+  * **formatoValePresente:** formato do vale presente (FISICO, DIGITAL, AMBOS) (string)
 * **fornecedores:** Lista de fornecedores com código
   * **cnpj:** CNPJ do fornecedor
   * **codigo:** Código do fornecedor
