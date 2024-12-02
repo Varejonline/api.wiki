@@ -63,6 +63,13 @@
   * **id:** id da [parcela](https://github.com/Varejonline/api/wiki/GET-contas-receber) (long)
   * **dataVencimento:** data de vencimento da parcela (string)
   * **valor:** valor total da parcela (decimal)
+* **valePresente:** Informações para vale presente
+  * **controleNumeracao:** tipo do controle de numeração (AUTOMATICO, MANUAL) (string)
+  * **usoUnico:** uso único (booleano)
+  * **controlaValidade:** controle de validade (booleano)
+  * **periodoValidadeTipo:** tipo do periodo de validade (DIAS, MESES, ANOS) (string)
+  * **periodoValidadeValor:** tempo do periodo de validade (numerico)
+  * **formatoValePresente:** formato do vale presente (FISICO, DIGITAL, AMBOS) (string)
 * **composicaoPagamento:** Dados do pagamento aplicado na venda
   * **saidaId:** id da [saida](https://github.com/Varejonline/api/wiki/GET-saidas) associada ao pedido (long)
   * **valorChequeVista:** valor pago em cheque a vista (decimal)
