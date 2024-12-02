@@ -63,7 +63,7 @@
   * **id:** id da [parcela](https://github.com/Varejonline/api/wiki/GET-contas-receber) (long)
   * **dataVencimento:** data de vencimento da parcela (string)
   * **valor:** valor total da parcela (decimal)
-* **valePresente:** Informações para vale presente
+* **valePresente:** Informações para vale presente (objeto complexo)
   * **controleNumeracao:** tipo do controle de numeração (AUTOMATICO, MANUAL) (string)
   * **usoUnico:** uso único (booleano)
   * **controlaValidade:** controle de validade (booleano)
