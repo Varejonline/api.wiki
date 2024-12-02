@@ -103,6 +103,12 @@
     * **descricao:** nome do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento)(long)
 * **valorTotal:** valor do pedido (Com abatimentos dos descontos concedidos [bruto - descontos]) (decimal)
 * **valorDesconto:** valor de desconto total do pedido (decimal)
+  * **valesPresentes:** lista de vales presentes contendo:
+    * **numeroValePresente:** número do vale presente (string)
+    * **emailValePresente:** email do vale presente (string)
+    * **formatoValePresente:** formato do vale presente (string) (FISICO, DIGITAL, AMBOS)
+    * **nomePresenteado:** nome do presenteado (string)
+    * **usoValePresente:** uso do vale presente (string) (PROPRIO, PRESENTE)
 * **valorAcrescimo:** valor de acréscimo total do pedido (decimal)
 * **descontoDetalhes:** lista de detalhes do desconto, contendo:
     * **observacao:** observação do desconto (string)
