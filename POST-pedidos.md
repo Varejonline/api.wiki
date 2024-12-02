@@ -40,6 +40,12 @@ Envie um JSON no corpo da requisição, contendo:
        * **codigoBarras:** código de barras do produto. (string)
   * **quantidade:** quantidade do item (decimal)
   * **valorDesconto:** valor de desconto do item (decimal)
+  * **valesPresentes:** lista de vales presentes contendo:
+    * **numeroValePresente:** número do vale presente (string)
+    * **emailValePresente:** email do vale presente (string)
+    * **formatoValePresente:** formato do vale presente (string) (FISICO, DIGITAL, AMBOS)
+    * **nomePresenteado:** nome do presenteado (string)
+    * **usoValePresente:** uso do vale presente (string) (PROPRIO, PRESENTE)
   * **descontoDetalhes:** lista de detalhes do desconto, contendo:
     * **observacao:** observação do desconto (string)
     * **valor:** valor do desconto (decimal)
