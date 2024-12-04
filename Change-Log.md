@@ -1,5 +1,14 @@
 Veja abaixo as últimas alteração da API:
 
+### 📅 03/12/2024
+#### 🌐 [GET Pedidos](/Varejonline/api/wiki/GET-Pedidos)
+#### 🌐 [GET Pedidos](/Varejonline/api/wiki/POST-Pedidos)
+- Ler e Escrever informações à respeito do vale presente digital
+
+#### 🌐 [GET Pedidos](/Varejonline/api/wiki/GET-Produtos)
+#### 🌐 [GET Pedidos](/Varejonline/api/wiki/POST-Produtos)
+- Ler e Escrever informações à respeito do vale presente
+
 ### 📅 30/10/2024
 #### 🌐 [GET Pedidos](/Varejonline/api/wiki/GET-Pedidos)
 - Novas informações de pagamentos: valoresAdiantamento, valoresVoucher e valoresValePresente.
