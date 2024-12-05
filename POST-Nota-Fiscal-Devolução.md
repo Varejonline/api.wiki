@@ -9,12 +9,6 @@ Envie um JSON no corpo da requisição, contendo:
 * **fornecedor:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) fornecedor da nota (objeto complexo)
    * **id**: id do fornecedor da nota
 
-* **emitente:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente da nota (objeto complexo)
-   * **id**: id do emitente da nota
-
-* **destinatario:** [empresa](https://github.com/Varejonline/api/wiki/GET-empresas) destinataria da nota (objeto complexo)
-   * **id**: id do destinatario da nota
-
 * **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (obrigatório) (objeto complexo)
     * **id:** id da entidade (opcional) (long)
     * **documento:** documento da entidade (opcional) (string)
@@ -46,8 +40,6 @@ Envie um JSON no corpo da requisição, contendo:
 
 * **valorTotalNota**: valor total da nota (decimal)
 
-* **valorBaseCalculoTotal**: valor total base de calculo (decimal)
-
 * **valorTotalProdutos**: valor total dos produtos (decimal)
 
 * **valorTotalCofins**: valor total do cofins da nota (decimal)
@@ -59,8 +51,6 @@ Envie um JSON no corpo da requisição, contendo:
 * **valorTotalDespesasAduaneiras**: valor das despesas aduaneiras da nota (decimal)
 
 * **valorTotalFcpSt**: valor total do FcpSt da nota (decimal)
-
-* **baseII**: valor base II da nota (decimal)
 
 * **produtos**: lista de produtos da nota
 
@@ -130,8 +120,6 @@ Envie um JSON no corpo da requisição, contendo:
 
     * **valorIcmsDesoneracao**: valor icms desoneração (decimal)
 
-    * **valorSt**: valor st (decimal)
-
     * **valorFcpSt**: valor FcpSt (decimal)
 
     * **valorFcpStRest**: valor FcpStRest (decimal)
@@ -169,16 +157,9 @@ HTTP STATUS 400 – BAD REQUEST
     "fornecedor" :{
         "id" : 199
     },
-    "emitente": {
-        "id": 2
-    },
-    "destinatario": {
-        "id": 2
-    },
     "entidade": {
             "id": 2
-        },
- 
+    },
     "numeroNotaFiscal": 398051,
     "chaveNotaFiscal": 2745796,
     "dataEmissao": "25/07/2024",
@@ -192,14 +173,12 @@ HTTP STATUS 400 – BAD REQUEST
     "valorTotalPis": "26.36",
     "valorOutros": "0.00",
     "valorTotalNota": "1992.25",
-    "valorBaseCalculoTotal" : "1850.55",
     "valorTotalProdutos" : "1992.55",
     "valorTotalCofins" : "0.00",
     "valorTotalII": "0.00",
     "valorTotalIof": "0.00",
     "valorTotalDespesasAduaneiras": "0.00",
     "valorTotalFcpSt" : "0.00",
-    "baseII" : "0.00",
     "produtos": [
         {
             "produto": {
@@ -235,8 +214,6 @@ HTTP STATUS 400 – BAD REQUEST
             "percentualIpi" : "0.00",
             "valorFcp": "0.00",
             "valorIcmsDesoneracao": "129.55",
-            "valorBaseCst": "0.00",
-            "valorSt": "0.00",
             "valorFcpSt": "0.00",
             "valorFcpStRest": "0.00",
             "valorII": "0.00",
