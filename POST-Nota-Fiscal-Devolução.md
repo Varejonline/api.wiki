@@ -52,6 +52,14 @@ Envie um JSON no corpo da requisição, contendo:
 
 * **valorTotalFcpSt**: valor total do FcpSt da nota (decimal)
 
+* **valorIcmsDesoneracao**: valor total do icms desoneração da nota (decimal)
+
+* **valorFcpStRest**: valor total do FcpStRest da nota (decimal)
+
+* **valorFcp**: valor total do Fcp da nota (decimal)
+
+* **serieNotaFiscal**: série da nota (string)
+
 * **produtos**: lista de produtos da nota
 
   * **produto**:(obrigatório informar um dos critérios para a busca do produto. Utiliza-se o primeiro critério da ordem)
@@ -131,6 +139,26 @@ Envie um JSON no corpo da requisição, contendo:
     * **valorBaseCalculoIcms**: valor base Calculo icms (decimal)
 
     * **percentualReducaoIcms**: percentual redução icms (decimal)
+
+    * **valorIpiDevolvido**: valor do ipi devolvido (decimal)
+
+    * **valorIcmsSt**: valor do icms st (decimal)
+
+    * **valorIcmsSn**: valor do icms sn (decimal)
+
+    * **valorIcmsDiferido**: valor do icms diferido (decimal)
+
+    * **valorBaseCalculoIcmsSt**: valor de base de cálculo do icms st (decimal)
+
+    * **valorBaseCalculoII**: valor de base de cálculo do II (decimal)
+
+    * **percentualIcmsSt**: percentual icms st (decimal)
+
+    * **percentualIcmsDiferido**: percentual icms diferido (decimal)
+
+    * **percentualCofins**: percentual cofins (decimal)
+
+    * **ordemItemNota**: sequencia do item na nota (long)
 
 
 ### Observações
