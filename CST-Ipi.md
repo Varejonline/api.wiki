@@ -1,0 +1,26 @@
+Listagem dos CSTs:
+
+<table>
+<tr><th>CST</th></tr>
+<tr><td>TRIBUTADA_INTEGRALMENTE</td></tr>
+<tr><td>TRIBUTADA_ICMS_SUBST_TRIBUTARIA</td></tr>
+<tr><td>TRIBUTADA_ICMS_REDUCAO_BASE_CALCULO</td></tr>
+<tr><td>TRIBUTADA_ISENTA_N_TRIBUTADA_SUBST_TRIBUTARIA</td></tr>
+<tr><td>TRIBUTADA_ISENTA</td></tr>
+<tr><td>TRIBUTADA_N_TRIBUTADA</td></tr>
+<tr><td>TRIBUTADA_SUSPENSAO</td></tr>
+<tr><td>DIFERIMENTO</td></tr>
+<tr><td>ICMS_COBRADO_ANTERIORMENTE</td></tr>
+<tr><td>REDUCAO_BC_ICMSST</td></tr>
+<tr><td>OUTRAS</td></tr>
+<tr><td>SIMPLES_NACIONAL_PERMISSAO_CREDITO</td></tr>
+<tr><td>SIMPLES_NACIONAL</td></tr>
+<tr><td>ISENCAO_ICMS_SIMPLES_NACIONAL_RECEITA_BRUTA</td></tr>
+<tr><td>SIMPLES_NACIONAL_PERMISSAO_CREDITO_ICMSST</td></tr>
+<tr><td>SIMPLES_NACIONAL_PERMISSAO_CREDITO_SEM_ICMSST</td></tr>
+<tr><td>ISENCAO_ICMS_SIMPLES_NACIONAL_RECEITA_BRUTA_ICMSST</td></tr>
+<tr><td>IMUNE</td></tr>
+<tr><td>NAO_TRIBUTADO_SIMPLES_NACIONAL</td></tr>
+<tr><td>ICMS_SIMPLES_NACIONAL_COBRADO_ANTERIORMENTE_ICMSST</td></tr>
+<tr><td>OUTROS</td></tr>
+</table>
