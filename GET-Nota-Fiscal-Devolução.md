@@ -26,15 +26,12 @@ GET https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao/:id
 
 * **chaveNotaFiscal**: chave da nota de mercadoria. (string)
 
-* **entidade** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades): entidade da nota (objeto complexo)
+* **fornecedor:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) fornecedor da nota (objeto complexo)
+   * **id**: id do fornecedor da nota
 
-* **id**: id da entidade (long)
-
-* **nome**: nome da entidade (string)
-
-* **id**: id do emitente(long)
-
-* **nome**: nome do emitente(string)
+* **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (obrigatório) (objeto complexo)
+    * **id:** id da entidade (opcional) (long)
+    * **documento:** documento da entidade (opcional) (string)
 
 * **documento**: documento do emitente(string)
 
