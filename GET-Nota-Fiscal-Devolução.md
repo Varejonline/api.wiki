@@ -24,13 +24,13 @@ GET https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao/:id
 
 * **numeroNotaFiscal**: número do documento fiscal da nota de mercadoria. (long)
 
+* **chaveNotaFiscal**: chave da nota de mercadoria. (string)
+
 * **entidade** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades): entidade da nota (objeto complexo)
 
 * **id**: id da entidade (long)
 
 * **nome**: nome da entidade (string)
-
-* **emitente**: [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) remetente da nota (objeto complexo)
 
 * **id**: id do emitente(long)
 
@@ -46,8 +46,6 @@ GET https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao/:id
 
 * **valorTotalNota**: valor total da nota (decimal)
 
-* **BaseII**: valor BaseII da nota (decimal)
-
 * **valorTotalII**: valor total II da nota (decimal)
 
 * **valorTotalIof**: valor total Iofda nota (decimal)
@@ -59,6 +57,14 @@ GET https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao/:id
 * **valorTotalPis**: valor total Pis da nota (decimal)
 
 * **valorTotalIpi**: valor total Ipi da nota (decimal)
+
+* **valorIcmsDesoneracao**: valor total do icms desoneração da nota (decimal)
+
+* **valorFcpStRest**: valor total do FcpStRest da nota (decimal)
+
+* **valorFcp**: valor total do Fcp da nota (decimal)
+
+* **serieNotaFiscal**: série da nota (string)
 
 * **itens**: lista de itens da nota
 
@@ -74,7 +80,7 @@ GET https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao/:id
 
     * **codigoBarras**: Código de Barras da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
 
-    * **cstPis**: Cstpis da nota (decimal)
+    * **cstPis**: [CST de Pis](https://github.com/Varejonline/api/wiki/CST-PIS) (string)
 
     * **quantidade**: quantidade do produto (decimal)
 
@@ -92,11 +98,11 @@ GET https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao/:id
 
     * **percentualIpi**: valor percentual do ipi (decimal)
 
-    * **Csticms**: CstICMS da nota (decimal)
+    * **cstIcms**: [CST de Icms](https://github.com/Varejonline/api/wiki/CST-ICMS) (string)
 
-    * **Cstcofins**: CstConfins da nota (decimal)
+    * **cstCofins**: [CST de Cofins](https://github.com/Varejonline/api/wiki/CST-Cofins) (string)
 
-    * **Cstipi**: CstIpi da nota (decimal)
+    * **cstIpi**: [CST de Ipi](https://github.com/Varejonline/api/wiki/CST-Ipi) (string)
 
     * **valorFcpSt**: valorFcpSt da nota (decimal)
 
@@ -111,8 +117,6 @@ GET https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao/:id
     * **origemProduto**: numero de origem do produto na nota (long)
 
     * **valorFcp**: valorFcp da nota (decimal)
-
-    * **valorSt**: valorSt da nota (decimal)
 
     * **percentualPis**: percentualPis da nota (decimal)
 
@@ -148,6 +152,26 @@ GET https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao/:id
 
     * **valorCofins**: valorConfins da nota (decimal)
 
+    * **valorIpiDevolvido**: valor do ipi devolvido (decimal)
+
+    * **valorIcmsSt**: valor do icms st (decimal)
+
+    * **valorIcmsSn**: valor do icms sn (decimal)
+
+    * **valorIcmsDiferido**: valor do icms diferido (decimal)
+
+    * **valorBaseCalculoIcmsSt**: valor de base de cálculo do icms st (decimal)
+
+    * **valorBaseCalculoII**: valor de base de cálculo do II (decimal)
+
+    * **percentualIcmsSt**: percentual icms st (decimal)
+
+    * **percentualIcmsDiferido**: percentual icms diferido (decimal)
+
+    * **percentualCofins**: percentual cofins (decimal)
+
+    * **ordemItemNota**: sequencia do item na nota (long)
+
 ### EXEMPLO
 
 ``` javascript
@@ -164,7 +188,6 @@ GET https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao/:id
             "nome": "LOJA NFCE - LUCRO PRESUMIDO"
         },
         "valorTotalNota": 1992.25,
-        "baseII": 0,
         "valorTotalII": 0,
         "valorTotalIof": 0,
         "dataCadastro": "10-10-2024",
@@ -178,21 +201,19 @@ GET https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao/:id
         "valorTotalIpi": 0,
         "produtos": [
             {
-                "cstPis": 4,
-                "cstCofins": 4,
-                "cstIpi": 4,
+                "cstPis": "OP_TRIB_ALIQ_BASICA",
+                "cstCofins": "OP_TRIB_ALIQ_BASICA",
+                "cstIpi": "ENTRADA_RECUPERACAO_CREDITO",
                 "valorProduto": 2,
-                "cstIcms": 20,
+                "cstIcms": "TRIBUTADA_INTEGRALMENTE",
                 "valorFcpSt": 0,
                 "valorIpi": 0,
                 "aliquotaFcpSt": 0,
                 "valorIcms": 0,
                 "percentualPartilha": 0,
                 "percentualIpi": 0,
-                "valorBaseCst": 0,
                 "origemProduto": 1,
                 "valorFcp": 0,
-                "valorSt": 0,
                 "percentualPis": 0,
                 "aliquotaFcp": 0,
                 "valorII": 0,
@@ -218,20 +239,18 @@ GET https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao/:id
                 }
             },
             {
-                "cstPis": 4,
-                "cstCofins": 4,
-                "cstIpi": 4,
+                "cstPis": "OP_TRIB_ALIQ_BASICA",
+                "cstCofins": "OP_TRIB_ALIQ_BASICA",
+                "cstIpi": "ENTRADA_RECUPERACAO_CREDITO",
                 "valorProduto": 2,
-                "cstIcms": 20,
+                "cstIcms": "TRIBUTADA_INTEGRALMENTE",
                 "valorFcpSt": 0,
                 "valorIpi": 0,
                 "aliquotaFcpSt": 0,
                 "valorIcms": 0,
                 "percentualIpi": 0,
-                "valorBaseCst": 0,
                 "origemProduto": 1,
                 "valorFcp": 0,
-                "valorSt": 0,
                 "percentualPis": 0,
                 "aliquotaFcp": 0,
                 "percentualReducaoCofins": 9.9,
