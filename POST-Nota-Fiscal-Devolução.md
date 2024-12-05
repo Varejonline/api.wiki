@@ -16,7 +16,7 @@ Envie um JSON no corpo da requisição, contendo:
   
 * **numeroNotaFiscal**: numero da nota fiscal (long)
 
-* **chaveNotaFiscal**: numero da chave da nota fiscal (long)
+* **chaveNotaFiscal**: numero da chave da nota fiscal (string)
 
 * **dataEmissão**: data de emissão da nota (string)
 
@@ -70,7 +70,7 @@ Envie um JSON no corpo da requisição, contendo:
 
     * **origemProduto**: origem do produto (long)
 
-    * **cstIcms**: cstIcms da nota (decimal)
+    * **cstIcms**: [CST de Icms](https://github.com/Varejonline/api/wiki/CST-ICMS) (string)
 
     * **percentualReducaoCofins**: percentual redução cofins da nota (decimal)
 
@@ -82,15 +82,15 @@ Envie um JSON no corpo da requisição, contendo:
 
     * **percentualIcms**: percentual icms (decimal)
 
-    * **cstIpi**: cst Ipi (decimal)
+    * **cstIpi**: [CST de Ipi](https://github.com/Varejonline/api/wiki/CST-Ipi) (string)
 
     * **valorIpi**: valor ipi (decimal)
 
-    * **cstPis**: cst pis (decimal)
+    * **cstPis**: [CST de Pis](https://github.com/Varejonline/api/wiki/CST-PIS) (string)
 
     * **valorPis**: valor pis (decimal)
  
-    * **cstCofins**: cst cofins (decimal)
+    * **cstCofins**: [CST de Cofins](https://github.com/Varejonline/api/wiki/CST-Cofins) (string)
 
     * **valorCofins**: valor cofins (decimal)
 
@@ -161,7 +161,7 @@ HTTP STATUS 400 – BAD REQUEST
             "id": 2
     },
     "numeroNotaFiscal": 398051,
-    "chaveNotaFiscal": 2745796,
+    "chaveNotaFiscal": "13181017921427000125650010000000309887251170",
     "dataEmissao": "25/07/2024",
     "idUsuario": 1,
     "valorTotalProduto": "1992.25",
@@ -189,17 +189,17 @@ HTTP STATUS 400 – BAD REQUEST
             "valorUnitario": "20.00",
             "quantidadeDevolvida": "1",
             "origemProduto" : 1,
-            "cstIcms" : "20",
+            "cstIcms" : "TRIBUTADA_INTEGRALMENTE",
             "percentualReducaoCofins": "9.9",
             "valorBaseCalculo": "60.54",
             "valorBaseCalculoCofins": "1850.55",
             "valorIcms" : "0.00",
             "percentualIcms": "7",
-            "cstIpi": "4",
+            "cstIpi": "ENTRADA_RECUPERACAO_CREDITO",
             "valorIpi": "0",
-            "cstPis": "4",
+            "cstPis": "OP_TRIB_ALIQ_BASICA",
             "valorPis": "0",
-            "cstCofins": "4",
+            "cstCofins": "OP_TRIB_ALIQ_BASICA",
             "valorCofins" : "0.00",
             "valorBaseCalculoIpi" : "0.00",
             "valorBaseCalculoPis": "0.00",
