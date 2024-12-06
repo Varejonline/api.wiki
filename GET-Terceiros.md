@@ -19,6 +19,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 * **filtroData:** pode ser informado para ser combinado com o filtro desde-ate. Aceita-se "dataAlteracao" ou "dataCriacao" _(padrão: dataAlteracao)_
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 * **documento:** [Veja este Filtro](https://github.com/Varejonline/api/wiki/Filtro-documento)
+* **nome:** filtra pelo nome do terceiro
 * **orderBy:** Tipo da ordenação de resultados desejada (string)
   * **id**  ordenação crescente pelo id dos registros (Valor padrão caso não informado)
   * **dataAlteracao** ordenação crescente pela data de alteração dos registros
