@@ -185,7 +185,7 @@
         * **descricao:** (string)
         * **codigoSistema:** (string)
         * **codigoInterno:** (string)
-  * **executores:** lista de [terceiros](https://github.com/Varejonline/api/wiki/GET-terceiros) executores do serviço
+    * **executores:** lista de [terceiros](https://github.com/Varejonline/api/wiki/GET-terceiros) executores do serviço
       * **id:**  id do terceiro (opcional) (long)
       * **documento:** documento do terceiro (opcional) (string)
     * **unidade:** unidade utilizada na venda (string)
