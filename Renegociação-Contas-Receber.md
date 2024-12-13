@@ -11,7 +11,10 @@ Envie um JSON no corpo da requisição, contendo:
    * **dataVencimento:** Data de vencimento da parcela (data no formato dd/mm/yyyy) _(obrigatório)_
 * **idsParcelasRenegociadas:** ids das parcelas renegociadas (array de long) _(obrigatório)_
 * **numeroDoc:**  Identificação da Renegociação (string) _(opcional)_
-* **dataLancamento:**  Data da renegociação (data no formato dd/mm/yyyy) _(obrigatório)_
+* **dataLancamento:**  Data da renegociação (data no formato dd/mm/yyyy hh:mm:ss) _(obrigatório)_
+
+      A dataLancamento não pode ser menor que a data de lançamento das parcelas a serem renegociadas
+
 * **valorAcrescimo:** Valor do acréscimo gerado na negociação (decimal) _(obrigatório)_
 * **valorDesconto:** Valor do desconto gerado na negociação (decimal) _(obrigatório)_
 * **valorLiquido:** Valor da soma das novas parcelas (decimal) _(obrigatório)_
