@@ -67,7 +67,6 @@ Fiscal
 
  * [GET classificao-produtos](/Varejonline/api/wiki/GET-classificacoes-fiscais-produtos)
  * [GET conhecim. transporte](/Varejonline/api/wiki/GET-conhecimentos-transporte)
- * [GET cupons fiscais](/Varejonline/api/wiki/GET-cupons-fiscais-emitidos)
  * [GET notas-consumo](/Varejonline/api/wiki/GET-notas-consumo)
  * [GET notas-mercadoria](/Varejonline/api/wiki/GET-notas-mercadoria)
  * [GET XML notas-mercadorias](/Varejonline/api/wiki/GET-XML-notas-mercadoria)
