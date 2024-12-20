@@ -1,3 +1,9 @@
+# Atenção:
+> Esse endpoint retorna apenas cupons do modelo ECF (Antiga impressora fiscal Lacrada).
+> São raros os casos onde essa modalidade ainda é utilizada, considere verificar se o endpoint correto seria o GET-notas-mercadoria.
+> Se as notas que deseja coletar são NF-e, NFC-e, SAT ou CFe, deve usar o endpoint GET-notas-mercadoria.
+
+
 Lista todos os cupons fiscais emitidos pela empresa. 
 
 ### URLs
