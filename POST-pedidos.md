@@ -128,7 +128,7 @@ Envie um JSON no corpo da requisição, contendo:
     * **numero:** id do [adiantamento](https://github.com/Varejonline/api/wiki/GET-adiantamentos-recebidos) (long)
     * **valor:** Valor utilizado do adiantamento(decimal)
   * **crediario:** dados para geração de crediario
-    * **plano** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET%20planos-pagamento) utilizado (long).
+    * **plano:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET%20planos-pagamento) utilizado (long).
     * **valor:** Valor utilizado do adiantamento(decimal)
     * **valorAcrescimo:** Valor utilizado do adiantamento (decimal)
     * **parcelas:** lista de parcelas do plano
