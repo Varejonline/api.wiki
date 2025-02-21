@@ -1,6 +1,6 @@
 ### URLs
 
-DELETE https://integrador.varejonline.com.br/apps/api/nota-fiscal-devolucao/:id
+DELETE https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao/:id
 
 ### Parâmetros
 
