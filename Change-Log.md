@@ -5,6 +5,7 @@ Veja abaixo as últimas alteração da API:
 ### 📅 21/02/2025
 #### 🌐 [POST Produtos](/Varejonline/api/wiki/POST-Produtos)
 #### 🌐 [PUT Produtos](/Varejonline/api/wiki/PUT-Produtos)
+#### 🌐 [GET Produtos](/Varejonline/api/wiki/GET-Produtos)
 - Novos campos: codBeneficioFiscalRbc, codBeneficioFiscalCp, percentualCreditoPresumido e modalidadeCalculoFiscalCreditoPresumido.
 
 ---
