@@ -40,8 +40,6 @@ Envie um JSON no corpo da requisição, contendo:
 
 * **valorTotalNota**: valor total da nota (decimal)
 
-* **valorTotalProdutos**: valor total dos produtos (decimal)
-
 * **valorTotalCofins**: valor total do cofins da nota (decimal)
 
 * **valorTotalII**: valor total II da nota (decimal)
@@ -189,6 +187,7 @@ HTTP STATUS 400 – BAD REQUEST
             "id": 2
     },
     "numeroNotaFiscal": 398051,
+    "serieNotaFiscal": 1,
     "chaveNotaFiscal": "13181017921427000125650010000000309887251170",
     "dataEmissao": "25/07/2024",
     "idUsuario": 1,
@@ -201,7 +200,6 @@ HTTP STATUS 400 – BAD REQUEST
     "valorTotalPis": "26.36",
     "valorOutros": "0.00",
     "valorTotalNota": "1992.25",
-    "valorTotalProdutos" : "1992.55",
     "valorTotalCofins" : "0.00",
     "valorTotalII": "0.00",
     "valorTotalIof": "0.00",
