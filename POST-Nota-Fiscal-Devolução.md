@@ -80,8 +80,6 @@ Envie um JSON no corpo da requisição, contendo:
 
     * **percentualReducaoCofins**: percentual redução cofins da nota (decimal)
 
-    * **valorBaseCalculo**: valor base de calculo (decimal)
-
     * **valorBaseCalculoCofins**: valor base de calculo cofins (decimal)
 
     * **valorIcms**: valor icms (decimal)
@@ -217,7 +215,6 @@ HTTP STATUS 400 – BAD REQUEST
             "origemProduto" : 1,
             "cstIcms" : "TRIBUTADA_INTEGRALMENTE",
             "percentualReducaoCofins": "9.9",
-            "valorBaseCalculo": "60.54",
             "valorBaseCalculoCofins": "1850.55",
             "valorIcms" : "0.00",
             "percentualIcms": "7",
