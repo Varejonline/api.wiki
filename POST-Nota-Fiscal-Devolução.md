@@ -30,6 +30,8 @@ Envie um JSON no corpo da requisição, contendo:
 
 * **valorSeguro**: valor do seguro da nota (decimal)
 
+* **valorOutros**: outros valores contido na nota (decimal)
+
 * **valorDesconto**: valor do desconto da nota (decimal)
 
 * **valorTotalIpi**: valor total do ipi da nota (decimal)
@@ -37,10 +39,6 @@ Envie um JSON no corpo da requisição, contendo:
 * **valorIpiDevolvido**: valor ipi devolvido (decimal)
 
 * **valorTotalPis**: valor total do pis da nota (decimal)
-
-* **valorOutros**: outros valores contido na nota (decimal)
-
-* **valorTotalNota**: valor total da nota (decimal)
 
 * **valorTotalCofins**: valor total do cofins da nota (decimal)
 
@@ -57,6 +55,8 @@ Envie um JSON no corpo da requisição, contendo:
 * **valorFcpStRest**: valor total do FcpStRest da nota (decimal)
 
 * **valorFcp**: valor total do Fcp da nota (decimal)
+
+* **valorTotalNota**: valor total da nota (decimal)
 
 * **produtos**: lista de produtos da nota
 
@@ -104,6 +104,8 @@ Envie um JSON no corpo da requisição, contendo:
 
   * **valorBaseCalculoIcmsSt**: valor de base de cálculo do icms st (decimal)
 
+  * **valorPercentualIva**: valor percentual Iva (decimal)
+
   * **percentualIcmsSt**: percentual icms st (decimal)
 
   * **valorIcmsSt**: valor do icms st (decimal)
@@ -145,8 +147,6 @@ Envie um JSON no corpo da requisição, contendo:
   * **valorIcmsDiferido**: valor do icms diferido (decimal)
 
   * **percentualIcmsDiferido**: percentual icms diferido (decimal)
-
-  * **valorPercentualIva**: valor percentual Iva (decimal)
 
   * **valorBaseCalculoII**: valor de base de cálculo do II (decimal)
 
