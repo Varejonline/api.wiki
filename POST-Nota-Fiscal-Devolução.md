@@ -12,13 +12,14 @@ Envie um JSON no corpo da requisição, contendo:
 * **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (obrigatório) (objeto complexo)
     * **id:** id da entidade (opcional) (long)
     * **documento:** documento da entidade (opcional) (string)
-
   
 * **numeroNotaFiscal**: numero da nota fiscal (long)
 
+* **serieNotaFiscal**: série da nota (string)
+
 * **chaveNotaFiscal**: numero da chave da nota fiscal (string)
 
-* **dataEmissão**: data de emissão da nota (string)
+* **dataEmissão**: data de emissão da nota (string dd-MM-yyyy)
 
 * **idUsuario**: id do usuario (long)
 
@@ -56,8 +57,6 @@ Envie um JSON no corpo da requisição, contendo:
 
 * **valorFcp**: valor total do Fcp da nota (decimal)
 
-* **serieNotaFiscal**: série da nota (string)
-
 * **produtos**: lista de produtos da nota
 
   * **produto**:(obrigatório informar um dos critérios para a busca do produto. Utiliza-se o primeiro critério da ordem)
@@ -66,95 +65,93 @@ Envie um JSON no corpo da requisição, contendo:
 
     * **codigoSistema**: código de sistema do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
    
-    * **valorProduto**: valor do produto (decimal)
+  * **valorProduto**: valor do produto (decimal)
 
-    * **quantidade**: quantidades de produtos (long)
+  * **quantidade**: quantidades de produtos da nota original (long)
 
-    * **valorUnitario**: valor unitário do produto (decimal)
+  * **quantidadeDevolvida**: quantidade de itens disponíveis para devolver (long)
 
-    * **quantidadeDevolvida**: quantidade já devolvida do item (long)
+  * **valorUnitario**: valor unitário do produto (decimal)
 
-    * **origemProduto**: origem do produto (long)
+  * **origemProduto**: origem do produto (long)
 
-    * **cstIcms**: [CST de Icms](https://github.com/Varejonline/api/wiki/CST-ICMS) (string)
+  * **cstCofins**: [CST de Cofins](https://github.com/Varejonline/api/wiki/CST-Cofins) (string)
 
-    * **percentualReducaoCofins**: percentual redução cofins da nota (decimal)
+  * **valorBaseCalculoCofins**: valor base de calculo cofins (decimal)
 
-    * **valorBaseCalculoCofins**: valor base de calculo cofins (decimal)
+  * **percentualCofins**: percentual cofins (decimal)
 
-    * **valorIcms**: valor icms (decimal)
+  * **valorCofins**: valor cofins (decimal)
 
-    * **percentualIcms**: percentual icms (decimal)
+  * **percentualReducaoCofins**: percentual redução cofins da nota (decimal)
 
-    * **cstIpi**: [CST de Ipi](https://github.com/Varejonline/api/wiki/CST-Ipi) (string)
+  * **cstIcms**: [CST de Icms](https://github.com/Varejonline/api/wiki/CST-ICMS) (string)
 
-    * **valorIpi**: valor ipi (decimal)
+  * **valorBaseCalculoIcms**: valor base Calculo icms (decimal)
 
-    * **cstPis**: [CST de Pis](https://github.com/Varejonline/api/wiki/CST-PIS) (string)
+  * **percentualReducaoIcms**: percentual redução icms (decimal)
 
-    * **valorPis**: valor pis (decimal)
- 
-    * **cstCofins**: [CST de Cofins](https://github.com/Varejonline/api/wiki/CST-Cofins) (string)
+  * **percentualIcms**: percentual icms (decimal)
 
-    * **valorCofins**: valor cofins (decimal)
+  * **valorIcms**: valor icms (decimal)
 
-    * **valorBaseCalculoIpi**: valor base de calculo ipi (decimal)
+  * **valorIcmsDesoneracao**: valor icms desoneração (decimal)
 
-    * **valorBaseCalculoPis**: valor base de calculo pis (decimal)
+  * **aliquotaIcmsSn**: aliquota icmsSn (decimal)
 
-    * **percentualPis**: percentual pis (decimal)
+  * **valorIcmsSn**: valor do icms sn (decimal)
 
-    * **valorIpiDevolvido**: valor ipi devolvido (decimal)
+  * **valorBaseCalculoIcmsSt**: valor de base de cálculo do icms st (decimal)
 
-    * **aliquotaInterestadual**: aliquota interestadual (decimal)
+  * **percentualIcmsSt**: percentual icms st (decimal)
 
-    * **aliquotaFcp**: aliquota Fcp (decimal)
+  * **valorIcmsSt**: valor do icms st (decimal)
 
-    * **aliquotaFcpSt**: aliquota FcpSt (decimal)
+  * **cstIpi**: [CST de Ipi](https://github.com/Varejonline/api/wiki/CST-Ipi) (string)
 
-    * **valorBaseCalculoFcpSt**: valor base de calculo FcpSt (decimal)
+  * **valorBaseCalculoIpi**: valor base de calculo ipi (decimal)
 
-    * **aliquotaIcmsSn**: aliquota icmsSn (decimal)
+  * **percentualIpi**: percentual ipi (decimal)
 
-    * **valorPercentualIva**: valor percentual Iva (decimal)
+  * **valorIpi**: valor ipi (decimal)
 
-    * **percentualIpi**: percentual ipi (decimal)
+  * **valorIpiDevolvido**: valor ipi devolvido (decimal)
 
-    * **valorFcp**: valor fcp (decimal)
+  * **cstPis**: [CST de Pis](https://github.com/Varejonline/api/wiki/CST-PIS) (string)
 
-    * **valorIcmsDesoneracao**: valor icms desoneração (decimal)
+  * **valorBaseCalculoPis**: valor base de calculo pis (decimal)
 
-    * **valorFcpSt**: valor FcpSt (decimal)
+  * **percentualPis**: percentual pis (decimal)
 
-    * **valorFcpStRest**: valor FcpStRest (decimal)
+  * **valorPis**: valor pis (decimal)
 
-    * **valorII**: valor II (decimal)
+  * **aliquotaFcp**: aliquota Fcp (decimal)
 
-    * **percentualPartilha**: percentual partilha (decimal)
+  * **aliquotaFcpSt**: aliquota FcpSt (decimal)
 
-    * **valorBaseCalculoIcms**: valor base Calculo icms (decimal)
+  * **aliquotaInterestadual**: aliquota interestadual (decimal)
 
-    * **percentualReducaoIcms**: percentual redução icms (decimal)
+  * **valorBaseCalculoFcpSt**: valor base de calculo FcpSt (decimal)
 
-    * **valorIpiDevolvido**: valor do ipi devolvido (decimal)
+  * **valorFcp**: valor fcp (decimal)
 
-    * **valorIcmsSt**: valor do icms st (decimal)
+  * **valorFcpSt**: valor FcpSt (decimal)
 
-    * **valorIcmsSn**: valor do icms sn (decimal)
+  * **valorFcpStRest**: valor FcpStRest (decimal)
 
-    * **valorIcmsDiferido**: valor do icms diferido (decimal)
+  * **percentualPartilha**: percentual partilha (decimal)
 
-    * **valorBaseCalculoIcmsSt**: valor de base de cálculo do icms st (decimal)
+  * **valorIcmsDiferido**: valor do icms diferido (decimal)
 
-    * **valorBaseCalculoII**: valor de base de cálculo do II (decimal)
+  * **percentualIcmsDiferido**: percentual icms diferido (decimal)
 
-    * **percentualIcmsSt**: percentual icms st (decimal)
+  * **valorPercentualIva**: valor percentual Iva (decimal)
 
-    * **percentualIcmsDiferido**: percentual icms diferido (decimal)
+  * **valorBaseCalculoII**: valor de base de cálculo do II (decimal)
 
-    * **percentualCofins**: percentual cofins (decimal)
+  * **valorII**: valor II (decimal)
 
-    * **ordemItemNota**: sequencia do item na nota (long)
+  * **ordemItemNota**: sequencia do item na nota (long)
 
 
 ### Observações
