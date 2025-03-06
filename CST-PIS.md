@@ -1,7 +1,7 @@
 Listagem dos CSTs:
 
 <table>
-<tr><th>Número CST</th><th>CST</th><th>Tipo</th></tr>
+<tr><th>Código</th><th>ENUM</th><th>Tipo</th></tr>
 <tr><td>01</td><td>OP_TRIB_ALIQ_BASICA</td><td>Saída</td></tr>
 <tr><td>02</td><td>OP_TRIB_ALIQ_DIFERENCIADA</td><td>Saída</td></tr>
 <tr><td>03</td><td>OP_TRIB_ALIQ_P_UNID_MEDIDA_PROD</td><td>Saída</td></tr>
