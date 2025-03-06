@@ -1,7 +1,7 @@
 Listagem dos CSTs:
 
 <table>
-<tr><th>CST</th><th>ENUM</th><th>Tipo</th></tr>
+<tr><th>Código</th><th>ENUM</th><th>Tipo</th></tr>
 <tr><td>00</td><td>ENTRADA_RECUPERACAO_CREDITO</td><td>Entrada</td></tr>
 <tr><td>01</td><td>ENTRADA_TRIBUTO_ALIQUOTA_ZERO</td><td>Entrada</td></tr>
 <tr><td>02</td><td>ENTRADA_ISENTA</td><td>Entrada</td></tr>
