@@ -2,6 +2,13 @@ Veja abaixo as últimas alteração da API:
 
 ---
 
+### 📅 11/03/2025
+#### 🌐 [GET Orcamentos](/Varejonline/api/wiki/GET-orcamentos)
+#### 🌐 [GET Pedidos](/Varejonline/api/wiki/GET-pedidos)
+- Novo campo: sistemaOrigem: indica a origem do pedido ou orçamento.
+
+---
+
 ### 📅 21/02/2025
 #### 🌐 [POST Produtos](/Varejonline/api/wiki/POST-Produtos)
 #### 🌐 [PUT Produtos](/Varejonline/api/wiki/PUT-Produtos)
