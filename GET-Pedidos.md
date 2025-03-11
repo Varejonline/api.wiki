@@ -250,6 +250,7 @@
    * **receptorEntregaDocumento:** Documento da pessoa que receberá a entrega (string)
 * **idsOrcamentos:** lista de ids de orçamentos. Retorna as saídas associadas aos orçamentos (lista de longs)
 * **urlEtiqueta:** url de impressão da etiqueta (string)
+* **sistemaOrigem:**  sistema de origem do pedido (ERP, ERP_API, PDV, PDV_CHECKOUT) (string)
 
 ### Observações Importantes
 
@@ -275,6 +276,7 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
     "dataAlteracao":"06-09-2019 19:43:51",
     "horario":"13:36:58",
     "vendaConsumidorFinal":false,
+    "sistemaOrigem":ERP,
     "cliente":{  
        "id":1,
        "nome":"DIVERSOS",
