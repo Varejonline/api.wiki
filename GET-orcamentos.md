@@ -98,6 +98,8 @@
    * **uf:** Sigla do estado (string)
    * **receptorEntrega:** Nome da pessoa que receberá a entrega (string)
    * **receptorEntregaDocumento:** Documento da pessoa que receberá a entrega (string)
+* **sistemaOrigem:**  sistema de origem do orçamento (ERP, ERP_API, PDV, PDV_CHECKOUT) (string)
+
 ### Exemplo
 
 > GET https://integrador.varejonline.com.br/apps/api/orcamentos
@@ -112,6 +114,7 @@
     "status": "VIROU_PEDIDO",
     "idSaida": 79,
     "idPedido": 464,
+    "sistemaOrigem":ERP_API,
     "plano": {
         "id": 1,
         "descricao": "A VISTA"
