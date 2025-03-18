@@ -16,22 +16,22 @@ Administrativo
  * [GET entidades](/Varejonline/api/wiki/GET-entidades)
  * [GET Grupo entidades](/Varejonline/api/wiki/Get-grupo-entidades)
  * [GET Campos Custom.](/Varejonline/api/wiki/GET-Campos-Customizados)
- * [ENDPOINTS terceiros](/Varejonline/api/wiki/Endpoints-Terceiros)
+ * [Terceiros](/Varejonline/api/wiki/Endpoints-Terceiros)
  * [GET classificacoes-clientes](/Varejonline/api/wiki/GET-classificacoes-clientes)
- * [ENDPOINTS Usuários](/Varejonline/api/wiki/Endpoints-Usuarios)
+ * [Usuários](/Varejonline/api/wiki/Endpoints-Usuarios)
  * [GET permissao-usuario](/Varejonline/api/wiki/GET-permissao-usuario)
  * [GET marcas](/Varejonline/api/wiki/GET-marcas)
 
 Comercial
 
  * [GET comissao](/Varejonline/api/wiki/GET-comissao)
- * [ENDPOINTS Vouchers](/Varejonline/api/wiki/Endpoints-Vouchers)
- * [ENDPOINTS Representantes](/Varejonline/api/wiki/Endpoints-Representantes)
+ * [Vouchers](/Varejonline/api/wiki/Endpoints-Vouchers)
+ * [Representantes](/Varejonline/api/wiki/Endpoints-Representantes)
 
 Compras
 
- * [ENDPOINTS pedidos-compra](/Varejonline/api/wiki/Endpoints-Pedidos-Compra)
- * [ENDPOINTS planos-pagamentos-compras](/Varejonline/api/wiki/Endpoints-planos-pagamento-compras)
+ * [Pedidos de compra](/Varejonline/api/wiki/Endpoints-Pedidos-Compra)
+ * [Planos de pagamento de compras](/Varejonline/api/wiki/Endpoints-planos-pagamento-compras)
  * [POST XML Entrada](/Varejonline/api/wiki/POST-XML-Entrada)
  * [POST vincular-epcs](/Varejonline/api/wiki/POST-vincular-epcs)
 
