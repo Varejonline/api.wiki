@@ -85,7 +85,7 @@ Operacional
 
  * [Produtos](/Varejonline/api/wiki/Endpoints-Produtos)
  * [Serviços](/Varejonline/api/wiki/Endpoints-Servicos)
- * [Estoque/saldo e reserva de estoque de mercadorias](/Varejonline/api/wiki/Endpoints-Estoque-e-Reservas)
+ * [Estoque/saldo e reserva de estoque de produtos](/Varejonline/api/wiki/Endpoints-Estoque-e-Reservas)
  * [Pedidos de venda](/Varejonline/api/wiki/Endpoints-Pedidos)
  * [Orçamentos](/Varejonline/api/wiki/Endpoints-Orcamentos)
  * [Tabelas e preços](/Varejonline/api/wiki/Endpoints-Precos)
