@@ -67,6 +67,7 @@
 	* **valorTotalIcmsSt:** valor icms st (decimal)
 	* **valorTotalIcms:** valor icms (decimal)
 	* **valorTotalIpi:** valor ipi (decimal)
+	* **valorTotalFcpSt:** valor fcp st(decimal)
 	* **itemDevolucao:** dados do item na entrada que foi devolvida, quando tipoSaida for "DEVOLUCAO_COMPRA"
 	    * **idEntradaDevolvida:** id da [entrada](https://github.com/Varejonline/api/wiki/GET-entradas) onde consta o item devolvido (long)
 	    * **idItemDisponivelDevolvido:** id do item devolvido (long)
@@ -150,7 +151,8 @@
                 },
                 "valorTotalIcmsSt": 0,
                 "valorTotalIcms": 2.84,
-                "valorTotalIpi": 0
+                "valorTotalIpi": 0,
+                "valorTotalFcpSt": 0
             }
         ],
         "servicos": [
