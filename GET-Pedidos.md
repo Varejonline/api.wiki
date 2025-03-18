@@ -163,6 +163,7 @@
     * **valorCOFINS:** valor do CONFINS aplicado ao item (decimal)
     * **valorICMSST:** valor do ICMS ST aplicado ao item (decimal)
     * **valorIPI:** valor do IPI aplicado ao item (decimal)
+    * **valorFCPST:** valor do FCPST aplicado ao item (decimal)
     * **valorCusto:** valor apurado de quanto custou a mercadoria vendida para a empresa. Este é o valor total para toda a quantidade dos itens, o valor individual pode ser obtido dividindo-se este valor pela quantidade de itens (decimal)
     * **lote:** o lote de origem do item, contendo
         * **id:** id do lote (long)
@@ -318,6 +319,7 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
           "reservarEstoque":true,
           "dataEntrega":"01-02-2021",
           "valorCOFINS":0,
+          "valorFCPST":0,
           "valorICMS":0,
           "valorICMSST":0,
           "valorIPI":0,
