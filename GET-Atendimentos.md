@@ -20,7 +20,7 @@ Seu uso mais comum está no cálculo da taxa de conversão de vendas.
 
 * **id:** id único do registro de atendimentos (long)
 * **representanteId:** id do [vendedor](/Varejonline/api/wiki/GET-representantes) associado aos atendimentos (long)
-* **entidadeId:** id da [entidade](/Varejonline/api/wiki/GET entidades) associada aos atendimentos (long)
+* **entidadeId:** id da [entidade](/Varejonline/api/wiki/GET-entidades) associada aos atendimentos (long)
 * **dataAtendimento:** Data do movimento contabilizado no formato dd-mm-aaaa (string)
 * **quantidadeAtendimento:** Quantidade de atendimentos realizados pelo vendedor na data do registro (long)
 
