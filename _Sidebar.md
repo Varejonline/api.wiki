@@ -90,7 +90,7 @@ Operacional
  * [Orçamentos](/Varejonline/api/wiki/Endpoints-Orcamentos)
  * [Tabelas e preços](/Varejonline/api/wiki/Endpoints-Precos)
  * [Ações promocionais](/Varejonline/api/wiki/Endpoints-acoes-promocionais)
- * [Nível e categorias](/Varejonline/api/wiki/Endpoints-Categorias)
+ * [Níveis e categorias](/Varejonline/api/wiki/Endpoints-Categorias)
  * [Unidades](/Varejonline/api/wiki/Endpoints-Unidades)
  * [GET canais-digitais](/Varejonline/api/wiki/GET-canais-digitais)
  * [GET conferencias-caixa](/Varejonline/api/wiki/GET-conferencias-caixa)
