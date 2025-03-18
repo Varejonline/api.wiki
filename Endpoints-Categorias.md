@@ -1,3 +1,8 @@
+## Níveis de categorias
+
+### [GET Níveis Categoria](/Varejonline/api/wiki/GET-niveis-categoria)
+<br>
+
 ## Produto
 
 ### [GET categorias-produto](/Varejonline/api/wiki/GET-categorias-produto)
