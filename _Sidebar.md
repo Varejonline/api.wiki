@@ -37,7 +37,7 @@ Compras
 
 Financeiro
 
- * [ENDPOINTS adiantamentos](/Varejonline/api/wiki/Endpoints-adiantamentos)
+ * [Adiantamentos](/Varejonline/api/wiki/Endpoints-adiantamentos)
  * [POST baixas](/Varejonline/api/wiki/POST-baixas)
  * [POST estorno baixa](/Varejonline/api/wiki/POST-Estorno-Baixa)
  * [GET boletos](/Varejonline/api/wiki/GET-boletos)
@@ -73,7 +73,7 @@ Fiscal
  * [GET DANFE notas mercadoria](/Varejonline/api/wiki/GET-DANFE-notas-mercadoria)
  * [GET notas-servico](/Varejonline/api/wiki/GET-notas-servico)
  * [GET reducoes-z](/Varejonline/api/wiki/GET-reducoes-z)
- * [ENDPOINTS nota-fiscal-devolucao](/Varejonline/api/wiki/Endpoints-nota‐fiscal‐devolucao)
+ * [Notas fiscais devolução](/Varejonline/api/wiki/Endpoints-nota‐fiscal‐devolucao)
 
 Contábil
 
@@ -83,45 +83,31 @@ Contábil
 
 Operacional
 
- * [POST ajuste-estoque](/Varejonline/api/wiki/POST-Ajuste-de-estoque)
- * [GET estoque/saldo liquido de mercadorias](/Varejonline/api/wiki/GET-saldos-liquidos-mercadorias)
- * [GET estoque/saldo de mercadorias](/Varejonline/api/wiki/GET-saldos-mercadorias)
- * [GET Reserva estoque](/Varejonline/api/wiki/GET-Reserva-Estoque)
- * [PUT Cancelar Reserva](/Varejonline/api/wiki/PUT-Cancelar-Reserva)
+ * [Produtos](/Varejonline/api/wiki/Endpoints-Produtos)
+ * [Serviços](/Varejonline/api/wiki/Endpoints-Servicos)
+ * [Estoque/saldo e reserva de estoque de mercadorias](/Varejonline/api/wiki/Endpoints-Estoque-e-Reservas)
+ * [Pedidos de venda](/Varejonline/api/wiki/Endpoints-Pedidos)
+ * [Orçamentos](/Varejonline/api/wiki/Endpoints-Orcamentos)
+ * [Tabelas e preços](/Varejonline/api/wiki/Endpoints-Precos)
+ * [Ações promocionais](/Varejonline/api/wiki/Endpoints-acoes-promocionais)
  * [GET canais-digitais](/Varejonline/api/wiki/GET-canais-digitais)
- * [ENDPOINTS Categorias](/Varejonline/api/wiki/Endpoints-Categorias)
+ * [Categorias](/Varejonline/api/wiki/Endpoints-Categorias)
  * [GET conferencias-caixa](/Varejonline/api/wiki/GET-conferencias-caixa)
  * [GET custo-produtos](/Varejonline/api/wiki/GET-Custo-Produtos)
  * [GET devolucoes](/Varejonline/api/wiki/GET-devolucoes)
  * [GET entradas](/Varejonline/api/wiki/GET-entradas)
  * [POST entradas](/Varejonline/api/wiki/POST-entradas)
  * [GET Niveis Categoria](/Varejonline/api/wiki/GET-niveis-categoria)
- * [ENDPOINTS Orçamentos](/Varejonline/api/wiki/Endpoints-Orcamentos)
- * [ENDPOINTS Pedidos](/Varejonline/api/wiki/Endpoints-Pedidos)
  * [GET planos-pagamento](/Varejonline/api/wiki/GET-planos-pagamento)
- * [ENDPOINTS Produtos](/Varejonline/api/wiki/Endpoints-Produtos)
  * [GET atendimentos](/Varejonline/api/wiki/GET-Atendimentos)
  * [GET saidas](/Varejonline/api/wiki/GET-saidas)
  * [POST entrada movimentação própria](/Varejonline/api/wiki/Entrada-movimentação-própria)
  * [POST saída movimentação própria](/Varejonline/api/wiki/Saída-movimentação-própria)
- * [GET servicos](/Varejonline/api/wiki/GET-servicos)
- * [POST servicos](/Varejonline/api/wiki/POST-serviços)
- * [PUT servicos](/Varejonline/api/wiki/PUT-serviços)
- * [GET tabelas-preco](/Varejonline/api/wiki/GET-tabelas-preco)
- * [GET configuracoes-preco](/Varejonline/api/wiki/GET-configura%C3%A7%C3%B5es-preco)
- * [POST tabelas-preco](https://github.com/Varejonline/api/wiki/POST-tabelas-preco)
- * [PUT tabelas-preco](https://github.com/Varejonline/api/wiki/PUT-tabelas-preco)
- * [GET preco-produtos](/Varejonline/api/wiki/GET-tabelas-preco-produtos)
- * [PUT preco-produtos](/Varejonline/api/wiki/PUT-tabelas-preco-produtos)
- * [GET preco-servicos](/Varejonline/api/wiki/GET-tabelas-preco-servicos)
- * [PUT preco-servicos](/Varejonline/api/wiki/PUT-tabelas-preco-servicos)
  * [GET unidades](/Varejonline/api/wiki/GET-unidades)
  * [POST unidades](/Varejonline/api/wiki/POST-unidades)
  * [PUT unidades](/Varejonline/api/wiki/PUT-unidades)
  * [POST transferencia](/Varejonline/api/wiki/POST-Transferencia)
  * [GET atributos de produto](/Varejonline/api/wiki/GET-atributos-de-produtos)
- * [ENDPOINTS ações promocionais](/Varejonline/api/wiki/Endpoints-acoes-promocionais)
- * [GET Status Pedido Venda](/Varejonline/api/wiki/GET-Status-Pedido-Venda)
 
 ### Dicas Gerais
 
