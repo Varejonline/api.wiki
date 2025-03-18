@@ -2,6 +2,13 @@ Veja abaixo as últimas alteração da API:
 
 ---
 
+### 📅 18/03/2025
+#### 🌐 [GET Pedidos](/Varejonline/api/wiki/GET-pedidos)
+#### 🌐 [GET Saidas](/Varejonline/api/wiki/GET-saidas)
+- Retornado o valor relativo ao Fcp St.
+
+---
+
 ### 📅 11/03/2025
 #### 🌐 [GET Orcamentos](/Varejonline/api/wiki/GET-orcamentos)
 #### 🌐 [GET Pedidos](/Varejonline/api/wiki/GET-pedidos)
