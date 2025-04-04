@@ -32,7 +32,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **valorSeguro:** valor de seguro do orçamento (decimal opcional)
 * **valorOutros:** valor de outros do orçamento (decimal opcional)
 * **numeroPedidoCliente:** Número do pedido que originou o orçamento (string opcional)
-* **plano:** (Informar o id e/ou descrição do plano) (objeto complexo, opcional)
+* **plano:** (Informar o id e/ou descrição do plano) (objeto complexo, opcional. Padrão: À vista)
   * **id** do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET%20planos-pagamento) utilizado (long).
   * **descricao** do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET%20planos-pagamento) utilizado (string).
 * **representante:** (Informar o id e/ou nome do vendedor)
