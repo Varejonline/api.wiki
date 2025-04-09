@@ -65,14 +65,15 @@ Controle de crédito
 
 Fiscal
 
- * [GET classificao-produtos](/Varejonline/api/wiki/GET-classificacoes-fiscais-produtos)
- * [GET conhecim. transporte](/Varejonline/api/wiki/GET-conhecimentos-transporte)
- * [GET notas-consumo](/Varejonline/api/wiki/GET-notas-consumo)
- * [GET notas-mercadoria](/Varejonline/api/wiki/GET-notas-mercadoria)
- * [GET XML notas-mercadorias](/Varejonline/api/wiki/GET-XML-notas-mercadoria)
- * [GET DANFE notas mercadoria](/Varejonline/api/wiki/GET-DANFE-notas-mercadoria)
- * [GET notas-servico](/Varejonline/api/wiki/GET-notas-servico)
- * [GET reducoes-z](/Varejonline/api/wiki/GET-reducoes-z)
+ * [GET Classificação produtos](/Varejonline/api/wiki/GET-classificacoes-fiscais-produtos)
+ * [GET Conhecim. transporte](/Varejonline/api/wiki/GET-conhecimentos-transporte)
+ * [GET Notas consumo](/Varejonline/api/wiki/GET-notas-consumo)
+ * [GET Notas mercadoria](/Varejonline/api/wiki/GET-notas-mercadoria)
+ * [GET XML Notas mercadoria](/Varejonline/api/wiki/GET-XML-notas-mercadoria)
+ * [GET DANFE Notas mercadoria](/Varejonline/api/wiki/GET-DANFE-notas-mercadoria)
+ * [GET Inutilização Notas mercadoria](/Varejonline/api/wiki/GET-notas-mercadoria-inutilizacao)
+ * [GET Notas serviço](/Varejonline/api/wiki/GET-notas-servico)
+ * [GET Reducoes-z](/Varejonline/api/wiki/GET-reducoes-z)
  * [Notas fiscais devolução](/Varejonline/api/wiki/Endpoints-nota‐fiscal‐devolucao)
 
 Contábil
