@@ -22,15 +22,15 @@
 * **ambiente:** Ambiente em que a inutilização foi realizada. Os valores possíveis são: PRODUCAO e HOMOLOGACAO
 * **modelo:** Modelo do documento fiscal. Os valores possíveis são: NFe e NFCe
 * **dataInutilizacao:** Data e hora da inutilização no formato dd-MM-yyyy HH:mm:ss
-* **protocoloSefaz:** Código do protocolo retornado pela SEFAZ após homologação da inutilização
+* **protocoloSefaz:** Código do protocolo retornado pela SEFAZ após homologação da inutilização (max 100 chars)
 * **cnpj:** CNPJ do emitente que solicitou a inutilização
-* **mensagemSefaz:** Mensagem retornada pela SEFAZ indicando o status da inutilização
+* **mensagemSefaz:** Mensagem retornada pela SEFAZ indicando o status da inutilização (max 255 chars)
 * **entidade:** Id da entidade (long)
-* **justificativa:** Motivo da inutilização.
+* **justificativa:** Motivo da inutilização (max 200 chars)
 * **ano:** Ano da faixa de numeração inutilizada, no formato de dois dígitos
 * **serie:** Série da nota fiscal cujo número foi inutilizado
-* **numeroInicial:** Número inicial da faixa inutilizada
-* **numeroFinal:** Número final da faixa inutilizada
+* **numeroInicial:** Número inicial da faixa inutilizada (long)
+* **numeroFinal:** Número final da faixa inutilizada (long)
 
 
 ### Exemplo
