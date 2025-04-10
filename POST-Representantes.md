@@ -74,7 +74,7 @@ _Sucesso:_
     "diaVencimento": "31",
     "competenciaVencimento": "MES_CORRENTE",
     "usuario": {
-        "id": 42,
+        "id": 42
     }
 }
 ```
