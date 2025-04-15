@@ -97,6 +97,7 @@
 * **custoUnitarioRoyalties:** custo unitário em royalties do produto (decimal)
 * **precoVariavel:** Define se o preço de venda do produto é definido somente no momento da venda (boolean)
 * **amostraGratis:** Indica se o produto pode ser utilizado como amostra grátis (boolean)
+* **definirPrecoVendaPelaFichaTecnica:** se o preço de venda do produto é definido pelos componentes (boolean)
 * **componentes:** Dados dos itens que compõem a ficha técnica do produto
   * **produto:** Produto presente na ficha técnica
     * **id:** id do produto (long)
