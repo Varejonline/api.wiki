@@ -60,11 +60,13 @@ Envie um JSON no corpo da requisição, contendo:
   * **valor:** valor do atributo para este produto (string) _(obrigatório)_
   * **codigo:** código do valor do atributo (string) _(opcional)_
 * **ativo:** indica se o produto está ativo ou não (boolean) (caso não informado assume valor "true")
+* **definirPrecoVendaPelaFichaTecnica:** se o preço de venda do produto é definido pelos componentes (boolean), _(opcional, padrão: false)_
 * **componentes:** Dados dos itens que compõem a ficha técnica do produto _(opcional)_
   * **produto:** Produto presente na ficha técnica _(obrigatório)_
     * **id:** id do produto (long) _(opcional se codigoSistema for informado)_
     * **codigoSistema:** Código sistema do produto (string) _(opcional se id for informado)_
   * **quantidade:** Quantidade de peças do item na ficha técnica (decimal) _(obrigatório)_
+  * **precoVenda:** preço de venda do componente (decimal) _(opcional, padrão: Preço na tabela padrão)_
   * **unidade:** Sigla da unidade de medida que representa a quantidade (string) _(obrigatório)_
 * **custoUnitarioRoyalties:** custo unitário em royalties do produto (decimal) _(opcional)_
 * **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto. Deve ser informada uma categoria para cada nível de categoria cadastrado [nível de categoria cadastrado](https://github.com/Varejonline/api/wiki/GET-niveis-categoria).
