@@ -2,6 +2,15 @@ Veja abaixo as últimas alteração da API:
 
 ---
 
+### 📅 15/04/2025
+#### 🌐 [GET Produtos](/Varejonline/api/wiki/GET-produtos)
+#### 🌐 [POST Produtos](/Varejonline/api/wiki/POST-produtos)
+#### 🌐 [PUT Produtos](/Varejonline/api/wiki/PUT-produtos)
+
+- Ajuste para permitir definir o preço de venda do produto pela ficha técnica (componentes).
+
+---
+
 ### 📅 18/03/2025
 #### 🌐 [GET Pedidos](/Varejonline/api/wiki/GET-pedidos)
 #### 🌐 [GET Saidas](/Varejonline/api/wiki/GET-saidas)
