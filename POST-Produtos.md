@@ -82,7 +82,7 @@ Envie um JSON no corpo da requisição, contendo:
     * **id:** id do produto (long) _(opcional se codigoSistema for informado)_
     * **codigoSistema:** Código sistema do produto (string) _(opcional se id for informado)_
   * **quantidade:** Quantidade de peças do item na ficha técnica (decimal) _(obrigatório)_
-  * **precoVenda:** preço de venda do componente (decimal) _(obrigatório se definirPrecoVendaPelaFichaTecnica for true)_
+  * **precoVenda:** preço de venda do componente (decimal) _(opcional, padrão: Preço na tabela padrão)_
   * **unidade:** Sigla da unidade de medida que representa a quantidade (string) _(obrigatório)_
  
 
