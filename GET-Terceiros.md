@@ -30,7 +30,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
   * **1** retorna apenas registros já marcados como coletados pelo integrador
   * **0** retorna apenas registros não marcados como coletados pelo integrador
 * **[integrador](https://github.com/Varejonline/api/wiki/Controle-de-registros-integrados):** Nome utilizado pelo integrador para registrar o registro como integrado (String)
-* **carregarCamposCustomizados:** indica se os campos customizados devem ser exibidos na api (boolean)
+* **carregarCamposCustomizados:** indica se os campos customizados devem ser exibidos no retorno (boolean)
 
 ### Retorno
 
