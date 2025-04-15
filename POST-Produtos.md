@@ -76,11 +76,13 @@ Envie um JSON no corpo da requisição, contendo:
   * **nome:** nome do atributo da grade (string) _(obrigatório)_
   * **valor:** valor do atributo para este produto (string) _(obrigatório)_
   * **codigo:** código do valor do atributo (string) _(opcional)_
+* **definirPrecoVendaPelaFichaTecnica:** se o preço de venda do produto é definido pelos componentes (boolean), _(opcional, padrão: false)_
 * **componentes:** Dados dos itens que compõem a ficha técnica do produto _(opcional)_
   * **produto:** Produto presente na ficha técnica _(obrigatório)_
     * **id:** id do produto (long) _(opcional se codigoSistema for informado)_
     * **codigoSistema:** Código sistema do produto (string) _(opcional se id for informado)_
   * **quantidade:** Quantidade de peças do item na ficha técnica (decimal) _(obrigatório)_
+  * **precoVenda:** preço de venda do componente (decimal) _(opcional, padrão: Preço na tabela padrão)_
   * **unidade:** Sigla da unidade de medida que representa a quantidade (string) _(obrigatório)_
  
 
@@ -102,7 +104,7 @@ Caso não seja, os mesmos não devem ser preenchidos com qualquer valor diferent
 
 * **descontoMaximo:** porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal) _(opcional)_
 * **comissao:** comissão percentual recebida pelo [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) na venda do produto (decimal) OPCIONAL
-* **preco:** preço padrão do produto (decimal) _(obrigatório)_
+* **preco:** preço padrão do produto (decimal) _(opcional se definirPrecoVendaPelaFichaTecnica for true)_
 * **precoVariavel:** Define se o preço de venda do produto é definido somente no momento da venda (boolean) OPCIONAL
 
 ### Retorno
