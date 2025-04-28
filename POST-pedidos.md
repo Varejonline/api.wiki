@@ -211,6 +211,9 @@ Requisição inválida:
             "produto": {
                 "id": 245
             },
+           "epcs": [
+                    "VO0000000000000000000405"
+                   ],
             "quantidade": 1,
             "valorUnitario": 10.90,
             "valorDesconto": 0.90,
