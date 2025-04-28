@@ -184,7 +184,7 @@
     * **valesPresentes:** Lista de vale presente do item, contendo
       * **id:** id do vale presente (long)
       * **numeroValePresente:** numero do vale presente (string) 
-    * **epcs:** Lista de epcsdo item, contendo
+    * **epcs:** Lista de epcs do item, contendo
       * **epc:** numero do epc (string)      
 * **servicos:** lista de servicos vendidos no pedido, cada um contendo:
     * **servico:** dados do [serviço](https://github.com/Varejonline/api/wiki/GET-servicos) (objeto complexo)
