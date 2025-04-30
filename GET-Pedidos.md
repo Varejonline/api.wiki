@@ -339,10 +339,6 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
              "codigoInterno":"",
              "codigoSistema":"0001"
           },
-             "epcs": [
-                    "VO00000000000000000000D6",
-                    "VO00000000000000000000D7"
-           ],
           "valorDescontoItem":0.00
        }
     ],
