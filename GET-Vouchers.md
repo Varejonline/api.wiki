@@ -45,6 +45,10 @@ Retorna uma lista JSONs com informações do resultado da operação realizada, 
 * **valePresente:** informações referentes ao voucher do tipo vale presente
   * **id:** id do voucher vale presente (long)
   * **numero:** número referente ao cartão do vale presente (string)
+  * **emailValePresente:** e-mail para envio do vale presente (string)
+  * **formatoValePresente:** formato do vale presente (string) (FISICO, DIGITAL ou AMBOS)
+  * **nomePresenteado:** nome do presenteado (string)
+  * **usoValePresente:** uso do vale presente (string) (PROPRIO ou PRESENTE)
 * **formaAplicacao:** Se o voucher é aplicado como pagamento ou desconto (enum: PAGAMENTO, DESCONTO)
 * **tipoLancamento:** Define a forma em que o voucher foi criado no sistema (enum: MANUAL, CONFIGURACAO, AUTOMATICO, VENDA_ERP_PDV)
 * **valor:** Valor configurado para o voucher (decimal)
