@@ -34,6 +34,9 @@ Veja abaixo as últimas alteração da API:
 ---
 
 ### 📅 03/12/2024
+#### 🌐 [GET Pedidos](/Varejonline/api/wiki/GET-Vouchers)
+- Exibir informações à respeito do vale presente digital
+
 #### 🌐 [GET Pedidos](/Varejonline/api/wiki/GET-Pedidos)
 #### 🌐 [GET Pedidos](/Varejonline/api/wiki/POST-Pedidos)
 - Ler e Escrever informações à respeito do vale presente digital
