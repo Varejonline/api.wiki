@@ -32,8 +32,6 @@ _Sucesso:_
 
 ```javascript
 {
-  "dataAlteracao": "05-07-2024 09:43:59",
-  "dataCriacao": "08-04-2024 12:02:59",
   "nome": "FRANQUIAS FG",
   "franquias": [
     {
