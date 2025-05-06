@@ -7,7 +7,7 @@
 Envie um JSON no corpo da requisição, contendo:
 * **nome:** nome do grupo de franquias (string)
 * **ativo:** indica se o grupo está ativo (boolean)
-* **franquias:** lista de franquias
+* **franquias:** lista de [franquias](https://github.com/Varejonline/api/wiki/GET-franquias)(long)
    * **id:** id da franquia (long)
    * **documento:** documento da franquia (string)
 
