@@ -23,7 +23,7 @@
 * **dataCriacao:** data de criação do grupo de franquias, no formato dd-mm-aaaa hh:mi:ss (string)
 * **dataAlteracao:** data de alteração do grupo de franquias, no formato dd-mm-aaaa hh:mi:ss (string)
 * **ativo:** indica se o grupo está ativo (boolean)
-* **franquias:** lista de [franquias](https://github.com/Varejonline/api/wiki/GET-franquias)(long)
+* **franquias:** lista de [franquias](https://github.com/Varejonline/api/wiki/GET-franquias)
    * **id:** id da franquia (long)
    * **documento:** documento da franquia (string)
    * **nome:** nome da franquia (string)
