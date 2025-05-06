@@ -25,7 +25,7 @@
 * **ativo:** indica se o grupo está ativo (boolean)
 * **franquias:** lista de franquias
    * **id:** id da franquia (long)
-   * **documento:** documento da franquia (String)
+   * **documento:** documento da franquia (string)
    * **nome:** nome da franquia (string)
 
 ### Exemplo
