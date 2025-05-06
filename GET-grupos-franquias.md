@@ -1,10 +1,10 @@
 ### URLs
 
-> GET https://integrador.varejonline.com.br/api/gestao-franquias/grupos-franquias
+> GET https://integrador.varejonline.com.br/apps/api/gestao-franquias/grupos-franquias
 
     Obtém todos os grupos de franquias com retorno paginado
 
-> GET https://integrador.varejonline.com.br/api/gestao-franquias/grupos-franquias/:id
+> GET https://integrador.varejonline.com.br/apps/api/gestao-franquias/grupos-franquias/:id
 
     Obtém as informações de um grupo de franquia por id
 
