@@ -3,10 +3,7 @@ Veja abaixo as últimas alteração da API:
 ---
 
 ### 📅 06/05/2025
-#### [GET franquias](/Varejonline/api/wiki/GET-franquias)
-#### [GET grupos de franquias](/Varejonline/api/wiki/GET-grupos-franquias)
-#### [POST grupos de franquias](/Varejonline/api/wiki/POST-grupos-franquias)
-#### [PUT grupos de franquias](/Varejonline/api/wiki/PUT-grupos-franquias)
+#### [Franquias](/Varejonline/api/wiki/Endpoints-Franquias)
 
 - Novos endpoints para leitura de franquias.
 - Novos endpoints para leitura e escrita de grupos de franquias.
