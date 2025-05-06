@@ -32,15 +32,19 @@ _Sucesso:_
 
 ```javascript
 {
-    "terceiro":{
-        "id": 0
-        "documento": "000.000.000-00"
+  "nome": "FRANQUIAS FG",
+  "franquias": [
+    {
+      "id": 1596069,
+      "documento": "35.910.952/0001-27",
+      "nome": "FRANQUIA FG-659"
     },
-    "email": "teste@email.com",
-    "entidades": [1,2],
-    "permissao": "3",
-    "exibirComoComprador": true,
-    "ativo": false,
-    "login": "teste"
+    {
+      "id": 1596733,
+      "documento": "17.622.696/0001-90",
+      "nome": "FRANQUIA FG-674"
+    }
+  ],
+  "ativo": true
 }
 ```
