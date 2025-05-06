@@ -26,7 +26,7 @@ _Sucesso:_
 
 ### Exemplo
 
-> POST https://integrador.varejonline.com.br/apps/api/gestao-franquias/grupos-franquias/:id
+> PUT https://integrador.varejonline.com.br/apps/api/gestao-franquias/grupos-franquias/:id
 
 'Content-Type'='application/json'
 
