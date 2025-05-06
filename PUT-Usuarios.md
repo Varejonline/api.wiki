@@ -16,7 +16,16 @@ Envie um JSON no corpo da requisição, contendo:
 
 ### Exemplo de retorno:
 
-	@@ -30,7 +26,7 @@ _Sucesso:_
+_Sucesso:_
+* HTTP STATUS 201 – CREATED
+* Body:
+```javascript
+{
+      "idRecurso": 1,
+      "codigoMensagem": 0,
+      "mensagem": "Operação realizada com sucesso."
+}
+```
 
 ### Exemplo
 
