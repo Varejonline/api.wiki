@@ -36,13 +36,11 @@ _Sucesso:_
   "franquias": [
     {
       "id": 1596069,
-      "documento": "35.910.952/0001-27",
-      "nome": "FRANQUIA FG-659"
+      "documento": "35.910.952/0001-27"
     },
     {
       "id": 1596733,
-      "documento": "17.622.696/0001-90",
-      "nome": "FRANQUIA FG-674"
+      "documento": "17.622.696/0001-90"
     }
   ],
   "ativo": true
