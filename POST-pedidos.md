@@ -13,9 +13,9 @@ Envie um JSON no corpo da requisição, contendo:
 * **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (obrigatório) (objeto complexo)
     * **id:** id da entidade (opcional) (long)
     * **documento:** documento da entidade (opcional) (string)
-* **terceiro:** [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) utilizado (obrigatório) (objeto complexo)
-    * **id:**  id do terceiro (opcional) (long)
-    * **documento:** documento do terceiro (opcional) (string)
+* **terceiro:** Informar o id ou documento do cliente (obrigatório) (objeto complexo)
+    * **id:**  id do [cliente](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
+    * **documento:** documento do [cliente](https://github.com/Varejonline/api/wiki/GET-terceiros) (string)
 * **plano:** (Informar o id e/ou descrição do plano) (Esta propriedade será ignorada caso sejam informados pagamentos) 
   * **id** do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET%20planos-pagamento) utilizado (long).
   * **descricao** do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET%20planos-pagamento) utilizado (string).
