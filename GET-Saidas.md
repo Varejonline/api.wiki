@@ -91,6 +91,10 @@
 	* **operacao:** Operação do movimento (long)
 	    * **descricao:** descrição da operação (string)
 	    * **idOperacao:** id da operação (long)
+        * **executores:** dados dos [terceiros executores](https://github.com/Varejonline/api/wiki/GET-terceiros) (objeto complexo)
+          * **id:** id do terceiro (Long)
+          * **nome:** nome do terceiro (string)
+          * **documento:** documento do terceiro (string)
 * **reservarEstoque:** boolean indicando se a saída possui [reservas de estoque](https://github.com/Varejonline/api/wiki/GET-Reserva-Estoque)
 
 ### Exemplo
