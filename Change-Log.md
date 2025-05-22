@@ -3,8 +3,8 @@ Veja abaixo as últimas alteração da API:
 ---
 
 ### 📅 13/05/2025
-#### 🌐 [Franquias](/Varejonline/api/wiki/GET-pedidos)
-#### 🌐 [Franquias](/Varejonline/api/wiki/GET-saidas)
+#### 🌐 [GET Pedidos](/Varejonline/api/wiki/GET-pedidos)
+#### 🌐 [GET Saidas](/Varejonline/api/wiki/GET-saidas)
 
 - Retornar os executores dos serviços da venda.
 
