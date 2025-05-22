@@ -190,7 +190,7 @@
         * **descricao:** (string)
         * **codigoSistema:** (string)
         * **codigoInterno:** (string)
-        * **executores:** dados dos [terceiros executores](https://github.com/Varejonline/api/wiki/GET-terceiros) (objeto complexo)
+        * **executores:** lista de [terceiros executores](https://github.com/Varejonline/api/wiki/GET-terceiros) (objeto complexo)
           * **id:** id do terceiro (Long)
           * **nome:** nome do terceiro (string)
           * **documento:** documento do terceiro (string)
