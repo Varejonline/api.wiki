@@ -55,6 +55,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **reservarEstoque:** indica se deverá ser criada uma reserva de estoque para o item (boolean opcional - Apenas para operação de simples faturamento).
   * **dataEntrega:** indica a data em que será entregue o item ao cliente (Opcional - Apenas para operação de simples faturamento, formato dd-MM-yyyy)
   * **numerosValesPresentes:** lista de string separada por virgula contendo os números de vales presentes do item
+  * **epcs:** lista de string separada por virgula contendo os números de epcs do item
   * **amostraGratis:** determina se o item é amostra grátis (boolean opcional, padrão: false)
 * **servicos:** lista de serviços do pedido, contendo:
   * **servico:** Informar um dos critérios para busca do serviço. Utiliza-se o primeiro critério da ordem
@@ -224,6 +225,10 @@ Requisição inválida:
             "operacao": 1093,
             "reservarEstoque": true
         },
+      "epcs": [
+                "VO0000000000000000000405"
+              ],
+             
         {
             "produto": {
                 "codigoSistema": "0001.0002"
