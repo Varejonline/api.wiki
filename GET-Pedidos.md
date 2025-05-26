@@ -184,6 +184,8 @@
     * **valesPresentes:** Lista de vale presente do item, contendo
       * **id:** id do vale presente (long)
       * **numeroValePresente:** numero do vale presente (string) 
+    * **epcs:** Lista de epc do item, contendo
+      * **numeroepc:** numero do epc (string) 
     * **servicos:** lista de servicos vendidos no pedido, cada um contendo:
     * **servico:** dados do [serviço](https://github.com/Varejonline/api/wiki/GET-servicos) (objeto complexo)
         * **id:** (Long)
@@ -343,6 +345,10 @@ As parcelas do pedido só são geradas após a conferência de caixa, ou seja, a
              "codigoInterno":"",
              "codigoSistema":"0001"
           },
+         "epcs": [
+                    "VO00000000000000000000D6",
+                    "VO00000000000000000000D7"
+                 ],
           "valorDescontoItem":0.00
        }
     ],
