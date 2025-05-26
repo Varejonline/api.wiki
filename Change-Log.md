@@ -2,6 +2,12 @@ Veja abaixo as últimas alteração da API:
 
 ---
 
+### 📅 26/05/2025
+#### 🌐 [GET Pedidos](/Varejonline/api/wiki/GET-pedidos)
+#### 🌐 [POST Pedidos](/Varejonline/api/wiki/POST-pedidos)
+
+-Incluido novo campo de epcs-
+
 ### 📅 13/05/2025
 #### 🌐 [GET Pedidos](/Varejonline/api/wiki/GET-pedidos)
 #### 🌐 [GET Saidas](/Varejonline/api/wiki/GET-saidas)
