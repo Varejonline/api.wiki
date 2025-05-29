@@ -83,9 +83,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **percentualCofins**: percentual cofins (decimal)
 
   * **valorCofins**: valor cofins (decimal)
-
-  * **percentualReducaoCofins**: percentual redução cofins da nota (decimal)
-
+ 
   * **cstIcms**: [CST de Icms](https://github.com/Varejonline/api/wiki/CST-ICMS) (string)
 
   * **valorBaseCalculoIcms**: valor base Calculo icms (decimal)
@@ -218,7 +216,6 @@ HTTP STATUS 400 – BAD REQUEST
             "valorBaseCalculoCofins": 1850.55,
             "percentualCofins": 0.00,
             "valorCofins": 0.00,
-            "percentualReducaoCofins": 9.9,
             "cstIcms": "TRIBUTADA_INTEGRALMENTE",
             "valorBaseCalculoIcms": 0.00,
             "percentualReducaoIcms": 0.00,
