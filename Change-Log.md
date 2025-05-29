@@ -2,6 +2,12 @@ Veja abaixo as últimas alteração da API:
 
 ---
 
+### 📅 29/05/2025
+#### 🌐 [[GET nota-devolucao](/Varejonline/api/wiki/Get-Nota-Fiscal-Devolução)
+#### 🌐 [POST nota-devolucao](/Varejonline/api/wiki/POST-Nota-Fiscal-Devolução)
+
+-removido campo percentualReducaoCofins-
+
 ### 📅 26/05/2025
 #### 🌐 [GET Pedidos](/Varejonline/api/wiki/GET-pedidos)
 #### 🌐 [POST Pedidos](/Varejonline/api/wiki/POST-pedidos)
