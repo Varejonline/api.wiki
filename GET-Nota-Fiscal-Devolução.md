@@ -118,9 +118,7 @@ GET https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao/:id
     * **percentualPis**: percentualPis da nota (decimal)
 
     * **valorII**: valorII da nota (decimal)
-
-    * **percentualReducaoCofins**: percentualReducaoCofins da nota  decimal)
-
+   
     * **percentualIcms**: percentualIcms da nota  (decimal)
 
     * **quantidadeDevolvida**: quantidade já devolvida do item (long)
@@ -214,7 +212,6 @@ GET https://integrador.varejonline.com.br/apps/api/notas-fiscal-devolucao/:id
                 "percentualPis": 0,
                 "aliquotaFcp": 0,
                 "valorII": 0,
-                "percentualReducaoCofins": 9.9,
                 "percentualIcms": 7,
                 "quantidadeDevolvida": 1,
                 "percentualReducaoIcms": 0,
