@@ -1,5 +1,5 @@
-## [GET Ajuste/Balanço de estoque](/Varejonline/api/wiki/GET-Ajuste-de-estoque)
-## [POST Ajuste/Balanço de estoque](/Varejonline/api/wiki/POST-Ajuste-de-estoque)
+## [GET Ajustes/Balanços de estoque](/Varejonline/api/wiki/GET-Ajuste-de-estoque)
+## [POST Ajustes/Balanços de estoque](/Varejonline/api/wiki/POST-Ajuste-de-estoque)
 
 <br>
 
