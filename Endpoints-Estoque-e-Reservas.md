@@ -1,3 +1,4 @@
+## [GET Ajuste-estoque](/Varejonline/api/wiki/GET-Ajuste-de-estoque)
 ## [POST Ajuste-estoque](/Varejonline/api/wiki/POST-Ajuste-de-estoque)
 
 <br>
