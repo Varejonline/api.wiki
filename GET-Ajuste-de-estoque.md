@@ -19,7 +19,6 @@
 * **ate:**  filtra por registros criados/alterados até uma data específica (string no formato dd/mm/yyyy ou dd/mm/yyyy hh:mm:ss)
 * **filtroData:** pode ser informado para ser combinado com o filtro desde-ate. Aceita-se "dataAlteracao", "dataCriacao" ou "dataContagem"_(padrão: dataAlteracao)_
 * **descricao:** filtra pela descrição do ajuste de estoque (string)
-### Exemplo
 
 ### Retorno
 
@@ -50,6 +49,8 @@
   * **criterioBusca:** Critério utilizado para localizar o produto (ID, CODIGO_SISTEMA, CODIGO_INTERNO, CODIGO_BARRAS). (String) _(max. 25 chars)_
   * **codigoInformado:** Valor informado com base no critério. (String) _(max. 255 chars)_
   * **motivo:** Justificativa para não ajustar o produto. (String) _(max. 255 chars)_
+
+### Exemplo
 
 > GET https://integrador.varejonline.com.br/apps/api/ajuste-estoque/341
 
