@@ -2,7 +2,7 @@ Veja abaixo as últimas alteração da API:
 
 ---
 
-### 📅 29/05/2025
+### 📅 10/06/2025
 #### 🌐 [GET Ajustes/Balanços de estoque](/Varejonline/api/wiki/GET-Ajuste-de-estoque)
 - Criação da rota.
 
