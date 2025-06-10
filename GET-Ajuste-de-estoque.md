@@ -2,7 +2,11 @@
 
 > GET https://integrador.varejonline.com.br/apps/api/ajuste-estoque
 
+    Obtém todos os ajustes de estoque com retorno paginado
+
 > GET https://integrador.varejonline.com.br/apps/api/ajuste-estoque/:id
+
+    Obtém um ajuste de estoque por id
 
 ### Parâmetros
 
