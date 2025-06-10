@@ -3,16 +3,30 @@ Veja abaixo as últimas alteração da API:
 ---
 
 ### 📅 29/05/2025
+#### 🌐 [GET Ajustes/Balanços de estoque](/Varejonline/api/wiki/GET-Ajuste-de-estoque)
+- Criação da rota.
+
+#### 🌐 [POST Ajustes/Balanços de estoque](/Varejonline/api/wiki/POST-Ajuste-de-estoque)
+
+- Nova propriedade: ignorarProdutosInvalidos
+
+---
+
+### 📅 29/05/2025
 #### 🌐 [[GET nota-devolucao](/Varejonline/api/wiki/Get-Nota-Fiscal-Devolução)
 #### 🌐 [POST nota-devolucao](/Varejonline/api/wiki/POST-Nota-Fiscal-Devolução)
 
--removido campo percentualReducaoCofins-
+- Removido campo percentualReducaoCofins
+
+---
 
 ### 📅 26/05/2025
 #### 🌐 [GET Pedidos](/Varejonline/api/wiki/GET-pedidos)
 #### 🌐 [POST Pedidos](/Varejonline/api/wiki/POST-pedidos)
 
--Incluido novo campo de epcs-
+- Incluido novo campo de epcs
+
+---
 
 ### 📅 13/05/2025
 #### 🌐 [GET Pedidos](/Varejonline/api/wiki/GET-pedidos)
@@ -20,11 +34,15 @@ Veja abaixo as últimas alteração da API:
 
 - Retornar os executores dos serviços da venda.
 
+---
+
 ### 📅 06/05/2025
 #### 🌐 [Franquias](/Varejonline/api/wiki/Endpoints-Franquias)
 
 - Novos endpoints para leitura de franquias.
 - Novos endpoints para leitura e escrita de grupos de franquias.
+
+---
 
 ### 📅 15/04/2025
 #### 🌐 [GET Produtos](/Varejonline/api/wiki/GET-produtos)
