@@ -17,10 +17,37 @@
 * **descricao:** filtra pela descrição do ajuste de estoque (string)
 ### Exemplo
 
+### Retorno
+
+* **id**: Identificador único do ajuste/balanço de estoque. (Long)
+* **status:** PENDENTE, EM_PROCESSAMENTO, PROCESSADO, ERRO_PROCESSAMENTO, EM_EXCLUSAO, ERRO_EXCLUSAO (String)
+* **entidade:** Entidade em que o ajuste foi realizado (objeto complexo) (boolean)
+  * **id:** (Long)
+  * **nome:** (String)
+* **descricao:** (string) _(max. 255 chars)_
+* **dataContagem:** (dd-MM-aaaa HH:mm:ss) (String)
+* **produtos:** Lista de produtos ajustados. (Array de Objetos)
+  * **id:** Identificador do item de ajuste.** (Long)
+  * **quantidadeAjuste:** Quantidade ajustada (Integer)
+  * **quantidadeAnterior:** Quantidade registrada antes do ajuste. (Integer)
+  * **produto:** Detalhes do [produto](https://github.com/Varejonline/api/wiki/GET-produtos) ajustado. (Objeto)
+    * **id:** ID do produto. (Long)
+    * **nome:** nome do produto. (String) _(max. 255 chars)_
+    * **codigoSistema:** (String) _(max. 255 chars)_
+    * **codigoBarras:** (String) _(max. 255 chars)_
+    * **codigoInterno:** (String) _(max. 255 chars)_
+* **saidas:** Lista de identificadores de [saídas](https://github.com/Varejonline/api/wiki/GET-saidas) de estoque geradas por este ajuste. (Array de Long)
+* **entradas:** Lista de identificadores de [entradas](https://github.com/Varejonline/api/wiki/GET-entradas) de estoque geradas por este ajuste. (Array de Long)
+* **zerarEstoqueProdutosRestante:** Indica se o sistema zerou o estoque dos produtos que não foram informados. (Boolean)
+* **usuarioResponsavel:** Dados do [usuário](https://github.com/Varejonline/api/wiki/GET-usuarios) que realizou o ajuste. (Objeto)
+  * **id:** ID do usuário. (Long)
+  * **nome:** Nome do responsável. (String) _(max. 255 chars)_
+* **produtosInvalidos:** Produtos que não puderam ser ajustados por algum motivo. (Array de Objetos)
+  * **criterioBusca:** Critério utilizado para localizar o produto (ID, CODIGO_SISTEMA, CODIGO_INTERNO, CODIGO_BARRAS). (String) _(max. 25 chars)_
+  * **codigoInformado:** Valor informado com base no critério. (String) _(max. 255 chars)_
+  * **motivo:** Justificativa para não ajustar o produto. (String) _(max. 255 chars)_
+
 > GET https://integrador.varejonline.com.br/apps/api/ajuste-estoque/341
-
-
-# ENDPOINT EM DESENVOLVIMENTO
 
 ```javascript
 {
@@ -36,18 +63,32 @@
     "produtos": [
         {
             "id": 341,
-            "status": "AJUSTADO",
-            "quantidadeAjuste": 5,
             "produto": {
                 "id": 2,
+                "nome": "Produto 1",
                 "codigoSistema": "0002.0001",
                 "codigoBarras": "7891343865321"
             },
+            "quantidadeAjuste": 5,
+            "quantidadeAnterior": 10
+        },
+        {
+            "id": 342,
+            "produto": {
+                "id": 3,
+                "nome": "Produto 2",
+                "codigoSistema": "0002.0002",
+                "codigoBarras": "7891343865322"
+            },
+            "quantidadeAjuste": 5,
             "quantidadeAnterior": 10
         }
     ],
     "saidas": [
         95
+    ],
+    "entradas": [
+        10
     ],
     "zerarEstoqueProdutosRestante": false,
     "usuarioResponsavel": {
