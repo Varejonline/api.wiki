@@ -19,6 +19,7 @@ Ajuste de estoque é o endpoint utilizado para corrigir o saldo de um produto no
        * **codigoInterno**
        * **codigoBarras**
     * **quantidade:** quantidade a ser aplicada para a mercadoria na data e entidade informada (decimal) (zero ou maior)
+* **ignorarProdutosInvalidos:** caso true, quando existir um produtos base, não estocável ou não encontrado na lista, o processamento não será interrompido. Quando false, o processamento só ocorrerá quando todos os produtos forem válidos. (boolean) _(padrão: false)_
 
 
 ### Observações
