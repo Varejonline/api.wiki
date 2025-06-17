@@ -2,6 +2,12 @@ Veja abaixo as últimas alteração da API:
 
 ---
 
+### 📅 17/06/2025
+#### 🌐 [Tabela de preço](/Varejonline/api/wiki/Endpoints-Precos)
+- Nova propriedade: tabelaReferenciaDesconto. Agora é possível informar uma tabela de preço diferente da padrão para servir como referência para o desconto de uma tabela promocional.
+
+---
+
 ### 📅 10/06/2025
 #### 🌐 [GET Ajustes/Balanços de estoque](/Varejonline/api/wiki/GET-Ajuste-de-estoque)
 - Criação da rota.
