@@ -28,6 +28,10 @@ Envie um JSON no corpo da requisição, contendo:
 
     * O maior peso define o preço que será aplicado na venda do item.
     * Deve ser informado um valor maior que 8 para que o peso informado tenha efeito.
+* **tabelaReferenciaDesconto:** Tabela de preço para referenciar desconto _(opcional. Padrão: Tabela de preço padrão)_
+    * id: Id da tabela referência
+
+> Para que a tabelaReferenciaDesconto seja utilizada, a tabela que está em criação deve ser promocional, preço por produto e que aplique desconto. A tabela de referência deve estar ativa e ser preço por produto.
 
 ### Exemplo
 
@@ -48,7 +52,10 @@ Envie um JSON no corpo da requisição, contendo:
       "promocao": true,		
       "peso": 200,	
       "inicioVigencia":"01/05/2023 13:00:00",
-      "fimVigencia":"10/07/2023 11:00:00"
+      "fimVigencia":"10/07/2023 11:00:00",
+      "tabelaReferenciaDesconto": {
+          "id": 16
+      }
    }
 
 ```
