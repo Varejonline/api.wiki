@@ -50,8 +50,10 @@ Envie um JSON no corpo da requisição, contendo:
       "promocao": true,		
       "peso": 200,	
       "inicioVigencia":"01/05/2023 13:00:00",
-      "fimVigencia":"10/07/2023 11:00:00"
-   }
+      "fimVigencia":"10/07/2023 11:00:00",
+      "tabelaReferenciaDesconto": {
+          "id": 16
+      }
 
 ```
 
