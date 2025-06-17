@@ -38,8 +38,9 @@ Quando vazio, significa que a tabela é válida para todas as entidades.
 
     * O maior peso define o preço que será aplicado na venda do item.
     * Deve ser informado um valor maior que 8 para que o peso informado tenha efeito.
-
-### Exemplo
+* **tabelaReferenciaDesconto:** Tabela de referência para o desconto (objeto complexo)
+    * id: id da tabela referência
+    * nome: nome da tabela referência
 
 > GET https://integrador.varejonline.com.br/apps/api/tabelas-preco
 
