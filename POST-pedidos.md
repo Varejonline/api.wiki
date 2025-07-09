@@ -111,7 +111,7 @@ Envie um JSON no corpo da requisição, contendo:
     * **nsu:** NSU da transação
     * **negociacao:** id da [negociacao](https://github.com/Varejonline/api/wiki/GET-negociacoes-cartao) (obrigatório se não informados algum dos seguintes campos: operadoraNome, bandeiraNome, tipo e parcelamento)
     * **operadoraNome:** [nome da operadora](https://github.com/Varejonline/api/wiki/Cartao-operadoras) de cartão (obrigatório se não informado o campo negociacao)
-    * **bandeiraNome:** [nome da bandeira](https://github.com/Varejonline/api/wiki/Cartao-bandeiras) do cartão (obrigatório se não informado o campo negociacao)
+    * **bandeiraNome:** [nome da bandeira](https://github.com/Varejonline/api/wiki/Cartao-bandeiras) do cartão (obrigatório se não informado o campo negociacao, utilizar a coluna CHAVE)
     * **tipo:** tipo da bandeira do cartão (obrigatório se não informado o campo negociacao. Opções: CREDITO ou DEBITO)
     * **parcelamento:** tipo do parcelamento (SEM_PARCELAMENTO, PARCELAMENTO_LOJISTA, PARCELAMENTO_OPERADORA) (obrigatório se não informado o campo negociacao)
   * **cheques:** lista de cheques
