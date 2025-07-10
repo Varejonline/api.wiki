@@ -24,6 +24,7 @@ Envie um JSON no corpo da requisição, contendo:
     * **usoUnicoCliente:** possível true somente se documentoObrigatorio = true _(opcional, padrão: false)_
     * **utilizarAtivador:** _(opcional, padrão: false)_
     * **permiteAcumuloComOutrasAcoes:** _(opcional, padrão: false)_
+    * **aplicacaoObrigatoria:** _(opcional, padrão: false)_
   * _As propriedades faixaFixa e faixas são mutuamente exclusivas. Uma delas é obrigatória para modalidades QUANTIDADE e VALOR e não podem ser informadas quando COMBINACAO_ 
   * **faixaFixa:** objeto complexo
       * **valorBase:** (decimal)
