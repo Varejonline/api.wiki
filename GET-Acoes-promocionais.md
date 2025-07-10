@@ -114,7 +114,8 @@ Neste exemplo, a ação tem como alvo combinações de categorias de produtos, c
             "documentoObrigatorio": false,
             "somentePagamentoDinheiro": false,
             "usoUnicoCliente": false,
-            "utilizarAtivador": false
+            "utilizarAtivador": false,
+            "aplicacaoObrigatoria": false
         }
     }
 }
