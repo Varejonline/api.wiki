@@ -38,6 +38,9 @@ Envie um JSON no corpo da requisição, contendo:
        * **codigoSistema:** código de sistema do produto. (string)
        * **codigoInterno:** código interno do produto. (string)
        * **codigoBarras:** código de barras do produto. (string)
+  * **lotes:** (lista de objetos complexos)
+       * **codigo:** código do lote. (string)
+       * **quantidade:** quantidade do lote. (string)
   * **quantidade:** quantidade do item (decimal)
   * **valorDesconto:** valor de desconto do item (decimal)
   * **valesPresentes:** lista de vales presentes contendo:
