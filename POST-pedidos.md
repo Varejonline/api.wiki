@@ -231,7 +231,12 @@ Requisição inválida:
       "epcs": [
                 "VO0000000000000000000405"
               ],
-             
+      "lotes": [
+                {
+                "codigo": "FFG-65",
+                "quantidade": 3
+                }
+              ],
         {
             "produto": {
                 "codigoSistema": "0001.0002"
