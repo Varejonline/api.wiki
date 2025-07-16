@@ -237,7 +237,8 @@ Requisição inválida:
                 "quantidade": 3
                 }
               ],
-        {
+   },
+   {
             "produto": {
                 "codigoSistema": "0001.0002"
             },
