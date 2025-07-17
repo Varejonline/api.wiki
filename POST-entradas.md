@@ -54,6 +54,11 @@ Envie um JSON no corpo da requisição, contendo:
      * **codigoSistema:** código de sistema (string) (opcional)
      * **codigoBarras:** código de barras (string) (opcional)
      * **codigoInterno:** código interno (string) (opcional)
+  * **lotes:** (lista de objetos complexos)
+    * **codigo:** código do lote. (string)
+    * **quantidade:** quantidade do lote. (string)
+    * **dataFabricacao:** data de fabricação do lote (string dd/mm/yyyy hh:mm:ss)
+    * **dataVencimento:** data de vencimento do lote (string dd/mm/yyyy hh:mm:ss)
   * **quantidade:** quantidade do item (decimal) _(obrigatório)_
   * **valorUnitario:** valor unitário do item (decimal) _(opcional, padrão: preço de custo referencial do produto.)_
   * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) (long) _(opcional, padrão: operação principal)_
