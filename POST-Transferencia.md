@@ -18,6 +18,11 @@ Envie um JSON no corpo da requisição, contendo:
        * **codigoSistema:** código de sistema do produto (string)
   * **unidade:** [unidade](https://github.com/Varejonline/api/wiki/GET-unidades) de medida usada na quantidade o item informada (string)
   * **quantidade:** quantidade do item (long)
+  * **lotes:** (lista de objetos complexos)
+    * **codigo:** código do lote. (string)
+    * **quantidade:** quantidade do lote. (string)
+    * **dataFabricacao:** data de fabricação do lote (string dd/mm/yyyy hh:mm:ss)
+    * **dataVencimento:** data de vencimento do lote (string dd/mm/yyyy hh:mm:ss)
 
 ### Retorno:
 Sucesso:
