@@ -3,6 +3,9 @@ Veja abaixo as últimas alteração da API:
 ---
 
 ### 📅 17/07/2025
+#### 🌐 [GET, PUT e POST de Rascunho de Produtos](/Varejonline/api/wiki/Endpoints-Rascunho-de-Produtos)
+- Novas rotas para leitura e manutenção de rascunhos de produtos.
+
 #### 🌐 [GET, PUT e POST de Produtos](/Varejonline/api/wiki/Endpoints-Produtos)
 - Novas propriedade: controlaLote e controlaValidadeLote.
 
