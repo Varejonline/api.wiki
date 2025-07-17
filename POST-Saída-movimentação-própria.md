@@ -31,6 +31,9 @@ Envie um JSON no corpo da requisição, contendo:
   * **aliquotaIpi:** aliquota de ipi do item (decimal)
   * **valorIpi:** valor de ipi do item (decimal)
   * **valorTotal:** valor total do item (decimal)
+  * **lotes:** (lista de objetos complexos)
+       * **codigo:** código do lote. (string)
+       * **quantidade:** quantidade do lote. (string)
 * **chavesNfeReferencia:** lista de chaves de notas fiscais referenciadas (string)
 
 ### Retorno
