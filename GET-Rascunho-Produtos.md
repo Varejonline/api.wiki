@@ -1,8 +1,8 @@
 ### URLs
 
-> GET https://integrador.varejonline.com.br/apps/api/produtos
+> GET https://integrador.varejonline.com.br/apps/api/rascunho-produtos
 
-> GET https://integrador.varejonline.com.br/apps/api/produtos/:id
+> GET https://integrador.varejonline.com.br/apps/api/rascunho-produtos/:id
 
 ### Parâmetros
 
@@ -106,219 +106,74 @@
 
 ```javascript
 [
-   {
-      "id":241,
-      "ativo": false,
-      "dataAlteracao":"27-01-2013 15:28:05",
-      "dataCriacao":"21-01-2013 15:28:05",
-      "cnpjFornecedores":["25.348.796/0001-07"],
-      "idFabricante":155,
-      "descricao":"GRANOLA 20G",
-      "especificacao":"GRANOLA 20G SACHE",
-      "peso":65.00,
-      "altura":65.00,
-      "comprimento":65.00,
-      "largura":65.00,
-      "codigoBarras":"6445662344598",
-      "codigosBarraAdicionais": [
-          "6445662344599",
-          "6445662344580"
-      ],
-      "codigoInterno":"12322",
-      "codigoSistema":"0001",
-      "tags":"000192,camisalarga,ponta de estoque",
-      "unidade":"UN",
-      "unidadesProporcao": [
-          {
-             "unidade":"L",
-             "proporcao": 0.02
-          }
-      ],
-      "classificacao":"CONSUMO",
-      "origem":3,
-      "fci":"B01F70AF-10BF-4B1F-848C-65FF57F616FE",
-      "codigoCest":"22.001.00",
-      "metodoControle":"ESTOCAVEL",
-      "codigoNCM":"9999.99.99",
-      "permiteVenda":false,
-      "preco":65,
-      "precoVariavel":false,
-      "amostraGratis":false,
-      "descontoMaximo":10.0,
-      "comissao":0,
-      "margemLucro":30.0,
-      "estoqueMaximo":700,
-      "estoqueMinimo":100,
-      "custoUnitarioRoyalties":10.00,
-      "dadosPorEntidade":[
-         {
-            "entidade":1,
-            "estoqueMinimo":450,
-            "estoqueMaximo":550,
-            "codBeneficioFiscal": "" 
-         },
-         {
-            "entidade":2,
-            "estoqueMinimo":250,
-            "estoqueMaximo":400,
-            "codBeneficioFiscal": "" 
-         }
-      ],
-      "categorias": [
-         {
-             "id":"1",
-             "nome":"Natural",
-             "nivel":"DEPARTAMENTO",
-         },
-         {
-             "id":"10",
-             "nome":"Graos",
-             "nivel":"SETOR",
-         }
-      ],
-      "listCustoReferencial":[
-         {
-            "entidade":1,
-            "precoCusto":29.85
-         },
-         {
-            "entidade":2,
-            "precoCusto":32.02
-         }
-      ],
-      "urlsFotosProduto":[
-         "https://uploader-vpsa-store.s3.amazonaws.com/df9b08f3-d441-44af-8684-a37813f18ee0.png",
-         "https://uploader-vpsa-store.s3.amazonaws.com/b5afee84-ba5f-44d1-be4f-48856d7a65a7.png"
-      ],
-      "disponivelEcommerce": true,
-      "disponivelMarketplace": true,
-      "atributosProduto": [
-        {
-            "nome": "Relógio",
-	    "campo": 101,
-	    "id": 103
-        },
-        {
-            "nome": "Ano novo",
-	    "campo": 121,
-	    "id": 122
-        },
-        {
-            "nome": "Smart",
-	    "campo": 124,
-	    "id": 125
-        }
-      ]
-   },
-   {
-      "id":242,
-      "ativo": true,
-      "dataAlteracao":"22-01-2013 17:21:05",
-      "dataCriacao":"21-01-2013 15:28:05",
-      "cnpjFornecedores":["25.348.796/0001-07", "90.837.241/0001-82"],
-      "descricao":"CAMISETA AZUL P",
-      "especificacao":"CAMISETA POLO AZUL P",
-      "peso":45.00,
-      "altura":65.00,
-      "comprimento":65.00,
-      "largura":65.00,
-      "codigoBarras":"6465464654567",
-      "codigoInterno":"12002",
-      "codigoSistema":"0002.0001",
-      "tags":"000192,camisalarga,ponta de estoque",
-      "unidade":"UN",
-      "classificacao":"REVENDA",
-      "origem":0,
-      "metodoControle":"ESTOCAVEL",
-      "codigoNCM":"9999.99.99",
-      "permiteVenda":true,
-      "preco":0,
-      "precoVariavel":true,
-      "amostraGratis":true,
-      "descontoMaximo":0,
-      "comissao":5.0,
-      "codigoCest":"22.001.00",
-      "margemLucro":60.0,
-      "estoqueMaximo":100,
-      "estoqueMinimo":10,
-      "dadosPorEntidade":[
-         {
-            "entidade":1,
-            "estoqueMinimo":120,
-            "estoqueMaximo":150
-         },
-         {
-            "entidade":2,
-            "estoqueMinimo":30,
-            "estoqueMaximo":40
-         }
-      ],
-      "produtoBase": {
-          "id":239,
-          "codigoSistema":"0002",
-          "nome":"CAMISETA POLO"
+  {
+    "id": 1,
+    "codigoCest": "22.001.00",
+    "origem": "3",
+    "status": "Completo",
+    "amostraGratis": false,
+    "nome": "CAMISETA POLO",
+    "controlaLote": false,
+    "decidirPrecoNaVenda": false,
+    "categorias": [
+      {
+        "nome": "TESTE",
+        "nivel": "GRUPO"
       },
-      "categorias": [
-         {
-             "id":"5",
-             "nome":"Vestuario",
-             "nivel":"DEPARTAMENTO",
-         },
-         {
-             "id":"35",
-             "nome":"Esporte Fino",
-             "nivel":"SETOR",
-         }
-      ],
-      "valorAtributos":[
-         {
-            "nome":"COR",
-            "valor":"AZUL",
-            "codigo":"123"
-         },
-         {
-            "nome":"TAMANHO",
-            "valor":"P",
-            "codigo":"456"
-         }
-      ],
-      "listCustoReferencial":[
-         {
-            "entidade":1,
-            "precoCusto":31.85
-         },
-         {
-            "entidade":2,
-            "precoCusto":22.02
-         }
-      ],
-      "urlsFotosProduto":[
-         "https://uploader-vpsa-store.s3.amazonaws.com/df9b08f3-d441-44af-8684-a37813f18ee0.png",
-         "https://uploader-vpsa-store.s3.amazonaws.com/b5afee84-ba5f-44d1-be4f-48856d7a65a7.png"
-      ],
-      "precosPorTabelas":[
-         {"preco":30.45,"idTabelaPreco":1},
-         {"preco":27.405000,"idTabelaPreco":2}
-      ],
-      "disponivelEcommerce": false,
-      "disponivelMarketplace": true,
-      "atributosProduto": [
-        {
-            "nome": "Relógio",
-	    "campo": 101,
-	    "id": 103
-        },
-        {
-            "nome": "Ano novo",
-	    "campo": 121,
-	    "id": 122
-        },
-        {
-            "nome": "Smart",
-	    "campo": 124,
-	    "id": 125
-        }
-      ]
-   }
+      {
+        "nome": "TESTE",
+        "nivel": "SUBGRUPO"
+      },
+      {
+        "nome": "TESTE",
+        "nivel": "CATEGORIA"
+      },
+      {
+        "nome": "TESTE",
+        "nivel": "FAMÍLIA"
+      },
+      {
+        "nome": "TESTE",
+        "nivel": "COLEÇÃO"
+      },
+      {
+        "nome": "TESTE",
+        "nivel": "MARCA"
+      },
+      {
+        "nome": "TESTE",
+        "nivel": "LINHA"
+      },
+      {
+        "nome": "TESTE",
+        "nivel": "TRIBUTAÇÃO"
+      }
+    ],
+    "fichasTecnicas": [],
+    "descontoMaximo": 0,
+    "codigosBarraAdicionais": [],
+    "metodoControle": "ESTOCAVEL",
+    "valorAtributos": [],
+    "codigoReferenciaBase": "6555A.56F",
+    "urlsFotosProduto": [],
+    "unidadePrincipal": "UN",
+    "precoCusto": 10,
+    "precoPadrao": 25,
+    "fornecedores": [],
+    "calculoFiscalCreditoPresumido": "CARGA_TRIBUTARIA_EFETIVA",
+    "encomenda": false,
+    "fci": "B01F70AF10BF4B1F848C65FF57F616FE",
+    "margemMinima": 2.5,
+    "classificacao": "REVENDA",
+    "estoqueMinimo": 0,
+    "codigoNcm": "7117.90.00",
+    "controlaValidadeLote": false,
+    "definirPrecoVendaPelaFichaTecnica": false,
+    "porcentagemComissao": 0,
+    "disponivelEcommerce": true,
+    "dadosEntidades": [],
+    "disponivelMarketplace": true
+  }
 ]
+
 ```
