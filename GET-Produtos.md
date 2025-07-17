@@ -94,6 +94,8 @@
 * **urlsFotosProduto:** Lista com os endereços (https) das imagens associadas a mercadoria (Array String)
 * **disponivelEcommerce:** Define se o produto pode ser disponibilizado no ecommerce (boolean)
 * **disponivelMarketplace:** Define se o produto pode ser disponibilizado no marketplace (boolean)
+* **controlaLote:** Define se o produto irá controlar lotes (boolean)
+* **controlaValidadeLote:** Define se o produto irá controlar a validade dos lotes (boolean)
 * **custoUnitarioRoyalties:** custo unitário em royalties do produto (decimal)
 * **precoVariavel:** Define se o preço de venda do produto é definido somente no momento da venda (boolean)
 * **amostraGratis:** Indica se o produto pode ser utilizado como amostra grátis (boolean)
