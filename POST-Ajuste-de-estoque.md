@@ -19,6 +19,11 @@ Ajuste de estoque é o endpoint utilizado para corrigir o saldo de um produto no
        * **codigoInterno**
        * **codigoBarras**
     * **quantidade:** quantidade a ser aplicada para a mercadoria na data e entidade informada (decimal) (zero ou maior)
+    * **lotes:** (lista de objetos complexos)
+       * **codigo:** código do lote. (string)
+       * **quantidade:** quantidade do lote. (string)
+       * **dataFabricacao:** data de fabricação do lote (string dd/mm/yyyy hh:mm:ss)
+       * **dataVencimento:** data de vencimento do lote (string dd/mm/yyyy hh:mm:ss)
 * **ignorarProdutosInvalidos:** caso true, quando existir um produtos base, não estocável ou não encontrado na lista, o processamento não será interrompido. Quando false, o processamento só ocorrerá quando todos os produtos forem válidos. (boolean) _(padrão: false)_
 
 
@@ -54,7 +59,15 @@ Requisição inválida:
             "quantidade": 20,
             "produto": {
                 "codigoSistema": "2.70.55.0020"
-            }
+            },
+            "lotes": [
+                {
+                "codigo": "FFG-65",
+                "quantidade": 3,
+                "dataFabricacao": "26/04/2021 00:00:00",
+                "dataVencimento": "26/04/2022 00:00:00"
+                }
+            ]
         },
         {
             "quantidade": 10,
