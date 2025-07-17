@@ -82,22 +82,23 @@
 * **altura:** altura do produto (decimal)
 * **comprimento:** comprimento do produto (decimal)
 * **largura:** largura do produto (decimal)
-* **fornecedores:** AAAAA
-* **estoqueMinimo:** AAAAA
-* **estoqueMaximo:** AAAAA
-* **metodoControle:** AAAAA
-* **precoPadrao:** AAAAA
-* **precoCusto:** AAAAA
-* **porcentagemComissao:** AAAAA
-* **custoUnitarioRoyalties:** AAAAA
-* **porcentagemRoyalties:** AAAAA
-* **decidirPrecoNaVenda:** AAAAA
-* **margemMinima:** AAAAA
-* **descontoMaximo:** AAAAA
-* **urlsFotosProduto:** AAAAA
-* **controlaLote:** AAAAA
-* **controlaValidadeLote:** AAAAA
-* **definirPrecoVendaPelaFichaTecnica:** AAAAA
+* **fornecedores:** Lista de fornecedores com código
+  * **cnpj:** CNPJ do fornecedor
+  * **codigo:** Código do fornecedor
+* **estoqueMaximo:** Quantidade referencial máxima de estoque do produto (decimal)
+* **estoqueMinimo:** Quantidade referencial mínima de estoque do produto (decimal)
+* **metodoControle:** método de controle de estoque do produto, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (string)
+* **precoPadrao:** Preço do Produto na tabela Padrão (decimal)
+* **precoCusto:** Preço de custo do Produto (decimal)
+* **porcentagemComissao:** Comissão percentual recebida pelo [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) na venda do produto (decimal)
+* **custoUnitarioRoyalties:** custo unitário em royalties do produto (decimal)
+* **porcentagemRoyalties:** percentual de royalties do produto (decimal)
+* **decidirPrecoNaVenda:** indica se o preço deve ser informado no ato da venda (boolean)
+* **margemMinima:** margem mínima do produto (decimal)
+* **descontoMaximo:** Porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal)
+* **urlsFotosProduto:** Lista com os endereços (https) das imagens associadas a mercadoria (Array String)
+* **controlaLote:** Define se o produto irá controlar lotes (boolean)
+* **controlaValidadeLote:** Define se o produto irá controlar a validade dos lotes (boolean)
 
 ### Exemplo
 
