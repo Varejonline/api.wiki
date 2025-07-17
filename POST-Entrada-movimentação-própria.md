@@ -20,6 +20,11 @@ Envie um JSON no corpo da requisição, contendo:
   * **codigoSistema:** código de sistema do produto. (string)
   * **quantidade:** quantidade do item (decimal)
   * **valorUnitario:** valor unitário do item (decimal)
+  * **lotes:** (lista de objetos complexos)
+    * **codigo:** código do lote. (string)
+    * **quantidade:** quantidade do lote. (string)
+    * **dataFabricacao:** data de fabricação do lote (string dd/mm/yyyy hh:mm:ss)
+    * **dataVencimento:** data de vencimento do lote (string dd/mm/yyyy hh:mm:ss)
 * **pagamento:** detalhes do pagamento da entrada  (opcional):
   * **planoPagamento:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento-compras) (long)
   * **contaDebito:** id da conta [conta contabil](https://github.com/Varejonline/api/wiki/GET-Contas-Contábeis) de débito(long)
