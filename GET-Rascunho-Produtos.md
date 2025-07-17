@@ -24,7 +24,7 @@
 * **produtoEquivalente:** AAAAA
 * **tags:** AAAAA
 * **codigoNcm:** AAAAA
-* **CodigoCest:** AAAAA
+* **codigoCest:** AAAAA
 * **fci:** AAAAA
 * **origem:** AAAAA
 * **classificacao:** AAAAA
