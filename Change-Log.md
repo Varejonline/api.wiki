@@ -2,6 +2,25 @@ Veja abaixo as últimas alteração da API:
 
 ---
 
+### 📅 17/07/2025
+#### 🌐 [GET, PUT e POST de Produtos](/Varejonline/api/wiki/Endpoints-Produtos)
+- Novas propriedade: controlaLote e controlaValidadeLote.
+
+#### 🌐 [GET Pedidos](/Varejonline/api/wiki/GET-pedidos)
+#### 🌐 [GET Entradas](/Varejonline/api/wiki/GET-entradas)
+#### 🌐 [GET Saídas](/Varejonline/api/wiki/GET-saidas)
+#### 🌐 [GET Devoluções](/Varejonline/api/wiki/GET-devolucoes)
+- Agora é possível ver informações do lote do produto se houver.
+
+#### 🌐 [POST Pedidos](/Varejonline/api/wiki/POST-pedidos)
+#### 🌐 [POST Entradas](/Varejonline/api/wiki/POST-entradas)
+#### 🌐 [POST Entrada movimentação própria](/Varejonline/api/wiki/POST-Entrada-movimentação-própria)
+#### 🌐 [POST Saída movimentação própria](/Varejonline/api/wiki/POST-Saída-movimentação-própria)
+#### 🌐 [POST Transferência](/Varejonline/api/wiki/POST-Transferencia)
+- Agora é possível enviar informações do lote do produto.
+
+---
+
 ### 📅 17/06/2025
 #### 🌐 [Tabela de preço](/Varejonline/api/wiki/Endpoints-Precos)
 - Nova propriedade: tabelaReferenciaDesconto. Agora é possível informar uma tabela de preço diferente da padrão para servir como referência para o desconto de uma tabela promocional.
