@@ -15,18 +15,17 @@
 
 ### Retorno 
 
-
-* **id:** AAAAA
-* **nome:** AAAAA
-* **nomeSimplificado:** AAAAA
-* **codigoReferenciaBase:** AAAAA
-* **produtoBaseSeminovo:** AAAAA
-* **produtoEquivalente:** AAAAA
-* **tags:** AAAAA
-* **codigoNcm:** AAAAA
-* **codigoCest:** AAAAA
-* **fci:** AAAAA
-* **origem:** AAAAA
+* **id:** Id do rascunho
+* **nome:** Nome do produto
+* **nomeSimplificado:** Nome simplificado do produto
+* **codigoReferenciaBase:** Código referência base do produto
+* **produtoBaseSeminovo:** Id do [produto](https://github.com/Varejonline/api/wiki/GET-produtos) seminovo relacionado
+* **produtoEquivalente:** Id do [produto](https://github.com/Varejonline/api/wiki/GET-produtos) equivalente relacionado
+* **tags:** Tags do produto
+* **codigoNcm:** Código NCM do produto
+* **codigoCest:** Código CEST do produto
+* **fci:** número de controle da Ficha de Conteúdo de Importação. (string)
+* **origem:** número de 0 a 7 que representa a [origem](https://github.com/Varejonline/api/wiki/Origens-de-Mercadoria) do produto segundo a receita federal (long)
 * **classificacao:** AAAAA
 * **fabricante:** AAAAA
 * **codigoInterno:** AAAAA
