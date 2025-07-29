@@ -2,6 +2,39 @@ Veja abaixo as últimas alteração da API:
 
 ---
 
+### 📅 29/07/2025 ⚠️ Atualização de Certificado SSL – Ação Necessária
+
+**Data prevista:** **30/07/2025**
+
+## 📢 Informativo
+
+Será realizada a **atualização do certificado SSL** utilizado no domínio da nossa API.
+
+> ⚠️ **IMPORTANTE:** O novo certificado possui uma **cadeia de certificação diferente** da atual.  
+> É necessário que os ambientes consumidores da API atualizem a cadeia para manter a conectividade segura.
+
+## 🔒 Detalhes do Novo Certificado
+
+- **Certificado Intermediário:**  
+>   **GlobalSign GCC R6 AlphaSSL CA 2025**  
+>   🔗 [Clique para acessar](https://support.globalsign.com/ca-certificates/intermediate-certificates/alphassl-intermediate-certificates)
+
+- **Certificado Raiz:**  
+>   **R6 GlobalSign Root Certificate**  
+>   🔗 [Clique para acessar](https://support.globalsign.com/ca-certificates/root-certificates/globalsign-root-certificates)
+
+> - **Algoritmo:** SHA256 • RSA • 2048  
+> - **Validade:** até **21 de maio de 2027**
+
+## ✅ Recomendação
+
+Para garantir compatibilidade e evitar interrupções, recomendamos que:
+
+- A **nova cadeia de certificação seja instalada** nos ambientes consumidores.
+- A cadeia **anterior seja mantida instalada**, ao menos durante o período de transição.
+
+---
+
 ### 📅 17/07/2025
 #### 🌐 [GET, PUT e POST de Rascunho de Produtos](/Varejonline/api/wiki/Endpoints-Rascunho-de-Produtos)
 - Novas rotas para leitura e manutenção de rascunhos de produtos.
