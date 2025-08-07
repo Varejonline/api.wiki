@@ -16,9 +16,9 @@
 ### Retorno 
 
 * **id:** Id do rascunho
-* **nome:** Nome do produto
+* **descricao:** Descrição do produto
 * **nomeSimplificado:** Nome simplificado do produto
-* **codigoReferenciaBase:** Código referência base do produto
+* **codigoSistema:** Código sistema do produto
 * **produtoBaseSeminovo:** Id do [produto](https://github.com/Varejonline/api/wiki/GET-produtos) seminovo relacionado
 * **produtoEquivalente:** Id do [produto](https://github.com/Varejonline/api/wiki/GET-produtos) equivalente relacionado
 * **tags:** Tags do produto
@@ -43,9 +43,9 @@
   * **periodoValidadeTipo:** tipo do periodo de validade (DIAS, MESES, ANOS) (string)
   * **periodoValidadeValor:** tempo do periodo de validade (numerico)
   * **formatoValePresente:** formato do vale presente (FISICO, DIGITAL, AMBOS) (string)
-* **codigoBarrasPrincipal:** código de barras do produto (string)
+* **codigoBarras:** código de barras do produto (string)
 * **codigosBarraAdicionais:** lista de códigos de barras adicionais do produto (Lista de string)
-* **unidadePrincipal:** sigla da unidade do produto (string)
+* **unidade:** sigla da unidade do produto (string)
 * **unidadeExportacao:** sigla da unidade de exportação do produto (string)
 * **status:** Status do rascunho (INCOMPLETO ou COMPLETO) (string)
 * **fichasTecnicas:** Dados dos itens que compõem a ficha técnica do produto
@@ -57,7 +57,7 @@
     * **codigoSistema:** Código sistema do produto (string)
   * **quantidade:** Quantidade de peças do item na ficha técnica (decimal)
   * **precoVenda:** Preço de venda (decimal)
-* **dadosEntidades:** Lista de Configurações por Entidade do Produto _(opcional)_
+* **dadosPorEntidade:** Lista de Configurações por Entidade do Produto _(opcional)_
   * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long) _(obrigatório)_
   * **estoqueMinimo:** Estoque mínimo referencial do produto na entidade (decimal) _(obrigatório)_
   * **estoqueMaximo:** Estoque máximo referencial do produto na entidade (decimal) _(obrigatório)_
@@ -71,9 +71,9 @@
   * **codigo:** código do valor do atributo (string) _(opcional)_
 * **rascunhoBase:** Dados do produto pai do SKU que será criado. _(Obrigatório para itens de grade)_
   * **id:** id do produto pai (Long) _(opcional se codigoSistema for informado)_
-  * **codigoReferenciaBase:** Código referencia base do racsunho pai (string)_(opcional se id for informado)_
+  * **codigoSistema:** Código referencia base do racsunho pai (string)_(opcional se id for informado)_
   * **nome:** Nome do produto pai (string) _(obrigatório)_
-* **calculoFiscalCreditoPresumido:** PERCENTUAL_FIXO ou CARGA_TRIBUTARIA_EFETIVA (string)
+* **modalidadeCalculoFiscalCreditoPresumido:** PERCENTUAL_FIXO ou CARGA_TRIBUTARIA_EFETIVA (string)
 * **categorias:** Lista com os dados das categorias que definem a estrutura mercadológica do produto.
   * **id:** Id da Categoria (long)
   * **nome:** Nome da Categoria (string)
@@ -88,12 +88,12 @@
 * **estoqueMaximo:** Quantidade referencial máxima de estoque do produto (decimal)
 * **estoqueMinimo:** Quantidade referencial mínima de estoque do produto (decimal)
 * **metodoControle:** método de controle de estoque do produto, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (string)
-* **precoPadrao:** Preço do Produto na tabela Padrão (decimal)
-* **precoCusto:** Preço de custo do Produto (decimal)
-* **porcentagemComissao:** Comissão percentual recebida pelo [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) na venda do produto (decimal)
+* **preco:** Preço do Produto na tabela Padrão (decimal)
+* **custoReferencial:** Preço de custo do Produto (decimal)
+* **comissao:** Comissão percentual recebida pelo [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) na venda do produto (decimal)
 * **custoUnitarioRoyalties:** custo unitário em royalties do produto (decimal)
 * **porcentagemRoyalties:** percentual de royalties do produto (decimal)
-* **decidirPrecoNaVenda:** indica se o preço deve ser informado no ato da venda (boolean)
+* **precoVariavel:** indica se o preço deve ser informado no ato da venda (boolean)
 * **margemMinima:** margem mínima do produto (decimal)
 * **descontoMaximo:** Porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal)
 * **urlsFotosProduto:** Lista com os endereços (https) das imagens associadas a mercadoria (Array String)
@@ -112,9 +112,9 @@
     "origem": "3",
     "status": "Completo",
     "amostraGratis": false,
-    "nome": "CAMISETA POLO",
+    "descricao": "CAMISETA POLO",
     "controlaLote": false,
-    "decidirPrecoNaVenda": false,
+    "precoVariavel": false,
     "categorias": [
       {
         "nome": "TESTE",
@@ -154,13 +154,13 @@
     "codigosBarraAdicionais": [],
     "metodoControle": "ESTOCAVEL",
     "valorAtributos": [],
-    "codigoReferenciaBase": "6555A.56F",
+    "codigoSistema": "6555A.56F",
     "urlsFotosProduto": [],
-    "unidadePrincipal": "UN",
-    "precoCusto": 10,
-    "precoPadrao": 25,
+    "unidade": "UN",
+    "custoReferencial": 10,
+    "preco": 25,
     "fornecedores": [],
-    "calculoFiscalCreditoPresumido": "CARGA_TRIBUTARIA_EFETIVA",
+    "modalidadeCalculoFiscalCreditoPresumido": "CARGA_TRIBUTARIA_EFETIVA",
     "encomenda": false,
     "fci": "B01F70AF10BF4B1F848C65FF57F616FE",
     "margemMinima": 2.5,
@@ -169,9 +169,9 @@
     "codigoNcm": "7117.90.00",
     "controlaValidadeLote": false,
     "definirPrecoVendaPelaFichaTecnica": false,
-    "porcentagemComissao": 0,
+    "comissao": 0,
     "disponivelEcommerce": true,
-    "dadosEntidades": [],
+    "dadosPorEntidade": [],
     "disponivelMarketplace": true
   }
 ]
