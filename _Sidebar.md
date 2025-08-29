@@ -76,6 +76,7 @@ Fiscal
  * [GET Notas serviço](/Varejonline/api/wiki/GET-notas-servico)
  * [GET Reducoes-z](/Varejonline/api/wiki/GET-reducoes-z)
  * [Notas fiscais devolução](/Varejonline/api/wiki/Endpoints-nota‐fiscal‐devolucao)
+ * [GET Regras Fiscais](/Varejonline/api/wiki/GET-Regras-Fiscais)
 
 Contábil
 
