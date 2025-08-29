@@ -29,12 +29,12 @@
 * **codigoCreditoPresumido:** Código crédito presumido (String)
 * **percentualCreditoPresumido:** Percentual de crédito presumido (Decimal)
 * **modalidadeCalculoFiscal:** Modalidade de cálculo (ENUM) (PERCENTUAL_FIXO ou CARGA_TRIBUTARIA_EFETIVA)
-* **produtos:** Produtos vinculados a regra (objeto)
-  * **id:** ID do [produto](https://github.com/Varejonline/api/wiki/GET-produtos) (Long[])
-  * **codigoSistema:** Código sistema (String)
-  * **codigoInterno:** Código interno (String)
-  * **codigoBarras:** Código barras (String)
-  * **descricao:** tempo do periodo de validade (String)
+* **produtos:** Produtos vinculados a regra (Objeto[])
+  * **id:** ID do [produto](https://github.com/Varejonline/api/wiki/GET-produtos) (Long)
+  * **codigoSistema:** Código sistema do produto (String)
+  * **codigoInterno:** Código interno do produto (String)
+  * **codigoBarras:** Código barras do produto (String)
+  * **descricao:** Descrição do produto (String)
 
 ### Exemplo
 
