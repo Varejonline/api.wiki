@@ -5,7 +5,7 @@ Existem duas formas de obter um **token de autenticação** para consumir os End
 ---
 
 #### 1. Token direto via Suporte Varejonline
-1. Solicite ao Suporte Varejonline a geração de um token de acesso.  
+1. Solicite ao Suporte Varejonline a geração de um token de acesso (O contato está ao fim da página).  
 2. Utilize este token diretamente em suas chamadas à API.  
 
 **Características:**  
