@@ -2,6 +2,10 @@ Veja abaixo as últimas alteração da API:
 
 ---
 
+### 📅 30/09/2025
+#### 🌐 [PUT e POST de Webhook](/Varejonline/api/wiki/Entenda-o-Webhook)
+- Adição de Webhook para Saida e para Entrada.
+
 ### 📅 29/07/2025 ⚠️ Atualização de Certificado SSL – Ação Necessária
 
 **Data prevista:** **30/07/2025**
