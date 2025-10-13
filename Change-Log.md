@@ -2,6 +2,10 @@ Veja abaixo as últimas alteração da API:
 
 ---
 
+### 📅 07/10/2025
+#### 🌐 [GET Saídas](/Varejonline/api/wiki/GET-saidas)
+- Retornar lista de notas fiscais vinculadas à saida.
+
 ### 📅 30/09/2025
 #### 🌐 [PUT e POST de Webhook](/Varejonline/api/wiki/Entenda-o-Webhook)
 - Adição de Webhook para Saida e para Entrada.
