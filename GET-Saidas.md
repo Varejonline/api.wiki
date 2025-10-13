@@ -19,7 +19,7 @@
 * **id:** identificador da saída (long)
 * **dataAlteracao:** data em que a saída foi efetuada, no formato dd-mm-aaaa hh:mi:ss (string)
 * **cancelado:** indicador se a saida esta cancelada sim ou não (booleano)
-* **notasFiscais:**  lista de notas fiscais do pedido, cada uma contendo:
+* **notasFiscais:**  lista de notas fiscais da saida, cada uma contendo:
   * **status:** [status](https://github.com/Varejonline/api/wiki/Status-Documentos-Fiscais) da nota fiscal (string).
   * **idNotaFiscal:** id da [nota fiscal](https://github.com/Varejonline/api/wiki/GET-notas-mercadoria) (long)
   * **tipoNotaFiscal:** tipo da nota fiscal (string)
