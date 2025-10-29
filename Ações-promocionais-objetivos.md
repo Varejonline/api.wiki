@@ -1,12 +1,14 @@
 
 <table>
-<tr><th>Objetivo da ação promocional</th></tr>
-<tr><td>EXPERIMENTACAO_NOVO_PRODUTO_SERVICO</td></tr>
-<tr><td>ELEVAR_VENDAS_CURTO_PRAZO</td></tr>
-<tr><td>BAIXAR_EXCESSO_ESTOQUE</td></tr>
-<tr><td>LIQUIDAR_ESTOQUE_OBSOLETO</td></tr>
-<tr><td>ENFATIZAR_INOVACOES_NOVIDADES</td></tr>
-<tr><td>ESTIMULAR_NOVOS_CANAIS_VENDA</td></tr>
-<tr><td>ESTIMULAR_CONVENIOS_TERCEIROS</td></tr>
-
+<tr><th>DINHEIRO</th></tr>
+<tr><th>CHEQUE</th></tr>
+<tr><th>CREDIARIO</th></tr>
+<tr><th>CARTAO_DEBITO</th></tr>
+<tr><th>CARTAO_CREDITO</th></tr>
+<tr><th>CARTAO_OUTROS</th></tr>
+<tr><th>TEF</th></tr>
+<tr><th>VOUCHER</th></tr>
+<tr><th>VALE_TROCA</th></tr>
+<tr><th>CARTAO_PRESENTE</th></tr>
+<tr><th>PIX</th></tr>
 </table>
