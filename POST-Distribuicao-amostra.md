@@ -8,8 +8,6 @@ Envie um JSON no corpo da requisição, contendo:
 * **id:** identificador da distribuição (Long)  
 * **entidades:** informações das entidades (objeto complexo)  
   * **id:** identificador da entidade (Long)  
-  * **nome:** nome da entidade (String)  
-  * **documento:** número do documento da entidade (String)  
 * **descricao:** descrição da distribuição (String)  
 * **objetivo:** [objetivo comercial](https://github.com/Varejonline/api/wiki/GET-Objetivo-comercial) (objeto complexo) 
   * **id:** identificador do objetivo (Long)  
@@ -40,6 +38,31 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 
 ```javascript
 {
-    "nome": "Renovação de estoque"
+    "descricao": "Abaixar estoque",
+    "entidades": [
+        {
+            "id": 3,
+        },
+        {
+            "id": 9,
+        }
+    ],
+    "dadosProdutos": [
+        {
+            "produto": {
+                "id": 269
+            },
+            "unicaPorCliente": false,
+            "limitarQuantidade": true,
+            "quantidadeDistribuir": 5
+        }
+    ],
+    "objetivo": {
+        "id": 1
+    },
+    "observacao": "TESTE",
+    "considerarTodoEstoque": false,
+    "unicaPorCliente": false,
+    "vigenciaPermanente": true
 }
 ```
