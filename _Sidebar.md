@@ -28,6 +28,7 @@ Comercial
  * [GET comissao](/Varejonline/api/wiki/GET-comissao)
  * [Vouchers](/Varejonline/api/wiki/Endpoints-Vouchers)
  * [Representantes](/Varejonline/api/wiki/Endpoints-Representantes)
+ * [Amostras](/Varejonline/api/wiki/Endpoints-amostras)
 
 Compras
 
