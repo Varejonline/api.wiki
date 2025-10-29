@@ -11,7 +11,7 @@
 * **apenasVigenciaPermanente:** apenas distribuições com vigência permanente (boolean)
 * **somenteAtivos:** apenas distribuições que estão ativas (boolean)
 * **observacao:** observação da distribuição (string)
-* **idObjetivo:** id do objetivo comercial (Long)
+* **idObjetivo:** id do [objetivo comercial](https://github.com/Varejonline/api/wiki/GET-Objetivo-comercials) (Long)
 
 
 ### Retorno 
