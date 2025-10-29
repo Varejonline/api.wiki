@@ -55,6 +55,7 @@ Envie um JSON no corpo da requisição, contendo:
     * **categoriasProduto:** Lista de ids de [categorias](https://github.com/Varejonline/api/wiki/GET-categorias-produto) (List(Long)) _(obrigatório)_
     * **quantidade:** (decimal) _(obrigatório)_
   * **premios:** Lista de [prêmios](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-pr%C3%AAmio) _(obrigatório)_
+* **restringirFormasPagamento:** [formas de pagamento](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-formas-pagamento). Separados por vírgula (List String)
 
 ### Exemplo 1
 
