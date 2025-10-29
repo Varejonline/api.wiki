@@ -11,7 +11,7 @@
 * **apenasVigenciaPermanente:** apenas distribuições com vigência permanente (boolean)
 * **somenteAtivos:** apenas distribuições que estão ativas (boolean)
 * **observacao:** observação da distribuição (string)
-* **idObjetivo:** id do [objetivo comercial](https://github.com/Varejonline/api/wiki/GET-Objetivo-comercials) (Long)
+* **idObjetivo:** id do [objetivo comercial](https://github.com/Varejonline/api/wiki/GET-Objetivo-comercial) (Long)
 
 
 ### Retorno 
@@ -22,7 +22,7 @@
   * **nome:** nome da entidade (String)  
   * **documento:** número do documento da entidade (String)  
 * **descricao:** descrição da distribuição (String)  
-* **objetivo:** [objetivo comercial](https://github.com/Varejonline/api/wiki/GET-Objetivo-comercials) (objeto complexo)  
+* **objetivo:** [objetivo comercial](https://github.com/Varejonline/api/wiki/GET-Objetivo-comercial) (objeto complexo)  
   * **id:** identificador do objetivo (Long)  
   * **nome:** nome do objetivo (String)  
 * **vigenciaPermanente:** indica se a vigência é permanente (Boolean)  
