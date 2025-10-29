@@ -16,8 +16,6 @@
 
 ### Retorno 
 
-## Estrutura da Distribuição
-
 * **id:** identificador da distribuição (Long)  
 * **entidades:** informações das entidades (objeto complexo)  
   * **id:** identificador da entidade (Long)  
