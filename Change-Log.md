@@ -3,6 +3,15 @@ Veja abaixo as últimas alteração da API:
 ---
 
 ### 📅 28/10/2025
+#### 🌐 [GET Objetivo comercial](/Varejonline/api/wiki/GET-Objetivo-comercial)
+#### 🌐 [GET Objetivo comercial](/Varejonline/api/wiki/PUT-Objetivo-comercial)
+#### 🌐 [GET Objetivo comercial](/Varejonline/api/wiki/POST-Objetivo-comercial)
+#### 🌐 [GET Distribuição amostra](/Varejonline/api/wiki/GET-Distribuicao-amostra)
+#### 🌐 [GET Distribuição amostra](/Varejonline/api/wiki/POST-Distribuicao-amostra)
+#### 🌐 [GET Distribuição amostra](/Varejonline/api/wiki/PUT-Distribuicao-amostra)
+#### 🌐 [GET Relatório amostra](/Varejonline/api/wiki/GET-Relatorio-amostra)
+- Criadas novas apis para controle de amostra
+
 #### 🌐 [GET Acoes promocionais](/Varejonline/api/wiki/GET-Acoes-promocionais)
 #### 🌐 [POST Acoes promocionais](/Varejonline/api/wiki/POST-Acoes-promocionais)
 - Permitir ler e escrever restrições de ação promocional por foram de pagamento
