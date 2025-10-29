@@ -22,7 +22,7 @@
   * **nome:** nome da entidade (String)  
   * **documento:** número do documento da entidade (String)  
 * **descricao:** descrição da distribuição (String)  
-* **objetivo:** objetivo comercial (objeto complexo)  
+* **objetivo:** [objetivo comercial](https://github.com/Varejonline/api/wiki/GET-Objetivo-comercials) (objeto complexo)  
   * **id:** identificador do objetivo (Long)  
   * **nome:** nome do objetivo (String)  
 * **vigenciaPermanente:** indica se a vigência é permanente (Boolean)  
