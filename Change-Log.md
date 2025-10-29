@@ -2,6 +2,11 @@ Veja abaixo as últimas alteração da API:
 
 ---
 
+### 📅 28/10/2025
+#### 🌐 [GET Saídas](/Varejonline/api/wiki/GET-Acoes-promocionais)
+#### 🌐 [GET Saídas](/Varejonline/api/wiki/POST-Acoes-promocionais)
+- Permitir ler e escrever restrições de ação promocional por foram de pagamento
+
 ### 📅 07/10/2025
 #### 🌐 [GET Saídas](/Varejonline/api/wiki/GET-saidas)
 - Retornar lista de notas fiscais vinculadas à saida.
