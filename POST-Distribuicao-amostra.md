@@ -10,7 +10,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **id:** identificador da entidade (long)  
 * **descricao:** descrição da distribuição (string)  
 * **objetivo:** [objetivo comercial](https://github.com/Varejonline/api/wiki/GET-Objetivo-comercial) (objeto complexo) 
-  * **id:** identificador do objetivo (Long)  
+  * **id:** identificador do objetivo (long)  
   * **nome:** nome do objetivo (string)  
 * **vigenciaPermanente:** indica se a vigência é permanente (boolean)  
 * **vigenciaInicial:** data de vigência inicial (string)  
