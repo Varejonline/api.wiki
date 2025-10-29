@@ -36,7 +36,7 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 
 ### Exemplo
 
-> POST https://integrador.varejonline.com.br/apps/api/objetivo-comercial
+> POST https://integrador.varejonline.com.br/apps/api/distribuicao-amostra
 
 ```javascript
 {
