@@ -26,7 +26,7 @@ Envie um JSON no corpo da requisição, contendo:
        * **codigoInterno:** código interno do produto. (string)
        * **codigoBarras:** código de barras do produto. (string)
   * **limitarQuantidade:** indica se a quantidade será limitada (boolean)  
-  * **quantidadeDistribuir:** se for limitada, quantidade que será distribuída (Number)  
+  * **quantidadeDistribuir:** se for limitada, quantidade que será distribuída (number)  
   * **unicaPorCliente:** indica se será única por cliente (boolean)
 
 
