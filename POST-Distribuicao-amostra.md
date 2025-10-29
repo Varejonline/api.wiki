@@ -1,0 +1,45 @@
+### URLs
+
+> POST https://integrador.varejonline.com.br/apps/api/distribuicao-amostra
+
+### Parâmetros
+Envie um JSON no corpo da requisição, contendo:
+
+* **id:** identificador da distribuição (Long)  
+* **entidades:** informações das entidades (objeto complexo)  
+  * **id:** identificador da entidade (Long)  
+  * **nome:** nome da entidade (String)  
+  * **documento:** número do documento da entidade (String)  
+* **descricao:** descrição da distribuição (String)  
+* **objetivo:** [objetivo comercial](https://github.com/Varejonline/api/wiki/GET-Objetivo-comercial) (objeto complexo) 
+  * **id:** identificador do objetivo (Long)  
+  * **nome:** nome do objetivo (String)  
+* **vigenciaPermanente:** indica se a vigência é permanente (Boolean)  
+* **vigenciaInicial:** data de vigência inicial (String)  
+* **vigenciaFinal:** data de vigência final (String)  
+* **observacao:** observação da distribuição (String)  
+* **considerarTodoEstoque:** indica se será considerado todo o estoque (Boolean)  
+* **unicaPorCliente:** caso considere todo o estoque, indica se será única por cliente (Boolean)  
+* **ativo:** indica se a distribuição está ativa (Boolean)  
+* **dadosProdutos:** informações dos produtos (objeto complexo)  
+  * **limitarQuantidade:** indica se a quantidade será limitada (Boolean)  
+  * **quantidadeDistribuir:** se for limitada, quantidade que será distribuída (Number)  
+  * **unicaPorCliente:** indica se será única por cliente (Boolean)
+
+
+### Retorno
+
+Retorna um Json com informações do resultado da operação realizada, contendo:
+ * **idRecurso:** id do produto gerado.
+ * **codigoMensagem:** Código de identificação da operação realizada. [veja a lista de Códigos](https://github.com/Varejonline/api/wiki/Retorno-API)
+ * **mensagem:** Mensagem da operação realizada
+
+### Exemplo
+
+> POST https://integrador.varejonline.com.br/apps/api/objetivo-comercial
+
+```javascript
+{
+    "nome": "Renovação de estoque"
+}
+```
