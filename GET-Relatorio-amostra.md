@@ -6,11 +6,11 @@
 
 * **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
-* **entidadesIds:** lista com os IDs das entidades da saída (Number)  
-* **amostraId:** identificador do produto (Number)  
-* **distribuicaoId:** identificador da distribuição (Number)  
-* **desde:** data de início da saída (String)  
-* **ate:** data de fim da saída (String)  
+* **entidadesIds:** lista com os IDs das [entidades](https://github.com/Varejonline/api/wiki/GET-entidades) da saída (long, separado por virgula)  
+* **amostraId:** id do [produto](https://github.com/Varejonline/api/wiki/GET-produtos) (long)  
+* **distribuicaoId:** id da [distribuição](https://github.com/Varejonline/api/wiki/GET-Distribuicao-amostra) (long)  
+* **desde:** data de início da saída (long)  
+* **ate:** data de fim da saída (long)  
 
 
 ### Retorno 
