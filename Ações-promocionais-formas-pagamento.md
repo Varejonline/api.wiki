@@ -1,14 +1,15 @@
 
 <table>
-<tr><th>DINHEIRO</th></tr>
-<tr><th>CHEQUE</th></tr>
-<tr><th>CREDIARIO</th></tr>
-<tr><th>CARTAO_DEBITO</th></tr>
-<tr><th>CARTAO_CREDITO</th></tr>
-<tr><th>CARTAO_OUTROS</th></tr>
-<tr><th>TEF</th></tr>
-<tr><th>VOUCHER</th></tr>
-<tr><th>VALE_TROCA</th></tr>
-<tr><th>CARTAO_PRESENTE</th></tr>
-<tr><th>PIX</th></tr>
+<tr><th>Formas de pagamento da ação promocional</th></tr>
+<tr><td>DINHEIRO</td></tr>
+<tr><td>CHEQUE</td></tr>
+<tr><td>CREDIARIO</td></tr>
+<tr><td>CARTAO_DEBITO</td></tr>
+<tr><td>CARTAO_CREDITO</td></tr>
+<tr><td>CARTAO_OUTROS</td></tr>
+<tr><td>TEF</td></tr>
+<tr><td>VOUCHER</td></tr>
+<tr><td>VALE_TROCA</td></tr>
+<tr><td>CARTAO_PRESENTE</td></tr>
+<tr><td>PIX</td></tr>
 </table>
