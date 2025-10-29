@@ -19,6 +19,7 @@ GET Acoes promocionais
 * **ativa:** true: ativas, false: inativas, null: todas (Boolean)
 * **excluida:** true: excluídas, false: não excluídas, null: todas  (Boolean)
 * **modalidades:** QUANTIDADE, VALOR ou COMBINACAO. Separados por vírgula (List String)
+* **restringirFormasPagamento:** [formas de pagamento](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-formas-pagamento). Separados por vírgula (List String)
 * **objetivos:** [objetivos](https://github.com/Varejonline/api/wiki/A%C3%A7%C3%B5es-promocionais-objetivos). Separados por vírgula (List String)
 
 
@@ -43,6 +44,7 @@ Neste exemplo, a ação tem como alvo combinações de categorias de produtos, c
     "dataCriacao": "26-09-2023 09:39:01",
     "localizador": "exemplo localizador",
     "objetivo": "BAIXAR_EXCESSO_ESTOQUE",
+    "restringirFormasPagamento": ['DINHEIRO'],
     "entidades": [
         {
             "id": 3,
