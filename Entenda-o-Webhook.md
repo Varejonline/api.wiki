@@ -159,7 +159,7 @@ Retorna um JSON com informações sobre o resultado da operação realizada, con
 
 ### PUT
 
-URL: https://integrador.varejonline.com.br/apps/api/webhook/:id
+URL: https://integrador.varejonline.com.br/apps/api/webhook
 
 Content-Type = application/json
 
