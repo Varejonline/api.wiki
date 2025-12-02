@@ -97,7 +97,7 @@
       * **cstRegular:** [CST Regular](https://github.com/Varejonline/api/wiki/CST-reforma-tributaria) do IBS/CBS (string)
       * **codigoCstRegular:** Código de classificação tributária regular do IBS/CBS (string)
       * **percentualReducaoAliquota:** Percentual de redução de alíquota (decimal)
-      * **valorTotalItem :** Valor total do item (decimal)
+      * **valorTotalItem:** Valor total do item (decimal)
       * **cbs:** Dados do CBS (objeto complexo)
          * **aliquotaCbs:** Alíquota do CBS (decimal)
          * **aliquotaEfetivaCbs:** Alíquota efetiva do CBS (decimal)
