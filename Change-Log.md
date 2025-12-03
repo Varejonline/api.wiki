@@ -3,7 +3,7 @@ Veja abaixo as últimas alteração da API:
 ---
 
 ### 📅 03/12/2025
-#### 🌐 [GET Notas](/Varejonline/api/wiki/GET-notas-mercadoria)
+#### 🌐 [GET Notas Mercadorias](/Varejonline/api/wiki/GET-notas-mercadoria)
 - Permitir ler os novos impostos de reforma tributária (IBS/CBS).
 
 ### 📅 28/10/2025
