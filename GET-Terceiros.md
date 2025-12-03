@@ -73,6 +73,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
 * **autorizaReceberEmail:** Opt-in do terceiro autorizando ou não a comunicação por email (boolean)
 * **autorizaReceberSms:** Opt-in do terceiro autorizando ou não a comunicação por sms (boolean)
 * **autorizaReceberWhatsapp:** Opt-in do terceiro autorizando ou não a comunicação por whatsapp (boolean)
+* **participaProgramaFidelidade:** Indica se o terceiro participa do programa de fidelidade (boolean)
 * **limiteCredito:** Define os valores de limite de crédito para o terceiro (objeto complexo).
   * **valorTotal:** limite de crédito total (long)
   * **valorMensal:** limite de crédito mensal (long)
