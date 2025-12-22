@@ -33,6 +33,8 @@ Envie um JSON no corpo da requisição, contendo:
 * **controlaLote:** Define se o produto irá controlar lotes (boolean) _(opcional)_
 * **controlaValidadeLote:** Define se o produto irá controlar a validade dos lotes (boolean) _(opcional)_
 * **amostraGratis:** Define se o produto vai ser amostra gratis (boolean) _(opcional)_
+* **produtoUsado:** produtoUsado: Indicador de produto usado (boolean)
+
 * **especificacao:** texto contendo uma especificação para o produto (string) _(opcional)_
 * **codigoBarras:** código de barras do produto (string) _(opcional)_
 * **codigosBarraAdicionais:** lista de códigos de barras adicionais do produto (Lista de string) _(opcional)_
