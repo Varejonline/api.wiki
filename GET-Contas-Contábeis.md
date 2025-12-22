@@ -1,3 +1,6 @@
+**DEPRECATED**
+Utilizar V2: [link](https://github.com/Varejonline/api/wiki/GET-Contas-Cont%C3%A1beis-V2)
+
 Endpoint para coleta de contas contábeis.
 
 ### URLs
