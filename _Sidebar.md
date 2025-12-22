@@ -83,7 +83,7 @@ Contábil
 
  * [GET lancamentos](https://github.com/Varejonline/api/wiki/GET-Lançamentos-Contábeis)
  * [POST lancamentos](https://github.com/Varejonline/api/wiki/POST-Lançamentos-Contábeis)
- * [GET contas](https://github.com/Varejonline/api/wiki/GET-Contas-Contábeis)
+ * [GET contas](https://github.com/Varejonline/api/wiki/GET-Contas-Contábeis-V2)
 
 Operacional
 
