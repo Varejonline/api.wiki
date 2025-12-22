@@ -18,10 +18,13 @@ Endpoint para coleta de contas contábeis.
 * **id**: id da conta contábil (long)
 * **nome:** nome da conta contábil (string)
 * **classificador:** classificador completo da conta (string)
-* **acesso:** número de acesso da conta contábil (string)
+* **contaAcesso:** número de acesso da conta contábil (string)
 * **natureza:** natureza da conta contábil (string "CREDITO" ou "DEBITO")
 * **tipoConta:** ANALITICA, SINTETICA, SUBCONTA (string)
-* **contaAcessoExterna:** número de acesso da conta externa (string)
+* **funcaoFinanceiraNome:** ANALITICA, SINTETICA, SUBCONTA (string)
+* **rateioObrigatorio:** ANALITICA, SINTETICA, SUBCONTA (string)
+* **classificacao:** ANALITICA, SINTETICA, SUBCONTA (string)
+* **permiteSubConta:** ANALITICA, SINTETICA, SUBCONTA (string)
 
 ### Exemplo
 
