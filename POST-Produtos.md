@@ -22,6 +22,7 @@ Envie um JSON no corpo da requisição, contendo:
       disponivelEcommerce, amostraGratis e disponivelMarketplace não podem ser informados para produtos de grade. 
       Tais valores serão provenientes do produto base.
 
+* **produtoUsado:** Indicador de produto usado (boolean) _(opcional)_
 * **codigoNcm:** código do NCM( Nomenclatura Comum Mercosul) que identifica a natureza do produto (string com/sem formatação) _(obrigatório)_
 * **produtoEquivalente:** Id do produto que será vinculado como equivalente ao produto criado (long) _(opcional)_
 * **produtoBaseSeminovo:** Id do produto original que será vinculado ao produto criado (long) _(opcional)_
