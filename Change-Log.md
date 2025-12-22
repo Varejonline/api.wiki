@@ -2,6 +2,10 @@ Veja abaixo as últimas alteração da API:
 
 ---
 
+### 📅 16/12/2025
+#### 🌐 [GET Contas Contabeis V2](/Varejonline/api/wiki/GET-Contas-Contábeis-V2)
+- Api para obtenção de contas contábeis.
+
 ### 📅 03/12/2025
 #### 🌐 [GET Notas Mercadorias](/Varejonline/api/wiki/GET-notas-mercadoria)
 - Permitir ler os novos impostos de reforma tributária (IBS/CBS).
