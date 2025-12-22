@@ -34,7 +34,7 @@ Endpoint para coleta de contas contábeis.
 
 ### Exemplo
 
-> GET https://integrador.varejonline.com.br/apps/api/v2/conta-contabil/13802
+> GET https://integrador.varejonline.com.br/apps/api/v2/conta-contabil/337
 
 ```javascript
 {
