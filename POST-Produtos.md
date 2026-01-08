@@ -17,6 +17,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **disponivelMarketplace:** Define se o produto pode ser disponibilizado no marketplace (boolean) _(opcional)_
 * **controlaLote:** Define se o produto irá controlar lotes (boolean) _(opcional)_
 * **controlaValidadeLote:** Define se o produto irá controlar a validade dos lotes (boolean) _(opcional)_
+* **produtoUsado:** Define se o produto é usado (boolean)
 * **amostraGratis:** Define se o produto vai ser uma amostra gratis (boolean) _(opcional)_
 
       disponivelEcommerce, amostraGratis e disponivelMarketplace não podem ser informados para produtos de grade. 
