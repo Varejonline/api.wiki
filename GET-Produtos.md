@@ -95,6 +95,7 @@
 * **disponivelEcommerce:** Define se o produto pode ser disponibilizado no ecommerce (boolean)
 * **disponivelMarketplace:** Define se o produto pode ser disponibilizado no marketplace (boolean)
 * **controlaLote:** Define se o produto irá controlar lotes (boolean)
+* **produtoUsado:** Define se o produto é usado (boolean)
 * **controlaValidadeLote:** Define se o produto irá controlar a validade dos lotes (boolean)
 * **custoUnitarioRoyalties:** custo unitário em royalties do produto (decimal)
 * **precoVariavel:** Define se o preço de venda do produto é definido somente no momento da venda (boolean)
