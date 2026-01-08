@@ -1,6 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
 ---
+### 📅 07/01/2026
+#### 🌐 [Endpoints Produtos](/Varejonline/api/wiki/Endpoints-Produtos)
+- Adição de campo para definição de produto usado
 
 ### 📅 16/12/2025
 #### 🌐 [GET Contas Contabeis V2](/Varejonline/api/wiki/GET-Contas-Contábeis-V2)
