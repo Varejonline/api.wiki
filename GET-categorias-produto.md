@@ -22,6 +22,8 @@
 * **origem:** número de 0 a 7 que representa a origem do produto segundo a receita federal (Long) [veja a lista de Origens] (Origens)
 * **unidade:** sigla da unidade de venda sugerida aos produtos associados com a categoria (String)
 * **metodoControle:** método de controle de estoque do produto, podendo assumir um dos seguintes valores: ESTOCAVEL, LOTE, SERIE, NAO_ESTOCAVEL (String)
+* **codigoInterno:** código interno da categoria de produto na empresa (string)
+* **codigoSistema:** código do sistema gerado para a categoria de produto (string)
 * **classificacao:** classificacao da categoria a ser sugerida a seus produtos, que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (String)
 * **nivel:** número no nível da categoria de produto (Long)
 
