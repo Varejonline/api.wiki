@@ -1,6 +1,14 @@
 Veja abaixo as últimas alteração da API:
 
 ---
+### 📅 09/01/2026
+#### 🌐 [GET Categorias Produtos](/Varejonline/api/wiki/GET-categorias-produto)
+- Permitir ler código interno e código sistema.
+
+#### 🌐 [POST Categorias Produtos](/Varejonline/api/wiki/POST-categorias-produto)
+#### 🌐 [PUT Categorias Produtos](/Varejonline/api/wiki/PUT-categorias-produto)
+- Permitir escrever e editar código interno.
+
 ### 📅 07/01/2026
 #### 🌐 [Endpoints Produtos](/Varejonline/api/wiki/Endpoints-Produtos)
 - Adição de campo para definição de produto usado
