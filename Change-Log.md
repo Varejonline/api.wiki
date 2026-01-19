@@ -1,6 +1,10 @@
 Veja abaixo as últimas alteração da API:
 
 ---
+### 📅 19/01/2026
+#### 🌐 [GET planos pagamento](/Varejonline/api/wiki/GET-planos-pagamento)
+- Adição de novos campos para dados referentes a datas de cortes e tipos de vencimentos.
+
 ### 📅 09/01/2026
 #### 🌐 [GET Categorias Produtos](/Varejonline/api/wiki/GET-categorias-produto)
 - Permitir ler código interno e código sistema.
