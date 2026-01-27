@@ -16,6 +16,7 @@ Endpoint para coleta de lançamentos contábeis.
 ### Retorno
 
 * **id**: id do lançamento contábil (long)
+* **idControle**: identificador de controle do lancamento (long)
 * **data:** data base da operação contábil (string format dd-mm-aaaa)
 * **valor:** valor do lançamento contábil (decimal)
 * **sequencia:** número sequencial do lançamento dentro da operação contábil (long)
