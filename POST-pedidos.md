@@ -226,12 +226,11 @@ Requisição inválida:
             ],
             "dataEntrega": "30-06-2020",
             "operacao": 1093,
-            "reservarEstoque": true
-        },
-      "epcs": [
+            "reservarEstoque": true,
+            "epcs": [
                 "VO0000000000000000000405"
               ],
-      "lotes": [
+            "lotes": [
                 {
                 "codigo": "FFG-65",
                 "quantidade": 3
