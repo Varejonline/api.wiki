@@ -235,7 +235,7 @@ Requisição inválida:
                 "codigo": "FFG-65",
                 "quantidade": 3
                 }
-              ],
+              ]
    },
    {
             "produto": {
