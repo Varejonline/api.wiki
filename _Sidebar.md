@@ -106,7 +106,7 @@ Operacional
  * [GET planos-pagamento](/Varejonline/api/wiki/GET-planos-pagamento)
  * [GET atendimentos](/Varejonline/api/wiki/GET-Atendimentos)
  * [GET saidas](/Varejonline/api/wiki/GET-saidas)
- * [POST entrada movimentação própria](/Varejonline/api/wiki/Entrada-movimentação-própria)
+ * [POST entrada movimentação própria](/Varejonline/api/wiki/POST-Entrada-movimenta%C3%A7%C3%A3o-pr%C3%B3pria)
  * [POST saída movimentação própria](/Varejonline/api/wiki/Saída-movimentação-própria)
  * [POST transferencia](/Varejonline/api/wiki/POST-Transferencia)
  * [GET atributos de produto](/Varejonline/api/wiki/GET-atributos-de-produtos)
