@@ -60,6 +60,7 @@ Envie um JSON no corpo da requisição, contendo:
     * **dataFabricacao:** data de fabricação do lote (string dd/mm/yyyy hh:mm:ss)
     * **dataVencimento:** data de vencimento do lote (string dd/mm/yyyy hh:mm:ss)
   * **quantidade:** quantidade do item (decimal) _(obrigatório)_
+  * **codigosEpcs:** lista de códigos EPC vinculados ao item (lista de string) (opcional)
   * **valorUnitario:** valor unitário do item (decimal) _(opcional, padrão: preço de custo referencial do produto.)_
   * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) (long) _(opcional, padrão: operação principal)_
   * **ean:** código ean na nota (String) _(opcional)_
