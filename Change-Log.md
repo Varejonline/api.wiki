@@ -3,7 +3,7 @@ Veja abaixo as últimas alteração da API:
 ---
 ### 📅 25/02/2026
 #### 🌐 [Endpoint-EPCS](/Varejonline/api/wiki/Endpoint-EPCS)
-- Adição de novos Endpoints para EPCS (GET,PUT,POST,DELETE).
+- Adição de novos Endpoints para controle de EPCS
 
 #### 🌐 [POST Entradas](/Varejonline/api/wiki/POST-entradas)
 #### 🌐 [POST Entradas movimentação própria](/Varejonline/api/wiki/POST-Entrada-movimentação-própria)
