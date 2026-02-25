@@ -20,6 +20,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **codigoSistema:** código de sistema do produto. (string)
   * **quantidade:** quantidade do item (decimal)
   * **valorUnitario:** valor unitário do item (decimal)
+  * **codigosEpcs:** lista de códigos EPC vinculados ao item (lista de string) (opcional)
   * **lotes:** (lista de objetos complexos)
     * **codigo:** código do lote. (string)
     * **quantidade:** quantidade do lote. (string)
