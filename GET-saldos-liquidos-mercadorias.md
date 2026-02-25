@@ -17,6 +17,8 @@ O saldo de uma mercadoria representa a quantidade disponível em estoque de um p
 * **carregarEstoqueEmTransito:** Indica se o estoque em trânsito deve ser carregado (boolean, padrão: true)
 * **carregarEstoqueMinimoMaximo:** Indica se o estoque mínimo e máximo deve ser carregado (boolean, padrão: true)
 * **carregarQuantidadeReservada:** Indica se quantidade reservada deve ser carregada (boolean, padrão: true)
+* **carregarQuantidadeEpcs:** Indica se a quantidade e os EPC's devem ser carregados (boolean, padrão: true)
+* **somenteEpcFaltante:** Indica registros onde o saldo é maior que a quantidade de EPC's Ativos nas entidades que movimentam produtos por EPC (boolean, padrão: true)
 
 **Observações**
 
@@ -31,6 +33,7 @@ O parâmetro **alteradoApos** é **obrigatório**.
 * **saldoAtual:** saldo atual da mercadoria no sistema (decimal)
 * **quantidadeEstoqueTransito:** quantidades em processo de recebimento por transferência (decimal) e pedidos de compras com status diferentes de CANCELADO, ENCERRADO e ATENDIDO
 * **quantidadeReservada:** quantidades reservada (decimal)
+* **quantidadeEpcsAtivo:** quantidades de Epcs Ativos (decimal)
 * **produto:** dados do produto envolvido (objeto complexo)
     * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
     * **descricao:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
@@ -41,6 +44,7 @@ O parâmetro **alteradoApos** é **obrigatório**.
     * **id:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-Entidades)
     * **nome:** nome da [entidade](https://github.com/Varejonline/api/wiki/GET-Entidades)
     * **documento:** CNPJ da [empresa](https://github.com/Varejonline/api/wiki/GET-Empresas)
+* **epcsAtivos:** lista de códigos EPC ativos vinculados ao saldo (lista de string)
 
 ### Exemplo
 
@@ -64,8 +68,13 @@ O parâmetro **alteradoApos** é **obrigatório**.
         "nome":"3-AMERICO",
         "documento":"09191780000330"
     },
+    "epcsAtivos": [
+        "11111111111111111111111111111111",
+        "11111111111111111111111111111112"
+    ],
     "quantidadeEstoqueTransito":62,
-    "quantidadeReservada":0
+    "quantidadeReservada":0,
+    "quantidadeEpcsAtivo":2
     }
 ]
 ```
