@@ -15,3 +15,7 @@ Sucesso:
 Requisição inválida: 
 * HTTP STATUS 400 – BAD REQUEST
 * Body: mensagem de erro
+
+### Exemplo
+
+> DELETE https://integrador.varejonline.com.br/apps/api/epcs/2224257BF7194E10A003B331
