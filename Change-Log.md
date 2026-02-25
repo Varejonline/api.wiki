@@ -6,26 +6,16 @@ Veja abaixo as últimas alteração da API:
 - Adição de novos Endpoints para EPCS (GET,PUT,POST,DELETE).
 
 #### 🌐 [POST Entradas](/Varejonline/api/wiki/POST-entradas)
-- Adição do novo campo de codigosEpcs
-
 #### 🌐 [POST Entradas movimentação própria](/Varejonline/api/wiki/POST-Entrada-movimentação-própria)
 - Adição do novo campo de codigosEpcs
-
-#### 🌐 [POST Saída movimentação própria](/Varejonline/api/wiki/POST-Saída-movimentação-própria)
-- Adição do novo campo de epcs
-
-#### 🌐 [POST Transferência](/Varejonline/api/wiki/POST-Transferencia)
-- Adição do novo campo de epcs
 
 #### 🌐 [GET saldos liquidos mercadorias](/Varejonline/api/wiki/GET-saldos-liquidos-mercadorias)
 - Adição de novos parâmetros carregarQuantidadeEpcs e somenteEpcFaltante. Retorno de Epcs e quantidade de Epcs na API.
 
+#### 🌐 [POST Saída movimentação própria](/Varejonline/api/wiki/POST-Saída-movimentação-própria)
+#### 🌐 [POST Transferência](/Varejonline/api/wiki/POST-Transferencia)
 #### 🌐 [GET Entradas](/Varejonline/api/wiki/GET-Entradas)
-- Adição do novo campo de epcs
-
 #### 🌐 [GET Devolucoes](/Varejonline/api/wiki/GET-devolucoes)
-- Adição do novo campo de epcs
-
 #### 🌐 [GET Saídas](/Varejonline/api/wiki/GET-Saidas)
 - Adição do novo campo de epcs
 
