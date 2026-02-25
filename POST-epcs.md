@@ -20,7 +20,7 @@ A API permite a criação de EPCs apenas para saldos que não possuem vínculo c
 ### Retorno
 Sucesso:
 * HTTP STATUS 201 – CREATED
-* Body: Objeto epc criado (/Varejonline/api/wiki/GET-epcs)
+* Body: Objeto epc criado(/Varejonline/api/wiki/GET-epcs)
 
 Requisição inválida: 
 * HTTP STATUS 400 – BAD REQUEST
