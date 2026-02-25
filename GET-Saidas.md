@@ -54,7 +54,7 @@
 		* **dataVencimento:** data de vencimento do lote (string dd/mm/yyyy hh:mm:ss)
 	* **unidade:** unidade utilizada na venda (string)
 	* **quantidade:** quantidade vendida do produto na unidade informada (decimal)
-        * **epcs:** lista de códigos EPC vinculados (lista de string)
+	* **epcs:** lista de códigos EPC vinculados (lista de string)
 	* **valorTotal:** valor total do item (decimal)
 	* **valorCusto:** custo da mercadoria vendida (decimal)
 	* **idRepresentante:** [vendedor](https://github.com/Varejonline/api/wiki/GET-representantes) associado ao item vendido (long)
