@@ -38,7 +38,7 @@ O EPC (estoque por etiqueta) tem como objetivo o controle de estoque utilizando 
 
 ### Exemplo
 
-> GET https://integrador.varejonline.com.br/apps/api/epcs
+> GET https://integrador.varejonline.com.br/apps/api/epcs?status=ATIVO&produtoId=693&entidadeId=1&alteradoApos=11/11/2021%2010:30:00
 
 ```javascript
 
