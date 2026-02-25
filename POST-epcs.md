@@ -13,6 +13,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **epcs:** lista de códigos EPC's a serem criados (lista de string) (obrigatório)
 * **numeroDocumentoOrigem:** número do documento que originou a operação dos EPCs (string) (opcional)
 
+
 **Observações**
 
 A API permite a criação de EPCs apenas para saldos que não possuem vínculo com EPCs existentes.
