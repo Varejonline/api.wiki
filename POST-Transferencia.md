@@ -18,6 +18,7 @@ Envie um JSON no corpo da requisição, contendo:
        * **codigoSistema:** código de sistema do produto (string)
   * **unidade:** [unidade](https://github.com/Varejonline/api/wiki/GET-unidades) de medida usada na quantidade o item informada (string)
   * **quantidade:** quantidade do item (long)
+  * **epcs:** lista de EPCs vinculados ao item (lista de objetos) (opcional)
   * **lotes:** (lista de objetos complexos)
     * **codigo:** código do lote. (string)
     * **quantidade:** quantidade do lote. (string)
