@@ -51,6 +51,7 @@
        * **dataFabricacao:** data de fabricação do lote (string dd/mm/yyyy hh:mm:ss)
        * **dataVencimento:** data de vencimento do lote (string dd/mm/yyyy hh:mm:ss)
     * **unidade:** unidade utilizada na venda (string)
+    * **epcs:** lista de códigos EPC vinculados (lista de string)
     * **quantidade:** quantidade vendida do produto na unidade informada (decimal)
     * **valorTotal:** valor produto x quantidade + valorTotalIpi + valorTotalIcmsSt + valorTotalOutrosCustos (decimal)
     * **valorTotalIcms:** valor total ICMS (decimal)
@@ -148,6 +149,7 @@
                 "codigoBarras":""
             },
             "unidade":"Unidade",
+            "epcs": ["11111111111111111111111111111111"],
             "quantidade":5.00,
             "valorTotal":10.00,
             "valorTotalIcms":1.70,
