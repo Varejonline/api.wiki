@@ -19,6 +19,9 @@ Veja abaixo as últimas alteração da API:
 #### 🌐 [GET Saídas](/Varejonline/api/wiki/GET-Saidas)
 - Adição do novo campo de epcs
 
+#### 🌐 [GET Notas Serviço](/Varejonline/api/wiki/GET-notas-servico)
+- Incluídos campos do modelo do documento, status de escrituração, NBS e toda a estrutura da Reforma Tributária nos itens
+
 ### 📅 19/01/2026
 #### 🌐 [GET planos pagamento](/Varejonline/api/wiki/GET-planos-pagamento)
 - Adição de novos campos para dados referentes a datas de cortes e tipos de vencimentos.
