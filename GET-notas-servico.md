@@ -87,56 +87,243 @@ Estrutura comum para tributos:
 > GET https://integrador.varejonline.com.br/apps/api/notas-servico
 
 ```javascript
-[
-   {
-      "id":321,
-      "tipo":"SAIDA",
-      "modelo":"SERVICO",
-      "numeroNotaFiscal":1234,
-      "data":"19-06-2012",
-      "idTerceiroRemetente":4,
-      "idTerceiroDestinatario":48,
-      "idEntidade":1,
-      "status":"EMITIDO",
-      "valorTotal":3000,
-      "itens":[
-         {
-            "idServico":9,
-            "cfop":5101,
-            "quantidade":10,
-            "valorUnitario":300.0000,
-            "valorTotal":3000,
-            "valorDesconto":0,
-            "cofins":{
-               "base":0,
-               "valor":0,
-               "aliquota":0,
-               "cst":"99"
+ {
+        "id": 1362,
+        "data": "19-02-2026",
+        "status": "EMITIDO",
+        "valorTotal": 180,
+        "tipo": "SAIDA",
+        "itens": [
+            {
+                "valorDesconto": 0,
+                "valorTotal": 20,
+                "iss": {
+                    "base": 0.00,
+                    "aliquota": 0,
+                    "valor": 0,
+                    "cst": "N"
+                },
+                "idServico": 6,
+                "valorUnitario": 10.0000,
+                "quantidade": 2,
+                "cofins": {
+                    "base": 1.52,
+                    "aliquota": 7.6,
+                    "valor": 1.52,
+                    "cst": "01"
+                },
+                "cfop": 5933,
+                "pis": {
+                    "base": 0.33,
+                    "aliquota": 1.65,
+                    "valor": 0.33,
+                    "cst": "01"
+                }
             },
-            "pis":{
-               "base":0,
-               "valor":0,
-               "aliquota":0,
-               "cst":"99"
+            {
+                "valorDesconto": 0,
+                "valorTotal": 100,
+                "iss": {
+                    "base": 0.00,
+                    "aliquota": 0,
+                    "valor": 0,
+                    "cst": "N"
+                },
+                "nbs": "1.1405.12.00",
+                "idServico": 5,
+                "valorUnitario": 100.0000,
+                "quantidade": 1,
+                "cofins": {
+                    "base": 7.60,
+                    "aliquota": 7.6,
+                    "valor": 7.6,
+                    "cst": "01"
+                },
+                "cfop": 5933,
+                "pis": {
+                    "base": 1.65,
+                    "aliquota": 1.65,
+                    "valor": 1.65,
+                    "cst": "01"
+                },
+                "impostoReformaTributaria": {
+                    "baseCalculoIbsCbs": 90.75,
+                    "percentualReducaoAliquota": 0,
+                    "cbs": {
+                        "valorDiferimentoCbs": 0,
+                        "aliquotaDiferimentoCbs": 0,
+                        "aliquotaEfetivaCbs": 0,
+                        "valorTributadoCbsRegular": 0,
+                        "aliquotaEfetivaCbsRegular": 0,
+                        "valorCbsRegular": 0,
+                        "aliquotaCbs": 0.9,
+                        "valorCbs": 0.9
+                    },
+                    "valorTotalItem": 0,
+                    "cst": "TRIBUTACAO_INTEGRAL",
+                    "ibsUf": {
+                        "valorDiferimentoIbsUf": 0,
+                        "aliquotaEfetivaIbsUf": 0,
+                        "aliquotaEfetivaIbsUfRegular": 0,
+                        "aliquotaDiferimentoIbsUf": 0,
+                        "valorTotalIbs": 0.1,
+                        "valorIbsUfRegular": 0,
+                        "valorIbsUf": 0.1,
+                        "aliquotaIbsUf": 0.1
+                    },
+                    "ibsMunicipal": {
+                        "valorIbsMunicipio": 0,
+                        "valorDiferimentoIbsMunicipio": 0,
+                        "aliquotaEfetivaIbsUfRegular": 0,
+                        "aliquotaIbsMunicipio": 0,
+                        "aliquotaEfetivaIbsMunicipio": 0,
+                        "valorTributadoIbsMunicipioRegular": 0,
+                        "aliquotaDiferimentoIbsMunicipio": 0,
+                        "aliquotaEfetivaIbsMunicipioRegular": 0
+                    },
+                    "codigoClassificacaoTributaria": "000001"
+                }
             },
-            "iss":{
-               "base":0,
-               "valor":0,
-               "aliquota":0,
-               "cst":"N"
+            {
+                "valorDesconto": 0,
+                "valorTotal": 50,
+                "iss": {
+                    "base": 0.00,
+                    "aliquota": 0,
+                    "valor": 0,
+                    "cst": "N"
+                },
+                "nbs": "1.1405.11.00",
+                "idServico": 1,
+                "valorUnitario": 50.0000,
+                "quantidade": 1,
+                "cofins": {
+                    "base": 3.80,
+                    "aliquota": 7.6,
+                    "valor": 3.8,
+                    "cst": "01"
+                },
+                "cfop": 5933,
+                "pis": {
+                    "base": 0.82,
+                    "aliquota": 1.65,
+                    "valor": 0.82,
+                    "cst": "01"
+                },
+                "impostoReformaTributaria": {
+                    "baseCalculoIbsCbs": 45.38,
+                    "percentualReducaoAliquota": 0,
+                    "cbs": {
+                        "valorDiferimentoCbs": 0,
+                        "aliquotaDiferimentoCbs": 0,
+                        "aliquotaEfetivaCbs": 0,
+                        "valorTributadoCbsRegular": 0,
+                        "aliquotaEfetivaCbsRegular": 0,
+                        "valorCbsRegular": 0,
+                        "aliquotaCbs": 0.9,
+                        "valorCbs": 0.45
+                    },
+                    "valorTotalItem": 0,
+                    "cst": "TRIBUTACAO_INTEGRAL",
+                    "ibsUf": {
+                        "valorDiferimentoIbsUf": 0,
+                        "aliquotaEfetivaIbsUf": 0,
+                        "aliquotaEfetivaIbsUfRegular": 0,
+                        "aliquotaDiferimentoIbsUf": 0,
+                        "valorTotalIbs": 0.05,
+                        "valorIbsUfRegular": 0,
+                        "valorIbsUf": 0.05,
+                        "aliquotaIbsUf": 0.1
+                    },
+                    "ibsMunicipal": {
+                        "valorIbsMunicipio": 0,
+                        "valorDiferimentoIbsMunicipio": 0,
+                        "aliquotaEfetivaIbsUfRegular": 0,
+                        "aliquotaIbsMunicipio": 0,
+                        "aliquotaEfetivaIbsMunicipio": 0,
+                        "valorTributadoIbsMunicipioRegular": 0,
+                        "aliquotaDiferimentoIbsMunicipio": 0,
+                        "aliquotaEfetivaIbsMunicipioRegular": 0
+                    },
+                    "codigoClassificacaoTributaria": "000001"
+                }
+            },
+            {
+                "valorDesconto": 0,
+                "valorTotal": 10,
+                "iss": {
+                    "base": 0.00,
+                    "aliquota": 0,
+                    "valor": 0,
+                    "cst": "N"
+                },
+                "nbs": "1.1803.29.00",
+                "idServico": 7,
+                "valorUnitario": 10.0000,
+                "quantidade": 1,
+                "cofins": {
+                    "base": 0.76,
+                    "aliquota": 7.6,
+                    "valor": 0.76,
+                    "cst": "01"
+                },
+                "cfop": 5933,
+                "pis": {
+                    "base": 0.16,
+                    "aliquota": 1.65,
+                    "valor": 0.16,
+                    "cst": "01"
+                },
+                "impostoReformaTributaria": {
+                    "baseCalculoIbsCbs": 9.08,
+                    "percentualReducaoAliquota": 0,
+                    "cbs": {
+                        "valorDiferimentoCbs": 0,
+                        "aliquotaDiferimentoCbs": 0,
+                        "aliquotaEfetivaCbs": 0,
+                        "valorTributadoCbsRegular": 0,
+                        "aliquotaEfetivaCbsRegular": 0,
+                        "valorCbsRegular": 0,
+                        "aliquotaCbs": 0.8,
+                        "valorCbs": 0.08
+                    },
+                    "valorTotalItem": 0,
+                    "cst": "ALIQUOTA_REDUZIDA_50",
+                    "ibsUf": {
+                        "valorDiferimentoIbsUf": 0,
+                        "aliquotaEfetivaIbsUf": 0,
+                        "aliquotaEfetivaIbsUfRegular": 0,
+                        "aliquotaDiferimentoIbsUf": 0,
+                        "valorTotalIbs": 0.02,
+                        "valorIbsUfRegular": 0,
+                        "valorIbsUf": 0.02,
+                        "aliquotaIbsUf": 0.2
+                    },
+                    "ibsMunicipal": {
+                        "valorIbsMunicipio": 0,
+                        "valorDiferimentoIbsMunicipio": 0,
+                        "aliquotaEfetivaIbsUfRegular": 0,
+                        "aliquotaIbsMunicipio": 0,
+                        "aliquotaEfetivaIbsMunicipio": 0,
+                        "valorTributadoIbsMunicipioRegular": 0,
+                        "aliquotaDiferimentoIbsMunicipio": 0,
+                        "aliquotaEfetivaIbsMunicipioRegular": 0
+                    },
+                    "codigoClassificacaoTributaria": "200046"
+                }
             }
-         }
-      ],
-      "retencoes":[
-         {
-            "valor":20,
-            "nome":"PIS RETIDO S/ SERVIÇO PRESTADO"
-         },
-         {
-            "valor":34.8,
-            "nome":"COFINS RETIDO S/ SERVIÇO PRESTADO"
-         }
-      ]
-   }
-]
+        ],
+        "numeroNotaFiscal": 108,
+        "escriturada": "ESCRITURADA_INTERNO",
+        "modelo": "SERVICO",
+        "saidas": [
+            181
+        ],
+        "idEntidade": 17,
+        "modeloDocumentoFiscal": "NFS",
+        "retencoes": [],
+        "entradas": [],
+        "idTerceiroRemetente": 273,
+        "idTerceiroDestinatario": 42
+    }
 ```
