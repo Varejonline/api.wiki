@@ -44,6 +44,7 @@
        * **dataFabricacao:** data de fabricação do lote (string dd/mm/yyyy hh:mm:ss)
        * **dataVencimento:** data de vencimento do lote (string dd/mm/yyyy hh:mm:ss)
     * **quantidade:** quantidade devolvida do produto (decimal)
+    * **epcs:** lista de códigos EPC vinculados (lista de string)
     * **valor:** valor devolvido do produto (decimal)
     * **motivo:** motivo da troca (string) (Valores possíveis: SIMPLES, DEVOLUCAO, DEFEITO)
     * **idPedidoOrigem:** id do pedido de venda do item que foi devolvido (long)
