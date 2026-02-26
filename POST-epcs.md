@@ -8,8 +8,11 @@ Envie um JSON no corpo da requisição, contendo:
 
 * **entidade:** entidade vinculada à operação do EPC (objeto complexo) (obrigatório)
     * **id:** Id da entidade (long) (obrigatório)
-* **produto:** produto ao qual os EPCs pertencem (objeto complexo) (obrigatório)
-    * **id:** Id do produto (long) (obrigatório)
+* **produto:** informar um dos critérios para pesquisa do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) _(obrigatório. Usa-se o primeiro critério da ordem)_
+     * **id:** id do produto (long) (opcional)
+     * **codigoSistema:** código de sistema (string) (opcional)
+     * **codigoBarras:** código de barras (string) (opcional)
+     * **codigoInterno:** código interno (string) (opcional)
 * **epcs:** lista de códigos EPC's a serem criados (lista de string) (obrigatório)
 * **numeroDocumentoOrigem:** número do documento que originou a operação dos EPCs (string) (opcional)
 
