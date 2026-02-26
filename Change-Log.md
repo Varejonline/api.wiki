@@ -2,7 +2,7 @@ Veja abaixo as últimas alteração da API:
 
 ---
 ### 📅 26/02/2026
-#### 🌐 [Endpoint-EPCS](/Varejonline/api/wiki/Endpoint-EPCS)
+#### 🌐 [Endpoint-EPCS](/Varejonline/api/wiki/POST-epcs)
 - Alteração no corpo da requisição de POST epcs
 
 ### 📅 25/02/2026
