@@ -20,7 +20,7 @@ O EPC (estoque por etiqueta) tem como objetivo o controle de estoque utilizando 
 * **id:** id do EPC (long)
 * **epc:** código único do EPC (string)
 * **status:** status atual do EPC (string)
-* **statusImpressao:** status de impressao do EPC (PENDENTE,IMPRESSO) (string)
+* **statusImpressao:** status de impressao do EPC (PENDENTE, IMPRESSO) (string)
 * **origem:** origem da geração ou movimentação do EPC (PEDIDO_COMPRA, ENTRADA_NOTA, MOVIMENTACAO_PROPRIA, SALDO_INICIAL_ESTOQUE, AJUSTE_ESTOQUE, MANUTENCAO_EPC, IMPORTACAO_EPC, DEVOLUCAO_VENDA, ENTRADA_DIVERSA, TRANSFERENCIA) (string)
 * **numeroDocumentoOrigem:** número do documento que originou o EPC (string)
 * **dataCriacao:** data e hora de criação do registro (string)
