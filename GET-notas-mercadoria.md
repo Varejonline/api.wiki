@@ -90,7 +90,7 @@
    * **ipi:** dados do IPI aplicado ao item (segue a estrutura comum abaixo)
    * **icmssn:** dados do ICMSSN aplicado ao item (segue a estrutura comum abaixo)
    * **icmsst:** dados do ICMSST aplicado ao item (segue a estrutura comum abaixo)
-   * **ibsCbs:** dados do IBS/CBS aplicado ao item (objeto complexo)
+   * **impostoReformaTributaria:** dados dos impostos da reforma tributária aplicado ao item (objeto complexo)
       * **baseCalculoIbsCbs:** Valor da base de cálculo do IBS/CBS (decimal)
       * **cst:** [CST](https://github.com/Varejonline/api/wiki/CST-reforma-tributaria) do IBS/CBS (string)
       * **codigoClassificacaoTributaria:** Código de classificação tributária do IBS/CBS (string)
