@@ -13,7 +13,7 @@ O EPC (estoque por etiqueta) tem como objetivo o controle de estoque utilizando 
 * **produtoId:** Identificador do produto para o qual serão retornados os EPCs (Long)
 * **entidadeId:** Identificador da entidade para o qual serão retornados os EPCs (Long)
 * **epc:** Identificador do EPC que será retornado (String)
-* **status:** Identificador do status utilizado para filtrar os EPCs a serem retornados (Ex: ATIVO, GERADO, INATIVO, SUBSTITUIDO, ATENDIDO, ENCERRADO) (String)
+* **status:** Identificador do [status](https://github.com/Varejonline/api/wiki/Status-de-EPC) utilizado para filtrar os EPCs a serem retornados (String)
 
 ### Retorno
 
