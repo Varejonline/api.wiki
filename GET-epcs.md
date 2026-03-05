@@ -10,8 +10,8 @@ O EPC (estoque por etiqueta) tem como objetivo o controle de estoque utilizando 
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 * **desde:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
 * **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas)
-* **produtoId:** Identificador do produto para o qual serão retornados os EPCs (Long)
-* **entidadeId:** Identificador da entidade para o qual serão retornados os EPCs (Long)
+* **produtos:** lista de ids dos produtos cujos saldos se deseja obter (Long, separados por vírgula)
+* **entidades:** ids das [entidades](https://github.com/Varejonline/api/wiki/GET-entidades) (long) (opcional)
 * **epc:** Identificador do EPC que será retornado (String)
 * **status:** Identificador do [status](https://github.com/Varejonline/api/wiki/Status-de-EPC) utilizado para filtrar os EPCs a serem retornados (String)
 
