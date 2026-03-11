@@ -1,6 +1,10 @@
 Veja abaixo as últimas alteração da API:
 
 ---
+### 📅 11/03/2026
+#### 🌐 [GET-Pedidos](/Varejonline/api/wiki/GET-Pedidos)
+- Adição do campo de retorno idCanalDigital
+
 ### 📅 05/03/2026
 #### 🌐 [GET-Epc](/Varejonline/api/wiki/GET-epcs)
 - Alteração dos parâmetros: de produtoId / entidadeId para produtos / entidades.
