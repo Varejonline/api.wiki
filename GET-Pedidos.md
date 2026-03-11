@@ -263,6 +263,7 @@
 * **idsOrcamentos:** lista de ids de orçamentos. Retorna as saídas associadas aos orçamentos (lista de longs)
 * **urlEtiqueta:** url de impressão da etiqueta (string)
 * **sistemaOrigem:**  sistema de origem do pedido (ERP, ERP_API, PDV, PDV_CHECKOUT) (string)
+* **idCanalDigital:** id do [canal digital](https://github.com/Varejonline/api/wiki/GET-Canais-digitais) associado ao pedido (long)
 
 ### Observações Importantes
 
