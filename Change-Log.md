@@ -1,6 +1,10 @@
 Veja abaixo as últimas alteração da API:
 
 ---
+### 📅 05/03/2026
+#### 🌐 [GET-Epc](/Varejonline/api/wiki/GET-epcs)
+- Alteração dos parâmetros: de produtoId / entidadeId para produtos / entidades.
+
 ### 📅 26/02/2026
 #### 🌐 [Endpoint-EPCS](/Varejonline/api/wiki/POST-epcs)
 - Alteração no corpo da requisição de POST epcs
