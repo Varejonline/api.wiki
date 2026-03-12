@@ -1,6 +1,11 @@
 Veja abaixo as últimas alteração da API:
 
 ---
+### 📅 12/03/2026
+#### 🌐 [GET-Notas de Servico](/Varejonline/api/wiki/GET-notas-servico)
+#### 🌐 [GET-Notas de Mercadoria](/Varejonline/api/wiki/GET-notas-mercadoria)
+- Alteração do campo impostoReformaTributaria para ibsCbs
+
 ### 📅 11/03/2026
 #### 🌐 [GET-Pedidos](/Varejonline/api/wiki/GET-Pedidos)
 - Adição do campo de retorno idCanalDigital
