@@ -39,7 +39,7 @@
    * **cofins:** dados do COFINS aplicado ao item (segue a estrutura comum abaixo)
    * **pis:** dados do PIS aplicado ao item (segue a estrutura comum abaixo)
    * **iss:** dados do ISS aplicado ao item (segue a estrutura comum abaixo)
-   * **impostoReformaTributaria:** dados da Reforma Tributária (objeto complexo, retornado quando aplicável)
+   * **ibsCbs:** dados da Reforma Tributária (objeto complexo, retornado quando aplicável)
       * **baseCalculoIbsCbs:** base de cálculo do IBS/CBS (decimal)
       * **percentualReducaoAliquota:** percentual de redução da alíquota (decimal)
       * **valorTotalItem:** valor total considerado no cálculo (decimal)
