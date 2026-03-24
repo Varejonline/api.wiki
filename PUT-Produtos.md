@@ -23,10 +23,12 @@ Envie um JSON no corpo da requisição, contendo:
 * **listCustoReferencial:** Lista de preço de Custo por [entidade](https://github.com/Varejonline/api/wiki/GET-entidades)
   * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long) _(obrigatório)_
   * **precoCusto:** Custo do produto na [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (decimal) _(obrigatório)_
-* **cnpjFornecedores:** lista com o CNPJ dos [terceiros](https://github.com/Varejonline/api/wiki/GET-terceiros) que são fornecedores do produto  (lista - String) _(opcional)_ - O fornecedor deve estar previamente cadastrado no sistema.
-* **fornecedores:** Lista de fornecedores com código
-  * **cnpj:** CNPJ do fornecedor
-  * **codigo:** Código do fornecedor
+* **fornecedores:** lista com o CNPJ dos [terceiros](https://github.com/Varejonline/api/wiki/GET-terceiros) que são fornecedores do produto  (objeto complexo) _(opcional)_
+  * **cnpj:** CNPJ do fornecedor _(obrigatório)_
+  * **codigo:** Código do fornecedor _(opcional)_
+
+`      O fornecedor deve estar previamente cadastrado no sistema.`
+
 * **urlsFotosProduto:** lista com as URLs das fotos do produto (lista - string) _(opcional)_
 * **disponivelEcommerce:** Define se o produto pode ser disponibilizado no ecommerce (boolean) _(opcional)_
 * **disponivelMarketplace:** Define se o produto pode ser disponibilizado no marketplace (boolean) _(opcional)_
@@ -110,7 +112,6 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 Atualização de um produto simples ou base de grade. No caso de um produto base de grade, os campos padrões serão replicados aos itens da grade (Todos exceto: codigoBarras, codigoInterno, ativo, preco, codigoSistema, custoReferencial, listCustoReferencial e urlsFotosProduto).
 ```javascript
    {
-      "cnpjFornecedores":["25.348.796/0001-07"],
       "urlsFotosProduto":[
             "http://foto1.jpg",
             "http://foto2.jpg",
@@ -157,6 +158,15 @@ Atualização de um produto simples ou base de grade. No caso de um produto base
       "disponivelEcommerce": true,
       "disponivelMarketplace": true,
       "ativo":true,
+      "fornecedores": [
+         {
+             "cnpj": "00.000.000/0000-00"
+         },
+         {
+             "cnpj": "00000000000000",
+             "codigo": "2005"
+         }
+      ],
       "categorias": [
          {
              "nome":"Natural",
@@ -170,18 +180,18 @@ Atualização de um produto simples ou base de grade. No caso de um produto base
       "atributosProduto": [
          {
              "nome": "Relógio",
-	     "campo": 101,
-	     "id": 103
+             "campo": 101,
+             "id": 103
          },
          {
              "nome": "Ano novo",
-	     "campo": 121,
-	     "id": 122
+             "campo": 121,
+             "id": 122
          },
          {
              "nome": "Smart",
-	     "campo": 124,
-	     "id": 125
+             "campo": 124,
+             "id": 125
          }
       ]
    }
@@ -193,7 +203,6 @@ Atualização de um item de grade. Somente serão atualizados os campos: codigoB
 
 ```javascript
    {
-      "cnpjFornecedores":["25.348.796/0001-07", "90.837.241/0001-82"],
       "urlsFotosProduto":[
             "http://foto1.jpg",
             "http://foto2.jpg",
@@ -250,6 +259,15 @@ Atualização de um item de grade. Somente serão atualizados os campos: codigoB
             "nome":"TAMANHO",
             "valor":"P",
             "codigo":"456"
+         }
+      ],
+      "fornecedores": [
+         {
+             "cnpj": "00.000.000/0000-00"
+         },
+         {
+             "cnpj": "00000000000000",
+             "codigo": "2005"
          }
       ],
       "categorias": [
