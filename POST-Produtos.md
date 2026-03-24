@@ -36,9 +36,6 @@ Envie um JSON no corpo da requisição, contendo:
 * **listCustoReferencial:** Lista de preço de Custo por Entidade _(opcional)_
   * **entidade:** Id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (long) _(obrigatório)_
   * **precoCusto:** Custo do produto na [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (decimal) _(obrigatório)_
-* **cnpjFornecedores:** lista com o CNPJ dos [terceiros](https://github.com/Varejonline/api/wiki/GET-terceiros) que são fornecedores do produto  (lista de string) _(opcional)_
-        
-      O fornecedor deve estar previamente cadastrado no sistema.
 * **valePresente:** Informações para vale presente (objeto complexo)
   * **controleNumeracao:** tipo do controle de numeração (AUTOMATICO, MANUAL) (string)
   * **usoUnico:** uso único (booleano)
@@ -46,9 +43,12 @@ Envie um JSON no corpo da requisição, contendo:
   * **periodoValidadeTipo:** tipo do periodo de validade (DIAS, MESES, ANOS) (string)
   * **periodoValidadeValor:** tempo do periodo de validade (numerico)
   * **formatoValePresente:** formato do vale presente (FISICO, DIGITAL, AMBOS) (string)
-* **fornecedores:** Lista de fornecedores com código
-  * **cnpj:** CNPJ do fornecedor
-  * **codigo:** Código do fornecedor
+* **fornecedores:** Lista com o CNPJ dos [terceiros](https://github.com/Varejonline/api/wiki/GET-terceiros) que são fornecedores do produto (objeto complexo) _(opcional)_
+  * **cnpj:** CNPJ do fornecedor _(obrigatório)_
+  * **codigo:** Código do fornecedor _(opcional)_
+
+`      O fornecedor deve estar previamente cadastrado no sistema.`
+
 * **especificacao:** texto contendo uma especificação para o produto (string) _(opcional)_
 * **codigoBarras:** código de barras do produto (string) _(opcional)_
 * **codigosBarraAdicionais:** lista de códigos de barras adicionais do produto (Lista de string) _(opcional)_
@@ -125,7 +125,6 @@ Criação de um produto simples ou base de grade:
 
 ```javascript
    {
-      "cnpjFornecedores":["25.348.796/0001-07"],
       "descricao":"GRANOLA 20G",
       "especificacao":"GRANOLA 20G SACHE",
       "metodoControle":"ESTOCAVEL",
@@ -165,6 +164,15 @@ Criação de um produto simples ou base de grade:
       "largura":100,
       "disponivelEcommerce": true,
       "disponivelMarketplace": true,
+      "fornecedores": [
+         {
+             "cnpj": "00.000.000/0000-00"
+         },
+         {
+             "cnpj": "00000000000000",
+             "codigo": "2005"
+         }
+      ],
       "categorias": [
          {
              "nome":"Natural",
@@ -178,18 +186,18 @@ Criação de um produto simples ou base de grade:
       "atributosProduto": [
          {
              "nome": "Relógio",
-	     "campo": 101,
-	     "id": 103
+             "campo": 101,
+             "id": 103
          },
          {
              "nome": "Ano novo",
-	     "campo": 121,
-	     "id": 122
+             "campo": 121,
+             "id": 122
          },
          {
              "nome": "Smart",
-	     "campo": 124,
-	     "id": 125
+             "campo": 124,
+             "id": 125
          }
       ]
    }
@@ -200,7 +208,6 @@ Criação de um item de grade. Nesse caso, caso exista no sistema um produto bas
 
 ```javascript
    {
-      "cnpjFornecedores":["25.348.796/0001-07", "90.837.241/0001-82"],
       "descricao":"CAMISETA POLO AZUL P",
       "especificacao":"CAMISETA POLO",
       "metodoControle":"ESTOCAVEL",
@@ -247,6 +254,15 @@ Criação de um item de grade. Nesse caso, caso exista no sistema um produto bas
             "nome":"TAMANHO",
             "valor":"P",
             "codigo":"456"
+         }
+      ],
+      "fornecedores": [
+         {
+             "cnpj": "00.000.000/0000-00"
+         },
+         {
+             "cnpj": "00000000000000",
+             "codigo": "2005"
          }
       ],
       "categorias": [
