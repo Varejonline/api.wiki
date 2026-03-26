@@ -1,6 +1,11 @@
 Veja abaixo as últimas alteração da API:
 
 ---
+### 📅 26/03/2026
+#### 🌐 [GET-Pedidos](/Varejonline/api/wiki/GET-pedidos)
+#### 🌐 [GET-Vouchers](/Varejonline/api/wiki/GET-Vouchers)
+- Adição do campo tipoVendaAplicavel
+
 ### 📅 12/03/2026
 #### 🌐 [GET-Notas de Servico](/Varejonline/api/wiki/GET-notas-servico)
 #### 🌐 [GET-Notas de Mercadoria](/Varejonline/api/wiki/GET-notas-mercadoria)
