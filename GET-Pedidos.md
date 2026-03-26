@@ -67,6 +67,7 @@
   * **voucherId:** id do voucher relacionado (long)
   * **valorUtilizado:** valor consumido do vale presente (decimal)
   * **numeroValePresente:** número do vale presente (string)
+  * **tipoVendaAplicavel:** se o vale-presente é aplicável na venda quais itens (enum: PRODUTO, SERVICO, AMBOS)
 * **valePresente:** Informações para vale presente (objeto complexo)
   * **controleNumeracao:** tipo do controle de numeração (AUTOMATICO, MANUAL) (string)
   * **usoUnico:** uso único (booleano)
@@ -88,6 +89,7 @@
     * **valorUtilizado:** valor do PIX (decimal)
     * **voucherId:** Id do [voucher](https://github.com/Varejonline/api/wiki/GET-Vouchers) (long)
     * **numeroValePresente:** número do vale presente (string)
+    * **tipoVendaAplicavel:** se o vale-presente é aplicável na venda quais itens (enum: PRODUTO, SERVICO, AMBOS)
   * **valoresVoucher:** Lista de pagamentos utilizando Voucher. Lista de:
     * **valorUtilizado:** valor utilizado do voucher (decimal)
     * **voucherId:** Id do [voucher](https://github.com/Varejonline/api/wiki/GET-Vouchers) (long)
@@ -188,7 +190,8 @@
       * **id:** id da operação (long)
     * **valesPresentes:** Lista de vale presente do item, contendo
       * **id:** id do vale presente (long)
-      * **numeroValePresente:** numero do vale presente (string) 
+      * **numeroValePresente:** numero do vale presente (string)
+      * **tipoVendaAplicavel:** se o vale-presente é aplicável na venda quais itens (enum: PRODUTO, SERVICO, AMBOS)
     * **epcs:** Lista de epc do item, contendo
       * **numeroepc:** numero do epc (string) 
     * **servicos:** lista de servicos vendidos no pedido, cada um contendo:
