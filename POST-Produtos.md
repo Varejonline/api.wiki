@@ -8,7 +8,7 @@ _**API Synchronized**: Garante consistência na integracão concorrente de grade
 Envie um JSON no corpo da requisição, contendo:
 
 * **descricao:** descrição do produto (string) _(obrigatório)_
-* **classificacao:** classificação que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, SERVICO_ISS, SERVICO_ICMS, INSUMO (string) _(obrigatório)_
+* **classificacao:** classificação que indica a finalidade para a qual o produto será utilizado. Pode assumir um dos seguintes valores: PRODUCAO_PROPRIA, REVENDA, ATIVO_IMOBILIZADO, CONSUMO, INSUMO (string) _(obrigatório)_
 * **origem:** número de 0 a 8 que representa a [origem](https://github.com/Varejonline/api/wiki/Origens-de-Mercadoria), segundo a tabela da receita federal (long) _(obrigatório)_
 * **fci:**  número de controle da Ficha de Conteúdo de Importação (string) _(obrigatório para origens 3, 5 e 8)_
 * **codigoCest:** Código Especificador da Substituição Tributária. (string com/sem formatação) _(opcional)_
