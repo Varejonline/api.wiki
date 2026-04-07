@@ -33,6 +33,7 @@ Envie um JSON no corpo da requisição, contendo:
       * **codigoSistema:** código de sistema do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (opcional)
    * **quantidade:** quantidade de produtos (decimal) (obrigatório)
    * **valorDesconto:** valor de desconto no produto (decimal) (opcional)
+   * **valorAcrescimo:** valor de acréscimo no produto (decimal) (opcional)
    * **valorUnitario:** valor unitário do produto (decimal) (obrigatório)
    * **idOperacao:** valor que indica o id da [operação](/Varejonline/api/wiki/Operações-de-Compra) de compra do produto (obrigatório)
 * **dataPrevisaoEntrega:** data de previsão de entrega do pedido de compra (string) (opcional)
