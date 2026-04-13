@@ -14,11 +14,12 @@
 * **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
-* **status:** filtra pelo status do ajuste de estoque (enum: PENDENTE, EM_PROCESSAMENTO, PROCESSADO, ERRO_PROCESSAMENTO), separados por vírgula
+* **status:** filtra pelo status do ajuste de estoque (ENUM: PENDENTE, EM_PROCESSAMENTO, PROCESSADO, ERRO_PROCESSAMENTO), separados por vírgula
 * **desde:** filtra por registros criados/alterados desde uma data específica (string no formato dd/mm/yyyy ou dd/mm/yyyy hh:mm:ss)
 * **ate:**  filtra por registros criados/alterados até uma data específica (string no formato dd/mm/yyyy ou dd/mm/yyyy hh:mm:ss)
 * **filtroData:** pode ser informado para ser combinado com o filtro desde-ate. Aceita-se "dataAlteracao", "dataCriacao" ou "dataContagem"_(padrão: dataAlteracao)_
 * **descricao:** filtra pela descrição do ajuste de estoque (string)
+* **tipoMovimento:** filtra pelo tipo do ajuste (ENUM: AJUSTE_PRODUTO, BALANCO_ESTOQUE) 
 
 ### Retorno
 
@@ -49,6 +50,8 @@
   * **criterioBusca:** Critério utilizado para localizar o produto (ID, CODIGO_SISTEMA, CODIGO_INTERNO, CODIGO_BARRAS). (String) _(max. 25 chars)_
   * **codigoInformado:** Valor informado com base no critério. (String) _(max. 255 chars)_
   * **motivo:** Justificativa para não ajustar o produto. (String) _(max. 255 chars)_
+* **tipoMovimento:** Indica o tipo de movimento do balanço. (ENUM: AJUSTE_PRODUTO, BALANCO_ESTOQUE)
+* **descricaoMotivoAjuste:** Descrição do motivo de ajuste. (String)
 
 ### Exemplo
 
@@ -106,6 +109,8 @@
             "codigoInformado": "1"
             "motivo": "contagens[0].produto: Não é possível realizar ajuste de estoque para produto base de grade."
         }
-    ]
+    ],
+    "descricaoMotivoAjuste": "Ajuste de estoque",
+    "tipoMovimento": "BALANCO_ESTOQUE"
 }
 ```
