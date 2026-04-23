@@ -15,7 +15,6 @@
 
 ### Retorno
 
-* **idProduto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
 * **produto:** dados do produto devolvido (objeto complexo)
     * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
     * **descricao:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
@@ -50,7 +49,6 @@
          }
       ],
       "ativo":true,
-      "idProduto":245,
       "produto": {
             "id":245,
             "descricao":"BLUSA MALHA PRETA GG",
@@ -59,7 +57,6 @@
             "codigoBarras":""
       },
       "nomeTabelaPreco":"PADRÃO",
-      "isFromESB":false,
       "idTabelaPreco":1
    },
    {
@@ -80,7 +77,6 @@
          }
       ],
       "ativo":true,
-      "idProduto":243,
       "produto": {
             "id":243,
             "descricao":"BLUSA MALHA PRETA P",
@@ -89,7 +85,6 @@
             "codigoBarras":""
       },
       "nomeTabelaPreco":"PADRÃO",
-      "isFromESB":false,
       "idTabelaPreco":1
    }
 ]
