@@ -8,7 +8,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **terceiro:** terceiro que será associado ao usuário _(obrigatório)_
    * **id:** id do terceiro _(opcional)_
    * **documento:** documento do terceiro, com/sem formatação _(opcional)_
-* **email:** quando informado um email, ele será o email principal do terceiro. O email principal antigo irá para a lista de emails secundários (string) _(opcional)_
+* **email:** quando informado um email, ele será o email principal do terceiro. (string) _(opcional)_
 * **entidades:**  lista de ids de [entidades](https://github.com/Varejonline/api/wiki/GET-entidades) que o usuário possuirá acesso (array) _(obrigatório)_
 * **permissao:** id da [permissão de usuário](https://github.com/Varejonline/api/wiki/GET-Permissao-usuario) (long) _(obrigatório)_
 * **exibirComoComprador:** marcar o usuário como comprador nas rotinas do sistema (boolean) _(opcional, padrão: false)_
