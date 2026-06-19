@@ -40,6 +40,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **autorizaReceberSms:** Opt-in do terceiro autorizando ou não a comunicação por sms (boolean) _(opcional, padrão: false)_
 * **autorizaReceberWhatsapp:** Opt-in do terceiro autorizando ou não a comunicação por whatsapp (boolean) _(opcional, padrão: false)_
 * **participaProgramaFidelidade:** Indica se o terceiro participa do programa de fidelidade (boolean)
+* **contribuinteIcms:** Define se é contribuinte de ICMS (Considerado apenas para PJ nacional) (boolean) _(opcional)_
 * **limiteCredito:** Define os valores de limite de crédito para o terceiro (objeto complexo) _(opcional)_
   * **valorTotal:** limite de crédito total (Decimal) _(opcional)_
   * **valorMensal:** limite de crédito mensal (Decimal) _(opcional)_
