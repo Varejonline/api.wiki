@@ -1,4 +1,4 @@
-O saldo de uma mercadoria representa a quantidade disponível em estoque de um produto para uma certa entidade. 
+Objetivo: Retorna o saldo físico bruto (positivo ou negativo) que foi consolidado em histórico nas lojas.
 
 ### URLs
 
@@ -11,17 +11,29 @@ O saldo de uma mercadoria representa a quantidade disponível em estoque de um p
 * **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
-* **data:** data de referência para o saldo. Se não for informada, será retornado o saldo na data atual.
+* **data:** data de referência para o saldo. Se não for informada, será retornado o saldo na data atual. (dd-mm-yyyy ou dd/mm/yyyy)
 * **somenteEcommerce:** Permite filtrar somente produtos integráveis no ecommerce (true) ou todos (false) (Boolean Opcional)
 * **somenteMarketplace:** Permite filtrar somente produtos integráveis no marketplace (true) ou todos (false) (Boolean Opcional)
 
 **Observações**
 
-Os parâmetros **alteradoApos** e **data** são mutuamente exclusivos, ou seja, usando um deles o outro não será utilizado. Por regra de precedência, caso os dois sejam informados, será criada uma consulta por data de alteração.
+1. Regra de Precedência: Os parâmetros alteradoApos e data são mutuamente exclusivos. Se ambos forem enviados, alteradoApos terá prioridade.
+2. Quando o parâmetro **data** não for informado nem o parâmetro **alteradoApos**, será utilizada a data atual para consulta com o parâmetro **data**.
 
-Quando não informado o parâmetro **alteradoApos**, a API retorna os saldos consolidados do produto por entidade. Esse é o mesmo comportamento da busca utilizando o parâmetro **data**. Será retornado apenas um registro de saldo por entidade onde o saldo retornado será o total disponível da mercadoria naquela loja.
+### Comportamento 1: Visão Consolidada (Snapshot de Estoque)
 
-Quando o parâmetro **data** não for informado nem o parâmetro **alteradoApos**, será utilizada a data atual para consulta consolidada de saldos por loja.
+> Busca com o parâmetro data.
+
+* **O que ele faz:** Tira uma "fotografia" do estoque acumulado.
+* **O que retorna:** Apenas 1 registro por produto/entidade, contendo o saldo final total daquele momento.
+
+### Comportamento 2: Visão Histórica Recalculada (Delta/Extrato)
+
+> Busca com o parâmetro alteradoApos.
+
+* **O que ele faz:** O sistema busca qualquer produto que sofreu movimentação (faturamento, inventário, entrada) a partir daquela data/hora. Caso uma alteração retroativa tenha sido feita, ele recalcula a linha do tempo.
+* **O que retorna:** Múltiplos registros por produto/entidade (dia a dia), mostrando a evolução do saldo a partir do dia em que a alteração ocorreu.
+
 
 ### Retorno
 
