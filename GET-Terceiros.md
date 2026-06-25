@@ -70,6 +70,7 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
   * **tipoTelefone:** Opções: CELULAR, RESIDENCIAL, COMERCIAL, RECADO (string)
 * **classes:** lista de [classes](https://github.com/Varejonline/api/wiki/Classes-de-Terceiro) às quais o terceiro pertence. 
 * **categoria:** Define a categorização do terceiro no Varejonline (string)
+* **categoriasAdicionais:** Define categorizações extras/adicionais do terceiro no Varejonline (Lista de Strings)
 * **autorizaReceberEmail:** Opt-in do terceiro autorizando ou não a comunicação por email (boolean)
 * **autorizaReceberSms:** Opt-in do terceiro autorizando ou não a comunicação por sms (boolean)
 * **autorizaReceberWhatsapp:** Opt-in do terceiro autorizando ou não a comunicação por whatsapp (boolean)
@@ -167,6 +168,10 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
          "PRESTADOR_SERVICO"
       ],
       "categoria":"PADRÃO",
+      "categoriasAdicionais": [
+         "FORNECEDOR REGIONAL",
+         "ATACADISTA"
+      ],
       "marcas": [
         {
             "autorizaReceberSms": false,
@@ -248,6 +253,10 @@ Terceiros são quaisquer pessoas físicas ou jurídicas cadastradas no sistema. 
          "OUTROS"
       ],
       "categoria":"PADRÃO",
+      "categoriasAdicionais": [
+         "FORNECEDOR REGIONAL",
+         "ATACADISTA"
+      ],
       "autorizaReceberEmail": false,
       "autorizaReceberSms": true,
       "camposCustomizados": {
