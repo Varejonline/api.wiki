@@ -1,6 +1,12 @@
 Veja abaixo as últimas alteração da API:
 
 ---
+### 📅 25/06/2026
+#### 🌐 [GET-Terceiros](/Varejonline/api/wiki/GET-Terceiros)
+#### 🌐 [POST-Terceiros](/Varejonline/api/wiki/POST-Vouchers)
+#### 🌐 [PUT-Terceiros](/Varejonline/api/wiki/PUT-Vouchers)
+- Adição do campo categoriasAdicionais
+
 ### 📅 26/03/2026
 #### 🌐 [GET-Pedidos](/Varejonline/api/wiki/GET-pedidos)
 #### 🌐 [GET-Vouchers](/Varejonline/api/wiki/GET-Vouchers)
