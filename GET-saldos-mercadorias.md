@@ -1,5 +1,20 @@
 Objetivo: Retornar o saldo físico bruto (positivo ou negativo) que foi consolidado em histórico nas lojas.
 
+### Comportamento 1: Visão Consolidada (Snapshot de Estoque)
+
+> Busca com o parâmetro data.
+
+* **O que ele faz:** Tira uma "fotografia" do estoque acumulado.
+* **O que retorna:** Apenas 1 registro por produto/entidade, contendo o saldo final total daquele momento.
+
+### Comportamento 2: Visão Histórica Recalculada (Delta/Extrato)
+
+> Busca com o parâmetro alteradoApos.
+
+* **O que ele faz:** O sistema busca qualquer produto que sofreu movimentação (faturamento, inventário, entrada) a partir daquela data/hora. Caso uma alteração retroativa tenha sido feita, ele recalcula a linha do tempo.
+* **O que retorna:** Múltiplos registros por produto/entidade (dia a dia), mostrando a evolução do saldo a partir do dia em que a alteração ocorreu.
+
+
 ### URLs
 
 > GET https://integrador.varejonline.com.br/apps/api/saldos-mercadorias
@@ -19,21 +34,6 @@ Objetivo: Retornar o saldo físico bruto (positivo ou negativo) que foi consolid
 
 1. Regra de Precedência: Os parâmetros alteradoApos e data são mutuamente exclusivos. Se ambos forem enviados, alteradoApos terá prioridade.
 2. Quando o parâmetro **data** não for informado nem o parâmetro **alteradoApos**, será utilizada a data atual para consulta com o parâmetro **data**.
-
-### Comportamento 1: Visão Consolidada (Snapshot de Estoque)
-
-> Busca com o parâmetro data.
-
-* **O que ele faz:** Tira uma "fotografia" do estoque acumulado.
-* **O que retorna:** Apenas 1 registro por produto/entidade, contendo o saldo final total daquele momento.
-
-### Comportamento 2: Visão Histórica Recalculada (Delta/Extrato)
-
-> Busca com o parâmetro alteradoApos.
-
-* **O que ele faz:** O sistema busca qualquer produto que sofreu movimentação (faturamento, inventário, entrada) a partir daquela data/hora. Caso uma alteração retroativa tenha sido feita, ele recalcula a linha do tempo.
-* **O que retorna:** Múltiplos registros por produto/entidade (dia a dia), mostrando a evolução do saldo a partir do dia em que a alteração ocorreu.
-
 
 ### Retorno
 
