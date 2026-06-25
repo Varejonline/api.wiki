@@ -167,7 +167,7 @@ _Requisição inválida:_
    "categoriasAdicionais": [
       "FORNECEDOR REGIONAL",
       "ATACADISTA"
-   ]
+   ],
    "autorizaReceberEmail": false,
    "autorizaReceberSms": true,
    "marcas": [
