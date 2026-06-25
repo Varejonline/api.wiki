@@ -38,6 +38,7 @@ Envie um JSON no corpo da requisição, contendo:
    * **tipoTelefone:** CELULAR, RESIDENCIAL, COMERCIAL, RECADO (string) _(opcional, padrão: COMERCIAL)_
 * **classes:** lista de [classes](https://github.com/Varejonline/api/wiki/Classes-de-Terceiro) às quais o terceiro pertence _(opcional)_
 * **categoria:** Define a categorização do terceiro no Varejonline (string) _(opcional)_
+* **categoriasAdicionais:** Define categorizações extras/adicionais do terceiro no Varejonline (Lista de Strings) _(opcional)_
 * **autorizaReceberEmail:** Opt-in do terceiro autorizando ou não a comunicação por email (boolean) _(opcional, padrão: false)_
 * **autorizaReceberSms:** Opt-in do terceiro autorizando ou não a comunicação por sms (boolean) _(opcional, padrão: false)_
 * **autorizaReceberWhatsapp:** Opt-in do terceiro autorizando ou não a comunicação por whatsapp (boolean) _(opcional, padrão: false)_
@@ -163,6 +164,10 @@ _Requisição inválida:_
       "FUNCIONARIO"
    ],
    "categoria": "CLIENTES VIP",
+   "categoriasAdicionais": [
+      "FORNECEDOR REGIONAL",
+      "ATACADISTA"
+   ]
    "autorizaReceberEmail": false,
    "autorizaReceberSms": true,
    "marcas": [
