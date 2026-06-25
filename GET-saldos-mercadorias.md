@@ -1,4 +1,4 @@
-Objetivo: Retorna o saldo físico bruto (positivo ou negativo) que foi consolidado em histórico nas lojas.
+Objetivo: Retornar o saldo físico bruto (positivo ou negativo) que foi consolidado em histórico nas lojas.
 
 ### URLs
 
