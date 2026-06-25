@@ -1,4 +1,10 @@
-O saldo de uma mercadoria representa a quantidade disponível em estoque de um produto para uma certa entidade. 
+Objetivo: Retornar o status atual dinâmico e comercial dos produtos que estão ativos ou circulando no sistema.
+
+### Comportamento Operacional
+
+Ao contrário do endpoint [GET Saldos Mercadorias](https://github.com/Varejonline/api/wiki/GET-saldos-mercadorias), que olha o passado e saldos consolidados), este endpoint avalia os documentos operacionais abertos no sistema (Orçamentos, Pedidos, Notas) em tempo real para os produtos movimentados após a data informada.
+
+O que retorna: O saldo atual físico cruzado opcionalmente com variáveis comerciais e logísticas.
 
 ### URLs
 
@@ -22,9 +28,9 @@ O saldo de uma mercadoria representa a quantidade disponível em estoque de um p
 
 **Observações**
 
-O parâmetro **alteradoApos** é **obrigatório**.
+O parâmetro alteradoApos é obrigatório.
 
-**carregarEstoqueEmTransito**, **carregarEstoqueMinimoMaximo** e **carregarQuantidadeReservada** podem aumentar notadamente o tempo para o retorno. Considere carregar somente se necessário.
+carregarEstoqueEmTransito, carregarEstoqueMinimoMaximo e carregarQuantidadeReservada podem aumentar consideravelmente o tempo de resposta. Considere carregar somente se necessário.
 
 ### Retorno
 
