@@ -1,6 +1,11 @@
 Veja abaixo as últimas alteração da API:
 
 ---
+### 📅 14/07/2026
+#### 🌐 [GET-Usuarios](/Varejonline/api/wiki/GET-usuarios)
+- Adição do filtro por login
+
+---
 ### 📅 25/06/2026
 #### 🌐 [GET-Terceiros](/Varejonline/api/wiki/GET-Terceiros)
 #### 🌐 [POST-Terceiros](/Varejonline/api/wiki/POST-Vouchers)
