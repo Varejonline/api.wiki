@@ -20,6 +20,7 @@
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
 * **entidades:** [Veja como Funciona este Filtro](https://github.com/Varejonline/api/wiki/Filtro-de-Entidades)
 * **status:** filtra pelo status da entidade (enum: ATIVO, INATIVO), separados por vírgula
+* **login:** filtra pelo login do usuário. (string)
 
 <em>Obs.: Usuários inativos são exibidos apenas se incluso o parâmetro status INATIVO.</em>
 
