@@ -1,6 +1,38 @@
 Veja abaixo as últimas alteração da API:
 
 ---
+### 📅 04/08/2026 ⚠️ Atualização de Certificado SSL – Ação Necessária
+
+**Data prevista:** **10/08/2026**
+
+## 📢 Informativo
+
+Será realizada a **atualização do certificado SSL** utilizado no domínio da nossa API.
+
+> ⚠️ **IMPORTANTE:** O novo certificado possui uma **cadeia de certificação diferente** da atual.  
+> É necessário que os ambientes consumidores da API atualizem a cadeia para manter a conectividade segura.
+
+## 🔒 Detalhes do Novo Certificado
+
+- **Certificado Intermediário:**  
+>   **Certificados SSL RSA (Novo ICA)**  
+>   🔗 [Clique para acessar](https://support.globalsign.com/ca-certificates/intermediate-certificates/alphassl-intermediate-certificates)
+
+- **Certificado Raiz:**  
+>   **R6 GlobalSign Root Certificate**  
+>   🔗 [Clique para acessar](https://support.globalsign.com/ca-certificates/root-certificates/globalsign-root-certificates)
+
+> - **Algoritmo:** SHA256 • RSA • 2048  
+
+## ✅ Recomendação
+
+Para garantir compatibilidade e evitar interrupções, recomendamos que:
+
+- A **nova cadeia de certificação seja instalada** nos ambientes consumidores.
+- A cadeia **anterior seja mantida instalada**, ao menos durante o período de transição.
+
+---
+
 ### 📅 14/07/2026
 #### 🌐 [GET-Usuarios](/Varejonline/api/wiki/GET-usuarios)
 - Adição do filtro por login
