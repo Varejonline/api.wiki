@@ -86,7 +86,7 @@
   * **valorTroca:** valor pago com troca (decimal)
   * **valorAdiantamento:** valor pago utilizando adiantamentos (decimal)
   * **valoresValePresente:** Lista de pagamentos utilizando Vale Presente. Lista de:
-    * **valorUtilizado:** valor do PIX (decimal)
+    * **valorUtilizado:** valor do vale presente (decimal)
     * **voucherId:** Id do [voucher](https://github.com/Varejonline/api/wiki/GET-Vouchers) (long)
     * **numeroValePresente:** número do vale presente (string)
     * **tipoVendaAplicavel:** se o vale-presente é aplicável na venda quais itens (enum: PRODUTO, SERVICO, AMBOS)
