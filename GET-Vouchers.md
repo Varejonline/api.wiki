@@ -14,6 +14,7 @@
 * **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **alteradoApos:** [Entenda a Coleta de Alterações](https://github.com/Varejonline/api/wiki/Filtro-de-Data-Alteração)
+* **carregarUsos:** Indica se “historicoUso” deve ser carreado (boolean) (opcional)
 
 
 ### Retorno
@@ -50,6 +51,14 @@ Retorna uma lista JSONs com informações do resultado da operação realizada, 
   * **nomePresenteado:** nome do presenteado (string)
   * **usoValePresente:** uso do vale presente (string) (PROPRIO ou PRESENTE)
   * **tipoVendaAplicavel:** se o vale-presente é aplicável na venda quais itens (enum: PRODUTO, SERVICO, AMBOS)
+  * **restricaoConsumoProdutos:** ids dos produtos associados ao vale-presente para restrição de uso (lista de long)
+  * **restricaoConsumoServicos:** ids dos serviços associados ao vale-presente para restrição de uso (lista de long)
+  * **entidadeVenda:** id da entidade onde o vale foi vendido (long)
+  * **clienteVenda:** id do terceiro que realizou a compra do vale-presente (long)
+  * **historicoUso:** histórico de utilizações do vale presente. Só é retornado quando o parâmetro `carregarUsos=true`. Pode conter mais de um registro (uma entrada por utilização).
+    * **entidadeUso:** id da entidade onde o vale foi utilizado (long)
+    * **dataUso:** data em que o vale foi utilizado no formato dd-mm-aaaa (string)
+    * **valorUso:** valor utilizado do vale (decimal)
 * **formaAplicacao:** Se o voucher é aplicado como pagamento ou desconto (enum: PAGAMENTO, DESCONTO)
 * **tipoLancamento:** Define a forma em que o voucher foi criado no sistema (enum: MANUAL, CONFIGURACAO, AUTOMATICO, VENDA_ERP_PDV)
 * **valor:** Valor configurado para o voucher (decimal)
