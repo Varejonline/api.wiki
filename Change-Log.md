@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
+### 📅 11/08/2026
+#### 🌐 [GET-Voucher](/Varejonline/api/wiki/GET-Vouchers)
+- Adição de novos campos para vale presente, como também o parâmetro carregarUsos
+
 ---
 ### 📅 04/08/2026 ⚠️ Atualização de Certificado SSL – Ação Necessária
 
