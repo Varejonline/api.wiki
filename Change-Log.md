@@ -1,5 +1,11 @@
 Veja abaixo as últimas alteração da API:
 
+### 📅 25/08/2026
+#### 🌐 [DELETE-EPCS](/Varejonline/api/wiki/DELETE-epcs)
+- Adição de novos parâmetros, exclusão por numeroDocumento e Origem do EPC
+- Mudança na observação sobre exclusões
+
+---
 ### 📅 11/08/2026
 #### 🌐 [GET-Voucher](/Varejonline/api/wiki/GET-Vouchers)
 - Adição de novos campos para vale presente, como também o parâmetro carregarUsos
