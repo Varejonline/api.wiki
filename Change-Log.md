@@ -1,5 +1,12 @@
 Veja abaixo as últimas alteração da API:
 
+### 📅 27/08/2026
+#### 🌐 [GET-Contas-pagar](/Varejonline/api/wiki/GET-Contas-pagar)
+- Adição de novos parâmetros (somenteDepositoSangria, tipoBaixa, idContaCaixa, idContaContabilDebito, idContaContabilCredito)
+
+#### 🌐 [GET-Contas-receber](/Varejonline/api/wiki/GET-Contas-receber)
+- Adição de novos parâmetros (tipoBaixa, idContaCaixa, idContaContabilDebito, idContaContabilCredito)
+---
 ### 📅 25/08/2026
 #### 🌐 [DELETE-EPCS](/Varejonline/api/wiki/DELETE-epcs)
 - Adição de novos parâmetros, exclusão por numeroDocumento e Origem do EPC
