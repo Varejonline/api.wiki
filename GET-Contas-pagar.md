@@ -21,6 +21,11 @@ Estas são as contas a pagar da empresa. Estão aqui tanto as contas que a empre
 * **idLancamentoPadrao:** Filtra parcelas associadas aos ids de [lançamentos padrões](https://github.com/Varejonline/api/wiki/GET-lancamentos-padroes), separados por vírgula.
 * **idsRenegociacoes:** Filtra parcelas associadas aos ids de renegociações (tanto parcelas originais dessa renegociação quanto as parcelas geradas a partir dela).
 * **carregarLancamentoBaixa:** Indica se as contas contábeis da baixa devem ser exibidas no retorno (boolean).
+* **somenteDepositoSangria:** Filtra apenas as parcelas cuja baixa foi originada de um depósito de sangria (baixa de caixa) (boolean).
+* **tipoBaixa:** Filtra as parcelas pelo [Tipo de Baixa](https://github.com/Varejonline/api/wiki/Tipo-Baixa) realizada. Aceita apenas um valor por chamada (string).
+* **idContaCaixa:** Filtra as parcelas pela conta do sistema (caixa ou banco) efetivamente movimentada na baixa (long).
+* **idContaContabilDebito:** Lista de ids das contas contábeis de débito do lançamento associadas às parcelas buscadas, separados por vírgula (long).
+* **idContaContabilCredito:** Lista de ids das contas contábeis de crédito do lançamento associadas às parcelas buscadas, separados por vírgula (long).
 
 ### Retorno
 
