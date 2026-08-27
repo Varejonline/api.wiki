@@ -20,7 +20,12 @@ Estas são as contas a receber da empresa. Estão aqui tanto as contas que a emp
 * **documentoTerceiro:** Filtra apenas parcelas associadas ao [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) do CPF ou CNPJ informado.
 * **idLancamentoPadrao:** Filtra parcelas associadas aos ids de [lançamentos padrões](https://github.com/Varejonline/api/wiki/GET-lancamentos-padroes), separados por vírgula.
 * **idsRenegociacoes:** Filtra parcelas associadas aos ids de renegociações (tanto parcelas originais dessa renegociação quanto as parcelas geradas a partir dela).
-* **carregarLancamentoBaixa:** Indica se as contas contábeis da baixa devem ser exibidas no retorno (boolean).
+* **carregarLancamentoBaixa:** Indica se as contas contábeis da baixa devem ser exibidas no retorno (Boolean).
+* **tipoBaixa:** Filtra as parcelas pelo [Tipo de Baixa](https://github.com/Varejonline/api/wiki/Tipo-Baixa) realizada. Aceita apenas um valor por chamada (String).
+* **idContaCaixa:** Filtra as parcelas pela conta do sistema (caixa ou banco) efetivamente movimentada na baixa (Long).
+* **idContaContabilDebito:** Lista de ids das contas contábeis de débito do lançamento associadas às parcelas buscadas, separados por vírgula (Long).
+* **idContaContabilCredito:** Lista de ids das contas contábeis de crédito do lançamento associadas às parcelas buscadas, separados por vírgula (Long).
+
 
 ### Retorno
 
