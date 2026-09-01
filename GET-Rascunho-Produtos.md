@@ -94,7 +94,7 @@
 * **custoUnitarioRoyalties:** custo unitário em royalties do produto (decimal)
 * **porcentagemRoyalties:** percentual de royalties do produto (decimal)
 * **precoVariavel:** indica se o preço deve ser informado no ato da venda (boolean)
-* **margemMinima:** margem mínima do produto (decimal)
+* **margemMinima:** margem mínima (markup) do produto (decimal)
 * **descontoMaximo:** Porcentagem máxima de desconto que pode ser oferecida na venda do produto (decimal)
 * **urlsFotosProduto:** Lista com os endereços (https) das imagens associadas a mercadoria (Array String)
 * **controlaLote:** Define se o produto irá controlar lotes (boolean)
