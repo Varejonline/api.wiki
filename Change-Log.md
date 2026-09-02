@@ -1,5 +1,11 @@
 Veja abaixo as últimas alteração da API:
 
+### 📅 02/09/2026
+#### 🌐 [GET-Contas-pagar](/Varejonline/api/wiki/GET-Contas-pagar)
+- Remoção do parâmetro somenteDepositoSangria
+
+---
+
 ### 📅 27/08/2026
 #### 🌐 [GET-Contas-pagar](/Varejonline/api/wiki/GET-Contas-pagar)
 - Adição de novos parâmetros (somenteDepositoSangria, tipoBaixa, idContaCaixa, idContaContabilDebito, idContaContabilCredito)
