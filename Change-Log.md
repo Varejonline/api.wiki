@@ -1,5 +1,11 @@
 Veja abaixo as últimas alteração da API:
 
+### 📅 16/09/2026
+#### 🌐 [GET-Notas-Mercadorias](/Varejonline/api/wiki/GET-notas-mercadoria)
+- Incluído na documentação o campo aliquotaEfetivaIbsUfRegular no grupo itens.ibsCbs.ibsMunicipal, que já era retornado pela API.
+
+---
+
 ### 📅 02/09/2026
 #### 🌐 [GET-Contas-pagar](/Varejonline/api/wiki/GET-Contas-pagar)
 - Remoção do parâmetro somenteDepositoSangria
