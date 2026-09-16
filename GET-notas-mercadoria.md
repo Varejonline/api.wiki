@@ -123,6 +123,7 @@
          * **valorDiferimentoIbsMunicipio:** Valor de diferimento do IBS Municipal (decimal)
          * **aliquotaEfetivaIbsMunicipio:** Alíquota efetiva do IBS Municipal (decimal)
          * **aliquotaEfetivaIbsMunicipioRegular:** Alíquota efetiva Regular do IBS Municipal(decimal)
+         * **aliquotaEfetivaIbsUfRegular:** alíquota efetiva IBS estadual regular no contexto municipal (decimal)
          * **valorTributadoIbsMunicipioRegular:** Valor tributado regular do IBS Municipal (decimal)
    * **sequencia:** número de sequência do item na nota (Long iniciando em 1)
    * **notaOrigemDevolucao:** Caso seja devolução, irá constar o número da nota fiscal de origem da venda (string)
