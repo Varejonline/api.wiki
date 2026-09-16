@@ -146,7 +146,7 @@ Estrutura comum para tributos:
                     "valor": 1.65,
                     "cst": "01"
                 },
-                "impostoReformaTributaria": {
+                "ibsCbs": {
                     "baseCalculoIbsCbs": 90.75,
                     "percentualReducaoAliquota": 0,
                     "cbs": {
@@ -210,7 +210,7 @@ Estrutura comum para tributos:
                     "valor": 0.82,
                     "cst": "01"
                 },
-                "impostoReformaTributaria": {
+                "ibsCbs": {
                     "baseCalculoIbsCbs": 45.38,
                     "percentualReducaoAliquota": 0,
                     "cbs": {
@@ -274,7 +274,7 @@ Estrutura comum para tributos:
                     "valor": 0.16,
                     "cst": "01"
                 },
-                "impostoReformaTributaria": {
+                "ibsCbs": {
                     "baseCalculoIbsCbs": 9.08,
                     "percentualReducaoAliquota": 0,
                     "cbs": {
