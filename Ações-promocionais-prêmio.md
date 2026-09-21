@@ -19,3 +19,6 @@ Caso tipoPremio.BRINDE e tipoConfiguracao.PRODUTO, é obrigatório informar ou c
       * **codigoInterno:** (String)
       * **codigoBarras:** (String)
     * **quantidade:** (decimal) _(obrigatório)_
+* **niveisCliente:** Lista de níveis de cliente (opcional)
+    * **id:** (Long)
+    * **nome:** (String)
