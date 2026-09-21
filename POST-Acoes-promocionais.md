@@ -13,6 +13,8 @@ Envie um JSON no corpo da requisição, contendo:
 * **entidades:**  Lista de objetos complexos das entidades que farão parte da ação _(obrigatório)_
   * **id:** id da [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) (Long) _(obrigatório)_
 * **motivoDesconto:** (string) _(opcional)_
+* **parceriaEstrategica:** (string) _(opcional)_ ['NENHUMA', 'FIDELIZADORA']
+
 * **franquias:** A ação promocional será replicada para as franquias informadas (Lista de objetos complexos) _(opcional)_
   *   **id:** id do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) _(opcional)_
   *   **documento:** documento do [terceiro](https://github.com/Varejonline/api/wiki/GET-terceiros) com/sem formatação _(opcional)_
