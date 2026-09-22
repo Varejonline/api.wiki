@@ -36,7 +36,9 @@ Envie um JSON no corpo da requisição, contendo:
    * **valorAcrescimo:** valor de acréscimo no produto (decimal) (opcional)
    * **valorUnitario:** valor unitário do produto (decimal) (obrigatório)
    * **idOperacao:** valor que indica o id da [operação](/Varejonline/api/wiki/Operações-de-Compra) de compra do produto (obrigatório)
+   * **idPedidoVendaEntregaFutura:** id do [pedido de venda](https://github.com/Varejonline/api/wiki/GET-pedidos) de entrega futura (encomenda) ao qual este item será vinculado (long) (opcional)
 * **dataPrevisaoEntrega:** data de previsão de entrega do pedido de compra (string) (opcional)
+* **geradoEntregaFutura:** indica que o pedido de compra é gerado a partir de venda(s) de entrega futura (boolean) (opcional, padrão false)
 
 ### Retorno
 
