@@ -6,6 +6,21 @@ Veja abaixo as últimas alteração da API:
 
 #### 🌐 [GET-Contas-pagar](/Varejonline/api/wiki/GET-Contas-pagar)
 - Incluído na documentação o parâmetro somenteLancamentosDeposito
+
+#### 🌐 [POST-Pedidos-Compra](/Varejonline/api/wiki/POST-Pedidos-Compra)
+- Incluído na documentação o parâmetro idPedidoVendaEntregaFutura nos itens de produtos
+- Incluído na documentação o parâmetro geradoEntregaFutura
+
+#### 🌐 [PUT-Pedidos-Compra](/Varejonline/api/wiki/PUT-Pedidos-Compra)
+- Incluído na documentação o parâmetro idPedidoVendaEntregaFutura nos itens de produtos
+- Incluído na documentação o parâmetro geradoEntregaFutura
+
+#### 🌐 [GET-Pedidos-Compra](/Varejonline/api/wiki/GET-Pedidos-Compra)
+- Incluído na documentação o filtro geradoEntregaFutura
+- Incluído na documentação o retorno idPedidoVendaEntregaFutura nos itens
+- Incluído na documentação o retorno geradoEntregaFutura
+- Incluído na documentação o retorno itensEntregaFutura
+
 ---
 
 ### 📅 16/09/2026
