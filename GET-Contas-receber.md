@@ -25,7 +25,7 @@ Estas são as contas a receber da empresa. Estão aqui tanto as contas que a emp
 * **idContaCaixa:** Filtra as parcelas pela conta do sistema (caixa ou banco) efetivamente movimentada na baixa (Long).
 * **idContaContabilDebito:** Lista de ids das contas contábeis de débito do lançamento associadas às parcelas buscadas, separados por vírgula (Long).
 * **idContaContabilCredito:** Lista de ids das contas contábeis de crédito do lançamento associadas às parcelas buscadas, separados por vírgula (Long).
-
+* **somenteLancamentosDeposito:** Filtra apenas as parcelas originadas de depósito de conta caixa para conta banco (boolean).
 
 ### Retorno
 
