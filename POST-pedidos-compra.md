@@ -31,7 +31,10 @@ Envie um JSON no corpo da requisição, contendo:
    * **valorAcrescimo:** valor de acréscimo no produto (decimal) (opcional)
    * **valorUnitario:** valor unitário do produto (decimal) (obrigatório)
    * **idOperacao:** valor que indica o id da [operação](/Varejonline/api/wiki/Operações-de-Compra) de compra do produto. (obrigatório)
+   * **idPedidoVendaEntregaFutura:** id do [pedido de venda](https://github.com/Varejonline/api/wiki/GET-pedidos) de entrega futura (encomenda) ao qual este item será vinculado (long) (opcional)
 * **dataPrevisaoEntrega:** data de previsão de entrega do pedido de compra (string) (opcional)
+* **geradoEntregaFutura:** indica que o pedido de compra é gerado a partir de venda(s) de entrega futura (boolean) (opcional, padrão false)
+
 
 ### Observações 
 
@@ -39,6 +42,8 @@ Formatos aceitos na string de data: "dd-mm-aaaa" ou "dd-mm-aaaa hh:mm:ss".
 
 É possível ajustar um parâmetro no ERP para rejeitar pedidos de compras duplicados, de acordo com a referenciaPedidoFornecedor e outros critérios.
 Detalhes em: [Configuração de pedido de compra](https://varejonline.movidesk.com/kb/pt-br/article/187660/parametros-integracao).
+
+Informar idPedidoVendaEntregaFutura em qualquer item marca o pedido como geradoEntregaFutura = true automaticamente, não é necessário enviar o campo na raiz nesses casos.
 
 ### Retorno
 
