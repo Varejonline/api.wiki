@@ -18,6 +18,7 @@
 * **fornecedor:** informar o id do fornecedor do pedido de compra que deseja buscar
 * **cnpjFornecedor:** informar o cnpj do fornecedor do pedido de compra que deseja buscar
 * **status:** [Status](https://github.com/Varejonline/api/wiki/Status-de-pedido-de-compra) do pedido de compras (lista string separada por virgula)
+* **geradoEntregaFutura:** informar `true` para buscar apenas pedidos de compra gerados a partir de venda de entrega futura, ou `false` para os demais (boolean)
 
 ### Retorno
     
@@ -64,10 +65,24 @@
    * **idOperacao:** valor que indica o id operação de compra do produto, conforme a lista a seguir (long) [veja a lista de operações] (Operações de Compra)
    * **quantidadeRecebida:** quantidade que já foi recebida deste produto no pedido de compras (decimal)
    * **epcs:** lista de epcs vinculados ao item (lista de string)
+   * **idPedidoVendaEntregaFutura:** id do [pedido de venda](https://github.com/Varejonline/api/wiki/GET-pedidos) de entrega futura (encomenda) vinculado a este item (long)
 * **parcelas:** lista de parcelas do pagamento do pedido de compras:
    * **numeroParcela:** numero da parcel (long)
    * **dataVencimento:** data de vencimento da parcela de pagamento do pedido de compras (string)
    * **valor:** valor da parcela (decimal)
+* **geradoEntregaFutura:** indica se o pedido de compra foi gerado a partir de venda de entrega futura (boolean)
+* **itensEntregaFutura:** lista dos vínculos do pedido de compra com vendas de entrega futura. Retornada somente quando **geradoEntregaFutura** é `true` e existem vínculos:
+   * **produto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) vinculado (long)
+   * **produtoDetalhe:** dados do produto vinculado
+      * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) (long)
+      * **codigoSistema:** código de sistema do produto (string)
+      * **codigoInterno:** código interno do produto (string)
+      * **codigoBarras:** código de barras do produto (string)
+      * **descricao:** descrição do produto (string)
+   * **quantidade:** quantidade vinculada à encomenda (decimal)
+   * **idPedido:** id do pedido de venda (encomenda) de entrega futura (long)
+   * **idSaida:** id da saída de origem da entrega futura (long)
+
 
 ### Exemplo
 
