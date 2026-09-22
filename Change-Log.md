@@ -1,5 +1,13 @@
 Veja abaixo as últimas alteração da API:
 
+### 📅 22/09/2026
+#### 🌐 [GET-Contas-receber](/Varejonline/api/wiki/GET-Contas-receber)
+- Incluído na documentação o parâmetro somenteLancamentosDeposito
+
+#### 🌐 [GET-Contas-pagar](/Varejonline/api/wiki/GET-Contas-pagar)
+- Incluído na documentação o parâmetro somenteLancamentosDeposito
+---
+
 ### 📅 16/09/2026
 #### 🌐 [GET-Notas-Mercadorias](/Varejonline/api/wiki/GET-notas-mercadoria)
 - Incluído na documentação o campo aliquotaEfetivaIbsUfRegular no grupo itens.ibsCbs.ibsMunicipal, que já era retornado pela API.
