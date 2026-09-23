@@ -22,6 +22,7 @@ Envie um JSON no corpo da requisição, contendo:
    * **valor:** valor da parcela (decimal) (obrigatório)
 * **observacao:** observações do pedido de compra (string) (opcional)
 * **tipoPlanoPagamento:**  id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento-compras) (long) (opcional)
+* **usuarioComprador:** id do usuário a ser considerado como comprador responsável pelo pedido (long) (opcional)
 * **produtos:** lista de produtos do pedido de compra (obrigatório)
    * **produto:** (obrigatório informar um dos critérios para a busca do produto. Utiliza-se o primeiro critério da ordem)
       * **id:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
@@ -44,6 +45,8 @@ Formatos aceitos na string de data: "dd-mm-aaaa" ou "dd-mm-aaaa hh:mm:ss".
 Detalhes em: [Configuração de pedido de compra](https://varejonline.movidesk.com/kb/pt-br/article/187660/parametros-integracao).
 
 Informar idPedidoVendaEntregaFutura em qualquer item marca o pedido como geradoEntregaFutura = true automaticamente, não é necessário enviar o campo na raiz nesses casos.
+
+O fluxo de aprovação de pedido de compra só é iniciado quando o comprador responsável é identificado. Isso ocorre quando o usuário autenticado na API está cadastrado como comprador no ERP, ou quando o campo **usuarioComprador** é informado no corpo da requisição.
 
 ### Retorno
 
