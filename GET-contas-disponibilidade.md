@@ -8,6 +8,7 @@
 * **inicio:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **quantidade:** [Entenda a Coleta Paginada](https://github.com/Varejonline/api/wiki/Paginação-de-resultados)
 * **data:** Situação da conta na data especificada (String). Data no formato dd-mm-aaaa.
+* **exibirSaldo:** Indica se o saldo das contas deve ser calculado e retornado (boolean).
 
 ### Retorno
 
