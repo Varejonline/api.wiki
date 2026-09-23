@@ -4,6 +4,9 @@ Veja abaixo as últimas alteração da API:
 #### 🌐 [POST-Pedidos-Compra](/Varejonline/api/wiki/POST-Pedidos-Compra)
 - Incluído na documentação o campo usuarioComprador
 
+#### 🌐 [GET-Contas-Disponibilidade](/Varejonline/api/wiki/GET-contas-disponibilidade)
+- Incluído na documentação o parâmetro exibirSaldo
+
 ---
 
 ### 📅 22/09/2026
