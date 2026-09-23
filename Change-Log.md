@@ -1,5 +1,11 @@
 Veja abaixo as últimas alteração da API:
 
+### 📅 23/09/2026
+#### 🌐 [POST-Pedidos-Compra](/Varejonline/api/wiki/POST-Pedidos-Compra)
+- Incluído na documentação o campo usuarioComprador
+
+---
+
 ### 📅 22/09/2026
 #### 🌐 [GET-Contas-receber](/Varejonline/api/wiki/GET-Contas-receber)
 - Incluído na documentação o parâmetro somenteLancamentosDeposito
