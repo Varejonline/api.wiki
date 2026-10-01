@@ -85,6 +85,7 @@
   * **valorValePresente:** valor pago com vale presente (decimal)
   * **valorTroca:** valor pago com troca (decimal)
   * **valorAdiantamento:** valor pago utilizando adiantamentos (decimal)
+  * **valorCartaoPresente:** valor pago com cartão presente (decimal)
   * **valoresValePresente:** Lista de pagamentos utilizando Vale Presente. Lista de:
     * **valorUtilizado:** valor do vale presente (decimal)
     * **voucherId:** Id do [voucher](https://github.com/Varejonline/api/wiki/GET-Vouchers) (long)
@@ -111,6 +112,13 @@
     * **numeroParcelas:** número de parcelas aplicadas no cartão (inteiro)
     * **nsu:** NSU da transação (string)
     * **autorizacao:** Autorização da transação (string)
+ * **valoresCartaoPresente:** Lista de pagamentos utilizando Cartão Presente. Lista de:
+    * **valor:** valor pago com o cartão presente (decimal)
+    * **empresaCartaoPresente:** empresa emissora do cartão presente (string TODO)
+    * **numeroCartao:** número do cartão presente (string)
+    * **nsu:** NSU da transação (string)
+    * **codigoTransacao:** código da transação na empresa emissora do cartão presente (string)
+    * **transacaoId:** identificador da transação na empresa emissora do cartão presente (string)
   * **plano:** Dados do plano de pagamento utilizado na venda
     * **id:** id do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento)(long)
     * **descricao:** nome do [plano de pagamento](https://github.com/Varejonline/api/wiki/GET-planos-pagamento)(long)
