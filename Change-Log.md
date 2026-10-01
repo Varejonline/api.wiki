@@ -1,5 +1,11 @@
 Veja abaixo as últimas alteração da API:
 
+### 📅 01/10/2026
+#### 🌐 [GET-Pedidos](/Varejonline/api/wiki/GET-Pedidos)
+- Incluído na documentação os campos de valoresCartaoPresente
+
+---
+
 ### 📅 23/09/2026
 #### 🌐 [POST-Pedidos-Compra](/Varejonline/api/wiki/POST-Pedidos-Compra)
 - Incluído na documentação o campo usuarioComprador
