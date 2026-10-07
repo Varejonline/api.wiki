@@ -1,5 +1,11 @@
 Veja abaixo as últimas alteração da API:
 
+### 📅 07/10/2026
+#### 🌐 [GET-Pedidos](/Varejonline/api/wiki/GET-devolucoes)
+#### 🌐 [GET-Pedidos](/Varejonline/api/wiki/GET-notas-mercadoria)
+#### 🌐 [GET-Pedidos](/Varejonline/api/wiki/POST-Nota-Fiscal-Devoluçãos)
+- Incluído campo devolucaoOrigem
+
 ### 📅 01/10/2026
 #### 🌐 [GET-Pedidos](/Varejonline/api/wiki/GET-Pedidos)
 - Incluído na documentação os campos de valoresCartaoPresente
