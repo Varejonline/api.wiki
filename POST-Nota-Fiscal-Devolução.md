@@ -65,7 +65,9 @@ Envie um JSON no corpo da requisição, contendo:
     * **id**: id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
 
     * **codigoSistema**: código de sistema do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos)
-   
+  * **devolucaoOrigem:** dados da origem da devolução (objeto complexo)
+       * **chave:** chave da nota origem da devolução
+       * **numeroItem:** número item da nota origem da devolução
   * **valorProduto**: valor do produto (decimal)
 
   * **quantidade**: quantidades de produtos da nota original (long)
