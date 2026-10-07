@@ -38,6 +38,9 @@
         * **codigoSistema:** Código Sistema da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
         * **codigoInterno:** Código Interno da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
         * **codigoBarras:** Código de Barras da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
+    * **devolucaoOrigem:** dados da origem da devolução (objeto complexo)
+        * **chave:** chave da nota origem da devolução
+        * **numeroItem:** número item da nota origem da devolução
     * **lotes:** (lista de objetos complexos)
        * **codigo:** código do lote. (string)
        * **quantidade:** quantidade do lote. (string)
