@@ -1,5 +1,9 @@
 Veja abaixo as últimas alteração da API:
 
+### 📅 22/10/2026
+#### 🌐 [Todas as rotas](/Varejonline/api/wiki/OAuth-2.0)
+- Suporte à comunicação utilizando token via Authentication, passando o token com Bearer ao invés de url ou body
+
 ### 📅 07/10/2026
 #### 🌐 [GET-Pedidos](/Varejonline/api/wiki/GET-devolucoes)
 #### 🌐 [GET-Pedidos](/Varejonline/api/wiki/GET-notas-mercadoria)
