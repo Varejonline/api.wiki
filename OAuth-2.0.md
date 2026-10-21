@@ -111,6 +111,15 @@ Exemplo:
 
 Com o token, o aplicativo pode realizar as chamadas à API do Varejonline.
 
+O token pode ser enviado como um **Header Bearer (Recomendado)**
+
+```javascript
+> GET: https://integrador.varejonline.com.br/apps/api/terceiros
+
+Header:
+Authorization: Bearer 4285007069f6e024ff10bece2c772acd4733bc4f363e316517147f751fd351e9
+```
+
 O token pode ser enviado no body da requisição, em um JSON. Exemplo:
 
 ```javascript
