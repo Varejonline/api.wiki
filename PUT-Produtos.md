@@ -113,10 +113,6 @@ Retorna um Json com informações do resultado da operação realizada, contendo
 Atualização de um produto simples ou base de grade. No caso de um produto base de grade, os campos padrões serão replicados aos itens da grade (Todos exceto: codigoBarras, codigoInterno, ativo, preco, codigoSistema, custoReferencial, listCustoReferencial e urlsFotosProduto).
 ```javascript
    {
-      "urlsFotosProduto":[
-            "http://foto1.jpg",
-            "http://foto2.jpg",
-            "http://foto3.jpg"],
       "descricao":"GRANOLA 20G",
       "especificacao":"GRANOLA 20G SACHE",
       "metodoControle":"ESTOCAVEL",
@@ -125,10 +121,7 @@ Atualização de um produto simples ou base de grade. No caso de um produto base
       "fci":"B01F70AF-10BF-4B1F-848C-65FF57F616FE",
       "codigoCest":"22.001.00",
       "codigoBarras":"6445662344598",
-      "codigosBarraAdicionais": [
-          "6445662344599",
-          "6445662344580"
-      ],
+      "codigosBarraAdicionais": ["6445662344599", "6445662344580"],
       "codigoInterno":"12322",
       "tags":"000192,camisalarga,ponta de estoque",
       "codigoSistema":"0001",
@@ -136,16 +129,6 @@ Atualização de um produto simples ou base de grade. No caso de um produto base
       "classificacao":"CONSUMO",
       "custoReferencial":30,
       "custoUnitarioRoyalties":10.00,
-      "listCustoReferencial":[
-         {
-            "entidade":1,
-            "precoCusto":29.85
-         },
-         {
-            "entidade":2,
-            "precoCusto":32.02
-         }
-      ],
       "preco":65,
       "precoVariavel": false,
       "descontoMaximo":10.0,
@@ -194,20 +177,31 @@ Atualização de um produto simples ou base de grade. No caso de um produto base
              "campo": 124,
              "id": 125
          }
+      ],
+      "urlsFotosProduto":[
+             "http://foto1.jpg",
+             "http://foto2.jpg",
+             "http://foto3.jpg"
+      ],
+      "listCustoReferencial":[
+         {
+            "entidade":1,
+            "precoCusto":29.85
+         },
+         {
+            "entidade":2,
+            "precoCusto":32.02
+         }
       ]
    }
 ```
 
-Atualização de um item de grade. Somente serão atualizados os campos: codigoBarras, codigoInterno, ativo, preco, codigoSistema, custoReferencial, listCustoReferencial, peso, altura, comprimento, largura, disponivelEcommerce, disponivelMarketplace e urlsFotosProduto. Os demais serão utilizado apenas para validação.
+Atualização de um item de grade. Somente serão atualizados os campos: codigoBarras, codigoInterno, ativo, preco, codigoSistema, custoReferencial, listCustoReferencial, peso, altura, comprimento, largura, disponivelEcommerce, disponivelMarketplace, estoqueMinimo e estoqueMaximo (também por entidade) e urlsFotosProduto. Os demais serão utilizado apenas para validação.
 
 > PUT https://integrador.varejonline.com.br/apps/api/produtos/2
 
 ```javascript
    {
-      "urlsFotosProduto":[
-            "http://foto1.jpg",
-            "http://foto2.jpg",
-            "http://foto3.jpg"],
       "descricao":"CAMISETA POLO AZUL P",
       "especificacao":"CAMISETA",
       "metodoControle":"ESTOCAVEL",
@@ -215,23 +209,14 @@ Atualização de um item de grade. Somente serão atualizados os campos: codigoB
       "origem":3,
       "fci":"B01F70AF-10BF-4B1F-848C-65FF57F616FE",
       "codigoCest":"22.001.00",
-      "codigoBarras":"6465464654567",
       "codigoInterno":"12002",
       "codigoSistema":"0002.0001",
+      "codigoBarras":"6465464654567",
+      "codigosBarraAdicionais": ["6445662344599", "6445662344580"],
       "unidade":"UNIDADE",
       "classificacao":"REVENDA",
       "custoReferencial":28.20,
       "custoUnitarioRoyalties":10.00,
-      "listCustoReferencial":[
-         {
-            "entidade":1,
-            "precoCusto":31.85
-         },
-         {
-            "entidade":2,
-            "precoCusto":22.02
-         }
-      ],
       "preco":40.50,
       "precoVariavel": false,
       "descontoMaximo":0,
@@ -279,6 +264,33 @@ Atualização de um item de grade. Somente serão atualizados os campos: codigoB
          {
              "nome":"Esporte Fino",
              "nivel":"SETOR",
+         }
+      ],
+      "dadosPorEntidade": [
+         {
+             "entidade": 3,
+             "estoqueMaximo": 10,
+             "estoqueMinimo": 5
+         },
+         {
+             "entidade": 18,
+             "estoqueMaximo": 0,
+             "estoqueMinimo": 0
+         }
+      ],
+      "urlsFotosProduto":[
+             "http://foto1.jpg",
+             "http://foto2.jpg",
+             "http://foto3.jpg"
+      ],
+      "listCustoReferencial":[
+         {
+            "entidade":1,
+            "precoCusto":31.85
+         },
+         {
+            "entidade":2,
+            "precoCusto":22.02
          }
       ]
    }
