@@ -44,3 +44,8 @@ No corpo da mensagem, enviar um array de ids:
     ]
 }
 ```
+
+### [Devoluções](https://github.com/Varejonline/api/wiki/GET-Devolucoes)
+
+Para o endpoint de devoluções, é necessário informar um parametro adicional na url chamado **tipoDevolucao**, que recebe as opções **ONLINE ou OFFLINE**.
+Esse tratamento customizado é necessário pois essa api retornar devoluções online e offline com sequencias distintas de ids que podem acabar se repetindo.
