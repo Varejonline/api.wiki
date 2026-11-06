@@ -14,6 +14,10 @@
 * **ate:** [Veja o Filtro de Datas](https://github.com/Varejonline/api/wiki/Filtro-de-Datas) Data da Entrada Associada ([Vide Observações](https://github.com/Varejonline/api/wiki/GET-devolucoes#observações-importantes))
 * **produto:** id do [produto](https://github.com/Varejonline/api/wiki/GET-Produtos) devolvido (long)
 * **carregarImpostosNota:** indica se os impostos devem ser carregados a partir da nota fiscal vinculada (boolean)
+* **[integrados](https://github.com/Varejonline/api/wiki/Controle-de-registros-integrados):** Filtro de controle de integração de registros(boolean)
+  * **1** retorna apenas registros já marcados como coletados pelo integrador
+  * **0** retorna apenas registros não marcados como coletados pelo integrador
+* **[integrador](https://github.com/Varejonline/api/wiki/Controle-de-registros-integrados):** Nome utilizado pelo integrador para registrar o registro como integrado (String)
 
 ### Retorno
 
