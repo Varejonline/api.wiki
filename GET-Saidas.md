@@ -197,3 +197,20 @@
     }
 ]
 ```
+
+### URL de controle de registro integrado
+
+> POST https://integrador.varejonline.com.br/apps/api/saidas/registro/integracao/{integrador}
+
+Onde {integrador} deve ser substituído pelo nome de integrador utilizado no controle de registros integrados
+
+No corpo da mensagem, enviar um array com os ids a serem marcados como integrados pelo integrador: 
+
+```javascript
+{
+    "objectIds": [
+        1,
+        2,
+        ....
+    ]
+}
