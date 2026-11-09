@@ -1,5 +1,13 @@
 Veja abaixo as últimas alteração da API:
 
+### 📅 03/11/2026
+#### 🌐 [GET-notas-servico](/Varejonline/api/wiki/GET-notas-servico)
+#### 🌐 [GET-entradas](/Varejonline/api/wiki/GET-entradas)
+#### 🌐 [GET-saidas](/Varejonline/api/wiki/GET-saidas)
+#### 🌐 [Get-Nota-Fiscal-Devolução](/Varejonline/api/wiki/Get-Nota-Fiscal-Devolução)
+#### 🌐 [GET-devolucoes](/Varejonline/api/wiki/GET-devolucoes)
+- Suporte ao mecanismo de controle de registros integrados
+
 ### 📅 22/10/2026
 #### 🌐 [Todas as rotas](/Varejonline/api/wiki/OAuth-2.0)
 - Suporte à comunicação utilizando token via Authentication, passando o token com Bearer ao invés de url ou body
