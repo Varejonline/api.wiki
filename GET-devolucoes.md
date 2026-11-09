@@ -150,6 +150,7 @@ O valor devolvido representa o preço de venda aplicado no item que está sendo 
 ### URL de controle de registro integrado
 
 > POST https://integrador.varejonline.com.br/apps/api/devolucoes/registro/integracao/{integrador}?tipoDevolucao=OFFLINE
+
 > POST https://integrador.varejonline.com.br/apps/api/devolucoes/registro/integracao/{integrador}?tipoDevolucao=ONLINE
 
 Onde {integrador} deve ser substituído pelo nome de integrador utilizado no controle de registros integrados
