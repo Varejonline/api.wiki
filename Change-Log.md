@@ -1,3 +1,16 @@
+## 📢 Informativo: Descontinuação de Benefício Fiscal em Produtos
+
+A partir do dia **26 de janeiro de 2027**, os campos de benefício fiscal no cadastro de [produtos](https://github.com/Varejonline/api/wiki/Endpoints-Produtos) serão descontinuados:
+
+- `codBeneficioFiscal`
+- `codBeneficioFiscalRbc`
+- `codBeneficioFiscalCp`
+- `percentualCreditoPresumido`
+
+> **Ação necessária:** Para cadastrar e gerenciar informações relacionadas a benefícios fiscais, utilize os [endpoints de regras fiscais](https://github.com/Varejonline/api/wiki/Endpoints-Regras-Fiscais).
+
+
+
 Veja abaixo as últimas alteração da API:
 
 ### 📅 03/11/2026
