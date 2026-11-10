@@ -5,24 +5,24 @@
 ### Parâmetros
 
 Envie um JSON no corpo da requisição, contendo:
-- **dataVigencia:** data de início de vigência da regra fiscal no formato `dd-MM-yyyy` (string)
-- **uf:** sigla da Unidade Federativa de aplicação da regra (string)
-- **modalidadeTributacao:** id da [modalidade de tributação](https://github.com/Varejonline/api/wiki/Modalidades-de-tributa%C3%A7%C3%A3o) (long)
-- **operacoes:** lista de ids de operações fiscais vinculadas (array de long)
-- **listCstIcms:** lista de códigos CST ou CSOSN de ICMS vinculados (array de string)
+- **dataVigencia:** data de início de vigência da regra fiscal no formato `dd-MM-yyyy` (string) _(obrigatório)_
+- **uf:** sigla da Unidade Federativa de aplicação da regra (string) _(obrigatório)_
+- **modalidadeTributacao:** id da [modalidade de tributação](https://github.com/Varejonline/api/wiki/Modalidades-de-tributa%C3%A7%C3%A3o) (long) _(obrigatório)_
+- **operacoes:** lista de ids de operações fiscais vinculadas (array de long) _(opcional)_
+- **listCstIcms:** lista de códigos CST ou CSOSN de ICMS vinculados (array de string) _(obrigatório)_
+- **percentualCreditoPresumido:** alíquota/percentual do crédito presumido (decimal) _(opcional)_ (de 0 a 100, com precisão de duas casas decimais)
+- **modalidadeCalculoFiscal:** modalidade de cálculo fiscal do crédito presumido (string) _(obrigatório)_. Valores possíveis:
+  - `PERCENTUAL_FIXO` (Percentual fixo)
+  - `CARGA_TRIBUTARIA_EFETIVA` (Carga tributária efetiva)
+- **produtos:** lista de produtos vinculados à regra fiscal. Utiliza-se o primeiro critério da ordem. (array de objetos) _(opcional)_
+  - **id:** id do produto no sistema (long)
+  - **codigoSistema:** código do produto no sistema (string)
+  - **codigoBarras:** código de barras/EAN do produto (string)
+  - **codigoInterno:** código interno/referência do produto (string)
+> É obrigatório informar ao menos um dos seguintes códigos, com 8 ou 10 caracteres alfanuméricos.
 - **codigoBeneficioFiscal:** código do benefício fiscal (cBenef) (string)
 - **codigoRbc:** código do benefício fiscal referente à Redução de Base de Cálculo (string)
 - **codigoCreditoPresumido:** código do benefício fiscal referente a Crédito Presumido (string)
-- **percentualCreditoPresumido:** alíquota/percentual do crédito presumido (decimal)
-- **modalidadeCalculoFiscal:** modalidade de cálculo fiscal do crédito presumido (string). Valores possíveis:
-  - `PERCENTUAL_FIXO` (Percentual fixo)
-  - `CARGA_TRIBUTARIA_EFETIVA` (Carga tributária efetiva)
-- **produtos:** lista de produtos vinculados à regra fiscal (array de objetos). Cada objeto aceita:
-  - **id:** id do produto no sistema (long)
-  - **codigoSistema:** código do produto no sistema (string)
-  - **codigoInterno:** código interno/referência do produto (string)
-  - **codigoBarras:** código de barras/EAN do produto (string)
-
 ### Retorno
 
 Sucesso:
