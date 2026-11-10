@@ -6,6 +6,7 @@ A partir do dia **26 de janeiro de 2027**, os campos de benefício fiscal no cad
 - `codBeneficioFiscalRbc`
 - `codBeneficioFiscalCp`
 - `percentualCreditoPresumido`
+- `modalidadeCalculoFiscalCreditoPresumido`
 
 > **Ação necessária:** Para cadastrar e gerenciar informações relacionadas a benefícios fiscais, utilize os [endpoints de regras fiscais](https://github.com/Varejonline/api/wiki/Endpoints-Regras-Fiscais).
 
