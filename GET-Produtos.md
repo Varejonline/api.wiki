@@ -38,7 +38,7 @@
 * **fornecedores:** Lista de fornecedores com código
   * **cnpj:** CNPJ do fornecedor
   * **codigo:** Código do fornecedor
-* **idFabricante:** lista com os id dos terceiros que fabrica o produto, se existir (long)
+* **idFabricante:** id do terceiro que fabrica o produto, se existir (long)
 * **descricao:** descrição do produto (string)
 * **descricaoSimplificada:** descrição simplificada do produto (string)
 * **especificacao:** especificação do produto (string)
