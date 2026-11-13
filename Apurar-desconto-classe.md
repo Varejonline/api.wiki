@@ -6,10 +6,6 @@
 
 Envie um JSON no corpo da requisição, contendo:
 
-* **numeroPedidoCliente:** número do referência do pedido de venda utilizado pelo cliente (string) _(opcional)_
-* **idOrcamento:** id do [orçamento](https://github.com/Varejonline/api/wiki/GET-orcamentos) vinculado. _Se informado orçamento, o status do orçamento será ajustado para VIROU_PEDIDO e caso existam reservas de estoque vinculadas ao orçamento serão canceladas._
-* **data:** data de criação do pedido (string dd-MM-yyyy)
-* **horario:** horário de criação do pedido, no formato hh:mm:ss (string)
 * **entidade:** [entidade](https://github.com/Varejonline/api/wiki/GET-entidades) utilizada (obrigatório) (objeto complexo)
     * **id:** id da entidade (opcional) (long)
     * **documento:** documento da entidade (opcional) (string)
