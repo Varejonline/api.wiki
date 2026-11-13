@@ -14,6 +14,10 @@ A partir do dia **26 de janeiro de 2027**, os campos de benefício fiscal no cad
 
 Veja abaixo as últimas alteração da API:
 
+### 📅 10/11/2026
+#### 🌐 [POST-Desconto-Classe-Apurar](/Varejonline/api/wiki/POST-Desconto-Classe-Apurar)
+- Criada nova api para realizar apuração de desconto de classe
+
 ### 📅 03/11/2026
 #### 🌐 [GET-notas-servico](/Varejonline/api/wiki/GET-notas-servico)
 #### 🌐 [GET-entradas](/Varejonline/api/wiki/GET-entradas)
