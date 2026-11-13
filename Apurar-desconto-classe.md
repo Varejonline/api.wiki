@@ -25,7 +25,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 ### Exemplo
 
-> POST https://integrador.varejonline.com.br/apps/api/pedidos
+> POST https://integrador.varejonline.com.br/apps/api/desconto-classe/apurar
 
 'Content-Type'='application/json'
 ```javascript
