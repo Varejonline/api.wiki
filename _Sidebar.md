@@ -59,7 +59,7 @@ Financeiro
  * [POST reneg. receber](/Varejonline/api/wiki/Renegociação-Contas-Receber)
  * [POST reneg. pagar](https://github.com/Varejonline/api/wiki/Renegociação-Contas-Pagar)
  * [PUT transacao-cartao](https://github.com/Varejonline/api/wiki/PUT-Ajuste-Transações-de-Cartão)
- * [POST apurar desconto-classe](/Varejonline/api/wiki/GET-desconto-classe)
+ * [POST desconto-classe apurar](/Varejonline/api/wiki/GET-desconto-classe)
 
 Controle de crédito
 
