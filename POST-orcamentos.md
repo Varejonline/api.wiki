@@ -21,6 +21,10 @@ Envie um JSON no corpo da requisição, contendo:
    * **valorUnitario:** valor unitário bruto do item do orçamento (decimal obrigatório se existir itens)
    * **valorDesconto:** valor do desconto total do item no orçamento (decimal opcional)
    * **operacao:** id da [operação](https://github.com/Varejonline/api/wiki/Tipo-de-operação-em-itens-movimentados) utilizada para o item (long)
+   * **descontoDetalhes:** lista de detalhes do desconto, contendo:
+     * **observacao:** observação do desconto (string)
+     * **valor:** valor do desconto (decimal)
+     * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-detalhe-de-Desconto) do desconto 
 * **servicos:** lista de serviços do orçamento, contendo:
    * **servico:** (obrigatório se existir itens)
        * **id:** id do [serviço](https://github.com/Varejonline/api/wiki/GET-servicos)
@@ -28,6 +32,10 @@ Envie um JSON no corpo da requisição, contendo:
    * **quantidade:** quantidade do serviço (decimal obrigatório se existir serviços)
    * **valorUnitario:** valor unitário bruto do serviço do orçamento (decimal obrigatório se existir serviços)
    * **valorDesconto:** valor do desconto total do serviço no orçamento (decimal opcional)
+   * **descontoDetalhes:** lista de detalhes do desconto, contendo:
+     * **observacao:** observação do desconto (string)
+     * **valor:** valor do desconto (decimal)
+     * **origemDesconto:** [origem](https://github.com/Varejonline/api/wiki/Origens-de-detalhe-de-Desconto) do desconto 
 * **valorFrete:** valor de frete do orçamento (decimal opcional)
 * **valorSeguro:** valor de seguro do orçamento (decimal opcional)
 * **valorOutros:** valor de outros do orçamento (decimal opcional)
