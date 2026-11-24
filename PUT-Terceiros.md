@@ -46,7 +46,7 @@ Envie um JSON no corpo da requisição, contendo:
   * **valorTotal:** limite de crédito total (Decimal) _(opcional)_
   * **valorMensal:** limite de crédito mensal (Decimal) _(opcional)_
   * **valorRenda:** valor da renda do terceiro (Decimal) _(opcional)_
-* **camposCustomizados:** Define os valores da estrutura de [campos customizados](https://github.com/Varejonline/api/wiki/GET-Campos-Customizados) da base. Se enviado, sobrescreve todos os campos existentes; se omitido (null), não altera os valores atuais. _(opcional)_
+* **camposCustomizados:** Define os valores da estrutura de [campos customizados](https://github.com/Varejonline/api/wiki/GET-Campos-Customizados) da base. Se enviado contendo ao menos um valor, sobrescreve todos os campos existentes; se omitido, não altera os valores atuais. (opcional) _(opcional)_
   * **id:** id do terceiro associado aos valores informados (long)
   * **valoresPrimitivo:** valores dos campos customizados [primitivos](https://github.com/Varejonline/api/wiki/Tipos-de-Campos-Customizados)
     * **id:** id do campo customizado (long)
