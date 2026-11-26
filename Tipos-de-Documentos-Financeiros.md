@@ -60,4 +60,5 @@
 <tr><td>199</td><td>TED</td><td>Não</td><td>Contas Receber</td></tr>
 <tr><td>200</td><td>VENDA D1</td><td>Sim</td><td>Contas Receber</td></tr>
 <tr><td>300</td><td>DECLARAÇÃO DE IMPORTAÇÃO</td><td>Sim</td><td>Contas Receber
+<tr><td>1000</td><td>PIX</td><td>Não</td><td>Contas Receber
 </table>
