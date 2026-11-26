@@ -29,7 +29,7 @@ Retorna Informações sobre os tipos de documentos cadastrados.
 
 ### Exemplo
 
-> GET https://integrador.varejonline.com.br/apps/api/tipos-documentos?alteradoApos=01-01-2026
+> GET https://integrador.varejonline.com.br/apps/api/tipos-documentos?alteradoApos=01-01-2023
 
 ```javascript
 [
