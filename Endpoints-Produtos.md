@@ -77,6 +77,8 @@ Para manutenção de produtos, são disponibilizados três endpoints: GET, POST 
 **Particularidades:** 
 * Se estiver sendo realizado o PUT de um SKU que faz parte de uma grade, somente os campos específicos daquele SKU serão atualizados. Para atualizar os campos padrões de toda a grade, deve ser atualizado o produto base.
 
+## [UPLOAD Imagens Produtos](https://github.com/Varejonline/api/wiki/UPLOAD-Imagens-Produtos)
+
 # Notas Importantes sobre Integração de Grades
 
 Não é permitido o cadastro de duas mercadorias ativas com mesmo nome ou código. Em outras palavras, os campos: código de barras, código sistema e o nome da mercadoria devem ser únicos por produto cadastrado, inclusive para produtos base. Este último, pode ser parametrizado para permitir sua repetição nos parâmetros do sistema.
