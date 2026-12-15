@@ -89,6 +89,7 @@ Contábil
 Operacional
 
  * [Produtos](/Varejonline/api/wiki/Endpoints-Produtos)
+ * [UPLOAD de Imagens de Produtos](/Varejonline/api/wiki/UPLOAD-Imagens-Produtos)
  * [Rascunho de Produtos](/Varejonline/api/wiki/Endpoints-Rascunho-de-Produtos)
  * [Serviços](/Varejonline/api/wiki/Endpoints-Servicos)
  * [Estoque/saldo e reserva de estoque de produtos](/Varejonline/api/wiki/Endpoints-Estoque-e-Reservas)
