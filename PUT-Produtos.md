@@ -29,7 +29,7 @@ Envie um JSON no corpo da requisição, contendo:
 
 `      O fornecedor deve estar previamente cadastrado no sistema.`
 
-* **urlsFotosProduto:** lista com as URLs das fotos do produto (lista - string) _(opcional)_
+* **urlsFotosProduto:** lista com as URLs das fotos do produto (lista - string) _(opcional)_ (ou faça upload com [UPLOAD Imagens Produtos]
 * **disponivelEcommerce:** Define se o produto pode ser disponibilizado no ecommerce (boolean) _(opcional)_
 * **disponivelMarketplace:** Define se o produto pode ser disponibilizado no marketplace (boolean) _(opcional)_
 * **controlaLote:** Define se o produto irá controlar lotes (boolean) _(opcional)_
