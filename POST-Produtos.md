@@ -12,7 +12,7 @@ Envie um JSON no corpo da requisição, contendo:
 * **origem:** número de 0 a 8 que representa a [origem](https://github.com/Varejonline/api/wiki/Origens-de-Mercadoria), segundo a tabela da receita federal (long) _(obrigatório)_
 * **fci:**  número de controle da Ficha de Conteúdo de Importação (string) _(obrigatório para origens 3, 5 e 8)_
 * **codigoCest:** Código Especificador da Substituição Tributária. (string com/sem formatação) _(opcional)_
-* **urlsFotosProduto:** lista com as URLs das fotos do produto (lista - string) (opcional)
+* **urlsFotosProduto:** lista com as URLs das fotos do produto (lista - string) (opcional) (ou faça upload com [UPLOAD Imagens Produtos](https://github.com/Varejonline/api/wiki/UPLOAD-Imagens-Produtos))
 * **disponivelEcommerce:** Define se o produto pode ser disponibilizado no ecommerce (boolean) _(opcional)_
 * **disponivelMarketplace:** Define se o produto pode ser disponibilizado no marketplace (boolean) _(opcional)_
 * **controlaLote:** Define se o produto irá controlar lotes (boolean) _(opcional)_
