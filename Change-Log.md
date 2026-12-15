@@ -14,6 +14,10 @@ A partir do dia **26 de janeiro de 2027**, os campos de benefício fiscal no cad
 
 Veja abaixo as últimas alteração da API:
 
+### 📅 15/12/2026
+#### 🌐 [UPLOAD Imagens Produtos](/Varejonline/api/wiki/UPLOAD-Imagens-Produtos)
+- Agora é possível realizar o upload da imagem para o bucket de imagens da VarejOnline diretamente 🚀
+
 ### 📅 10/11/2026
 #### 🌐 [POST-Desconto-Classe-Apurar](/Varejonline/api/wiki/POST-Desconto-Classe-Apurar)
 - Criada nova api para realizar apuração de desconto de classe
