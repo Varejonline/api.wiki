@@ -245,7 +245,7 @@
 * **origem:** origem da venda (ECOMMERCE, MARKETPLACE, LOJA_FISICA) (string)
 * **tipo:** tipo da venda (NORMAL, SHIP_FROM_STORE, CLICK_COLLECT) (string)
 * **statusPedidoVenda:** Status do pedido de venda (objeto complexo)
-  * **id":** id do [intermediador](https://github.com/Varejonline/api/wiki/GET-Status-Pedido-Venda) (long)
+  * **id:** id do [status](https://github.com/Varejonline/api/wiki/GET-Status-Pedido-Venda) (long)
   * **nome":** nome do status (string)
 * **intermediador:** intermediador da venda (informar id ou documento)
   * **id:** id do [intermediador](https://github.com/Varejonline/api/wiki/GET-terceiros) (long)
