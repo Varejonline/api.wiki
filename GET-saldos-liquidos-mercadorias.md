@@ -24,7 +24,7 @@ O que retorna: O saldo atual físico cruzado opcionalmente com variáveis comerc
 * **carregarEstoqueMinimoMaximo:** Indica se o estoque mínimo e máximo deve ser carregado (boolean, padrão: true)
 * **carregarQuantidadeReservada:** Indica se quantidade reservada deve ser carregada (boolean, padrão: true)
 * **carregarQuantidadeEpcs:** Indica se a quantidade e os EPC's devem ser carregados (boolean, padrão: true)
-* **somenteEpcFaltante:** Indica registros onde o saldo é maior que a quantidade de EPC's Ativos nas entidades que movimentam produtos por EPC (boolean, padrão: true)
+* **somenteEpcFaltante:** Indica registros onde o saldo é maior que a quantidade de EPC's Ativos nas entidades que movimentam produtos por EPC (boolean, padrão: false)
 
 **Observações**
 
@@ -39,7 +39,7 @@ carregarEstoqueEmTransito, carregarEstoqueMinimoMaximo e carregarQuantidadeReser
 * **saldoAtual:** saldo atual da mercadoria no sistema (decimal)
 * **quantidadeEstoqueTransito:** quantidades em processo de recebimento por transferência (decimal) e pedidos de compras com status diferentes de CANCELADO, ENCERRADO e ATENDIDO
 * **quantidadeReservada:** quantidades reservada (decimal)
-* **quantidadeEpcsAtivo:** quantidades de Epcs Ativos (decimal)
+* **quantidadeEpcAtivo:** quantidades de Epcs Ativos (decimal)
 * **produto:** dados do produto envolvido (objeto complexo)
     * **id:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
     * **descricao:** id da [mercadoria](https://github.com/Varejonline/api/wiki/GET-Produtos)
